@@ -1,168 +1,346 @@
 {
-  "id": "2026-11-28-06",
-  "datetime": "2026-11-28 06:47:27",
+  "id": "2026-11-28-16",
+  "datetime": "2026-11-28 16:40:51",
   "date": "2026-11-28",
-  "time": "06:47",
-  "period": "上午",
-  "summary": "本期采集 17 篇文章，来自 4 个信息源，覆盖 5 个领域，精选 19 条摘要",
+  "time": "16:40",
+  "period": "下午",
+  "summary": "本期采集 39 篇文章，来自 5 个信息源，覆盖 7 个领域，精选 60 条摘要",
   "domains": [
-    {
-      "name": "国际军事",
-      "summary": "",
-      "items": [
-        {
-          "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-          "summary": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 128 # Comments: 9",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://unkernel.dev",
-          "published": "Sat, 28 Nov 2026 03:19:20 +0000"
-        },
-        {
-          "title": "Atari Homebrew Awards Cancelled",
-          "summary": "Article URL: https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/ Comments URL: https://news.ycombinator.com/item?id=50673688 Points: 160 # Comments: 154",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-          "published": "Sat, 28 Nov 2026 02:03:25 +0000"
-        },
-        {
-          "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-          "summary": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 287 # Comments: 106",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-          "published": "Fri, 27 Nov 2026 23:06:29 +0000"
-        },
-        {
-          "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-          "summary": "Article URL: https://tabernet.es/ Comments URL: https://news.ycombinator.com/item?id=50672521 Points: 79 # Comments: 30",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://tabernet.es/",
-          "published": "Fri, 27 Nov 2026 23:00:30 +0000"
-        }
-      ]
-    },
     {
       "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-          "summary": "The M5-powered MacBook Air is $300 off in both size configurations for Black Friday. | Photo: Antonio G. Di Benedetto / The Verge If you’ve been holding off on buying a new MacBook Air since Apple rai",
+          "title": "If AI takes every job who will buy things?",
+          "summary": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 16 # Comments: 14",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+          "published": "Sat, 28 Nov 2026 16:09:11 +0000"
+        },
+        {
+          "title": "Physics Breakthrough Simulator",
+          "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 60 # Comments: 10",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+          "published": "Sat, 28 Nov 2026 14:52:45 +0000"
+        },
+        {
+          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 33 # Comments: 27",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/RiccardoSottini/AffrescoUI",
+          "published": "Sat, 28 Nov 2026 14:09:39 +0000"
+        },
+        {
+          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+          "summary": "Article URL: https://koppar.ai/blog/lte-modem-bring-up/ Comments URL: https://news.ycombinator.com/item?id=50677822 Points: 42 # Comments: 25",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://koppar.ai/blog/lte-modem-bring-up/",
+          "published": "Sat, 28 Nov 2026 14:06:19 +0000"
+        },
+        {
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the ",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://scriptor-pro.github.io/luciole-mono/",
+          "published": "Sat, 28 Nov 2026 12:50:15 +0000"
+        },
+        {
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 118 # Comments: 39",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "published": "Sat, 28 Nov 2026 11:57:04 +0000"
+        },
+        {
+          "title": "Claude Code sabotage: preliminary benchmarking",
+          "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 400 # Comments: 141",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "published": "Sat, 28 Nov 2026 10:37:40 +0000"
+        },
+        {
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+        },
+        {
+          "title": "Almost every great Black Friday deal is still happening this weekend",
+          "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns ",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-          "published": "2026-11-27T22:30:00-05:00"
+          "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+          "published": "2026-11-28T10:17:57-05:00"
         },
         {
-          "title": "The absolute best Black Friday deals you can still get",
-          "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games , wireless earbuds , TV",
+          "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+          "summary": "Kodak’s retro Charmera comes in multiple colors and styles. | Photos: Andrew Liszewski / The Verge We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera . As ",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-          "published": "2026-11-27T22:28:32-05:00"
+          "link": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+          "published": "2026-11-28T10:13:51-05:00"
         },
         {
-          "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-          "summary": "The MacBook Pro with PROLED XDR has hit a new low price just a few months after release. | Photo: Antonio G. Di Benedetto / The Verge Black Friday is entering the evening, which means one of the best ",
+          "title": "Here are the best Black Friday deals you can still grab for $30 or less",
+          "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instan",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-          "published": "2026-11-27T18:53:19-05:00"
+          "link": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
+          "published": "2026-11-28T09:03:00-05:00"
         },
         {
-          "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-          "summary": "The fan-favorite folding design returns with the comfortable, slightly improved XM4C headphones. | Photo: John Higgins / The Verge Instead of purely looking forward with its headphone designs, Sony we",
+          "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
+          "summary": "The Alexa Photo Frame is a smart speaker disguised as a digital photo frame.﻿ | Photo by Jennifer Pattison Tuohy / The Verge I have to face facts: I'm a digital hoarder. My son graduated high school t",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-          "published": "2026-11-27T18:32:00-05:00"
+          "link": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
+          "published": "2026-11-28T09:00:00-05:00"
         },
         {
-          "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-          "summary": "Yooka-Laylee and the Impossible Lair: Definitive Edition | Image: Playtronic Games Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update",
+          "title": "我国智慧农业应用场景加速拓展",
+          "summary": "[!--begin:htmlVideoCode--]014df6ce471f41018d679f6f863268a0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：今年以来，我国智慧农业发展按下“加速键”，从深海渔场到植物工厂、草原牧场，智慧农业应用场景加速拓展。 初冬时节，南海海域，大型智慧养殖平台“湛江湾1号”里的50万尾金鲳鱼",
           "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-          "published": "2026-11-27T18:30:32-05:00"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTI7oPqgh0visXHolA9ipLr261128.shtml",
+          "published": "Sat, 28 Nov 2026 12:32:23 GMT"
         },
         {
-          "title": "Many of our favorite Blu-ray movies are over 50 percent off for Black Friday",
-          "summary": "Blade Runner 2049 looks fantastic, even if you pick up the 1080p Blu-ray version. | Image: Alcon Entertainment No shade to those who love their subscription services, but viewing physical movies is a ",
+          "title": "“刷来刷去，怎么还是这几张脸？”",
+          "summary": "鹅蛋脸、大眼睛、薄嘴唇、棱角分明的下颌线……打开短剧App，连刷几部AI短剧就不难发现，很多男女主角几乎共用同一套五官模板。 △多部AI剧女主长着相似的脸 看多了，不少人难免恍惚：换了剧名、换了剧情，主角好像还是同一张脸。社交平台上，“AI脸 生理性厌恶”的话题引发热烈讨论，有网友表示，“同一部短剧，几个人物衣服身材脸蛋都差不多，看着会生理性不适”。还有网友直言，“看到这几张脸就不舒服！” AI短",
           "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-          "published": "2026-11-27T18:30:00-05:00"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIIEFerQy6leDHTZTaHIsR261128.shtml",
+          "published": "Sat, 28 Nov 2026 11:06:41 GMT"
         },
         {
-          "title": "《爱的缄默法则》首曝PV丨归来",
-          "summary": "一纸禁令封禁了全城的美酒，却无法禁绝欲望的汹涌暗流。\n权力的棋局、对立的身份、神前的誓言、暗中的守候……\n那些他们坚守多年的戒律与防线，都在你走下列车的那一刻悄然失守。 \n掌心的家族戒指尚有余温，推开车门吧——\n在这座禁止沉醉的城市里，去见那些等了你太久的人。\n\n——心动无法宣之于口，缄默即是爱的法则——\n沉浸式复古美学恋爱手游《爱的缄默法则》现已开启预约，邀你即刻前往https://www.bi",
+          "title": "超48万人次、超1750亿元……第二十八届高交会以链“聚能+促合作”活力足",
+          "summary": "[!--begin:htmlVideoCode--]8387aa47977749fc8a123a033819fe43,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 第二十八届中国国际高新技术成果交易会28日在广东深圳闭幕。本届高交会有来自全球120多个国家和地区的1365个采购团参观采购，突破48万人次专业观众现场洽谈交易，其中国际观众超4.5",
           "importance": "medium",
-          "source": "B站科技热门",
-          "link": "https://www.bilibili.com/video/BV1qQykzCEwK",
-          "published": "Sat, 28 Nov 2026 01:00:00 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIHIVNq2ynRHopTrHEZrh2261128.shtml",
+          "published": "Sat, 28 Nov 2026 10:12:54 GMT"
         },
         {
-          "title": "【周刊提前读】深度：AI流水线制造短剧 传统影视急寻出路",
-          "summary": "【本文系数据通用户提前专享】电影、长剧大幅减产，AI应用更极致，短剧流水线化，传统影视业出路何在？",
+          "title": "专盯老年人！私域直播五大高频“坑老”套路曝光",
+          "summary": "记者11月28日从市场监管部门了解到，目前私域直播存在五大高频“坑老”套路，消费者要增强防范。 01 普通食品、保健品 冒充药品治病 主播宣称羊奶粉、益生菌、普通膳食产品可根治三高、风湿、关节病等，诱导老人停用正规药物。 事实： 普通食品不具备任何治疗功效，保健品仅能辅助调理，凡是宣称可替代药物、根治慢性病的宣传均属违法。 提醒： 不要相信普通食品、保健品能够治疗疾病，不要随意停用医院开具的正规药",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIn0EWnWYvpwn5bUwrNBOQ261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:25 GMT"
+        },
+        {
+          "title": "中国AI发展决不是“少数人的盛宴”",
+          "summary": "当前，我国人工智能（AI）发展乘势而进，技术创新、产业赋能、场景应用多点开花，带动经济增长的成效有目共睹。但部分外媒武断判定其难以促进就业增长、居民增收。这些看法机械僵化、流于表面，只看到了人工智能短期内带来的就业结构调整，而漠视了其长期经济社会价值。 事实上，我国发展人工智能始终坚持均衡化、体系化、渐进式思路，一方面牢牢扎根实体经济，推动人工智能深度融入制造业、农业、服务业等千行百业；另一方面坚",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIvqh4bGsGS9tz7CM8DlMw261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:04 GMT"
+        },
+        {
+          "title": "中国SAF出口欧盟遭贸易调查 生物燃料争端再升级｜出海·能源",
+          "summary": "EBB称欧盟早在2023年底就面临生物燃料进口增长带来的竞争压力 【财新网】 当地时间11月27日，欧盟称已对中国及新加坡可持续航空燃料（Sustainable Aviation Fuel，SAF）发起反倾销调查。 该调查源于欧洲生物柴油委员会（European Biodiesel Board，EBB）的指控。10月15日，EBB向欧盟申诉，称来自中国的SAF低于实际价值的价格进入欧洲市场，对本土",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://database.caixin.com/2026-11-28/102509494.html",
-          "published": "Sat, 28 Nov 2026 00:55:55 GMT"
-        },
-        {
-          "title": "【周刊提前读】深度：特朗普力挺黄仁勋 AI产业链调整才刚开始",
-          "summary": "【本文系数据通用户提前专享】特朗普介入，董事会立场反转，黄仁勋重返英伟达，但风波并未结束，AI行业的尴尬处境也才开始",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-11-28/102509487.html",
-          "published": "Sat, 28 Nov 2026 00:43:14 GMT"
+          "link": "https://companies.caixin.com/2026-11-28/102509719.html",
+          "published": "Sat, 28 Nov 2026 14:53:50 GMT"
         }
       ]
     },
     {
-      "name": "哲学",
+      "name": "国际军事",
       "summary": "",
       "items": [
         {
-          "title": "《爱的缄默法则》首曝PV丨归来",
-          "summary": "一纸禁令封禁了全城的美酒，却无法禁绝欲望的汹涌暗流。\n权力的棋局、对立的身份、神前的誓言、暗中的守候……\n那些他们坚守多年的戒律与防线，都在你走下列车的那一刻悄然失守。 \n掌心的家族戒指尚有余温，推开车门吧——\n在这座禁止沉醉的城市里，去见那些等了你太久的人。\n\n——心动无法宣之于口，缄默即是爱的法则——\n沉浸式复古美学恋爱手游《爱的缄默法则》现已开启预约，邀你即刻前往https://www.bi",
+          "title": "If AI takes every job who will buy things?",
+          "summary": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 16 # Comments: 14",
           "importance": "medium",
-          "source": "B站科技热门",
-          "link": "https://www.bilibili.com/video/BV1qQykzCEwK",
-          "published": "Sat, 28 Nov 2026 01:00:00 GMT"
+          "source": "Hacker News",
+          "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+          "published": "Sat, 28 Nov 2026 16:09:11 +0000"
         },
         {
-          "title": "央行完善贷款罚息规则：从“加收30%—50%”改为“协商确定”",
-          "summary": "央行将引导金融机构平衡好防范道德风险和兼顾借款人偿付能力的关系，通过在合同利率上加点等形式合理确定罚息利率水平，预计罚息利率总体将有所下行 【财新网】 目前，如果企业或个人的银行贷款逾期未能偿还，银行通常会在原有贷款利率水平上加收50%作为罚息利率，比如5%的年利率能上浮到7.5%；这一情况即将发生改变，罚息利率是多少，将可由借贷双方协商确定。 2026年11月27日，央行发布《人民币存贷款利率管",
+          "title": "Silently degrading the model's capabilities IS sabotage",
+          "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 9 # Comments: 1",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-11-28/102509472.html",
-          "published": "Sat, 28 Nov 2026 00:12:46 GMT"
+          "source": "Hacker News",
+          "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "published": "Sat, 28 Nov 2026 15:55:54 +0000"
+        },
+        {
+          "title": "Physics Breakthrough Simulator",
+          "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 60 # Comments: 10",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+          "published": "Sat, 28 Nov 2026 14:52:45 +0000"
+        },
+        {
+          "title": "Google will soon share Android developers' addresses publicly",
+          "summary": "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 27 # Comments: 8",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+          "published": "Sat, 28 Nov 2026 14:23:44 +0000"
+        },
+        {
+          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 33 # Comments: 27",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/RiccardoSottini/AffrescoUI",
+          "published": "Sat, 28 Nov 2026 14:09:39 +0000"
+        },
+        {
+          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+          "summary": "Article URL: https://koppar.ai/blog/lte-modem-bring-up/ Comments URL: https://news.ycombinator.com/item?id=50677822 Points: 42 # Comments: 25",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://koppar.ai/blog/lte-modem-bring-up/",
+          "published": "Sat, 28 Nov 2026 14:06:19 +0000"
+        },
+        {
+          "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+          "summary": "Article URL: https://github.com/MVS-sysgen/sysgen Comments URL: https://news.ycombinator.com/item?id=50677302 Points: 24 # Comments: 5",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/MVS-sysgen/sysgen",
+          "published": "Sat, 28 Nov 2026 13:17:39 +0000"
+        },
+        {
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the ",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://scriptor-pro.github.io/luciole-mono/",
+          "published": "Sat, 28 Nov 2026 12:50:15 +0000"
+        },
+        {
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 118 # Comments: 39",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "published": "Sat, 28 Nov 2026 11:57:04 +0000"
+        },
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 343 # Comments: 147",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "published": "Sat, 28 Nov 2026 11:51:27 +0000"
+        },
+        {
+          "title": "Farewell",
+          "summary": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 682 # Comments: 287",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/p-e-w/heretic/issues/601",
+          "published": "Sat, 28 Nov 2026 11:42:26 +0000"
+        },
+        {
+          "title": "Claude Code sabotage: preliminary benchmarking",
+          "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 400 # Comments: 141",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "published": "Sat, 28 Nov 2026 10:37:40 +0000"
+        },
+        {
+          "title": "Diablo II",
+          "summary": "Article URL: https://www.filfre.net/2026/11/diablo-ii/ Comments URL: https://news.ycombinator.com/item?id=50676199 Points: 118 # Comments: 48",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.filfre.net/2026/11/diablo-ii/",
+          "published": "Sat, 28 Nov 2026 09:54:19 +0000"
+        },
+        {
+          "title": "巴基斯坦总理和国防军司令兼陆军参谋长同正在中国空间站执行任务的巴方航天员天地通话",
+          "summary": "[!--begin:htmlVideoCode--]ab24056b6c79465ba62eaa902f60f73d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 据中国载人航天工程办公室消息，2026年11月28日，巴基斯坦总理穆罕默德·夏巴兹·谢里夫和巴基斯坦国防军司令兼陆军参谋长赛义德·阿西姆·穆尼尔元帅，在巴基斯坦太空与高层大气研究委员会总部，与在中",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIukhrsh9rsNnhhR7mfBOl261128.shtml",
+          "published": "Sat, 28 Nov 2026 11:11:04 GMT"
+        },
+        {
+          "title": "日本多方呼吁坚持“无核三原则”：绝不能重蹈历史覆辙",
+          "summary": "中新网11月28日电 综合报道，日本政府谋求调整核政策等扩军动向持续引发担忧。日媒指出，“无核三原则”绝非一句口号，日本政府应当坚持这一基本国策。另一方面，日本多方批评高市政府推进“再军事化”，警告政府绝不能再次走上错误的道路。 “‘无核三原则’绝非一句口号” 日本政府正考虑在年内修订《国家安全保障战略》时，对“无核三原则”设置例外情况，允许在紧急情况下将核武器运进日本。日媒《河北新报》27日报道",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIAtHKxpL7QAlEKShh90KZ261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:41:44 GMT"
         }
       ]
     },
     {
-      "name": "心理学",
+      "name": "教育 / 升学",
       "summary": "",
       "items": [
         {
-          "title": "零跑徐军：新能源车市趋于成熟 车企需加快规模扩张",
-          "summary": "零跑汽车持续扩大销量规模，2026年全年销量向百万辆迈进 【财新网】 随着新能源汽车支持政策逐步退坡、消费者认知和行业技术趋于成熟，车企建立竞争优势的时间窗口正在收窄，需加快规模扩张。11月27日，在广州车展期间，零跑汽车（09863.HK）高级副总裁徐军提出上述观点。 国家新能源汽车购车补贴已于2022年底退出，2026年起新能源汽车车辆购置税由免征调整为减半征收，现行减免政策将于2027年底到",
+          "title": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
+          "summary": "近日，公安机关查办的陕西省咸阳市兴平市牵手希望小学相关负责人涉嫌诈骗案引发社会关注。 该校系民办小学，不属于“希望工程”公益项目学校。2025年，兴平市教育、民政等部门在检查中发现该校存在私设特教班、财务管理不规范，以虚构办学困难、夸大学生困境博取同情的方式开展募捐等问题，责令该校限期整改，停止私自募捐行为、停止网络平台募捐活动。2026年3月，教育、民政、市场监管、残联等部门在联合检查中，发现该",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-11-28/102509540.html",
-          "published": "Sat, 28 Nov 2026 03:44:50 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIEismJYqSGAdBgqrbopUk261128.shtml",
+          "published": "Sat, 28 Nov 2026 14:00:41 GMT"
         },
         {
-          "title": "财新闻｜金价大跌，六福集团半年赚6亿，但“一口价”首饰销量下降5.3%",
-          "summary": "演员杨蓉自曝病情：11岁确诊，现已蔓延到全身，紧张焦虑时抖得更厉害；医生：无法根治，但不等于无计可施；湖北通城县博物馆疑存赝品、展品断代有误？官方最新回应：待省级专家核查确认；美团、淘宝闪购官宣：全面取消 演员杨蓉自曝病情：11岁确诊，现已蔓延到全身，紧张焦虑时抖得更厉害；医生：无法根治，但不等于无计可施 11月26日，演员杨蓉在社交平台发布视频，自曝11岁确诊特发性震颤：“小时候学舞蹈的时候就发",
+          "title": "焦点访谈｜锻造过硬队伍、建强组织体系 持之以恒推进全面从严治党",
+          "summary": "[!--begin:htmlVideoCode--]757ec0fc8b6d4b20b75184e423351208,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （焦点访谈）：党的二十届五中全会审议通过了《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》（以下简称《决定》），对持之以恒推进全面从严治党作出了系统部署。针对干部队伍和组织建",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2026-11-28/102509471.html",
-          "published": "Fri, 27 Nov 2026 23:38:00 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIzKOyX4l5UbeTVAiVxqe5261128.shtml",
+          "published": "Sat, 28 Nov 2026 13:47:41 GMT"
+        },
+        {
+          "title": "校馆弦歌丨走进这两所大学图书馆 感受一脉书香向家国",
+          "summary": "高校图书馆，是藏书的殿堂，更是镌刻校史、映照家国的精神坐标。今天的《文化中国行 校馆弦歌》，我们走进中国人民大学图书馆和西北工业大学图书馆。两所学校分别以人文和工科见长，却有着相同的底色，那就是学校因国家需要而建。翻开它们的馆藏，就是翻开中国高等教育与国家命运同频共振的篇章。 [!--begin:htmlVideoCode--]3814dcdc56934b7d9019ff6095044576,0,",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIJXJU4HK9b7JZSAu2ye4w261128.shtml",
+          "published": "Sat, 28 Nov 2026 13:28:39 GMT"
+        },
+        {
+          "title": "我国智慧农业应用场景加速拓展",
+          "summary": "[!--begin:htmlVideoCode--]014df6ce471f41018d679f6f863268a0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：今年以来，我国智慧农业发展按下“加速键”，从深海渔场到植物工厂、草原牧场，智慧农业应用场景加速拓展。 初冬时节，南海海域，大型智慧养殖平台“湛江湾1号”里的50万尾金鲳鱼",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTI7oPqgh0visXHolA9ipLr261128.shtml",
+          "published": "Sat, 28 Nov 2026 12:32:23 GMT"
+        },
+        {
+          "title": "一见·APEC会场之外，外方领导人这样看深圳",
+          "summary": "11月的鹏城，见证亚太合作再出发。APEC经济体领导人和代表相聚于此，共商亚太合作大计。 会场内，《深圳倡议》成为APEC工商领导人峰会创办30年来首次以倡议形式发布的成果文件；《亚太经合组织领导人深圳展望》标注APEC合作新的里程碑；《中俄美元首和平宣言》写下三国最高领导人首次聚首的历史性一页……一场场活动密集铺展，一个个“首次”全球瞩目。 会场外，外方领导人深度走访深圳这座“奇迹之城”，进大学",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIiGVeooxDlPjVjOn65kAr261128.shtml",
+          "published": "Sat, 28 Nov 2026 11:47:53 GMT"
+        },
+        {
+          "title": "超48万人次、超1750亿元……第二十八届高交会以链“聚能+促合作”活力足",
+          "summary": "[!--begin:htmlVideoCode--]8387aa47977749fc8a123a033819fe43,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 第二十八届中国国际高新技术成果交易会28日在广东深圳闭幕。本届高交会有来自全球120多个国家和地区的1365个采购团参观采购，突破48万人次专业观众现场洽谈交易，其中国际观众超4.5",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIHIVNq2ynRHopTrHEZrh2261128.shtml",
+          "published": "Sat, 28 Nov 2026 10:12:54 GMT"
+        },
+        {
+          "title": "“399元羽绒服卖断货”是消费降级吗",
+          "summary": "没想到一件价值399元的羽绒服，竟成了观察当下中国消费风向的窗口。 入冬以来，北京大学文创店399元羽绒外套卖断货，山姆会员店一款售价399.9元羽绒服在多地售罄，胖东来200多元的平价款羽绒服更成了抢手货……这些场景让不少人与“消费降级”关联起来：你看，消费者都捂紧口袋了，连过冬棉衣都舍不得买了，这不就是消费降级吗？ 乍一看，似乎有几分道理，但仔细分析下原因，就不会简单将二者画等号了。过去，很多",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIFcYwhU1fK9lPq7GIGRDY261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:17 GMT"
         }
       ]
     },
@@ -171,34 +349,197 @@
       "summary": "",
       "items": [
         {
-          "title": "监管部门约谈15家电动自行车企业 要求妥善处理退车诉求",
-          "summary": "市场监管总局称，将坚持严管严治、一严到底，维护3C认证制度的严肃性和公信力 【财新网】 电动自行车强制性产品认证（下称“3C认证”）证书大面积暂停后，部分消费者购车后无法正常上牌使用。 11月27日，市场监管总局集中约谈雅迪、台铃、爱玛等15家电动自行车企业，要求企业主动做好售后服务，不得要求消费者折价退车，也不得以证书很快恢复为由拒绝退车。 “十一”假期前后，监管部门组织认证机构对电动自行车生产",
+          "title": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
+          "summary": "近日，公安机关查办的陕西省咸阳市兴平市牵手希望小学相关负责人涉嫌诈骗案引发社会关注。 该校系民办小学，不属于“希望工程”公益项目学校。2025年，兴平市教育、民政等部门在检查中发现该校存在私设特教班、财务管理不规范，以虚构办学困难、夸大学生困境博取同情的方式开展募捐等问题，责令该校限期整改，停止私自募捐行为、停止网络平台募捐活动。2026年3月，教育、民政、市场监管、残联等部门在联合检查中，发现该",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-11-28/102509530.html",
-          "published": "Sat, 28 Nov 2026 03:20:27 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIEismJYqSGAdBgqrbopUk261128.shtml",
+          "published": "Sat, 28 Nov 2026 14:00:41 GMT"
         },
         {
-          "title": "央行完善贷款罚息规则：从“加收30%—50%”改为“协商确定”",
-          "summary": "央行将引导金融机构平衡好防范道德风险和兼顾借款人偿付能力的关系，通过在合同利率上加点等形式合理确定罚息利率水平，预计罚息利率总体将有所下行 【财新网】 目前，如果企业或个人的银行贷款逾期未能偿还，银行通常会在原有贷款利率水平上加收50%作为罚息利率，比如5%的年利率能上浮到7.5%；这一情况即将发生改变，罚息利率是多少，将可由借贷双方协商确定。 2026年11月27日，央行发布《人民币存贷款利率管",
+          "title": "NFC贴卡转账！警惕升级版虚假投资理财诈骗套路",
+          "summary": "近日，家住北京市西城区的王女士在社交平台浏览信息时，看到一条荐股帖子，便在评论区留言咨询炒股相关技巧，很快收到诈骗分子的私信对接。 为规避侦查、掩盖作案痕迹，诈骗分子没有使用主流聊天软件沟通，而是诱导王女士下载一款小众阅读类App作为专属联络工具。一位自称是该App内的客服，将她拉入所谓“证券内部拉升交流群”。群内不断发布虚假盈利截图、收益晒单，刻意营造全员盈利、手握内幕消息的假象。 在获取王女士",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTI9nii5TY8XrwL8leTzF5L261128.shtml",
+          "published": "Sat, 28 Nov 2026 13:34:54 GMT"
+        },
+        {
+          "title": "【活力中国调研行】补短板通堵点 开放之路越走越宽",
+          "summary": "[!--begin:htmlVideoCode--]8219d1c60b304531b9b5ffce88117f73,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：今年以来，我国持续推进高水平对外开放。外资项目如何落地生根、出海通道如何打通、内陆地区怎样破解物流堵点？我们走进开放一线寻找答案。 海南洋浦，这批来自印尼、新加坡等地的外",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIjG4bP6GlIkozZhBHE9Bo261128.shtml",
+          "published": "Sat, 28 Nov 2026 12:28:24 GMT"
+        },
+        {
+          "title": "前十个月物流需求向新 新动能支撑明显",
+          "summary": "[!--begin:htmlVideoCode--]3b8e5c76e7c14e119573e99dcaec44e9,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：中国物流与采购联合会11月28日发布的数据显示，今年1—10月，我国物流运行延续稳中有进、质效提升的发展态势，高端物流需求加快释放，新动能拉动作用进一步增强。 今年1—1",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIzt6hFzVVC9y59d5pODaO261128.shtml",
+          "published": "Sat, 28 Nov 2026 12:27:50 GMT"
+        },
+        {
+          "title": "一见·APEC会场之外，外方领导人这样看深圳",
+          "summary": "11月的鹏城，见证亚太合作再出发。APEC经济体领导人和代表相聚于此，共商亚太合作大计。 会场内，《深圳倡议》成为APEC工商领导人峰会创办30年来首次以倡议形式发布的成果文件；《亚太经合组织领导人深圳展望》标注APEC合作新的里程碑；《中俄美元首和平宣言》写下三国最高领导人首次聚首的历史性一页……一场场活动密集铺展，一个个“首次”全球瞩目。 会场外，外方领导人深度走访深圳这座“奇迹之城”，进大学",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIiGVeooxDlPjVjOn65kAr261128.shtml",
+          "published": "Sat, 28 Nov 2026 11:47:53 GMT"
+        },
+        {
+          "title": "E法同行 向上向海｜上海静安区何以成为企业网信合规咨询的“优选地”",
+          "summary": "央视网消息 （记者 王冬雪）：数据能否高效、安全、便利地跨境流动，是衡量营商环境水平和对外开放程度的重要指标，也深刻影响跨国企业跨境业务布局。 2025年，上海静安区依托南京西路核心商业区的静安国际会客厅，挂牌成立数据跨境服务中心，这是上海市中心城区首家数据跨境服务中心。该中心聚焦企业网信领域的合规需求，把法律法规与政策要求转化为企业易懂、好用的实操合规指引。 静安区是上海对外开放的重要窗口，也是",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTI5XLiUuKNXjlsmUOGkqPV261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:08:55 GMT"
+        },
+        {
+          "title": "2027年预算案在德国联邦议院过关 多数民众反对",
+          "summary": "新华社北京11月28日电　德国联邦议院（议会下院）27日通过包含更多防务和基础设施建设开支的2027年财政预算案。这份5560亿欧元的预算案在联邦参议院（议会上院）下月审议通过后将立即生效。在联邦议院27日表决前，一项德国民意调查结果显示，大部分德国人反对这份预算案。 这份预算案以317票支持、260票反对的表决结果在联邦议院获得通过。德国核心基础设施和防务领域多年来投入不足，总理默茨领导的执政联",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIe60fznb0QBJ3v2hmLNSu261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:05:53 GMT"
+        },
+        {
+          "title": "专盯老年人！私域直播五大高频“坑老”套路曝光",
+          "summary": "记者11月28日从市场监管部门了解到，目前私域直播存在五大高频“坑老”套路，消费者要增强防范。 01 普通食品、保健品 冒充药品治病 主播宣称羊奶粉、益生菌、普通膳食产品可根治三高、风湿、关节病等，诱导老人停用正规药物。 事实： 普通食品不具备任何治疗功效，保健品仅能辅助调理，凡是宣称可替代药物、根治慢性病的宣传均属违法。 提醒： 不要相信普通食品、保健品能够治疗疾病，不要随意停用医院开具的正规药",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIn0EWnWYvpwn5bUwrNBOQ261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:25 GMT"
+        },
+        {
+          "title": "“399元羽绒服卖断货”是消费降级吗",
+          "summary": "没想到一件价值399元的羽绒服，竟成了观察当下中国消费风向的窗口。 入冬以来，北京大学文创店399元羽绒外套卖断货，山姆会员店一款售价399.9元羽绒服在多地售罄，胖东来200多元的平价款羽绒服更成了抢手货……这些场景让不少人与“消费降级”关联起来：你看，消费者都捂紧口袋了，连过冬棉衣都舍不得买了，这不就是消费降级吗？ 乍一看，似乎有几分道理，但仔细分析下原因，就不会简单将二者画等号了。过去，很多",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIFcYwhU1fK9lPq7GIGRDY261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:17 GMT"
+        },
+        {
+          "title": "城尾乡头，搬不走的好产业",
+          "summary": "阳光洒在湖北仙桃市张沟镇先锋村连片池塘上，一排排长满水草的网箱浮在水面。55岁的鳝农刘泽选撑着小船，俯身收网、分拣。 刘泽选养了20多年黄鳝，家里养殖网箱一共600口。网箱养鳝是先锋村的特色产业，全村黄鳝养殖面积达7500亩。 商务部等部门今年印发活跃县域消费相关意见。湖北把县域作为城乡融合发展的重要切入点，实施百家高校院所结对合作百个县（市、区）的科技赋能工程，培育形成40个省级县域特色产业集群",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTILP5vBgV8yhhmgGHqJIIF261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:11 GMT"
+        },
+        {
+          "title": "中国AI发展决不是“少数人的盛宴”",
+          "summary": "当前，我国人工智能（AI）发展乘势而进，技术创新、产业赋能、场景应用多点开花，带动经济增长的成效有目共睹。但部分外媒武断判定其难以促进就业增长、居民增收。这些看法机械僵化、流于表面，只看到了人工智能短期内带来的就业结构调整，而漠视了其长期经济社会价值。 事实上，我国发展人工智能始终坚持均衡化、体系化、渐进式思路，一方面牢牢扎根实体经济，推动人工智能深度融入制造业、农业、服务业等千行百业；另一方面坚",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIvqh4bGsGS9tz7CM8DlMw261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:04 GMT"
+        },
+        {
+          "title": "中国SAF出口欧盟遭贸易调查 生物燃料争端再升级｜出海·能源",
+          "summary": "EBB称欧盟早在2023年底就面临生物燃料进口增长带来的竞争压力 【财新网】 当地时间11月27日，欧盟称已对中国及新加坡可持续航空燃料（Sustainable Aviation Fuel，SAF）发起反倾销调查。 该调查源于欧洲生物柴油委员会（European Biodiesel Board，EBB）的指控。10月15日，EBB向欧盟申诉，称来自中国的SAF低于实际价值的价格进入欧洲市场，对本土",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://finance.caixin.com/2026-11-28/102509472.html",
-          "published": "Sat, 28 Nov 2026 00:12:46 GMT"
+          "link": "https://companies.caixin.com/2026-11-28/102509719.html",
+          "published": "Sat, 28 Nov 2026 14:53:50 GMT"
+        },
+        {
+          "title": "广汽丰田打造增程版“汉兰达” 中国技术如何反哺海外？",
+          "summary": "从引进全球车型到主导本土研发，合资车企开始进一步探索将研发成果反哺海外 【财新网】 丰田即将正式涉足增程汽车市场。11月27日，广汽丰田执行副总经理黄坚在广州车展期间宣布，新一代汉兰达将是丰田品牌中首款提供增程版本的车型，增程版本由广汽丰田打造，目前计划在中国销售，拟于2027年一季度发布，定名为“汉兰达9X”。 广汽丰田是丰田在华合资车企之一，丰田方面和广汽集团各持股50%。汉兰达是丰田代表性的",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-11-28/102509715.html",
+          "published": "Sat, 28 Nov 2026 14:26:32 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "大风蓝色预警！新疆等8省区部分地区阵风可达7至9级",
+          "summary": "央视网消息： 据中国天气网消息，中央气象台11月28日18时继续发布大风蓝色预警： 预计，11月28日20时至29日20时，新疆北部和东部、甘肃河西、内蒙古大部、河北北部、辽宁、吉林、山东、青海南部等地部分地区有4～6级风，阵风7～9级。渤海海域、渤海海峡、黄海大部海域、东海大部海域、台湾海峡、台湾以东洋面、巴士海峡、南海东北部和中部部分海域、北部湾将有7~8级、阵风9~10级的大风。 预计，11",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIr3uYGT3UeNkUZRRisn4z261128.shtml",
+          "published": "Sat, 28 Nov 2026 12:56:01 GMT"
+        },
+        {
+          "title": "我国智慧农业应用场景加速拓展",
+          "summary": "[!--begin:htmlVideoCode--]014df6ce471f41018d679f6f863268a0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：今年以来，我国智慧农业发展按下“加速键”，从深海渔场到植物工厂、草原牧场，智慧农业应用场景加速拓展。 初冬时节，南海海域，大型智慧养殖平台“湛江湾1号”里的50万尾金鲳鱼",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTI7oPqgh0visXHolA9ipLr261128.shtml",
+          "published": "Sat, 28 Nov 2026 12:32:23 GMT"
+        }
+      ]
+    },
+    {
+      "name": "哲学",
+      "summary": "",
+      "items": [
+        {
+          "title": "日本多方呼吁坚持“无核三原则”：绝不能重蹈历史覆辙",
+          "summary": "中新网11月28日电 综合报道，日本政府谋求调整核政策等扩军动向持续引发担忧。日媒指出，“无核三原则”绝非一句口号，日本政府应当坚持这一基本国策。另一方面，日本多方批评高市政府推进“再军事化”，警告政府绝不能再次走上错误的道路。 “‘无核三原则’绝非一句口号” 日本政府正考虑在年内修订《国家安全保障战略》时，对“无核三原则”设置例外情况，允许在紧急情况下将核武器运进日本。日媒《河北新报》27日报道",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIAtHKxpL7QAlEKShh90KZ261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:41:44 GMT"
+        },
+        {
+          "title": "“399元羽绒服卖断货”是消费降级吗",
+          "summary": "没想到一件价值399元的羽绒服，竟成了观察当下中国消费风向的窗口。 入冬以来，北京大学文创店399元羽绒外套卖断货，山姆会员店一款售价399.9元羽绒服在多地售罄，胖东来200多元的平价款羽绒服更成了抢手货……这些场景让不少人与“消费降级”关联起来：你看，消费者都捂紧口袋了，连过冬棉衣都舍不得买了，这不就是消费降级吗？ 乍一看，似乎有几分道理，但仔细分析下原因，就不会简单将二者画等号了。过去，很多",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIFcYwhU1fK9lPq7GIGRDY261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:17 GMT"
+        },
+        {
+          "title": "中国AI发展决不是“少数人的盛宴”",
+          "summary": "当前，我国人工智能（AI）发展乘势而进，技术创新、产业赋能、场景应用多点开花，带动经济增长的成效有目共睹。但部分外媒武断判定其难以促进就业增长、居民增收。这些看法机械僵化、流于表面，只看到了人工智能短期内带来的就业结构调整，而漠视了其长期经济社会价值。 事实上，我国发展人工智能始终坚持均衡化、体系化、渐进式思路，一方面牢牢扎根实体经济，推动人工智能深度融入制造业、农业、服务业等千行百业；另一方面坚",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIvqh4bGsGS9tz7CM8DlMw261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:04 GMT"
+        },
+        {
+          "title": "中国SAF出口欧盟遭贸易调查 生物燃料争端再升级｜出海·能源",
+          "summary": "EBB称欧盟早在2023年底就面临生物燃料进口增长带来的竞争压力 【财新网】 当地时间11月27日，欧盟称已对中国及新加坡可持续航空燃料（Sustainable Aviation Fuel，SAF）发起反倾销调查。 该调查源于欧洲生物柴油委员会（European Biodiesel Board，EBB）的指控。10月15日，EBB向欧盟申诉，称来自中国的SAF低于实际价值的价格进入欧洲市场，对本土",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://companies.caixin.com/2026-11-28/102509719.html",
+          "published": "Sat, 28 Nov 2026 14:53:50 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "专盯老年人！私域直播五大高频“坑老”套路曝光",
+          "summary": "记者11月28日从市场监管部门了解到，目前私域直播存在五大高频“坑老”套路，消费者要增强防范。 01 普通食品、保健品 冒充药品治病 主播宣称羊奶粉、益生菌、普通膳食产品可根治三高、风湿、关节病等，诱导老人停用正规药物。 事实： 普通食品不具备任何治疗功效，保健品仅能辅助调理，凡是宣称可替代药物、根治慢性病的宣传均属违法。 提醒： 不要相信普通食品、保健品能够治疗疾病，不要随意停用医院开具的正规药",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/28/ARTIn0EWnWYvpwn5bUwrNBOQ261128.shtml",
+          "published": "Sat, 28 Nov 2026 09:03:25 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 19,
-    "total_collected": 17,
-    "sources": 4,
+    "total_items": 60,
+    "total_collected": 39,
+    "sources": 5,
     "source_list": [
-      "B站科技热门",
       "Hacker News",
+      "TechCrunch",
       "The Verge",
+      "央视新闻",
       "财新网"
     ],
-    "domains": 5
+    "domains": 7
   }
 }
