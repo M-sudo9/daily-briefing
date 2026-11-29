@@ -1,142 +1,142 @@
 {
-  "id": "2026-11-29-06",
-  "datetime": "2026-11-29 06:06:56",
+  "id": "2026-11-29-16",
+  "datetime": "2026-11-29 16:46:57",
   "date": "2026-11-29",
-  "time": "06:06",
-  "period": "上午",
-  "summary": "本期采集 33 篇文章，来自 5 个信息源，覆盖 7 个领域，精选 38 条摘要",
+  "time": "16:46",
+  "period": "下午",
+  "summary": "本期采集 39 篇文章，来自 4 个信息源，覆盖 7 个领域，精选 47 条摘要",
   "domains": [
     {
       "name": "国际军事",
       "summary": "",
       "items": [
         {
-          "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-          "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 3 # Comments: 0",
+          "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+          "summary": "Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 4 # Comments: 1",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-          "published": "Sun, 29 Nov 2026 05:43:28 +0000"
+          "link": "https://bbenchoff.com/pages/Salesforce.html",
+          "published": "Sun, 29 Nov 2026 16:32:52 +0000"
         },
         {
-          "title": "An Update from Lapham's Quarterly",
-          "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 9 # Comments: 0",
+          "title": "A portable SCTP userland stack",
+          "summary": "Article URL: https://github.com/sctplab/usrsctp Comments URL: https://news.ycombinator.com/item?id=50689083 Points: 4 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
-          "published": "Sun, 29 Nov 2026 05:08:56 +0000"
+          "link": "https://github.com/sctplab/usrsctp",
+          "published": "Sun, 29 Nov 2026 15:51:41 +0000"
         },
         {
-          "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-          "summary": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 9 # Comments: 0",
+          "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+          "summary": "Article URL: https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias Comments URL: https://news.ycombinator.com/item?id=50688934 Points: 31 # Comments: 12",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/petabyt/clanker-rkqemu",
-          "published": "Sun, 29 Nov 2026 04:52:21 +0000"
+          "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+          "published": "Sun, 29 Nov 2026 15:38:02 +0000"
         },
         {
-          "title": "Show HN: Interactive model benchmarks from routing real development work",
-          "summary": "I bought Devin last month mainly to use the free model. I built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so it",
+          "title": "Google account banned due to Gemini usage",
+          "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 363 # Comments: 222",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://oreshkin-model-atlas.cybertest.workers.dev/",
-          "published": "Sun, 29 Nov 2026 04:07:39 +0000"
+          "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "published": "Sun, 29 Nov 2026 14:01:07 +0000"
         },
         {
-          "title": "Learning Smalltalk with AI after reading a 1981 paper",
-          "summary": "Article URL: https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html Comments URL: https://news.ycombinator.com/item?id=50684898 Points: 3 # Comments: 1",
+          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 78 # Comments: 70",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
-          "published": "Sun, 29 Nov 2026 04:05:39 +0000"
+          "link": "https://pequalnp.com/pnp",
+          "published": "Sun, 29 Nov 2026 13:43:04 +0000"
         },
         {
-          "title": "Hacker Laws",
-          "summary": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 10 # Comments: 2",
+          "title": "Your family should have a shared two-factor authentication code",
+          "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 122 # Comments: 38",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/dwmkerr/hacker-laws",
-          "published": "Sun, 29 Nov 2026 03:42:13 +0000"
+          "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+          "published": "Sun, 29 Nov 2026 13:02:00 +0000"
         },
         {
-          "title": "Attention Kmart shoppers – music played over the store PA",
-          "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 147 # Comments: 39",
+          "title": "Borland's DOS compilers, rebuilt from their own binaries",
+          "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 100 # Comments: 30",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.attentionshoppers.net/",
-          "published": "Sun, 29 Nov 2026 02:24:23 +0000"
+          "link": "https://github.com/abedegno/borland-reborn",
+          "published": "Sun, 29 Nov 2026 12:51:39 +0000"
         },
         {
-          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-          "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 37 # Comments: 13",
+          "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+          "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 46 # Comments: 16",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
-          "published": "Sun, 29 Nov 2026 01:14:32 +0000"
+          "link": "https://danilafe.com/blog/verifiable_language/",
+          "published": "Sun, 29 Nov 2026 11:37:24 +0000"
         },
         {
-          "title": "Cryptography Incident Review Group",
-          "summary": "Article URL: https://cirg.org/ Comments URL: https://news.ycombinator.com/item?id=50683945 Points: 39 # Comments: 9",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 396 # Comments: 194",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://cirg.org/",
-          "published": "Sun, 29 Nov 2026 01:10:45 +0000"
+          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "published": "Sun, 29 Nov 2026 10:46:31 +0000"
         },
         {
-          "title": "Lua as a Query Language",
-          "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 54 # Comments: 16",
+          "title": "Domes",
+          "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 28 # Comments: 10",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://remy.wang/blog/lua-ql.html",
-          "published": "Sun, 29 Nov 2026 00:09:06 +0000"
+          "link": "https://www.shelterpub.com/domes",
+          "published": "Sun, 29 Nov 2026 10:27:46 +0000"
         },
         {
-          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-          "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 60 # Comments: 12",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://github.com/Zabaca/peat",
-          "published": "Sat, 28 Nov 2026 22:39:20 +0000"
-        },
-        {
-          "title": "PocketBase has moved off GitHub",
-          "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 267 # Comments: 112",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-          "published": "Sat, 28 Nov 2026 22:12:15 +0000"
-        },
-        {
-          "title": "“非战·和平浮雕”和“日中永不再战之碑”在冲绳揭幕 呼吁珍爱和平、反对战争",
-          "summary": "[!--begin:htmlVideoCode--]2b66aabb105f4dfeb9a53cb6cb389f63,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 28日，日本冲绳县举行“非战·和平浮雕”和“日中永不再战之碑”揭幕仪式。来自中日两国以及冲绳当地的和平人士共同出席活动，通过艺术作品铭记战争历史，表达珍爱和平、反对战争的共同愿望。 ",
+          "title": "“直-20家族”再添新成员 直-20F首次公开亮相！",
+          "summary": "[!--begin:htmlVideoCode--]5e13762e94e847cf909c173b95695d67,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 今天 一架海军直-20F舰载反潜直升机 抵达珠海 这是该型直升机首次公开亮相 直-20F 可搭载于驱逐舰、护卫舰等 海军大中型作战舰艇 遂行航空反潜、远程目标指示等作战任务 可配装多型鱼雷及武器 ",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIbtEVs6VvrdlRCMJ5kLPM261129.shtml",
-          "published": "Sun, 29 Nov 2026 02:47:51 GMT"
+          "link": "https://military.cctv.com/2026/11/29/ARTIFX8SN1PCPpUqwbfZrb6P261129.shtml",
+          "published": "Sun, 29 Nov 2026 14:22:53 GMT"
         },
         {
-          "title": "日本前首相鸠山由纪夫：日本不应忘记历史、重蹈覆辙",
-          "summary": "[!--begin:htmlVideoCode--]8f8a20ecc66c4d0d96fdd3e5e043648f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 在28日日本冲绳县举行的“非战·和平浮雕”和“日中永不再战之碑”揭幕仪式上，日本前首相鸠山由纪夫表示，日本对中国的侵略给中国人民带来了巨大的苦难，他对日本过去的侵略历史表示深刻的反省",
+          "title": "巴基斯坦宣布向沙特阿拉伯派遣部队",
+          "summary": "当地时间11月29日，巴基斯坦三军新闻局发表声明称，巴基斯坦陆军28日为即将前往沙特阿拉伯的部队举行欢送仪式。巴基斯坦国防部长阿西夫、沙特阿拉伯驻巴基斯坦大使等出席仪式。 声明称，根据双方商定的承诺及既有防务合作框架，这批部队将在沙特阿拉伯境内履行相关职责。面对当前出现的新安全关切，此次军事部署将有助于进一步增强沙特阿拉伯的防御能力。巴基斯坦坚定致力于维护沙特阿拉伯的安全、主权和领土完整。 声明未",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIgFF2CMGhoAcg2U5wj0L4261129.shtml",
-          "published": "Sun, 29 Nov 2026 02:46:57 GMT"
+          "link": "https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:27:03 GMT"
+        },
+        {
+          "title": "新版《军语》新词新义折射备战打仗鲜明导向",
+          "summary": "军语是表达军事概念的规范用语，是军事组织和军事人员交流军事思想、传递军事信息、统一军事认知的重要工具。 日前，新版《军语》已陆续颁发全军施行。 其内容以“战”字为魂，生动刻录了新时代强军兴军的铿锵足音。全军官兵应学好用好这部“强军词典”，让规范的战斗语言广泛应用于演训场，推动国防和军队现代化建设高质量发展。 日前，记者从中央军委科学技术委员会获悉，新版《军语》已陆续颁发全军施行。 较2011年颁布",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://military.cctv.com/2026/11/29/ARTIR1iEYijkdNu6yNdECTzO261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:24:41 GMT"
         },
         {
           "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
-          "summary": "央视网消息： 国务院台办发言人张晗29日就28日进行的台湾地区“九合一”选举结果表示，我们注意到了有关情况。要和平、要发展、要交流、要合作是岛内主流民意，两岸同胞对加强两岸交流合作、维护台海和平稳定有共同期盼。无论岛内政治格局怎么变化，都改变不了两岸关系向前发展的方向和趋势，更阻挡不了祖国必须统一、也必然统一的历史大势。我们将继续坚持一个中国原则和“九二共识”，团结广大台湾同胞，深化两岸交流合作、",
+          "summary": "国务院台办发言人张晗29日就28日进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况。要和平、要发展、要交流、要合作是岛内主流民意，两岸同胞对加强两岸交流合作、维护台海和平稳定有共同期盼。无论岛内政治格局怎么变化，都改变不了两岸关系向前发展的方向和趋势，更阻挡不了祖国必须统一、也必然统一的历史大势。我们将继续坚持一个中国原则和“九二共识”，团结广大台湾同胞，深化两岸交流合作、融合发",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTI8lDRWp4VuZyxNOQ0lr1T261129.shtml",
-          "published": "Sun, 29 Nov 2026 01:09:24 GMT"
+          "link": "https://news.cctv.com/2026/11/29/ARTIGvIUbQJe6TIpMVGjJos1261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:20:20 GMT"
         },
         {
-          "title": "美方被曝正施压以色列落实加沙停火协议",
-          "summary": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。 据称，姆拉德诺夫本周致信内塔尼亚胡，要求其严格履行美国总统特朗普提出的关于结束加沙冲突的“20点计划”以及2025年10月签署的停火协议条款，并强调内塔尼亚胡此前已批准这两项协议，但执行进度严重滞后。 特朗普的女婿库什纳本周早些时候警告称，如果以色列继续",
+          "title": "涉及武器装备、教育培训、野外训练三件罪证公布 侵华日军化学战再添铁证",
+          "summary": "[!--begin:htmlVideoCode--]7a15f587d774498bbd15523821a0744c,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 27日，侵华日军第七三一部队罪证陈列馆公布从日本征集的三件化学战罪证，其中包括一件实物装备、两份文史资料。这件实物装备是侵华日军“九五式”便携式撒毒器补给罐。它在战场上怎么使用？一个",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIOMX7DloefuzKsQnnDnun261129.shtml",
-          "published": "Sat, 28 Nov 2026 22:10:46 GMT"
+          "link": "https://news.cctv.com/2026/11/29/ARTIYcMzzx4pFjBisbpiRibN261129.shtml",
+          "published": "Sun, 29 Nov 2026 10:24:58 GMT"
+        },
+        {
+          "title": "泽连斯基：乌克兰愿沿当前战线停火并启动谈判",
+          "summary": "△乌克兰总统泽连斯基（资料图） 当地时间29日，乌克兰总统泽连斯基表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。 泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。（总台记者 董薇）",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIxMB0wCEHnSmdLInoxcrn261129.shtml",
+          "published": "Sun, 29 Nov 2026 09:01:15 GMT"
         }
       ]
     },
@@ -145,196 +145,84 @@
       "summary": "",
       "items": [
         {
-          "title": "Show HN: Interactive model benchmarks from routing real development work",
-          "summary": "I bought Devin last month mainly to use the free model. I built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so it",
+          "title": "Google account banned due to Gemini usage",
+          "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 363 # Comments: 222",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://oreshkin-model-atlas.cybertest.workers.dev/",
-          "published": "Sun, 29 Nov 2026 04:07:39 +0000"
+          "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "published": "Sun, 29 Nov 2026 14:01:07 +0000"
         },
         {
-          "title": "Learning Smalltalk with AI after reading a 1981 paper",
-          "summary": "Article URL: https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html Comments URL: https://news.ycombinator.com/item?id=50684898 Points: 3 # Comments: 1",
+          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 78 # Comments: 70",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
-          "published": "Sun, 29 Nov 2026 04:05:39 +0000"
+          "link": "https://pequalnp.com/pnp",
+          "published": "Sun, 29 Nov 2026 13:43:04 +0000"
         },
         {
-          "title": "Iran reportedly used Starlink in military operations against U.S.",
-          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+          "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+          "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 46 # Comments: 16",
           "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-          "published": "Sat, 28 Nov 2026 22:28:01 +0000"
+          "source": "Hacker News",
+          "link": "https://danilafe.com/blog/verifiable_language/",
+          "published": "Sun, 29 Nov 2026 11:37:24 +0000"
         },
         {
-          "title": "Almost every great Black Friday deal is still available",
-          "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns ",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 396 # Comments: 194",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "published": "Sun, 29 Nov 2026 10:46:31 +0000"
+        },
+        {
+          "title": "Iran reportedly used Starlink in war with US",
+          "summary": "According to The Washington Post , Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reported",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-          "published": "2026-11-28T19:29:18-05:00"
+          "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
+          "published": "2026-11-29T11:07:29-05:00"
         },
         {
-          "title": "通过外国观众视角看高交会上的新鲜事",
-          "summary": "[!--begin:htmlVideoCode--]675fc6af200b4efaaf6c8800c98731e9,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 第二十八届中国国际高新技术成果交易会28日在广东深圳闭幕。高交会一直是科技领域的风向标，下面通过几位外国观众的视角，看看高交会上有哪些新鲜事。 在一个新上市的AI同传耳机展位上，记者",
+          "title": "The best Cyber Monday deals you can already shop",
+          "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked of",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTItL67iglLzsn9ykwZ9qgC261129.shtml",
-          "published": "Sun, 29 Nov 2026 02:47:26 GMT"
-        }
-      ]
-    },
-    {
-      "name": "教育 / 升学",
-      "summary": "",
-      "items": [
-        {
-          "title": "秋收画卷色彩斑斓催生“家门口”共富业态 古村“丰”光激活消费新场景",
-          "summary": "[!--begin:htmlVideoCode--]96d627e74eda4fe6bb83d49897fe0581,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 周末到了，很多人出游放松身心。眼下虽已过小雪节气，但浙江丽水松阳县四都乡的陈家铺村依然是一幅色彩斑斓的秋收画卷。晒秋景致为古村聚拢了人气，更催生了多样的“家门口”共富业态。一起去看看",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIjzy2Irq6xbE0tHUQzym2261129.shtml",
-          "published": "Sun, 29 Nov 2026 05:34:08 GMT"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+          "published": "2026-11-29T10:14:23-05:00"
         },
         {
-          "title": "民生一件事｜公办养老机构改革为高龄失能长者打造养老“港湾”",
-          "summary": "[!--begin:htmlVideoCode--]5f6e98f39e4d44bcaabb5ae784d1bfba,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 人口老龄化是当下需要面对的民生考题。近年来，四川资阳市推进公办养老机构改革，在保留公办性质不变的基础上，交由国企承接运营，同步推进适老化设施改造、配齐多学科专业照护力量，以精细化、专",
+          "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+          "summary": "A good grinder is as good as gold.﻿ | Image: OutIn After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shi",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIh6f1uXJIbvHkSPyAIXYv261129.shtml",
-          "published": "Sun, 29 Nov 2026 04:00:34 GMT"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+          "published": "2026-11-29T09:15:00-05:00"
         },
         {
-          "title": "民生一件事｜智慧管理、透明照护、优质平价 家门口有了“育儿管家”",
-          "summary": "[!--begin:htmlVideoCode--]9616cb2fdeee4041a0bbb497af11ad7c,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 托育服务是重要的民生工程。近日，在安徽省阜阳市颍东区，当地首家公办托育综合服务中心正式开园，精准对接双职工家庭育儿刚需，还配套智慧托育管理系统，实现透明化照护，让辖区家庭在家门口就能",
+          "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+          "summary": "“The only man for me.” | Image: Rockstar Games via The Verge I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actu",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIaSKsOtofZH0N0WpOjLrF261129.shtml",
-          "published": "Sun, 29 Nov 2026 03:47:40 GMT"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+          "published": "2026-11-29T09:00:00-05:00"
         },
         {
-          "title": "2027年艺术类专业省级统考陆续开考 考试模式和选拔导向有何新变化？",
-          "summary": "[!--begin:htmlVideoCode--]5345c737569d42049365815cabf39d4f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2027年艺术类专业省级统考陆续开考，按照各地考试安排，部分省份统考将持续到2027年1月中下旬。 艺术类专业省级统考是由各省级招生考试机构针对艺术类考生组织的统一考试，目前，大部分",
+          "title": "The AO3 outage that threw the fanfic world into chaos",
+          "summary": "This is The Stepback , a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield . The Stepback arrives in our subscribers' inbox",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIqxuVyo2XZ6EMSPYYWcfs261129.shtml",
-          "published": "Sun, 29 Nov 2026 03:25:50 GMT"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+          "published": "2026-11-29T08:00:00-05:00"
         },
         {
-          "title": "雪地龙舟划进“中国雪乡”",
-          "summary": "雪地龙舟划进“中国雪乡” 这是11月28日在“中国雪乡”景区拍摄的雪地龙舟表演现场（无人机照片）。 11月28日，来自广东佛山的龙舟队与哈尔滨工业大学龙舟队相聚在位于黑龙江省牡丹江市的“中国雪乡”景区，共同为游客献上雪地龙舟表演。 新华社发（孙庭义 摄） 雪地龙舟划进“中国雪乡” 11月28日，在“中国雪乡”景区，哈尔滨工业大学龙舟队在进行雪地龙舟表演。 11月28日，来自广东佛山的龙舟队与哈尔滨",
+          "title": "“血压升高”标准更新了 如何预防、自测记住这几点",
+          "summary": "近日，国际高血压学会发布的《2026版全球高血压实践指南》引发关注热议。 高压130毫米汞柱、低压80毫米汞柱起被定义为“血压升高” ，这是其2020版之后时隔6年的首次全面更新。 △图片由AI生成。 当然，这是国际学术组织的实践建议，并非我国的诊断标准， 我国现行高血压诊断门槛仍为140/90毫米汞柱 ，大家也不必恐慌，据此就认为自己被高血压了。 发现自己血压在这个范围内怎么办？是不是要开始吃降",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://photo.cctv.com/2026/11/29/PHOA2tYQg26JjyIxydjoster261129.shtml",
-          "published": "Sun, 29 Nov 2026 02:22:17 GMT"
-        },
-        {
-          "title": "超长太空出差 朱杨柱将成为我国首位在轨驻留一年的航天员",
-          "summary": "[!--begin:htmlVideoCode--]6178b20157b34cbdae99f0763074c4e4,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 11月24日，神舟二十四号载人飞行任务新闻发布会公布了航天员朱杨柱将执行我国首次一年期在轨驻留试验任务。从今年5月25日，神舟二十三号航天员乘组进驻空间站，作为指令长，朱杨柱已经在轨工作了半年。 ",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://people.cctv.com/2026/11/29/ARTIF0bpyNFv09jYxZUO7CYl261129.shtml",
-          "published": "Sat, 28 Nov 2026 22:17:54 GMT"
-        }
-      ]
-    },
-    {
-      "name": "金融 / 投资",
-      "summary": "",
-      "items": [
-        {
-          "title": "物流网建设全面推进 物流基础设施从“布点畅线”向“成链成网”转型升级",
-          "summary": "[!--begin:htmlVideoCode--]738813d31eb846f0ac4aaccecca29155,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中国物流与采购联合会29日发布《2026物流平台与运力发展报告》。报告显示，物流行业平台化转型意愿较为明显、数字货运平台投资关注度持续上升。 据中国物流与采购联合会平台与运力分会调查",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIE9njJAbjKobVxvnOz1Sj261129.shtml",
-          "published": "Sun, 29 Nov 2026 05:09:19 GMT"
-        },
-        {
-          "title": "北京警方持续推进“冬季攻势” 守护群众出行游览平安",
-          "summary": "岁末临近，市民游客出行游览、休闲消费需求逐步攀升。北京警方紧扣当前社会治安规律特点，深入推进平安行动“冬季攻势”，围绕冰雪场所、商圈市场、旅游景区等重点领域精准施策，全面落实巡逻防控、隐患排查、服务群众等各项举措，全力保障群众出行顺畅、游览安心。 当前，各大商圈促销、主题市集活动陆续上线，热门公园景区、网红打卡点的冬季主题活动吸引力不断增强。北京警方聚焦繁华商圈、公园景区等人员密集场所，加大显性用",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIMvwl3gaccSzUUI2VzWIm261129.shtml",
-          "published": "Sun, 29 Nov 2026 04:47:22 GMT"
-        },
-        {
-          "title": "通过外国观众视角看高交会上的新鲜事",
-          "summary": "[!--begin:htmlVideoCode--]675fc6af200b4efaaf6c8800c98731e9,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 第二十八届中国国际高新技术成果交易会28日在广东深圳闭幕。高交会一直是科技领域的风向标，下面通过几位外国观众的视角，看看高交会上有哪些新鲜事。 在一个新上市的AI同传耳机展位上，记者",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTItL67iglLzsn9ykwZ9qgC261129.shtml",
-          "published": "Sun, 29 Nov 2026 02:47:26 GMT"
-        },
-        {
-          "title": "中央宣传部、司法部、全国普法办部署开展2026年全国“宪法宣传周”活动",
-          "summary": "央视网消息： 据司法部网站消息，今年12月4日是第十三个国家宪法日。日前，中央宣传部、司法部、全国普法办联合印发通知，以“推动习近平法治思想深入人心，大力弘扬宪法精神，助力建设更高水平的法治中国、平安中国”为主题，在全国组织开展2026年“宪法宣传周”活动。 通知强调，今年的“宪法宣传周”活动坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻落实党的二十大和二十届历次全会精神，认真落实五中全会",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIH6Djol56GUTUWUXb89iH261129.shtml",
-          "published": "Sun, 29 Nov 2026 01:59:16 GMT"
-        },
-        {
-          "title": "存贷款利率新规出台有哪些变化？贷款逾期是不是罚得更轻？一文解读↓",
-          "summary": "[!--begin:htmlVideoCode--]2f54d0cc5358493e81c5dbfd6353a1b0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 11月27日，央行出台《人民币存贷款利率管理规定》，这也是这项制度26年来第一次大修。不少人都在问：存款计息会有多大变化？贷款逾期是不是罚得更轻？来看解读。 变化第一招：贷款罚息不再",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTI5isR4JPtp9kHKK1LmBir261129.shtml",
-          "published": "Sun, 29 Nov 2026 01:35:34 GMT"
-        },
-        {
-          "title": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力",
-          "summary": "本周 能源、民生、金融等领域 数据陆续发布 从电力交易、绿色装机扩容 到农产品流通提质 再到科技信贷加码 横琴外贸高速增长 一组亮眼数据 折射出我国经济稳中有进的良好态势 能源是经济的血液 得够用，还得够好 我国太阳能、风电装机容量 已占到快一半了 “绿电”多了 就是一种“好” 用电量是经济的温度计 高技术及装备制造业用电量增长快 体现着数量增长里的质量增长 规模以上工业企业的利润增长 亮点是 国",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTI3VB2JPZDwjl2lHgQSkLI261129.shtml",
-          "published": "Sat, 28 Nov 2026 22:20:40 GMT"
-        }
-      ]
-    },
-    {
-      "name": "心理学",
-      "summary": "",
-      "items": [
-        {
-          "title": "民生一件事｜公办养老机构改革为高龄失能长者打造养老“港湾”",
-          "summary": "[!--begin:htmlVideoCode--]5f6e98f39e4d44bcaabb5ae784d1bfba,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 人口老龄化是当下需要面对的民生考题。近年来，四川资阳市推进公办养老机构改革，在保留公办性质不变的基础上，交由国企承接运营，同步推进适老化设施改造、配齐多学科专业照护力量，以精细化、专",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIh6f1uXJIbvHkSPyAIXYv261129.shtml",
-          "published": "Sun, 29 Nov 2026 04:00:34 GMT"
-        },
-        {
-          "title": "犹豫的中间地带｜观展",
-          "summary": "雕塑家姜杰个展“99次犹豫”正在北京798马刺画廊展出，展期至12月12日。她把迟疑本身做成了作品，把迟疑的痕迹留在表面上，也把“看”这件事交还给眼睛 跨文明的艺术融合，从来不是件轻省的事。它不是各取一边、拼在一起就能成立；真正融合得好的作品，融合发生在内部——在两套看似不能兼容的法度之间反复试探、让步、反悔，最后停在一个既不属于此岸、也不属于彼岸的位置。 早期西方对东方的认知，往往是自外而内分层",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2026-11-29/102509745.html",
-          "published": "Sun, 29 Nov 2026 03:29:58 GMT"
-        }
-      ]
-    },
-    {
-      "name": "国内军事",
-      "summary": "",
-      "items": [
-        {
-          "title": "大风蓝色预警：内蒙古河北等7省区阵风可达7至9级",
-          "summary": "央视网消息： 中央气象台11月29日06时继续发布大风蓝色预警，预计，11月29日08时至30日08时，新疆北部和东部、内蒙古大部、河北北部、辽宁、吉林、山东半岛、青海南部等地部分地区有4～6级风，阵风7～9级。黄海北部部分海域、台湾海峡、台湾以东洋面、巴士海峡、南海东北部和中部部分海域将有7~8级、阵风9~10级的大风。 防御指南： 1.中央气象台、中国海上搜救中心提醒受大风影响海域航行、作业的",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIR1MquFGx9AzOHjnK8tZq261129.shtml",
-          "published": "Sat, 28 Nov 2026 23:29:08 GMT"
-        },
-        {
-          "title": "美方被曝正施压以色列落实加沙停火协议",
-          "summary": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。 据称，姆拉德诺夫本周致信内塔尼亚胡，要求其严格履行美国总统特朗普提出的关于结束加沙冲突的“20点计划”以及2025年10月签署的停火协议条款，并强调内塔尼亚胡此前已批准这两项协议，但执行进度严重滞后。 特朗普的女婿库什纳本周早些时候警告称，如果以色列继续",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIOMX7DloefuzKsQnnDnun261129.shtml",
-          "published": "Sat, 28 Nov 2026 22:10:46 GMT"
+          "link": "https://news.cctv.com/2026/11/29/ARTIQ1KYtLTg7FkFuuHWtTZV261129.shtml",
+          "published": "Sun, 29 Nov 2026 13:09:51 GMT"
         }
       ]
     },
@@ -343,23 +231,206 @@
       "summary": "",
       "items": [
         {
-          "title": "以马克思主义学风锤炼党性",
-          "summary": "●学风不是附属性的学习态度，而是党性的外在表现 党的二十届五中全会审议通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》，在“增强共产党人的党性”部分明确提出，“弘扬马克思主义学风，推动党员、干部联系本地区本部门本单位实际和个人思想工作实际，自觉深化理论学习，运用党的创新理论分析和解决实际问题，做到学思用贯通、知信行统一”。这一部署要求，既是对历史经验的深刻总结，更是对现实紧迫性的清",
+          "title": "传世书院 | 白鹿洞书院 明伦立规",
+          "summary": "[!--begin:htmlVideoCode--]d24ab5a92f124ea385080a73f7e80e93,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 作为天下书院之首，白鹿洞书院文脉绵延千年。朱熹在此订下学规，留下修身治学智慧，承载着古贤对治学修身思考，是江西乃至全国珍贵文化瑰宝。央视镜头走进庐山五老峰下千年学府，品读书院治学传统，读懂流传千年",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/11/29/ARTIiT7IJLQqJ9mkEJVWHIBN261129.shtml",
-          "published": "Sat, 28 Nov 2026 22:23:38 GMT"
+          "link": "https://news.cctv.com/2026/11/30/ARTIeH6sS9LOhLiQhGSD7PMl261129.shtml",
+          "published": "Sun, 29 Nov 2026 16:29:07 GMT"
+        },
+        {
+          "title": "我国新能源装备循环利用体系加快成型",
+          "summary": "[!--begin:htmlVideoCode--]9765cae65b7f4f62b96090bd232b4c66,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：今年以来，随着我国首批投运的风电、光伏、动力电池陆续进入服役末期，我国不断加快完善规范回收与资源化循环利用体系，曾经的退役处置难题正在转化为绿色发展的新机遇。 现在您看到",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIWQjJCdP0uMc0GvQWYQuv261129.shtml",
+          "published": "Sun, 29 Nov 2026 12:23:28 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "中国经济大讲堂 | 剖析具身智能产业新机遇",
+          "summary": "[!--begin:htmlVideoCode--]96e9e7f980824aeca6f3ad2d40a2421a,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 随着具身智能加快走进真实场景，应用边界不断拓展，它撬动的将不止是单点产品创新，而是整条产业链的变革和新的产业机会。《中国经济大讲堂》特邀专家为您深度剖析具身智能产业新机遇。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://jingji.cctv.com/2026/11/29/ARTILonXATxIrQitdn0iHVWd261129.shtml",
+          "published": "Sun, 29 Nov 2026 14:53:13 GMT"
+        },
+        {
+          "title": "县域流通短板加速补齐 消费供给扩容提质",
+          "summary": "[!--begin:htmlVideoCode--]cc369c2a21a342b7b2b6e48a42536074,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：今年以来，随着县域消费需求的不断增长，我国加速补齐县域地区流通短板，丰富商品供给，县域消费市场正在实现从“有无补缺”到“扩容提质”的转变。 一大早，青海省共和县的这家商超",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIlkCiAGd9SVdq2IzPDezX261129.shtml",
+          "published": "Sun, 29 Nov 2026 12:23:13 GMT"
+        },
+        {
+          "title": "稳资本市场就是稳发展大局",
+          "summary": "首次作出“资本市场事关经济发展大局”的定位表述，首次在一个月内两次就资本市场作出专门部署，首次明确使用“国家队”……11月27日召开的国务院常务会议，在研究持续深化资本市场投融资综合改革工作时，出现多个历史首次，彰显了对资本市场的重视，对促进市场平稳健康发展的决心。会议释放的信号更是清晰明确：稳资本市场就是稳经济，就是稳发展，就是稳大局。 看定位，前所未有。会议将资本市场置于经济发展大局的高度考量",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIra6p46OBmCBgWRC8boHb261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:20:31 GMT"
+        },
+        {
+          "title": "A股重要调整 明起实施",
+          "summary": "日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》， 将融资保证金比例下限从100%降低至80%，此次调整将自明日（11月30日）起实施。 据测算，此次调整理论上可带来增量资金近4000亿元。 融资保证金比例， 是指投资者融资买入时交付的保证金与融资交易金额的比例， 决定了投资者融资买入交易的杠杆倍数。 例如—",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://jingji.cctv.com/2026/11/29/ARTI5Dkg5uKWrY0rfBsE0pDD261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:17:01 GMT"
+        },
+        {
+          "title": "大额存单新规来了！起存门槛降到10万元 对普通人存钱有啥影响？",
+          "summary": "[!--begin:htmlVideoCode--]0dd73b950bbc42d2a6c8e94df7be4264,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 11月27日，央行出台新版《大额存单管理办法》，改动都有哪些，对咱们存钱有啥影响？来看解读。 变化第一招：大额存单门槛降了多少？ 大额存单保本保息，受存款保险保护，会比普通定期存款有",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIEBWPhBQD1amYhiRORvaT261129.shtml",
+          "published": "Sun, 29 Nov 2026 10:02:14 GMT"
+        },
+        {
+          "title": "山西平遥通报“丸子加工点生产环境脏乱”",
+          "summary": "央视网消息： 11月29日，平遥县市场监督管理局发布情况通报：近日，媒体报道该县一处丸子加工点生产环境脏乱、涉嫌无证加工问题。 平遥县市场监督管理局 高度重视，第一时间联合公安、属地乡镇开展现场核查处置。经查，洪善镇北长寿村某村民利用冬闲时段，在自家院内加工萝卜丸子，加工场所环境卫生不达标，未按规定办理食品小作坊相关许可。经核查，其加工所用的面粉、食用植物油等原料均来源合法，具备供货方相关资质。 ",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIBU8Ks3BENJdYaILgHiM0261129.shtml",
+          "published": "Sun, 29 Nov 2026 08:52:40 GMT"
+        },
+        {
+          "title": "成渝铁路改造工程新金家岩隧道顺利贯通",
+          "summary": "记者从中国铁路成都局集团重庆建设指挥部获悉，11月29日，随着最后一次掘进，成渝铁路改造工程取得重大进展，由中铁八局承建的新金家岩隧道顺利贯通，为全线按期推进奠定了坚实基础。 成渝铁路是新中国第一条铁路，自1952年建成通车以来，始终承担着川渝两地人员互通、物资流通的重要功能，是支撑成渝地区发展的关键性交通动脉。重庆至江津段改造工程起于重庆江津站，沿既有铁路通道向东延伸，途经九龙坡、大渡口等片区，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIUPQII1rgQy7hGyADm8xu261129.shtml",
+          "published": "Sun, 29 Nov 2026 08:49:55 GMT"
+        },
+        {
+          "title": "创新药、CXO拉涨，流感题材活跃｜医药股周报",
+          "summary": "11月23日—27日当周，A股医药生物板块累计上涨4.22%，恒生生物科技指数累计上涨6.77%，均跑赢大市 11月23日—27日当周，A股医药生物板块累计上涨4.22%，涨幅在31个申万一级行业中排名第12位；同期，上证指数累计上涨2.06%，沪深300指数累计上涨2.74%。图：IC photo 【财新网】 大幅震荡后，医药板块周线再次收涨、跑赢大盘指数。11月23日—27日当周，A股医药生物",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-11-29/102509793.html",
+          "published": "Sun, 29 Nov 2026 12:47:43 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "我国首个核电设计“源头工具”发布，功能几何？",
+          "summary": "我国核电领域首个自主可控的三维工厂设计软件——“核枢龙宸”今天（29日）正式发布。要知道，一座百万千瓦级核电机组背后，是上千人的研发设计团队，数据的一致性容不得半点差错。而有了这套软件，标志着我国拥有了核电站设计的“源头工具”，更在底层图形技术、专业设计效率、数据资产继承等多个维度实现关键突破。 厂房结构怎么定、设备安在哪、管道往哪走……核电站设计，首先要在这类软件里被定义。从“两弹一艇”到“华龙",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIjO5wT5EinKYGk3dbLSv0261129.shtml",
+          "published": "Sun, 29 Nov 2026 13:26:46 GMT"
+        },
+        {
+          "title": "负债3800万后丈夫立即“净身出户”，还称双方早已分居，债权人起诉了！",
+          "summary": "婚姻说散就散 财产说转就转 就是这债…… 没法说还就还！ 离婚是因为感情破裂 还是为了规避执行？ 郑某是某企业管理公司（以下简称管理公司）的有限合伙人。2024年1月，浙江某科技股份有限公司（以下简称科技公司）与该公司就合同履行产生纠纷，当地法院最终判决管理公司败诉。郑某需对公司不能清偿部分承担3800万余元的补充赔偿责任。 郑某2024年2月1日收到上述判决，2月5日便与妻子王某向婚姻登记机构申",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTI1DU72ctegZULBiZgnLCb261129.shtml",
+          "published": "Sun, 29 Nov 2026 13:14:39 GMT"
+        },
+        {
+          "title": "一见·建设老年友好社会，关乎这一国家战略",
+          "summary": "11月18日至19日，全国老龄工作会议召开。会上传达了习近平总书记对老龄工作作出的重要指示。总书记强调，建设老年友好社会。 2025年末，我国60周岁及以上老年人口超3.23亿人，占总人口的约23%。数字背后是发展命题：当人口老龄化与现代化建设在14亿多人口的大国交汇，怎样让老年人的生活更加幸福美满？这道世界性课题，关乎老年人的今天和每个人的明天。 人口之变，考量长远谋划。 2035年，是我国基本",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIlF6W27vQmYu8eE76W4Zx261129.shtml",
+          "published": "Sun, 29 Nov 2026 12:21:48 GMT"
+        },
+        {
+          "title": "东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪",
+          "summary": "11月29日，记者从酒泉卫星发射中心了解到，目前东风着陆场各项准备工作已经就绪，将于近日迎接张志远、黎家盈、穆罕默德·齐尚·阿里3名航天员乘神舟二十三号载人飞船返回。 这将是东风着陆场首次迎回外籍航天员。 “这次搜救处置工作主要是在暗夜低温条件下开展，需重点做好现场的照明保暖工作。”酒泉卫星发射中心毛永军介绍，着陆现场将采用“空地结合、一体照明”的保障方案，统筹优化点位布局与光源配置，整体照明亮度",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIAPE2RQkphf3EN39fb0Vc261129.shtml",
+          "published": "Sun, 29 Nov 2026 12:11:14 GMT"
+        },
+        {
+          "title": "新版《军语》新词新义折射备战打仗鲜明导向",
+          "summary": "军语是表达军事概念的规范用语，是军事组织和军事人员交流军事思想、传递军事信息、统一军事认知的重要工具。 日前，新版《军语》已陆续颁发全军施行。 其内容以“战”字为魂，生动刻录了新时代强军兴军的铿锵足音。全军官兵应学好用好这部“强军词典”，让规范的战斗语言广泛应用于演训场，推动国防和军队现代化建设高质量发展。 日前，记者从中央军委科学技术委员会获悉，新版《军语》已陆续颁发全军施行。 较2011年颁布",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://military.cctv.com/2026/11/29/ARTIR1iEYijkdNu6yNdECTzO261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:24:41 GMT"
+        },
+        {
+          "title": "朋友结婚男子准备随礼20000元，民警：绝交吧！",
+          "summary": "朋友结婚随礼20000元 民警：绝交吧！ 近日 浙江嘉兴平湖市公安局 独山港派出所接到 “智慧110”反诈预警 辖区群众王先生（化姓） 取现20000元 疑似遭遇诈骗 反诈队员立即拨通他的电话 “我朋友结婚， 这钱是随礼要用的……” 王先生回答十分坚定 可当队员要他朋友的电话核实时 他却遮遮掩掩 没说两句就直接把电话挂了 “不对劲！” 反诈专员立刻联系附近巡逻警力 赶去找他 原来 就在前一天晚上 ",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIiGL5zSD3jN97vX639bIN261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:22:46 GMT"
+        },
+        {
+          "title": "从河长制看河长治——习近平总书记引领新时代全面推进江河保护治理",
+          "summary": "奔涌的江河，映照一项重大制度创新的10年实践。 2016年11月28日，中共中央办公厅、国务院办公厅印发《关于全面推行河长制的意见》。 新时代以来，习近平总书记看得最多、想得最深的，“水”是主题之一。祖国的江河，总书记挂念在心，走遍大江南北，确立了国家“江河战略”，对全面推进江河保护治理作出重要部署。江河哺育人民、人民守护江河、人水和谐共生的江河保护治理格局正在加速形成。 保护江河湖泊，事关人民群",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIGaFuiOICRvPTVlc6g60b261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:20:58 GMT"
+        },
+        {
+          "title": "“南客北上”，“冰雪+”释放消费热动能",
+          "summary": "新雪季如期而至，全国多地雪场陆续开板，冰雪旅游进入旺季。记者近日在吉林、新疆、黑龙江、河北、内蒙等地调研了解到，受供给升级、航线加密、“秋假”红利等因素影响，这个雪季“南客北上”趋势明显，雪场及周边住宿预订量持续走高，冰雪消费成色更足。 “南客北上”开启雪季消费热潮 小雪节气刚过，长白林海银装素裹，山脚下的长白山万达国际度假区人气升腾。初级雪道上，不少南方游客踏雪滑行，开启冬日追雪之旅。 “还没到",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIcg9Td4K6EhadDKpbVXz1261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:20:51 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "巴基斯坦宣布向沙特阿拉伯派遣部队",
+          "summary": "当地时间11月29日，巴基斯坦三军新闻局发表声明称，巴基斯坦陆军28日为即将前往沙特阿拉伯的部队举行欢送仪式。巴基斯坦国防部长阿西夫、沙特阿拉伯驻巴基斯坦大使等出席仪式。 声明称，根据双方商定的承诺及既有防务合作框架，这批部队将在沙特阿拉伯境内履行相关职责。面对当前出现的新安全关切，此次军事部署将有助于进一步增强沙特阿拉伯的防御能力。巴基斯坦坚定致力于维护沙特阿拉伯的安全、主权和领土完整。 声明未",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:27:03 GMT"
+        },
+        {
+          "title": "新版《军语》新词新义折射备战打仗鲜明导向",
+          "summary": "军语是表达军事概念的规范用语，是军事组织和军事人员交流军事思想、传递军事信息、统一军事认知的重要工具。 日前，新版《军语》已陆续颁发全军施行。 其内容以“战”字为魂，生动刻录了新时代强军兴军的铿锵足音。全军官兵应学好用好这部“强军词典”，让规范的战斗语言广泛应用于演训场，推动国防和军队现代化建设高质量发展。 日前，记者从中央军委科学技术委员会获悉，新版《军语》已陆续颁发全军施行。 较2011年颁布",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://military.cctv.com/2026/11/29/ARTIR1iEYijkdNu6yNdECTzO261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:24:41 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "新版《军语》新词新义折射备战打仗鲜明导向",
+          "summary": "军语是表达军事概念的规范用语，是军事组织和军事人员交流军事思想、传递军事信息、统一军事认知的重要工具。 日前，新版《军语》已陆续颁发全军施行。 其内容以“战”字为魂，生动刻录了新时代强军兴军的铿锵足音。全军官兵应学好用好这部“强军词典”，让规范的战斗语言广泛应用于演训场，推动国防和军队现代化建设高质量发展。 日前，记者从中央军委科学技术委员会获悉，新版《军语》已陆续颁发全军施行。 较2011年颁布",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://military.cctv.com/2026/11/29/ARTIR1iEYijkdNu6yNdECTzO261129.shtml",
+          "published": "Sun, 29 Nov 2026 11:24:41 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 38,
-    "total_collected": 33,
-    "sources": 5,
+    "total_items": 47,
+    "total_collected": 39,
+    "sources": 4,
     "source_list": [
       "Hacker News",
-      "TechCrunch",
       "The Verge",
       "央视新闻",
       "财新网"
