@@ -1,166 +1,214 @@
 {
-  "id": "2026-12-05-16",
-  "datetime": "2026-12-05 16:52:14",
-  "date": "2026-12-05",
-  "time": "16:52",
-  "period": "下午",
-  "summary": "本期采集 42 篇文章，来自 6 个信息源，覆盖 6 个领域，精选 48 条摘要",
+  "id": "2026-12-06-06",
+  "datetime": "2026-12-06 06:20:49",
+  "date": "2026-12-06",
+  "time": "06:20",
+  "period": "上午",
+  "summary": "本期采集 41 篇文章，来自 5 个信息源，覆盖 6 个领域，精选 57 条摘要",
   "domains": [
     {
       "name": "国际军事",
       "summary": "",
       "items": [
         {
-          "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
-          "summary": "Article URL: https://www.undeadly.org/cgi?action=article;sid=20261205121940 Comments URL: https://news.ycombinator.com/item?id=50774635 Points: 20 # Comments: 1",
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 13 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
-          "published": "Sat, 05 Dec 2026 15:44:25 +0000"
+          "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "published": "Sun, 06 Dec 2026 05:37:18 +0000"
         },
         {
-          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-          "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 24 ",
+          "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+          "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 3 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-          "published": "Sat, 05 Dec 2026 15:34:07 +0000"
+          "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+          "published": "Sun, 06 Dec 2026 05:32:56 +0000"
         },
         {
-          "title": "Nepotism at Anthropic",
-          "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/ Comments URL: https://news.ycombinator.com/item?id=50774350 Points: 22 # Comments: 4",
+          "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "summary": "Article URL: https://github.com/csa7mdm/a2a-gateway Comments URL: https://news.ycombinator.com/item?id=50781207 Points: 3 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
-          "published": "Sat, 05 Dec 2026 15:16:06 +0000"
+          "link": "https://github.com/csa7mdm/a2a-gateway",
+          "published": "Sun, 06 Dec 2026 05:17:00 +0000"
         },
         {
-          "title": "Pond – A Linux Operating System",
-          "summary": "Article URL: https://www.butterfly.so/pond Comments URL: https://news.ycombinator.com/item?id=50774280 Points: 20 # Comments: 7",
+          "title": "Pioneer Head Unit Animations",
+          "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 5 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.butterfly.so/pond",
-          "published": "Sat, 05 Dec 2026 15:08:20 +0000"
+          "link": "https://github.com/youxufkhan/carozerra",
+          "published": "Sun, 06 Dec 2026 05:08:43 +0000"
         },
         {
-          "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-          "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 45 # Comments: 0",
+          "title": "New York court bars Kalshi from offering sports bets to users under 21",
+          "summary": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/ Comments URL: https://news.ycombinator.com/item?id=50781026 Poin",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-          "published": "Sat, 05 Dec 2026 14:34:08 +0000"
+          "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+          "published": "Sun, 06 Dec 2026 04:38:39 +0000"
         },
         {
-          "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-          "summary": "Article URL: https://rlvrbook.com/ Comments URL: https://news.ycombinator.com/item?id=50773827 Points: 7 # Comments: 0",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 106 # Comments: 24",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://rlvrbook.com/",
-          "published": "Sat, 05 Dec 2026 14:18:04 +0000"
+          "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "published": "Sun, 06 Dec 2026 04:03:56 +0000"
         },
         {
-          "title": "Claude refuses to share information on Dario Amodei's wife",
-          "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 107 # Comments:",
+          "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+          "summary": "Article URL: https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset Comments URL: https://news.ycombinator.com/item?id=50780801 Points: 5 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-          "published": "Sat, 05 Dec 2026 14:04:26 +0000"
+          "link": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+          "published": "Sun, 06 Dec 2026 03:58:14 +0000"
         },
         {
-          "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-          "summary": "Article URL: https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50773634 Points: 17 # Comments: 3",
+          "title": "Practical Quantum Safe Bitcoin",
+          "summary": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 24 # Comments: 15",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-          "published": "Sat, 05 Dec 2026 14:00:02 +0000"
+          "link": "https://github.com/EspressoSystems/PQSB",
+          "published": "Sun, 06 Dec 2026 03:01:19 +0000"
         },
         {
-          "title": "Binary Lifting",
-          "summary": "Article URL: https://emi-h.com/articles/binary-lifting.html Comments URL: https://news.ycombinator.com/item?id=50773527 Points: 7 # Comments: 2",
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 46 # Comments: 2",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://emi-h.com/articles/binary-lifting.html",
-          "published": "Sat, 05 Dec 2026 13:50:59 +0000"
+          "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "published": "Sun, 06 Dec 2026 02:30:00 +0000"
         },
         {
-          "title": "Website where an animated cat generates your password",
-          "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 102 # Comments: 32",
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Poin",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.catpassword.com",
-          "published": "Sat, 05 Dec 2026 13:49:49 +0000"
+          "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "published": "Sun, 06 Dec 2026 02:14:12 +0000"
         },
         {
-          "title": "Why not rewrite ESLint in Rust?",
-          "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 108 # Comments: 100",
+          "title": "Open Music Theory",
+          "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 91 # Comments: 16",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/eslint/eslint/discussions/21626",
-          "published": "Sat, 05 Dec 2026 13:19:55 +0000"
+          "link": "https://viva.pressbooks.pub/openmusictheory/",
+          "published": "Sun, 06 Dec 2026 02:03:12 +0000"
         },
         {
-          "title": "EmuStudio 0.50 – write and debug code on vintage computers",
-          "summary": "Article URL: https://www.emustudio.net/ Comments URL: https://news.ycombinator.com/item?id=50773113 Points: 11 # Comments: 4",
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 100 # Comments: 30",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.emustudio.net/",
-          "published": "Sat, 05 Dec 2026 13:07:21 +0000"
+          "link": "https://github.com/ActionRetro/nugget-linux",
+          "published": "Sun, 06 Dec 2026 00:37:45 +0000"
         },
         {
-          "title": "OpenAI mcpfs: MCP Filesystem Tools",
-          "summary": "Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105 Points: 41 # Comments: 21",
+          "title": "The bitter lesson for agent memory",
+          "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 227 # Comments: 76",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/openai/mcpfs",
-          "published": "Sat, 05 Dec 2026 13:06:08 +0000"
+          "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "published": "Sun, 06 Dec 2026 00:06:28 +0000"
         },
         {
-          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8 Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 205 # Comments: 91",
+          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 47 # Comments: 25",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-          "published": "Sat, 05 Dec 2026 12:51:07 +0000"
+          "link": "https://ghollbeck.github.io/claude-coke-blog/",
+          "published": "Sun, 06 Dec 2026 00:06:27 +0000"
         },
         {
-          "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-          "summary": "Article URL: https://github.com/microtun/microtun-boot Comments URL: https://news.ycombinator.com/item?id=50772972 Points: 34 # Comments: 11",
+          "title": "I gave Claude a $100 drone and some instructions",
+          "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 129 # Comments: 36",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/microtun/microtun-boot",
-          "published": "Sat, 05 Dec 2026 12:50:49 +0000"
+          "link": "https://oleksgorpynich.com/blog/claude-drone",
+          "published": "Sat, 05 Dec 2026 23:13:03 +0000"
         },
         {
-          "title": "OpenEMR Electronic Health Record Platform Under Siege",
-          "summary": "Article URL: https://www.vulncheck.com/blog/openemr-under-siege Comments URL: https://news.ycombinator.com/item?id=50772881 Points: 57 # Comments: 8",
+          "title": "“I know better than you”: Evaluating silent instruction overrides",
+          "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/it",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.vulncheck.com/blog/openemr-under-siege",
-          "published": "Sat, 05 Dec 2026 12:37:21 +0000"
+          "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "published": "Sat, 05 Dec 2026 22:28:18 +0000"
         },
         {
-          "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-          "summary": "Article URL: https://github.com/jiaminres/drop-the-ffn Comments URL: https://news.ycombinator.com/item?id=50772813 Points: 17 # Comments: 1",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://github.com/jiaminres/drop-the-ffn",
-          "published": "Sat, 05 Dec 2026 12:25:26 +0000"
-        },
-        {
-          "title": "Attention Costs $100k",
-          "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 737 # Comments: 339",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://tornikeo.com/your-attention-costs-100k/",
-          "published": "Sat, 05 Dec 2026 10:41:53 +0000"
-        },
-        {
-          "title": "日本前外相：日本是导致日中关系恶化的责任方",
-          "summary": "新华社东京12月5日电（记者陈泽安 李子越）据日本共同社4日报道，日本前外相岩屋毅当天表示，日本是导致日中关系恶化的责任方。 岩屋毅当天在共同社举办的一次研讨活动上发表演讲时表示，为改善日中关系，与中国接触、沟通很重要。谈及日本首相高市早苗去年发表的涉台言论，他说：“（日中关系恶化）最初的原因在日本，这是事实。”对于日本政府称“与中国的对话是开放的”，岩屋毅说，不能仅仅是敞开对话的大门，还必须努力",
+          "title": "首秀、首发，集中亮相！透过“关键词”看中国航展规模大、维度广、展品新",
+          "summary": "[!--begin:htmlVideoCode--]f736c815ee0c47c294dd4aec0473e99b,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 第十六届中国航展7日将在广东珠海开幕，一批航空航天前沿创新成果将集中迎来首秀。近50个国家和地区的超1100家企业参展，参展装备超过3000件。 今年中国航展展示阵容全面升级，陆、海",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIPG8KP5pY9O0pRC60USNg261205.shtml",
-          "published": "Sat, 05 Dec 2026 13:37:03 GMT"
+          "link": "https://news.cctv.com/2026/12/06/ARTIO4p1TXMfJ73bAFpZV4Cd261206.shtml",
+          "published": "Sun, 06 Dec 2026 06:13:38 GMT"
+        },
+        {
+          "title": "中国驻沙特使馆发布安全提醒",
+          "summary": "央视网消息： 当地时间12月5日晚，中国驻沙特大使馆发布安全提醒。鉴于地区紧张局势进一步升温，中国驻沙特使领馆再次提醒在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、机场、能源电力设施和军事基地等敏感区域。收到警报或遇到紧急情况时，应保持冷静，立即就地避险。 使馆通报称，近期几乎每天都有沙特首都利雅得拦截也门胡塞组织来袭导弹和无人机的报道。12月3日凌晨，利雅得市中心一座有旅沙华侨企业入",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTIr8ojUl0POv9exKOPYLt2261206.shtml",
+          "published": "Sun, 06 Dec 2026 02:01:38 GMT"
+        },
+        {
+          "title": "第十六届中国航展｜陆海空三军参展装备同框“看点+亮点”多 值得期待！",
+          "summary": "[!--begin:htmlVideoCode--]97d1a523b0c741de9b0071b681caaeda,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 本届航展室外装备静态展示区，陆海空军参展装备实现同框。在航展飞行表演中，三军空中装备将如何亮相？总台军事观察员带您一起去打卡。 总台军事观察员魏东旭称：“我们现在所在的位置是中国航展",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://military.cctv.com/2026/12/06/ARTIRNNgDpfqMSEXx8PznpWA261206.shtml",
+          "published": "Sun, 06 Dec 2026 01:35:03 GMT"
+        },
+        {
+          "title": "【8点见】国务院安委会挂牌督办福鼎隧道事故",
+          "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·183舰正式亮相中国航展，人民海军055型导弹驱逐舰首次向公众开放。 ·CR450动车组完成设计定型，试验时速450公里，主要技术指标国际领先。 ·天问二号探测器首次成功开展小行星采样。 ·“中国国际志愿者行动”统一标识和服饰发布。 ·中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应。 ·中国驻法使馆：法方涉",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTICeIDpsnvG8dCApFETdRS261206.shtml",
+          "published": "Sun, 06 Dec 2026 00:00:15 GMT"
+        },
+        {
+          "title": "以管党治党新成效开创强军兴军新局面（学习贯彻党的二十届五中全会精神）",
+          "summary": "治国必先治党、治党务必从严、党强才能国强。党的二十届五中全会，是在基本实现社会主义现代化的关键时期召开的一次十分重要的会议。全会审议通过了《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》，这是持续推进新时代党的建设新的伟大工程的纲领性文件。全会的举行，必将有力动员和激励全党全军全国各族人民在新的长征路上奋力创造新的辉煌。 自11月上旬起，全军学习贯彻党的二十届五中全会精神宣讲活动在军委机",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTI5on8sN1ak1QPeCkYCenW261206.shtml",
+          "published": "Sat, 05 Dec 2026 23:34:50 GMT"
+        },
+        {
+          "title": "德国天然气储备率跌破50% 明显低于往年同期水平",
+          "summary": "资料图 当地时间12月5日， 总台记者 获悉，欧洲天然气基础设施协会公布的数据显示， 德国天然气储备率已降至约49.2%，明显低于去年同期的65.6% ，也低于目前欧盟62.5%的平均水平。 分析称，受中东冲突影响，今年天然气价格大幅上涨，导致德国夏季天然气储备补充速度较慢。目前，欧盟天然气储备水平整体低于去年同期。 负责电力、天然气等领域监管的德国联邦网络管理局表示，德国目前的天然气储备水平明显",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTItno3fpZnT7ZSsmQbjkhu261206.shtml",
+          "published": "Sat, 05 Dec 2026 22:45:56 GMT"
+        },
+        {
+          "title": "美国胡德堡枪击案凶手已被执行死刑",
+          "summary": "胡德堡基地（资料图） 央视记者 当地时间12月5日获悉，美国军方表示，得克萨斯州胡德堡军事基地枪击案凶手尼达尔·哈桑当天已被执行死刑，这是美军自1961年以来首次执行死刑，也是二战以来美军首次使用枪决执行死刑。 据美国方面消息，哈桑当天在胡德堡军事基地被美国陆军行刑队枪决，现场目击者包括枪击案遇难者家属、袭击幸存者和媒体记者等数十人。（央视记者 曹健）",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTIXw8pUXorW5RrYur4Op9z261206.shtml",
+          "published": "Sat, 05 Dec 2026 22:34:56 GMT"
+        },
+        {
+          "title": "当前的第四转折将怎样结束，随后又会发生什么？｜带着问题去读书",
+          "summary": "每次到了“第三转折期”行将结束的时候，美国人一方面会称颂自由放任的“个人主义”（这个词的流行始于19世纪40年代）的利己行为；另一方面又为社会分裂、对权威的普遍不信任，以及似乎已经超出了社会控制的不断加速的经济、技术变革感到焦虑不安 [ 前记： 我们正身处一场历史性的危机之中——不是偶然的衰退，而是历史周期的必然。这一论断，来自《第四转折：预言、危机与重建》作者尼尔·豪与已故美国历史学家威廉·斯特",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-06/102512262.html",
+          "published": "Sun, 06 Dec 2026 03:48:02 GMT"
+        },
+        {
+          "title": "特朗普任命前国安事务助理华尔兹为白宫新闻秘书 曾因卷入“群聊门”被解职",
+          "summary": "华尔兹称，在他担任美国常驻联合国大使的剩余任期中，他将完成选举联合国新任秘书长的重要任务 【财新网】 12月4日，在美国首都华盛顿经历了国会两院连番质询英伟达CEO黄仁勋的喧闹一周后，美国总统特朗普突然在当天夜间宣布，他已经任命于一年半前卸任白宫国家安全事务助理的迈克尔·华尔兹（Mike Waltz）担任下一任白宫新闻秘书。华尔兹将在2027年1月1日上任，在此之前他将继续担任美国常驻联合国代表。",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-06/102512234.html",
+          "published": "Sun, 06 Dec 2026 00:19:39 GMT"
         }
       ]
     },
@@ -169,186 +217,116 @@
       "summary": "",
       "items": [
         {
-          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-          "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 24 ",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 106 # Comments: 24",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-          "published": "Sat, 05 Dec 2026 15:34:07 +0000"
+          "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "published": "Sun, 06 Dec 2026 04:03:56 +0000"
         },
         {
-          "title": "Claude refuses to share information on Dario Amodei's wife",
-          "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 107 # Comments:",
+          "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+          "summary": "Article URL: https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset Comments URL: https://news.ycombinator.com/item?id=50780801 Points: 5 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-          "published": "Sat, 05 Dec 2026 14:04:26 +0000"
+          "link": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+          "published": "Sun, 06 Dec 2026 03:58:14 +0000"
         },
         {
-          "title": "OpenAI mcpfs: MCP Filesystem Tools",
-          "summary": "Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105 Points: 41 # Comments: 21",
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 46 # Comments: 2",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/openai/mcpfs",
-          "published": "Sat, 05 Dec 2026 13:06:08 +0000"
+          "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "published": "Sun, 06 Dec 2026 02:30:00 +0000"
         },
         {
-          "title": "Jensen Huang does not recall",
-          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Poin",
           "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-          "published": "Sat, 05 Dec 2026 16:45:11 +0000"
+          "source": "Hacker News",
+          "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "published": "Sun, 06 Dec 2026 02:14:12 +0000"
         },
         {
-          "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+          "title": "The bitter lesson for agent memory",
+          "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 227 # Comments: 76",
           "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-          "published": "Sat, 05 Dec 2026 16:15:00 +0000"
+          "source": "Hacker News",
+          "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "published": "Sun, 06 Dec 2026 00:06:28 +0000"
         },
         {
-          "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-          "summary": "Who doesn’t want to put Sony’s infamous boot sound on their Christmas tree? | Image: Cameron Faulkner / The Verge As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation ",
+          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 47 # Comments: 25",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://ghollbeck.github.io/claude-coke-blog/",
+          "published": "Sun, 06 Dec 2026 00:06:27 +0000"
+        },
+        {
+          "title": "I gave Claude a $100 drone and some instructions",
+          "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 129 # Comments: 36",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://oleksgorpynich.com/blog/claude-drone",
+          "published": "Sat, 05 Dec 2026 23:13:03 +0000"
+        },
+        {
+          "title": "“I know better than you”: Evaluating silent instruction overrides",
+          "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/it",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "published": "Sat, 05 Dec 2026 22:28:18 +0000"
+        },
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-          "published": "2026-12-05T10:58:00-05:00"
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "published": "2026-12-05T17:46:47-05:00"
         },
         {
-          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-          "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c",
+          "title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
+          "summary": "這兩家公司表示，他們發現了安全系統中的漏洞，並已將此情況揭露給美國國家安全局。",
           "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-          "published": "2026-12-05T10:00:00-05:00"
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 04:35:43 GMT"
         },
         {
-          "title": "Solitaire is having a moment",
-          "summary": "At the same time that I've been immersed in the most realistic virtual world ever created , I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiqu",
+          "title": "AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？",
+          "summary": "數學家與AI合作破解了數學屆中歷史最悠久的難題之一——黎曼猜想，但功勞歸誰呢？",
           "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-          "published": "2026-12-05T08:00:00-05:00"
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 02:18:53 GMT"
         },
         {
-          "title": "A great new app for saving almost anything",
-          "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, happy Wrapped Week , and also you can read all the old editions at t",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-          "published": "2026-12-05T08:00:00-05:00"
-        },
-        {
-          "title": "六十年后，“找矿大会战”为何重启？",
-          "summary": "【 文/观察者网 林铃锦】 小到口袋里的手机，大到建筑的钢筋、水泥、线缆，再到飞驰的新能源车、守护国土的军舰战机——追根溯源，都是深埋地下亿万年的矿物，经勘探、加工，化作现代世界的模样。那些在岩层里沉睡的矿藏，早已渗透日常，日夜支撑现代社会运转。 这份平日隐而不彰的关联，近日以警示性的方式摆上台前。 据《上海证券报》，全球第一大钴生产国刚果（金）宣布11月30日 暂停 全部钴出口，这也是该国第二次",
-          "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/ChengShi/2026_12_05_907850_s.shtml",
-          "published": "Sat, 05 Dec 2026 13:30:00 GMT"
-        },
-        {
-          "title": "美国AI频频“越界”，欧盟准备出手",
-          "summary": "null",
-          "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_05_911207_s.shtml",
-          "published": "Sat, 05 Dec 2026 09:44:00 GMT"
-        },
-        {
-          "title": "“产业+AI”赋能“领头羊”加速跑 毛绒玩具“创造需求”抢跑羊年",
-          "summary": "[!--begin:htmlVideoCode--]ba08243fd8a749de996bca16214a5a28,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 临近年底，节日消费、年货礼赠需求都开始提升，多地企业开始了新一轮赶订单。河北保定白沟新城是国内毛绒玩具重要产业集聚区，从生产车间到电商直播间，当地毛绒玩具产业进入产销旺季。 走进白沟",
+          "title": "财政资金为“六张网”建设加快推进注入“源头活水” 经济效益、社会效益显著",
+          "summary": "[!--begin:htmlVideoCode--]aa353172b3dc4e4dbbb6c37912b7685c,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 今年是“十五五”开局之年，水网、新型电网、算力网、新一代通信网、城市地下管网、物流网这“六张网”加快推进，一大批工程进入施工高峰。重大工程投资大、周期长，如何让资金跟得上建设需求？财",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTI9XrWB3M7obToL0MLlvdk261205.shtml",
-          "published": "Sat, 05 Dec 2026 09:35:15 GMT"
+          "link": "https://news.cctv.com/2026/12/06/ARTI0KnyLd4qYKmy7zx1Jag9261206.shtml",
+          "published": "Sun, 06 Dec 2026 05:59:26 GMT"
         },
         {
-          "title": "豪威集团拟84亿元收购光芯片厂商 国内外半导体企业竞购光互连资产",
-          "summary": "豪威集团通过收购获得光芯片自主制造能力，意法半导体则向光子芯片设计环节延伸 【财新网】 国内外半导体厂商接连进行光互连资产收购。12月4日，豪威集团（SH：603501）宣布，拟以84.29亿元现金收购南京镭芯光电股份有限公司（下称“镭芯光电”）99.1671%的股份，并拟向银行申请不超过60亿元的并购贷款。前一日，欧洲半导体厂商意法半导体（NYSE：STM）宣布，拟收购葡萄牙光子芯片设计公司PI",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-05/102512167.html",
-          "published": "Sat, 05 Dec 2026 09:34:18 GMT"
-        }
-      ]
-    },
-    {
-      "name": "金融 / 投资",
-      "summary": "",
-      "items": [
-        {
-          "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
-          "summary": "[!--begin:htmlVideoCode--]88d466f1f4874ac6999d15c24e4d889a,6,1,9:16,newPlayer[!--end:htmlVideoCode--] 宪法是国家的根本法，是治国安邦的总章程。 习近平总书记多次就尊崇宪法、实施宪法、弘扬宪法精神作出重要论述，深刻阐明宪法的性质地位，就树立宪法法律权威、推进全民普法、在法治轨道上推进现代化建设等作出",
+          "title": "【8点见】国务院安委会挂牌督办福鼎隧道事故",
+          "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·183舰正式亮相中国航展，人民海军055型导弹驱逐舰首次向公众开放。 ·CR450动车组完成设计定型，试验时速450公里，主要技术指标国际领先。 ·天问二号探测器首次成功开展小行星采样。 ·“中国国际志愿者行动”统一标识和服饰发布。 ·中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应。 ·中国驻法使馆：法方涉",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIuPo2poO1ggvuv7n4apkQ261205.shtml",
-          "published": "Sat, 05 Dec 2026 13:08:35 GMT"
+          "link": "https://news.cctv.com/2026/12/06/ARTICeIDpsnvG8dCApFETdRS261206.shtml",
+          "published": "Sun, 06 Dec 2026 00:00:15 GMT"
         },
         {
-          "title": "【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进",
-          "summary": "[!--begin:htmlVideoCode--]b5e148bae9e94f9da10f432ea8fa4cfb,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：习近平总书记指出，构建新发展格局，迫切需要加快建设高效规范、公平竞争、充分开放的全国统一大市场。“十五五”开局之年，多地聚焦重点难点，加力破除地方保护和市场分割，制约经济",
+          "title": "“六张网”背后的资金密码 财政加大投入力度 工程建设加力提效",
+          "summary": "[!--begin:htmlVideoCode--]d66653226f8f4efb9de00e9c14773b86,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 今年以来，水网、新型电网、算力网、新一代通信网、城市地下管网、物流网——这“六张网”加快推进，一大批工程进入施工高峰。财政是如何发力支持“六张网”建设的？跟以往的大项目相比，“六张网",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIpimTBXwv0zQFaIW1bh0g261205.shtml",
-          "published": "Sat, 05 Dec 2026 11:56:50 GMT"
-        },
-        {
-          "title": "国内航线燃油附加费今起上调",
-          "summary": "记者从多家航空公司了解到，从12月5日（含）起销售的国内航线客票，燃油附加费将上调。 调整后的标准为： · 800公里（含）以下航线燃油附加每航段为人民币80元。 · 800公里以上航线燃油附加每航段为人民币150元。 · 婴儿旅客免收燃油附加费。 · 儿童、革命伤残军人、因公致残人民警察、残疾消防救援人员按实际收取标准减半收取。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIQMrd6cPh1wOorRF7ZKEL261205.shtml",
-          "published": "Sat, 05 Dec 2026 11:15:15 GMT"
-        },
-        {
-          "title": "上调4℃，供热提质不提价！配套工程“组合拳”为稳定供热提供支撑",
-          "summary": "[!--begin:htmlVideoCode--]82f78155ce5d48e0ad333c265b0c5ec0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 近期，吉林省气温持续下降，12月5日长春的最低气温零下10度，下周还会继续下降。为了保证居民温暖过冬，从2026年起，吉林将居民供热室温标准由18℃提高到22℃，长春等8个设区城市和",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIYf5ouGnJGCsS6xpD94H3261205.shtml",
-          "published": "Sat, 05 Dec 2026 10:01:56 GMT"
-        },
-        {
-          "title": "“产业+AI”赋能“领头羊”加速跑 毛绒玩具“创造需求”抢跑羊年",
-          "summary": "[!--begin:htmlVideoCode--]ba08243fd8a749de996bca16214a5a28,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 临近年底，节日消费、年货礼赠需求都开始提升，多地企业开始了新一轮赶订单。河北保定白沟新城是国内毛绒玩具重要产业集聚区，从生产车间到电商直播间，当地毛绒玩具产业进入产销旺季。 走进白沟",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTI9XrWB3M7obToL0MLlvdk261205.shtml",
-          "published": "Sat, 05 Dec 2026 09:35:15 GMT"
-        },
-        {
-          "title": "链条全、交付快、柔性生产……企业凭借多重优势接住储能产品海外热销潮",
-          "summary": "[!--begin:htmlVideoCode--]ccb3b16a044f4514a7b69dfafc3c8e52,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2026年以来，我国储能产品海外销售持续火热。受全球能源转型及极端天气影响，海外家庭储能需求呈现长期化、刚性化趋势。临近年底，多家企业对海外密集发货，行情到底有多火？ 在深圳一家储能",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTISWiZYAH9TG3ReBACcii8261205.shtml",
-          "published": "Sat, 05 Dec 2026 08:58:00 GMT"
-        },
-        {
-          "title": "境外资本持续加码中国创新企业 “金融活水”高效浇灌新质生产力重点领域",
-          "summary": "[!--begin:htmlVideoCode--]ec6b9616938845848699c771d88103b7,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2026年12月5日，深港通迎来开通十周年。深港通开通以来，持续畅通跨境投资渠道，引导全球资本精准流向科技创新、先进制造等重点领域。境外资本持续加码中国创新企业，“金融活水”高效浇灌",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIFYGofd558wEm8rLII7ez261205.shtml",
-          "published": "Sat, 05 Dec 2026 08:56:52 GMT"
-        },
-        {
-          "title": "美国高频交易“窃密”案反转 前量化交易员获判无罪",
-          "summary": "陪审团裁定何卓峰商业秘密盗窃和电信欺诈两项罪名均不成立；此前其被控窃取Headlands核心交易代码，并与Tower合作进入中国市场 【财新网】 一场牵涉两家美国高频交易巨头、涉及中国期货市场交易业务的商业秘密刑事案件，在历经近一个月审理后，以被告获判无罪告终。 当地时间2026年12月3日，美国纽约南区联邦地区法院陪审团裁定，38岁的香港籍量化交易员何卓峰（Cheuk Fung Richard ",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-05/102512218.html",
-          "published": "Sat, 05 Dec 2026 14:56:29 GMT"
-        },
-        {
-          "title": "豪威集团拟84亿元收购光芯片厂商 国内外半导体企业竞购光互连资产",
-          "summary": "豪威集团通过收购获得光芯片自主制造能力，意法半导体则向光子芯片设计环节延伸 【财新网】 国内外半导体厂商接连进行光互连资产收购。12月4日，豪威集团（SH：603501）宣布，拟以84.29亿元现金收购南京镭芯光电股份有限公司（下称“镭芯光电”）99.1671%的股份，并拟向银行申请不超过60亿元的并购贷款。前一日，欧洲半导体厂商意法半导体（NYSE：STM）宣布，拟收购葡萄牙光子芯片设计公司PI",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-05/102512167.html",
-          "published": "Sat, 05 Dec 2026 09:34:18 GMT"
+          "link": "https://news.cctv.com/2026/12/06/ARTIPXie3mRY5P0ku1rX0ekm261206.shtml",
+          "published": "Sat, 05 Dec 2026 23:44:11 GMT"
         }
       ]
     },
@@ -357,58 +335,122 @@
       "summary": "",
       "items": [
         {
-          "title": "北方多地积极应对雨雪降温天气",
-          "summary": "[!--begin:htmlVideoCode--]c7e2a7a7e14448b8bca6cd9afffe2a3e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：12月5日，北方多地雨雪天气仍在持续，中央气象台发布寒潮蓝色预警，相关地区积极应对，保障群众生产生活。 12月5日 ，东北地区多地出现降雪。从午后开始，吉林白山、通化等地",
+          "title": "70个国家站雨量破纪录 ！12月少见强对流天气来袭 专家解读成因",
+          "summary": "央视网消息： 据中国天气网消息，4日夜间到昨天（12月5日），我国多地出现12月少见的强对流和强降雨天气，中央气象台首次在12月发布强对流预警。预计，今明天，安徽、江苏等地仍有雷暴大风、冰雹、短时强降水等强对流天气，需注意防范。同时，中东部大范围雨雪持续，北方部分地区有暴雪，局地大暴雪，公众出行请留意交通安全。 4日夜间到昨天，我国多地出现12月少见的强降雨和强对流天气。监测显示，4日20时至5日",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIGHyXFeEvcVv7D5Vmg0p6261205.shtml",
-          "published": "Sat, 05 Dec 2026 12:26:50 GMT"
+          "link": "https://news.cctv.com/2026/12/06/ARTIpdZGRDzZGM2vNPBAT0Qf261206.shtml",
+          "published": "Sun, 06 Dec 2026 06:05:43 GMT"
         },
         {
-          "title": "各地开展志愿服务活动 弘扬志愿精神",
-          "summary": "[!--begin:htmlVideoCode--]89a0fa605a544e7fa1a61b80223742e8,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：12月5日是第41个国际志愿者日。各地开展形式多样的志愿服务活动，弘扬“奉献、友爱、互助、进步”的志愿精神。 12月5日 ，由中央社会工作部、中央精神文明建设办公室等单位",
+          "title": "《跨境赌博防治条例》为“跨境赌博”划线 构建跨部门协同防控体系 一起了解↓",
+          "summary": "[!--begin:htmlVideoCode--]034d1be7db874c9b810e0df113991ddd,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 先问您两个问题：出国旅游，在境外打打牌、赢点小钱，算不算跨境赌博？在家拿手机给境外赌场下注，又算不算？答案就在国务院近日公布的《跨境赌博防治条例》里。条例明年1月1日起施行，专门给“",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTI1tJ6yxsfXnZk5uy3cJuD261205.shtml",
-          "published": "Sat, 05 Dec 2026 12:26:28 GMT"
+          "link": "https://news.cctv.com/2026/12/06/ARTIY5MpG0sn4uSyzd6G95Ga261206.shtml",
+          "published": "Sun, 06 Dec 2026 03:19:54 GMT"
         },
         {
-          "title": "中国海警局新闻发言人就菲蓄意干扰我海洋调查作业发表谈话",
-          "summary": "央视网消息： 中国海警局新闻发言人姜略表示，12月5日，中国“探索二号”科考船位南海东沙以东海域开展海洋调查作业。其间，菲海警9701号船不顾中方多次警告，蓄意抵近中方科考船，严重威胁我作业安全。中国海警中建舰依据《中华人民共和国海警法》，对菲船采取喊话提醒、航路管制、水炮喷射等必要措施，相关操作正当合法、专业规范。我们正告菲方，立即停止挑衅滋扰活动和虚假叙事。中国对南海诸岛及其附近海域拥有无可争",
+          "title": "网传“湖南湘阴‘以犬制犬’捕捉流浪狗”，官方通报",
+          "summary": "央视网消息： 据“掌上湘阴”公众号消息，湖南湘阴县文星街道办事处发布情况通报： 今日，网络流传“湖南湘阴全域清缴流浪狗引众怒，‘以犬制犬’咬完还能收容？”相关视频，引发网友关注。相关单位第一时间关注该信息，立即组织专人对视频反映情况开展核查，现将核查情况通报如下： 一、基本情况 针对群众反映强烈的城区流浪犬较多、存在伤人风险及部分养犬人遛狗不牵绳等问题，依据《中华人民共和国民法典》《中华人民共和国",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIfnSwptAMnYFDj1yotqs2261205.shtml",
-          "published": "Sat, 05 Dec 2026 11:08:44 GMT"
+          "link": "https://news.cctv.com/2026/12/06/ARTIztkDSRO6DvXVHVw8CEMM261206.shtml",
+          "published": "Sun, 06 Dec 2026 01:11:30 GMT"
         },
         {
-          "title": "大雾、暴雪、寒潮、强对流天气四预警齐发 请注意防范",
-          "summary": "央视网消息 ：中央气象台12月5日18时发布大雾、暴雪、寒潮、强对流天气预警。 大雾黄色预警： 预计，12月5日夜间至6日上午，四川盆地、江苏北部和东南部、浙江东部、福建西北部和东南部、河南中南部、湖北北部等地有大雾，其中，四川盆地南部、河南中部、江苏北部等地的部分地区有浓雾或强浓雾。此外，5日夜间至6日夜间，黄海东部和南部部分海域、长江口、广东中东部沿海有能见度不足1公里的大雾。 暴雪蓝色预警：",
+          "title": "事关你的个税 继续教育扣除如何合规填报",
+          "summary": "[!--begin:htmlVideoCode--]6539977d5b964bba8f9e85245800ca3a,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 年底有件事和很多人的钱包直接相关：2027年度个税专项附加扣除信息确认正在进行，12月31日截止。家里有小宝宝、孩子上学、房贷房租、赡养老人，还有读书考证的，都记得打开个税App 确",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTI31S7SSqI7D9Ycw231kpi261205.shtml",
-          "published": "Sat, 05 Dec 2026 11:07:07 GMT"
-        },
-        {
-          "title": "【文化中国行·校馆弦歌】护住文脉 用“活”资源连起两岸",
-          "summary": "[!--begin:htmlVideoCode--]119db515bdd14a4b838defc9eda7b4a9,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 郑州大学、河北大学、闽南师范大学，三所高校图书馆分别扎根中原文明、燕赵雄安、闽台乡情，以古籍、方志、族谱、家书、曲本为载体护住文脉、用活资源连起两岸。 郑州大学图书馆：古籍出深阁 文",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIXQhVI8xBIlx3h5xLPb42261205.shtml",
-          "published": "Sat, 05 Dec 2026 09:34:26 GMT"
+          "link": "https://news.cctv.com/2026/12/06/ARTIlIERBpbCfeVURooGOs62261206.shtml",
+          "published": "Sat, 05 Dec 2026 23:48:11 GMT"
         }
       ]
     },
     {
-      "name": "心理学",
+      "name": "金融 / 投资",
       "summary": "",
       "items": [
         {
-          "title": "天问二号探测器首次成功开展小行星采样",
-          "summary": "[!--begin:htmlVideoCode--]827dd9edefb24e5d88aee4d8cc7fbe12,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：记者从国家航天局获悉，12月5日，天问二号探测器对小行星2016HO3实施首次采样，成功获取到小行星样品，这是国际上首次抵近该小行星开展探测并实施采样。 12月5日 ，天",
+          "title": "财政资金为“六张网”建设加快推进注入“源头活水” 经济效益、社会效益显著",
+          "summary": "[!--begin:htmlVideoCode--]aa353172b3dc4e4dbbb6c37912b7685c,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 今年是“十五五”开局之年，水网、新型电网、算力网、新一代通信网、城市地下管网、物流网这“六张网”加快推进，一大批工程进入施工高峰。重大工程投资大、周期长，如何让资金跟得上建设需求？财",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTICrT2eLABWz3yKrKrjyHz261205.shtml",
-          "published": "Sat, 05 Dec 2026 12:25:27 GMT"
+          "link": "https://news.cctv.com/2026/12/06/ARTI0KnyLd4qYKmy7zx1Jag9261206.shtml",
+          "published": "Sun, 06 Dec 2026 05:59:26 GMT"
+        },
+        {
+          "title": "贵阳车检集体涨价，是巧合还是串通垄断、操纵市场？",
+          "summary": "车辆年检是广大车主的刚性需求。按时给爱车做“体检”，图的是路上安心，也希望费用交得明白、检车少些折腾。近期，贵州贵阳不少车主反映，当地蓝牌小汽车的年检费用突然从200元左右集体涨到了400元以上，而且每逢周四、周五，多家检测站还出现了“限量检测”的情况。 来源：视觉中国 车检价格有涨有落并不稀奇，但涨价、限流凑到一起，难免让车主心里打鼓。车检实行市场调节价，贵阳几十家检测站为何如此整齐划一地涨价、",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTIZnrjh6LqTeeZrQBUJI9u261206.shtml",
+          "published": "Sun, 06 Dec 2026 03:17:08 GMT"
+        },
+        {
+          "title": "从“市场+产品+模式”透视我国机械工业出口量质双升 向新向绿向智成为新引擎",
+          "summary": "[!--begin:htmlVideoCode--]bd7b690b9d3c41eca42053e49175f587,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 记者从中国机械工业联合会获悉，今年以来，我国机械工业出口量质双升。中国装备出海在全球市场按下全球化布局的“升级键”。 中国机械工业联合会公布的最新数据显示，今年1至10月份，我国规模",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTIJpgI22loN4dH5PWBoxwW261206.shtml",
+          "published": "Sun, 06 Dec 2026 02:44:45 GMT"
+        },
+        {
+          "title": "开局之年看规划落实进度条 | 新质生产力加速发展",
+          "summary": "原标题：新质生产力加速发展（开局之年看规划落实进度条） 习近平总书记强调，“‘十五五’时期，必须把因地制宜发展新质生产力摆在更加突出的战略位置”。“十五五”规划纲要对“加快高水平科技自立自强，引领发展新质生产力”作出重要部署。 开局之年，发展新质生产力的实践与探索在神州大地纵深推进。各地立足资源禀赋与产业基础精准施策，中国经济新动能正汇流成势。 不是简单“立新破旧”，而是“迭代焕新” 传统产业是实",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTIXRvCcxV9T7eDlR6Vx0JZ261206.shtml",
+          "published": "Sun, 06 Dec 2026 02:01:54 GMT"
+        },
+        {
+          "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+          "summary": "根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。 我国海上风电年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。海上风电在盘活海洋风能资源、保障电力稳定供应、推动能源绿色低碳转型等方面发挥的作用愈发明显。 依托国内旺盛的绿电市场需求，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTInKSf2aDYtrKZPvBHMEff261206.shtml",
+          "published": "Sun, 06 Dec 2026 02:01:33 GMT"
+        },
+        {
+          "title": "“六张网”背后的资金密码 财政加大投入力度 工程建设加力提效",
+          "summary": "[!--begin:htmlVideoCode--]d66653226f8f4efb9de00e9c14773b86,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 今年以来，水网、新型电网、算力网、新一代通信网、城市地下管网、物流网——这“六张网”加快推进，一大批工程进入施工高峰。财政是如何发力支持“六张网”建设的？跟以往的大项目相比，“六张网",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTIPXie3mRY5P0ku1rX0ekm261206.shtml",
+          "published": "Sat, 05 Dec 2026 23:44:11 GMT"
+        },
+        {
+          "title": "【大国重器 实业答卷】铸器破藩篱 实干照万家",
+          "summary": "[!--begin:htmlVideoCode--]24abf22d8f9043d79853974c66ee132a,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 能源装备制造业是国家经济命脉所系，更是保障国家能源安全的“压舱石”。随着我国深入推进能源革命，作为能源装备制造国家队，我们面临的挑战不再是单一赛道的追赶，而是多条战线持续加强原始创新",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTIH8xcunmMR8X7GwjlMmQT261206.shtml",
+          "published": "Sat, 05 Dec 2026 23:05:30 GMT"
+        },
+        {
+          "title": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死",
+          "summary": "巴基斯坦政府5日发表声明说，巴安全部队完成该国西南部俾路支省矿区恐袭中被劫持人质的救援工作，7名恐怖分子全被打死。 声明说，4日夜间，这群恐怖分子闯入俾路支省贾盖地区一采矿项目营地，劫持了营地内包括外国公民在内的部分员工。恐怖分子在制作视频后，将1名澳大利亚公民、2名南非公民和5名巴基斯坦公民杀害，其中包括1名巴安全部队人员。 声明说，巴安全部队随后发起了人质解救与清剿行动，成功解救并撤离了100",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTI2YWzsPBzZTQXN7cxoSnA261206.shtml",
+          "published": "Sat, 05 Dec 2026 22:58:11 GMT"
+        },
+        {
+          "title": "当前的第四转折将怎样结束，随后又会发生什么？｜带着问题去读书",
+          "summary": "每次到了“第三转折期”行将结束的时候，美国人一方面会称颂自由放任的“个人主义”（这个词的流行始于19世纪40年代）的利己行为；另一方面又为社会分裂、对权威的普遍不信任，以及似乎已经超出了社会控制的不断加速的经济、技术变革感到焦虑不安 [ 前记： 我们正身处一场历史性的危机之中——不是偶然的衰退，而是历史周期的必然。这一论断，来自《第四转折：预言、危机与重建》作者尼尔·豪与已故美国历史学家威廉·斯特",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-06/102512262.html",
+          "published": "Sun, 06 Dec 2026 03:48:02 GMT"
+        },
+        {
+          "title": "财新闻｜多家地方性中小银行宣布下调存款利率 覆盖短、中、长期多个期限，最高下降20个基点",
+          "summary": "多家地方性中小银行宣布下调存款利率 覆盖短、中、长期多个期限，最高下降20个基点 近期，多家地方性中小银行下调存款利率，调整覆盖短、中、长期多个期限。",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-06/102512243.html",
+          "published": "Sun, 06 Dec 2026 01:28:58 GMT"
         }
       ]
     },
@@ -417,26 +459,55 @@
       "summary": "",
       "items": [
         {
-          "title": "中国海警局新闻发言人就菲蓄意干扰我海洋调查作业发表谈话",
-          "summary": "央视网消息： 中国海警局新闻发言人姜略表示，12月5日，中国“探索二号”科考船位南海东沙以东海域开展海洋调查作业。其间，菲海警9701号船不顾中方多次警告，蓄意抵近中方科考船，严重威胁我作业安全。中国海警中建舰依据《中华人民共和国海警法》，对菲船采取喊话提醒、航路管制、水炮喷射等必要措施，相关操作正当合法、专业规范。我们正告菲方，立即停止挑衅滋扰活动和虚假叙事。中国对南海诸岛及其附近海域拥有无可争",
+          "title": "第十六届中国航展｜陆海空三军参展装备同框“看点+亮点”多 值得期待！",
+          "summary": "[!--begin:htmlVideoCode--]97d1a523b0c741de9b0071b681caaeda,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 本届航展室外装备静态展示区，陆海空军参展装备实现同框。在航展飞行表演中，三军空中装备将如何亮相？总台军事观察员带您一起去打卡。 总台军事观察员魏东旭称：“我们现在所在的位置是中国航展",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/05/ARTIfnSwptAMnYFDj1yotqs2261205.shtml",
-          "published": "Sat, 05 Dec 2026 11:08:44 GMT"
+          "link": "https://military.cctv.com/2026/12/06/ARTIRNNgDpfqMSEXx8PznpWA261206.shtml",
+          "published": "Sun, 06 Dec 2026 01:35:03 GMT"
+        },
+        {
+          "title": "【8点见】国务院安委会挂牌督办福鼎隧道事故",
+          "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·183舰正式亮相中国航展，人民海军055型导弹驱逐舰首次向公众开放。 ·CR450动车组完成设计定型，试验时速450公里，主要技术指标国际领先。 ·天问二号探测器首次成功开展小行星采样。 ·“中国国际志愿者行动”统一标识和服饰发布。 ·中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应。 ·中国驻法使馆：法方涉",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTICeIDpsnvG8dCApFETdRS261206.shtml",
+          "published": "Sun, 06 Dec 2026 00:00:15 GMT"
+        },
+        {
+          "title": "以管党治党新成效开创强军兴军新局面（学习贯彻党的二十届五中全会精神）",
+          "summary": "治国必先治党、治党务必从严、党强才能国强。党的二十届五中全会，是在基本实现社会主义现代化的关键时期召开的一次十分重要的会议。全会审议通过了《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》，这是持续推进新时代党的建设新的伟大工程的纲领性文件。全会的举行，必将有力动员和激励全党全军全国各族人民在新的长征路上奋力创造新的辉煌。 自11月上旬起，全军学习贯彻党的二十届五中全会精神宣讲活动在军委机",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/06/ARTI5on8sN1ak1QPeCkYCenW261206.shtml",
+          "published": "Sat, 05 Dec 2026 23:34:50 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "当前的第四转折将怎样结束，随后又会发生什么？｜带着问题去读书",
+          "summary": "每次到了“第三转折期”行将结束的时候，美国人一方面会称颂自由放任的“个人主义”（这个词的流行始于19世纪40年代）的利己行为；另一方面又为社会分裂、对权威的普遍不信任，以及似乎已经超出了社会控制的不断加速的经济、技术变革感到焦虑不安 [ 前记： 我们正身处一场历史性的危机之中——不是偶然的衰退，而是历史周期的必然。这一论断，来自《第四转折：预言、危机与重建》作者尼尔·豪与已故美国历史学家威廉·斯特",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-06/102512262.html",
+          "published": "Sun, 06 Dec 2026 03:48:02 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 48,
-    "total_collected": 42,
-    "sources": 6,
+    "total_items": 57,
+    "total_collected": 41,
+    "sources": 5,
     "source_list": [
+      "BBC中文",
       "Hacker News",
-      "TechCrunch",
       "The Verge",
       "央视新闻",
-      "观察者网",
       "财新网"
     ],
     "domains": 6
