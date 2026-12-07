@@ -1,346 +1,356 @@
 {
-  "id": "2026-12-07-06",
-  "datetime": "2026-12-07 06:48:35",
+  "id": "2026-12-07-21",
+  "datetime": "2026-12-07 21:29:52",
   "date": "2026-12-07",
-  "time": "06:48",
-  "period": "上午",
-  "summary": "本期采集 60 篇文章，来自 8 个信息源，覆盖 7 个领域，精选 83 条摘要",
+  "time": "21:29",
+  "period": "晚间",
+  "summary": "本期采集 41 篇文章，来自 6 个信息源，覆盖 6 个领域，精选 48 条摘要",
   "domains": [
-    {
-      "name": "AI / 人工智能",
-      "summary": "",
-      "items": [
-        {
-          "title": "派早报：特斯拉 FSD 在中国落地",
-          "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-          "importance": "medium",
-          "source": "少数派",
-          "link": "https://sspai.com/post/120108",
-          "published": "Mon, 07 Dec 2026 07:28:19 +0800"
-        },
-        {
-          "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-          "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 102 # Com",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-          "published": "Mon, 07 Dec 2026 03:19:31 +0000"
-        },
-        {
-          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-          "summary": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents Comments URL: https://news.ycombinator.com/item?id=50790538 Points: 69 # Comments: 50",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.cnas.org/publications/reports/sovereign-agents",
-          "published": "Mon, 07 Dec 2026 03:10:45 +0000"
-        },
-        {
-          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-          "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 303 # Comments: 84",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://twitter.com/game00dev/status/2129709935953076495",
-          "published": "Sun, 06 Dec 2026 22:53:09 +0000"
-        },
-        {
-          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-          "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House b",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-          "published": "2026-12-06T20:05:21-05:00"
-        },
-        {
-          "title": "《异环》角色实机战斗丨妮夏",
-          "summary": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n\n「我已经能控制好我的异能，不会再伤害到身边的人了……如果你不相信，要摸摸看吗？」",
-          "importance": "medium",
-          "source": "B站科技热门",
-          "link": "https://www.bilibili.com/video/BV15r1kz5Eod",
-          "published": "Mon, 07 Dec 2026 03:00:00 GMT"
-        },
-        {
-          "title": "《无限速》首曝PV&实机演示 | 飞驰！极光坠落之前",
-          "summary": "《无限速》是一款由虹吸工作室研发的引擎少女竞速冒险RPG\n现已开启预约>>https://www.biligame.com/detail/?id=122025\n\n作为「无限速」车队的领队，你将率领引擎少女们出战 GTM，在赛道上争夺荣耀，也驶入侵蚀区狩猎机骸，重走「大远征」之路。\n\n*游戏仍处于开发阶段，所展示内容不代表最终品质",
-          "importance": "medium",
-          "source": "B站科技热门",
-          "link": "https://www.bilibili.com/video/BV1eh1oz7ETt",
-          "published": "Mon, 07 Dec 2026 02:00:00 GMT"
-        },
-        {
-          "title": "为圆特朗普制造回流梦，赴美六年的台积电经历了什么？",
-          "summary": "【文/观察者网 世界科先声】 亚利桑那州凤凰城北部，索诺拉沙漠的阳光终年充沛，夏季尤为炽烈。这里降雨稀少，水资源向来珍贵。然而，随着台积电的晶圆厂在这片土地上不断扩建，一种对水资源有着巨大需求的工业生产方式，正在沙漠中扎下根来。 根据亚利桑那州当地媒体今年8月的报道，台积电凤凰城工厂每天需要约475万美制加仑的水，相当于1.8万立方米。为了满足生产需要，工厂建设了专门的水资源处理和循环系统，目前约",
-          "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/shijiekexiansheng/2026_12_07_910976_s.shtml",
-          "published": "Sun, 06 Dec 2026 23:31:00 GMT"
-        },
-        {
-          "title": "让人工智能素养随青少年一同“长大”",
-          "summary": "浙江省湖州市德清县春晖小学，学生在观看仿生机器狗表演。视觉中国供图 编者按 培养青少年的人工智能素养，是教育主动回应技术变革的必修课。近日，教育部印发《中小学生人工智能素养框架（2026年版）》，构建了包含价值观、知识、技能、思维四个维度、共12项指标的素养体系。今年秋季学期以来，多所高校为师生发放免费算力，推动人工智能从“进课堂”走向“进学习过程”。从中小学到大学，人工智能素养究竟意味着什么？这",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIf6Y3DN9ANo6MfpbRd1EB261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:20:24 GMT"
-        },
-        {
-          "title": "人工智能赋能千行百业（开局之年看规划落实进度条）",
-          "summary": "习近平总书记强调：“打造开放创新生态，促进人工智能广泛应用，推动产业转型升级、向新发展”“让人工智能赋能千行百业”。 “十五五”规划纲要提出，深化拓展“人工智能+”，赋能经济社会发展和治理能力提升，促进生产方式深层次变革和生产力革命性跃迁。 今年以来，我国人工智能产业规模稳步扩大、应用边界持续拓展、产业内涵不断丰富。国产人工智能产品与科学研究、生产制造、办公协同、民生服务等场景深度融合，构建起多行",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIMYlYqeUQOdXJ4xPd9SeQ261207.shtml",
-          "published": "Mon, 07 Dec 2026 03:52:44 GMT"
-        },
-        {
-          "title": "粤港澳三地师生在穗“造”机器人“守护地球”",
-          "summary": "中新网广州12月6日电（记者 王坚）为期两天的第十五届广东省创意机器人大赛6日在广州落幕。来自广东及香港、澳门等地的309支队伍1800多名师生围绕“地球守护者”主题同台竞技、交流互鉴，集中呈现青少年在生态保护、环境监测、资源再生等方向上的机器人创意与实践成果。 本届大赛由广东省科学技术厅指导，广东科学中心、广东省科技馆研究会联合主办，旨在发挥广东科学中心大型科普场馆和科普资源优势，全面提升青少年",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTI0sGFmuU8F5K0IaD39pdh261207.shtml",
-          "published": "Sun, 06 Dec 2026 22:56:35 GMT"
-        },
-        {
-          "title": "职业教育如何锚定AI时代新坐标",
-          "summary": "在人工智能重塑产业与教育的当下，与产业紧密结合的职业教育该何去何从？近日，全国高等职业学校校长联席会议2026年年会在浙江宁波举行，近1200名职教工作者、行业企业代表围绕“以产定教 融合贯通 特色发展”主题展开探讨。 “职业教育未来的核心挑战，是能否从追赶产业转向并跑，甚至在部分领域实现领跑。”浙江省教育厅二级巡视员方红峰说，“追赶靠适应，并跑靠预判，领跑靠定义。如果专业设置、层次结构、资源配置",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIStvsYJnlpHqQbpNq5ZoE261207.shtml",
-          "published": "Sun, 06 Dec 2026 22:52:26 GMT"
-        },
-        {
-          "title": "MiniMax闫俊杰：过去一年构建80%的基建 新模型因算力缺乏而做特殊设计",
-          "summary": "MiniMax新发M4模型已在华为昇腾和阿里平头哥等国产芯片上进行推理部署与优化，闫俊杰称，异构算力是团队能接下来进一步Sca扩大规模的前提 【财新网】 “可能大家表面上看起来我们是一个模型公司，真实的情况是我们在过去一年几乎构建了80%的基建；在有了这样一个巨大的基建之后，实际上我们过去一段时间已经变成了国内前几大的算力资产运营者，”12月6日，MiniMax（00100.HK）创始人兼CEO闫",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-07/102512668.html",
-          "published": "Mon, 07 Dec 2026 06:12:09 GMT"
-        },
-        {
-          "title": "感知机到底是什么｜AI历史⑩",
-          "summary": "60年代初，感知机声名鹊起，经费充裕，陆续进驻全美各个实验室。可在那些坚持走逻辑办事员路线的学者眼中，它的存在，已经成了一块心病 《AI历史》“财新mini+”连载中，查看 已更新内容 国王的试吃官：神经元怎样学习 感知机到底是什么？ 我们再拾起序言里国王与牡蛎试吃官的比方。国王要判断盘中的牡蛎是否安全，不便亲自试吃，只能交由一众试吃官，每人给出能吃或者不能吃的结论。这些试吃官，有的眼光准，有的靠",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-07/102512623.html",
-          "published": "Mon, 07 Dec 2026 03:45:28 GMT"
-        },
-        {
-          "title": "【研报精华】贝莱德智库：AI应用将是影响经济前景的重要变量",
-          "summary": "人工智能投资回报将逐渐从基础设施建设者扩展至不同企业、行业及地区的应用受益者",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-07/102512602.html",
-          "published": "Mon, 07 Dec 2026 03:21:06 GMT"
-        },
-        {
-          "title": "香港财政司长陈茂波：持续招商引资 推动产业发展",
-          "summary": "正加大力度，支持更多企业把前沿科研、转化中试、先进制造、供应链管理和区域总部等高增值业务带到香港，落地生根，扩大营运 资料图：陈茂波。图：IC photo 香港经济今年首三季按年增长5.1%，是五年来同期最快，全年增长预测亦向上修订为4.8%。全球人工智能相关投资急增，带动电子产品需求持续强劲，香港商品出口已连续21个月录得双位数增长，今年首三季增速为45.2%，单计十月份增幅更达65.6%。电子",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-07/102512502.html",
-          "published": "Mon, 07 Dec 2026 03:00:09 GMT"
-        },
-        {
-          "title": "私德舆情、信息披露与股东诉权的边界及规制",
-          "summary": "在现代商业社会，当创始人私德瑕疵撞上资本市场剧烈波动，法律应如何确定责任范围？股东合法维权与滥用诉权之间是否存在边界，这条边界又应如何划定？ 当地时间2026年12月3日，美国华盛顿，英伟达首席执行官黄仁勋现身国会山的参议院银行委员会。图：视觉中国 2026年深秋，美股人工智能板块深度调整，其中芯片巨头英伟达股价单日暴跌4.27%，每股收盘价178.67美元，市值缩水约1930亿美元；随后几日继续",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-07/102512427.html",
-          "published": "Mon, 07 Dec 2026 02:01:18 GMT"
-        }
-      ]
-    },
     {
       "name": "国际军事",
       "summary": "",
       "items": [
         {
-          "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-          "summary": "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246 Comments URL: https://news.ycombinator.com/item?id=5079085",
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 24 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-          "published": "Mon, 07 Dec 2026 03:57:18 +0000"
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "published": "Mon, 07 Dec 2026 21:06:26 +0000"
         },
         {
-          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-          "summary": "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 305 # Comments: 65",
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 84 # Comments: 30",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://chetaslua.github.io/pelican-ride/",
-          "published": "Mon, 07 Dec 2026 03:41:28 +0000"
+          "link": "https://cohere.com/blog/transcribe-2",
+          "published": "Mon, 07 Dec 2026 19:49:54 +0000"
         },
         {
-          "title": "FreeCAD 26.3 released, moving to three releases a year",
-          "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 59 # Comments: 15",
+          "title": "Disruption with GitHub Actions",
+          "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 65 # Comments: 24",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-          "published": "Mon, 07 Dec 2026 03:31:52 +0000"
+          "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+          "published": "Mon, 07 Dec 2026 19:30:37 +0000"
         },
         {
-          "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-          "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 102 # Com",
+          "title": "Security Incident Follow-Up",
+          "summary": "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 20 # Comments: 5",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-          "published": "Mon, 07 Dec 2026 03:19:31 +0000"
+          "link": "https://hex.pm/blog/security-incident-follow-up",
+          "published": "Mon, 07 Dec 2026 18:57:37 +0000"
         },
         {
-          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-          "summary": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents Comments URL: https://news.ycombinator.com/item?id=50790538 Points: 69 # Comments: 50",
+          "title": "Thank You HN: Six Years of Mathematics",
+          "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time jo",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.cnas.org/publications/reports/sovereign-agents",
-          "published": "Mon, 07 Dec 2026 03:10:45 +0000"
+          "link": "https://news.ycombinator.com/item?id=50798828",
+          "published": "Mon, 07 Dec 2026 18:46:09 +0000"
         },
         {
-          "title": "The Proof in the Code",
-          "summary": "Article URL: https://www.quantabooks.org/books/the-proof-in-the-code/ Comments URL: https://news.ycombinator.com/item?id=50790124 Points: 19 # Comments: 1",
+          "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+          "summary": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.quantabooks.org/books/the-proof-in-the-code/",
-          "published": "Mon, 07 Dec 2026 02:03:46 +0000"
+          "link": "https://www.runconverge.com/careers/product-engineer",
+          "published": "Mon, 07 Dec 2026 17:01:25 +0000"
         },
         {
-          "title": "Anonymous Lean proof of resolution of singularities",
-          "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 288 # Comments: 130",
+          "title": "They are vibecoding in the field",
+          "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 290 # Comments: 180",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-          "published": "Mon, 07 Dec 2026 01:58:58 +0000"
+          "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "published": "Mon, 07 Dec 2026 17:00:54 +0000"
         },
         {
-          "title": "\"ARR\" Stands for \"Fraud\"",
-          "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 143 # Comments: 63",
+          "title": "GitHub needs collective moderation primitives",
+          "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 148 # Comments: 70",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-          "published": "Sun, 06 Dec 2026 23:45:32 +0000"
+          "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "published": "Mon, 07 Dec 2026 16:54:26 +0000"
         },
         {
-          "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-          "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 62 # Comments: 13",
+          "title": "Small acts of kindness matter more than you think (2023)",
+          "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 166 # Comments: 108",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
-          "published": "Sun, 06 Dec 2026 22:59:51 +0000"
+          "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+          "published": "Mon, 07 Dec 2026 16:44:34 +0000"
         },
         {
-          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-          "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 303 # Comments: 84",
+          "title": "Little Snitch 7 is available",
+          "summary": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 195 # Comments: 109",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://twitter.com/game00dev/status/2129709935953076495",
-          "published": "Sun, 06 Dec 2026 22:53:09 +0000"
+          "link": "https://www.obdev.at/products/littlesnitch/index.html",
+          "published": "Mon, 07 Dec 2026 16:35:15 +0000"
         },
         {
-          "title": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
-          "summary": "美國、中國、俄羅斯和印度都曾從地面發射導彈，摧毀本國老化或已停用的衛星，完成破壞性動能反衛星試驗。另外九個國家也正在研發類似的「反太空」系統，包括伊朗、朝鮮及韓國。如今，美國聲稱美中兩國均已在太空部署武器，能夠直接從太空發射反衛星導彈。",
+          "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+          "summary": "Article URL: https://arxiv.org/abs/2612.07426 Comments URL: https://news.ycombinator.com/item?id=50797112 Points: 136 # Comments: 67",
           "importance": "medium",
-          "source": "BBC中文",
-          "link": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 07 Dec 2026 01:43:48 GMT"
+          "source": "Hacker News",
+          "link": "https://arxiv.org/abs/2612.07426",
+          "published": "Mon, 07 Dec 2026 16:26:54 +0000"
         },
         {
-          "title": "大国重器集结！珠海航展开幕，十大硬核看点",
-          "summary": "第十六届中国航展今天起（7日）到13日在广东珠海举办。本届航展设“一展三区”布局，也就是航展中心主展区、莲洲无人装备展示区、高栏海上装备展示区。一批航空航天前沿创新成果将集中亮相。近50个国家和地区的超1100家企业参展，参展装备超过3000件。 据央视新闻报道，空军选派33型60余件主战装备参展，规模创历届之最，多型装备首次亮相。空军的参展装备有哪些看点？军事评论员张学峰作出最新解读。 空军参展",
+          "title": "Bento: Take Software Apart",
+          "summary": "Article URL: https://takeitapart.app/ Comments URL: https://news.ycombinator.com/item?id=50796407 Points: 133 # Comments: 55",
           "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/JunShi/2026_12_07_911359_s.shtml",
-          "published": "Mon, 07 Dec 2026 03:52:00 GMT"
+          "source": "Hacker News",
+          "link": "https://takeitapart.app/",
+          "published": "Mon, 07 Dec 2026 15:30:00 +0000"
         },
         {
-          "title": "战鹰成群 后继有人！致敬歼-15舰载机研制现场总指挥罗阳",
-          "summary": "[!--begin:htmlVideoCode--]a3df140f7e2746d398f3d00f96d37756,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 在珠海开幕的第十六届中国航展上，歼-15T、歼-35、空警-600等新型舰载机集中亮相，展现中国舰载航空力量的发展与跨越。而这一切让人想起一位航空人——罗阳。2012年，歼-15舰载",
+          "title": "Lawmakers Probe Data Security at ID Verification Firms",
+          "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 134 # Comments: 52",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+          "published": "Mon, 07 Dec 2026 15:19:41 +0000"
+        },
+        {
+          "title": "Materia-UI: A Final Fantasy VII UI component library",
+          "summary": "Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 653 # Comments: 133",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.materia-ui.com/",
+          "published": "Mon, 07 Dec 2026 14:32:15 +0000"
+        },
+        {
+          "title": "The Flattening of Culture Enters the A.I. Era",
+          "summary": "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 145 # Comments: 114",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+          "published": "Mon, 07 Dec 2026 13:37:15 +0000"
+        },
+        {
+          "title": "芬兰总统称不希望俄乌冲突蔓延至波罗的海",
+          "summary": "△芬兰总统斯图布（资料图） 据芬兰方面7日消息，芬兰总统斯图布日前表示，芬兰不希望乌克兰在芬兰领海或波罗的海国际水域袭击俄罗斯船只，以免俄乌冲突从黑海蔓延至波罗的海。 斯图布说，芬兰同乌方沟通的基本立场是，芬兰不允许自身领陆和领海被用于军事行动。 芬兰国防部11月21日发布公告说，芬兰边防军当天上午在芬兰湾东部国际水域监测到一艘俄罗斯货船受损并起火，疑遭无人机袭击。俄罗斯列宁格勒州州长随后发文证实",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIuyfdcXPQh0GbwKacgDG2261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:18:12 GMT"
+          "link": "https://news.cctv.com/2026/12/08/ARTIPV0gIUTwJp7LoBehfxeV261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:28:06 GMT"
         },
         {
-          "title": "第十六届中国航展开幕｜参展规模再创新高 参展阵容焕新升级",
-          "summary": "[!--begin:htmlVideoCode--]e22dac7539f947a2adc8b9162e0b43c8,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月7日，第十六届中国国际航空航天博览会在广东珠海开幕。走过30年的中国航展，今年参展规模再创新高，一批航空航天前沿技术创新成果迎来首展首秀。 伴随着飞机的轰鸣声，第十六届中国航展",
+          "title": "伊朗官员称最高领袖未授权开展核谈判",
+          "summary": "△伊朗最高领袖穆杰塔巴（资料图） 当地时间7日，伊朗原子能组织主席伊斯拉米表示，伊朗最高领袖未授权开展核谈判，伊方目前也并无相关计划。 伊斯拉米说，美国执意就核问题进行谈判，但伊方没有这方面计划。目前，国际原子能机构没有任何核查人员在伊朗。 伊斯拉米表示，美国和以色列试图推动国际原子能机构赴伊核查，为美以收集伊朗受损设施的相关信息。有关伊朗制造核武器的说法旨在“蒙骗公众”，美以的真正目的是控制、遏",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIhqGZ94ClHxXnUpn1wH9r261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:01:22 GMT"
+          "link": "https://news.cctv.com/2026/12/08/ARTIbzIviMy820ZeEWeePa3b261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:23:55 GMT"
         },
         {
-          "title": "陆军三型10架主战直升机参展 多机协同演练模拟要点夺控“战味”浓",
-          "summary": "[!--begin:htmlVideoCode--]5a30723db7c6422c930b073d6094c906,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 看完了配齐“航母五件套”的海军展区，那陆军有哪些重磅装备参展呢？陆军展区当然要关注直升机了！本届航展陆军派出直-10、直-20、直-20T三型10架直升机参展，其中直-20T首次亮相",
+          "title": "英国一军事基地发现可疑包裹 警方介入调查",
+          "summary": "△资料图 当地时间12月7日，英国警方表示，英国反恐警察部门正牵头调查6日在英格兰南部一处军事基地发现可疑包裹的事件。 事发军事基地位于英国牛津郡迪德科特。当地警方6日接报后派遣爆炸物处置人员前往现场，并出于安全考虑疏散附近居民。目前，现场警戒已解除，居民已获准返回住所。 英国国防部表示，事发区域目前已恢复安全，警方正在调查可疑包裹的来源。 目前，警方尚未公布此次事件的具体性质，也未确认该事件是否",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIKhx3RPzMc5L658FlaQyi261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:41:26 GMT"
+          "link": "https://news.cctv.com/2026/12/08/ARTI2p4z6XQCspfKActBQmmD261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:17:51 GMT"
         },
         {
-          "title": "海军现役主战舰艇亮相极具看点 055型万吨大驱“珠海舰”首次对公众开放",
-          "summary": "[!--begin:htmlVideoCode--]d05f4aec9d614a1e8fa6a872c22c4fc5,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 本届航展，高栏海上装备展示区内，075两栖攻击舰、055型万吨大驱、054A护卫舰等海军现役主战舰艇的驻泊亮相也是极具看点。其中，正式命名为“珠海舰”的海军055型万吨大驱将首次对公",
+          "title": "索马里南部城市拜多阿发生战斗 至少40人死亡",
+          "summary": "中新社北京12月7日电 摩加迪沙消息：索马里南部城市拜多阿（Baidoa）当地居民和部落长老7日透露，当地时间12月6日，该地区爆发激烈武装冲突，交战双方为索马里联邦政府军队与效忠于前地方领导人的民兵武装。目前，此次冲突已造成至少40人死亡。 综合索马里“希兰在线”网站（Hiiraan Online）等媒体报道，冲突发生在12月6日，效忠于前西南州领导人阿卜迪阿齐兹·哈桑·穆罕默德·拉夫塔加林（A",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIn4K50PyPdWbIam0HRHI4261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:31:53 GMT"
-        },
-        {
-          "title": "空军参展主战装备规模创历届之“最” 都有哪些看点？听听专家怎么说↓",
-          "summary": "[!--begin:htmlVideoCode--]21893c492ed5453e97aaab15c4ac286f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 第十六届中国航展7日起至13日在广东珠海举行。本届航展，空军、海军、陆军现役主战装备集中亮相。其中，空军选派33型60余件主战装备参展，规模创历届之最，多型装备首次亮相。空军的参展装",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTInP8cYixQ3hj6VWQQoTuU261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:22:33 GMT"
-        },
-        {
-          "title": "【市场动态】英伟达董事会调查黄仁勋及一名前高管 涉利益冲突和潜在违法行为",
-          "summary": "英伟达宣布推迟发布完整季度财务报告时披露了上述消息",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-07/102512431.html",
-          "published": "Mon, 07 Dec 2026 02:11:18 GMT"
+          "link": "https://news.cctv.com/2026/12/07/ARTIh5XYJVWUCdUzI3Ox6TNm261207.shtml",
+          "published": "Mon, 07 Dec 2026 13:36:39 GMT"
         }
       ]
     },
     {
-      "name": "国内军事",
+      "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "大国重器集结！珠海航展开幕，十大硬核看点",
-          "summary": "第十六届中国航展今天起（7日）到13日在广东珠海举办。本届航展设“一展三区”布局，也就是航展中心主展区、莲洲无人装备展示区、高栏海上装备展示区。一批航空航天前沿创新成果将集中亮相。近50个国家和地区的超1100家企业参展，参展装备超过3000件。 据央视新闻报道，空军选派33型60余件主战装备参展，规模创历届之最，多型装备首次亮相。空军的参展装备有哪些看点？军事评论员张学峰作出最新解读。 空军参展",
+          "title": "Ask HN: Is Learning a Waste of Time?",
+          "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon ",
           "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/JunShi/2026_12_07_911359_s.shtml",
-          "published": "Mon, 07 Dec 2026 03:52:00 GMT"
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=50797973",
+          "published": "Mon, 07 Dec 2026 17:37:36 +0000"
         },
         {
-          "title": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
-          "summary": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话 李强通报有关情况　王沪宁蔡奇丁薛祥出席 新华社北京12月7日电　12月4日，中共中央在中南海召开党外人士座谈会，就今年经济形势和明年经济工作听取各民主党派中央、全国工商联负责人和无党派人士代表的意见建议。中共中央总书记习近平主持座谈会并发表重要讲话强调，明年是党和国家政治生活中的重要一年，要以新时代中国特色社会主义思",
+          "title": "Little Snitch 7 is available",
+          "summary": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 195 # Comments: 109",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIVQW8ozyYmFpk7ivtafT1261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:39:28 GMT"
+          "source": "Hacker News",
+          "link": "https://www.obdev.at/products/littlesnitch/index.html",
+          "published": "Mon, 07 Dec 2026 16:35:15 +0000"
         },
         {
-          "title": "第十六届中国航展开幕｜参展规模再创新高 参展阵容焕新升级",
-          "summary": "[!--begin:htmlVideoCode--]e22dac7539f947a2adc8b9162e0b43c8,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月7日，第十六届中国国际航空航天博览会在广东珠海开幕。走过30年的中国航展，今年参展规模再创新高，一批航空航天前沿技术创新成果迎来首展首秀。 伴随着飞机的轰鸣声，第十六届中国航展",
+          "title": "The Flattening of Culture Enters the A.I. Era",
+          "summary": "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 145 # Comments: 114",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIhqGZ94ClHxXnUpn1wH9r261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:01:22 GMT"
+          "source": "Hacker News",
+          "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+          "published": "Mon, 07 Dec 2026 13:37:15 +0000"
         },
         {
-          "title": "空军参展主战装备规模创历届之“最” 都有哪些看点？听听专家怎么说↓",
-          "summary": "[!--begin:htmlVideoCode--]21893c492ed5453e97aaab15c4ac286f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 第十六届中国航展7日起至13日在广东珠海举行。本届航展，空军、海军、陆军现役主战装备集中亮相。其中，空军选派33型60余件主战装备参展，规模创历届之最，多型装备首次亮相。空军的参展装",
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTInP8cYixQ3hj6VWQQoTuU261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:22:33 GMT"
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "published": "Mon, 07 Dec 2026 21:23:35 +0000"
         },
         {
-          "title": "【8点见】力克日本 国乒四连冠",
-          "summary": "央视网消息 ：每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·我国海上风电装机容量突破5000万千瓦，占全球比重超过一半。 ·平陆运河经济带建设“十五五”实施方案出炉。 ·国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，为重复使用运载火箭研制、发射、回收、复用等全链条提供标准支撑。·近日，国务院安委会约谈福建泉州、山西太原。 ·中国海警依法驱离日非法进入我钓鱼岛领海船只",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "published": "Mon, 07 Dec 2026 20:00:00 +0000"
+        },
+        {
+          "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+          "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+          "published": "Mon, 07 Dec 2026 19:56:22 +0000"
+        },
+        {
+          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+          "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+          "published": "Mon, 07 Dec 2026 18:39:09 +0000"
+        },
+        {
+          "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+          "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+          "published": "Mon, 07 Dec 2026 18:37:57 +0000"
+        },
+        {
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — esse",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "published": "Mon, 07 Dec 2026 17:00:03 +0000"
+        },
+        {
+          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+          "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "published": "Mon, 07 Dec 2026 15:47:33 +0000"
+        },
+        {
+          "title": "The New York Times is acquiring Letterboxd for $330M",
+          "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+          "published": "Mon, 07 Dec 2026 14:35:25 +0000"
+        },
+        {
+          "title": "DoorDash data breach leaks over 273M users’ addresses",
+          "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "published": "Mon, 07 Dec 2026 14:33:53 +0000"
+        },
+        {
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "published": "Mon, 07 Dec 2026 14:09:15 +0000"
+        },
+        {
+          "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+          "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes b",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+          "published": "2026-12-07T16:27:55-05:00"
+        },
+        {
+          "title": "Amazon’s Echo Time is back down to its Black Friday price",
+          "summary": "The Echo Time is back at its Black Friday all-time low price in multiple colors. | Photo: Jennifer Pattison Tuohy / The Verge Amazon has brought back many Black Friday deals on its Echo smart speakers",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+          "published": "2026-12-07T15:22:14-05:00"
+        },
+        {
+          "title": "Kindle books are getting author commentaries",
+          "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Veri",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+          "published": "2026-12-07T14:58:19-05:00"
+        },
+        {
+          "title": "The PlayStation 5 is back in stock",
+          "summary": "The PS5 Pro and the original PS5 next to each other. | Photo: Vjeran Pavic / The Verge The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are ha",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+          "published": "2026-12-07T14:04:46-05:00"
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg . In an announcement on Monday , the companies comm",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "published": "2026-12-07T13:26:12-05:00"
+        },
+        {
+          "title": "Xbox now lets you sign in with a Google or Apple account",
+          "summary": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letti",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+          "published": "2026-12-07T12:57:56-05:00"
+        },
+        {
+          "title": "Reddit is now using age prediction globally",
+          "summary": "Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option t",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+          "published": "2026-12-07T12:00:00-05:00"
+        },
+        {
+          "title": "The Light Phone is getting its own kind of app store",
+          "summary": "A new radio tool on the Light Phone III. | Image: Light Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capab",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
+          "published": "2026-12-07T11:00:00-05:00"
+        },
+        {
+          "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物",
+          "summary": "△黄燕萍（资料图） 英国《自然》杂志网站12月7日发布2026年度影响科学界的十大人物榜单，中国科学院高能物理研究所的粒子物理学家黄燕萍因在寻找“胶球”方面取得突破而入选。 据《自然》介绍，几十年来，科学家一直在寻找一种被称为“胶球”的亚原子粒子，它由胶子这种无质量的基本粒子构成。黄燕萍等人的研究证实了这种粒子的存在。《自然》表示，这一发现进一步巩固中国作为粒子物理学领域重要力量的地位。 什么是“",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIFDB8HRY0O2U0ADngzGb0261207.shtml",
-          "published": "Mon, 07 Dec 2026 00:01:10 GMT"
+          "link": "https://news.cctv.com/2026/12/08/ARTIeT76qkT5MYiBpfrWVQie261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:35:43 GMT"
+        },
+        {
+          "title": "索马里南部城市拜多阿发生战斗 至少40人死亡",
+          "summary": "中新社北京12月7日电 摩加迪沙消息：索马里南部城市拜多阿（Baidoa）当地居民和部落长老7日透露，当地时间12月6日，该地区爆发激烈武装冲突，交战双方为索马里联邦政府军队与效忠于前地方领导人的民兵武装。目前，此次冲突已造成至少40人死亡。 综合索马里“希兰在线”网站（Hiiraan Online）等媒体报道，冲突发生在12月6日，效忠于前西南州领导人阿卜迪阿齐兹·哈桑·穆罕默德·拉夫塔加林（A",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/07/ARTIh5XYJVWUCdUzI3Ox6TNm261207.shtml",
+          "published": "Mon, 07 Dec 2026 13:36:39 GMT"
         }
       ]
     },
@@ -349,204 +359,20 @@
       "summary": "",
       "items": [
         {
-          "title": "为圆特朗普制造回流梦，赴美六年的台积电经历了什么？",
-          "summary": "【文/观察者网 世界科先声】 亚利桑那州凤凰城北部，索诺拉沙漠的阳光终年充沛，夏季尤为炽烈。这里降雨稀少，水资源向来珍贵。然而，随着台积电的晶圆厂在这片土地上不断扩建，一种对水资源有着巨大需求的工业生产方式，正在沙漠中扎下根来。 根据亚利桑那州当地媒体今年8月的报道，台积电凤凰城工厂每天需要约475万美制加仑的水，相当于1.8万立方米。为了满足生产需要，工厂建设了专门的水资源处理和循环系统，目前约",
+          "title": "“在中国获得的知识，全球市场也能用”",
+          "summary": "null",
           "importance": "medium",
           "source": "观察者网",
-          "link": "https://www.guancha.cn/shijiekexiansheng/2026_12_07_910976_s.shtml",
-          "published": "Sun, 06 Dec 2026 23:31:00 GMT"
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_07_911467_s.shtml",
+          "published": "Mon, 07 Dec 2026 14:30:00 GMT"
         },
         {
-          "title": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
-          "summary": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话 李强通报有关情况　王沪宁蔡奇丁薛祥出席 新华社北京12月7日电　12月4日，中共中央在中南海召开党外人士座谈会，就今年经济形势和明年经济工作听取各民主党派中央、全国工商联负责人和无党派人士代表的意见建议。中共中央总书记习近平主持座谈会并发表重要讲话强调，明年是党和国家政治生活中的重要一年，要以新时代中国特色社会主义思",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIVQW8ozyYmFpk7ivtafT1261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:39:28 GMT"
-        },
-        {
-          "title": "世界第一跨钢拱桥——凤来大溪河特大桥主体完工",
-          "summary": "12月6日，重庆武隆至两江新区高速公路凤来大溪河特大桥圆满完成全部T梁施工任务。这座主跨580米的上承式钢箱桁架拱桥，以世界最大跨径飞越峡谷，主体工程宣告完工。 凤来大溪河特大桥全长1136.7米，主桥为跨径580米的上承式钢箱桁架拱桥，桥面距河面高差逾310米。580米一跨过谷，意味着这里的每一个构件都偏离了常规尺度：全桥用钢2.58万吨，最大单节桁片长39.5米、高18米、重425吨，须在31",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIAvyT6CF5ZAIzZGlq27f4261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:15:34 GMT"
-        },
-        {
-          "title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
-          "summary": "新华社北京12月7日电　中共中央政治局12月7日召开会议，分析研究2027年经济工作；听取中央纪委国家监委工作汇报，研究部署2027年党风廉政建设和反腐败工作。中共中央总书记习近平主持会议。 会议认为，今年以来，以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，统筹国内国际两个大局，统筹发展和安全，推动党和国家事业取得新进展新成效。我国经济稳健前行，动能向新、结构向优态势更趋明",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIqUjt58qaTZq6SHUWV9gG261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:11:26 GMT"
-        },
-        {
-          "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
-          "summary": "央视网消息： 据教育部网站消息，日前，教育部印发《关于做好2027届全国普通高校毕业生就业工作的通知》（以下简称《通知》），部署各地各高校深入贯彻落实党中央、国务院决策部署要求，坚持扩容量与提质量并重，一体推进拓渠道、优服务、强帮困、促适配等重点任务，全力做好2027届高校毕业生就业工作。 《通知》要求，要全力拓宽就业渠道。助力企业开发更多岗位，把挖潜拓岗作为促就业主攻方向，建设重点产业链人才供需",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTI78ge1us1VEgB7KhlCl1E261207.shtml",
-          "published": "Mon, 07 Dec 2026 05:54:38 GMT"
-        },
-        {
-          "title": "能源“稳”、开放“兴”、交通“畅”……中国经济向“新”而行 提“质”而上",
-          "summary": "[!--begin:htmlVideoCode--]2b4046f204be47edb7488672d5edb935,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 国家能源局最新统计数据显示，截至10月底，我国海上风电累计装机达到5127万千瓦，新增和累计装机连续五年全球第一，累计装机已占全球比重超过一半。 年发电量超过1000亿千瓦时，可满足",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIhHUpvSEfaxhChvZpGQRI261207.shtml",
-          "published": "Mon, 07 Dec 2026 03:54:38 GMT"
-        },
-        {
-          "title": "人工智能赋能千行百业（开局之年看规划落实进度条）",
-          "summary": "习近平总书记强调：“打造开放创新生态，促进人工智能广泛应用，推动产业转型升级、向新发展”“让人工智能赋能千行百业”。 “十五五”规划纲要提出，深化拓展“人工智能+”，赋能经济社会发展和治理能力提升，促进生产方式深层次变革和生产力革命性跃迁。 今年以来，我国人工智能产业规模稳步扩大、应用边界持续拓展、产业内涵不断丰富。国产人工智能产品与科学研究、生产制造、办公协同、民生服务等场景深度融合，构建起多行",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIMYlYqeUQOdXJ4xPd9SeQ261207.shtml",
-          "published": "Mon, 07 Dec 2026 03:52:44 GMT"
-        },
-        {
-          "title": "“南菜北运”启动，今冬买菜贵不贵？",
-          "summary": "农业农村部最新发布，11月份，全国“菜篮子”指数为111.42，环比下降1.52个点，同比下降19.6个点。11月中旬，全国蔬菜在田面积9900多万亩，蔬菜供应充足，11月份全国蔬菜价格环比小幅下降。 眼下，包括北京等部分城市的北方地区，菜摊子正在“换产地”：供应地南移，路远了；露地转大棚，成本高了，部分蔬菜品种价格呈现稳中略涨的态势。今年冬天，蔬菜价格的走势会是怎样的？ 11月份，农业农村部监测",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTINDYuaThcYFdV4Haywao8261207.shtml",
-          "published": "Mon, 07 Dec 2026 03:22:05 GMT"
-        },
-        {
-          "title": "卢拉批评所谓“美洲之盾”倡议 呼吁拉美加强合作",
-          "summary": "△巴西总统卢拉（资料图） 巴西总统卢拉当地时间6日在社交媒体直播中批评美国政府推动的所谓“美洲之盾”倡议，并呼吁拉美国家加强区域合作，共同开展对外谈判。 卢拉当天表示，巴西的问题要由巴西自己解决，没有必要向他人阿谀奉承，所谓“美洲之盾”只是美国自己的盾牌。他还批评美国试图左右其他国家的国际贸易政策，甚至要求别国不要购买巴西商品。“他们总想强迫所有国家购买美国商品。”卢拉说，“不要再这么专横霸道了。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIiTDopqk5b6NdAqNz0qin261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:48:51 GMT"
-        },
-        {
-          "title": "合力共护“校园餐”安全（贯彻五中全会精神一线见闻）",
-          "summary": "清晨，黑龙江哈尔滨市第二十四中学校的食堂后厨，员工佟晶穿上工作服，按照培训要求，开始了每天例行的食品快检。刚到的新鲜菠菜，农残快检结果显示“合格”。佟晶认真填写日期、供应商等信息，一一录入市场监管电子平台，“让孩子们吃得安心、家长放心，每个环节都得坚持高标准，不能马虎。” 午餐时间，各个档口排起长队，饭菜飘香。“我们不仅严格落实责任，也要看学生吃得满不满意。”校长田晓东认真执行校长陪餐制度，基本上",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIJJI3I8Ys6qBOipepQrpf261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:28:09 GMT"
-        },
-        {
-          "title": "美国证券交易所开启“23/5”交易模式",
-          "summary": "美东时间6日21时，美国纳斯达克股票交易所和纽交所旗下电子交易所Arca正式转向“23/5”交易模式，即每周5天、每天23小时交易。 美国证券交易委员会（SEC）已批准纳斯达克、纽交所Arca、Cboe EDGX、MEMX及24X交易所实施“23/5”交易规则。纽交所（NYSE）主市场仍维持原有交易时间，但其上市股票可在其他交易平台进行隔夜交易。 据悉，此举主要是为了服务海外投资者。长期以来，美国",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTISyX3E4KRsTuIJgn3mS3q261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:07:09 GMT"
-        },
-        {
-          "title": "中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
-          "summary": "中国消费者协会今天（7日）发布2026年“提升消费品质”消费维权年主题调查结果显示，我国消费环境整体稳中向好，消费市场正从规模扩张向品质提升深度转型。 年主题调查旨在进一步了解当前消费者对于品质消费的认知、需求与期待。共回收有效样本32492个，覆盖全国31个省、自治区、直辖市。 调查发现，70.3%的消费者愿意为优质商品服务付费，81.4%的消费者认为以旧换新政策对提升消费品质有帮助，说明以旧换",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIEnN5IuPoVIvNEOo74263261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:05:48 GMT"
-        },
-        {
-          "title": "总台报道有反馈丨陕西西安已责令暂停涉“疗愈”乱象企业相关经营活动 正在依法开展查处",
-          "summary": "12月6日，总台调查节目《起底速成“疗愈师”的生意经》播出后，西安市高度重视，要求市级提级查处，依法严肃处理。西安市市场监管局、曲江新区、周至县迅速成立工作专班，第一时间赶赴现场，组织开展核查处置工作。 针对新闻报道内容，西安市市场监管局、周至县市场监管局、周至县公安局等部门，对涉及经营场所进行现场检查，对企业法人、财务等相关人员开展问询核查，调取了监控视频、培训合同等视频文书资料。目前，已责令暂",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIrFxrtll2LXYFncFhG41h261207.shtml",
-          "published": "Mon, 07 Dec 2026 00:38:59 GMT"
-        },
-        {
-          "title": "一批重大工程刷新“进度条” 彰显经济发展新活力",
-          "summary": "[!--begin:htmlVideoCode--]6ffe936100d04a6e9c2253983de4f124,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 ：近日，一批重大工程建设迎来新进展，彰显出我国经济发展新活力。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIWur04GuiTunVcUGW3jU8261207.shtml",
-          "published": "Mon, 07 Dec 2026 00:15:52 GMT"
-        },
-        {
-          "title": "【8点见】力克日本 国乒四连冠",
-          "summary": "央视网消息 ：每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·我国海上风电装机容量突破5000万千瓦，占全球比重超过一半。 ·平陆运河经济带建设“十五五”实施方案出炉。 ·国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，为重复使用运载火箭研制、发射、回收、复用等全链条提供标准支撑。·近日，国务院安委会约谈福建泉州、山西太原。 ·中国海警依法驱离日非法进入我钓鱼岛领海船只",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIFDB8HRY0O2U0ADngzGb0261207.shtml",
-          "published": "Mon, 07 Dec 2026 00:01:10 GMT"
-        },
-        {
-          "title": "“二手买家”变身网恋对象诱导投资 上海警方拦下2.6公斤黄金",
-          "summary": "中新网上海12月5日电 （记者 李姝徵）陌生男子在二手交易平台上以购买家具家电为由结识王女士，随后将聊天转至其他软件，与其发展所谓恋爱关系，并冒充证券公司内部人员推荐“黄金投资”。在虚假投资平台显示“获利7000元”后，王女士购入2600余克黄金，准备交给对方安排的“线下专员”追加投资。 记者5日从上海警方获悉，上海浦东警方日前及时劝阻一起以网络交友为切入口、以虚假投资为诱饵的电信网络诈骗，拦截黄",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTI8Vs0eVZCjTBKQuwaBTP9261207.shtml",
-          "published": "Sun, 06 Dec 2026 23:34:20 GMT"
-        },
-        {
-          "title": "吉利判断油电混动汽车将替代纯燃油车 2030年市场份额可达两成",
-          "summary": "吉利汽车于2026年8月宣布停止研发全新纯燃油车，在售燃油车会全面转向油电混动 【财新网】 2026年以来，油电混动汽车保持较快增长，目前市场份额已达7%，到2030年，市占比预计将进一步增至20%。12月6日，吉利汽车销售公司副总经理王博发表上述判断。 按照动力形式划分，汽车主要有燃油车、油电混动、插电式混动、增程式混动和纯电动等类别。插电和增程式混动更依赖电池驱动，被归类为新能源汽车。油电混动",
+          "title": "中国连续25个月增持黄金储备 11月增加64万盎司",
+          "summary": "受金价下挫影响，尽管中国近半年来单月增持黄金规模明显增加，但折算为美元后黄金储备价值已经从2026年8月的最高位3500亿美元下降至11月的2883亿美元 【财新网】 11月中国黄金储备继续增加，外汇储备规模因汇率折算等原因微降。 2026年12月7日国家外汇管理局发布的最新官方储备数据显示，截至11月末，中国官方持有黄金规模7894万盎司，较上月末增加64万盎司。这次的单月增持规模略低于10月的",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-07/102512676.html",
-          "published": "Mon, 07 Dec 2026 06:35:26 GMT"
-        },
-        {
-          "title": "签证类别莫选错｜中美文化艺术交流中的法律问题（1）",
-          "summary": "美国非移民签证的基本原则，是看“去美国做什么”，而不是主要看“去多久”或“谁出钱”。签证类别一旦选错，轻则入境时被盘问，重则影响此后多年的赴美申请 近年来，中美之间的经贸往来时有起落，但两国民间的文化艺术交流一直没有中断。与此同时，美国移民法规和执法实践变化频繁，审查明显趋严，中美文化艺术交流中遇到的法律问题也越来越多。本文是这一系列的第一篇，从签证谈起。 中国艺术家受邀赴美，无论是举办个展、参加",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-07/102512632.html",
-          "published": "Mon, 07 Dec 2026 03:50:13 GMT"
-        },
-        {
-          "title": "【研报精华】贝莱德智库：AI应用将是影响经济前景的重要变量",
-          "summary": "人工智能投资回报将逐渐从基础设施建设者扩展至不同企业、行业及地区的应用受益者",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-07/102512602.html",
-          "published": "Mon, 07 Dec 2026 03:21:06 GMT"
-        },
-        {
-          "title": "香港财政司长陈茂波：持续招商引资 推动产业发展",
-          "summary": "正加大力度，支持更多企业把前沿科研、转化中试、先进制造、供应链管理和区域总部等高增值业务带到香港，落地生根，扩大营运 资料图：陈茂波。图：IC photo 香港经济今年首三季按年增长5.1%，是五年来同期最快，全年增长预测亦向上修订为4.8%。全球人工智能相关投资急增，带动电子产品需求持续强劲，香港商品出口已连续21个月录得双位数增长，今年首三季增速为45.2%，单计十月份增幅更达65.6%。电子",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-07/102512502.html",
-          "published": "Mon, 07 Dec 2026 03:00:09 GMT"
-        },
-        {
-          "title": "【华尔街原声】前美联储副主席：就业数据疲软难阻美联储加息",
-          "summary": "建议12月加息25个基点，预计2027年初仍有较大可能进一步加息",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-07/102512490.html",
-          "published": "Mon, 07 Dec 2026 02:48:29 GMT"
-        },
-        {
-          "title": "【市场动态】英伟达董事会调查黄仁勋及一名前高管 涉利益冲突和潜在违法行为",
-          "summary": "英伟达宣布推迟发布完整季度财务报告时披露了上述消息",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-07/102512431.html",
-          "published": "Mon, 07 Dec 2026 02:11:18 GMT"
-        },
-        {
-          "title": "【市场动态】渣打加强安全防护措施后 多地数字银行服务出现大范围中断",
-          "summary": "该行在香港、印度、巴基斯坦、新加坡、肯尼亚、尼日利亚和博茨瓦纳等市场的网站此前均发布了关于数字服务维护的通知，但未说明中断的原因或预计持续时间",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-07/102512429.html",
-          "published": "Mon, 07 Dec 2026 02:07:41 GMT"
-        },
-        {
-          "title": "私德舆情、信息披露与股东诉权的边界及规制",
-          "summary": "在现代商业社会，当创始人私德瑕疵撞上资本市场剧烈波动，法律应如何确定责任范围？股东合法维权与滥用诉权之间是否存在边界，这条边界又应如何划定？ 当地时间2026年12月3日，美国华盛顿，英伟达首席执行官黄仁勋现身国会山的参议院银行委员会。图：视觉中国 2026年深秋，美股人工智能板块深度调整，其中芯片巨头英伟达股价单日暴跌4.27%，每股收盘价178.67美元，市值缩水约1930亿美元；随后几日继续",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-07/102512427.html",
-          "published": "Mon, 07 Dec 2026 02:01:18 GMT"
-        },
-        {
-          "title": "【市场动态】美元上涨难撼新兴市场 投资者看好当地货币前景",
-          "summary": "美国经济强劲可能为美联储加息提供空间，货币市场目前计价美联储12月加息25个基点，并且到明年6月再加息两次",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-07/102512424.html",
-          "published": "Mon, 07 Dec 2026 01:51:35 GMT"
+          "link": "https://finance.caixin.com/2026-12-07/102512973.html",
+          "published": "Mon, 07 Dec 2026 13:39:17 GMT"
         }
       ]
     },
@@ -555,116 +381,34 @@
       "summary": "",
       "items": [
         {
-          "title": "让人工智能素养随青少年一同“长大”",
-          "summary": "浙江省湖州市德清县春晖小学，学生在观看仿生机器狗表演。视觉中国供图 编者按 培养青少年的人工智能素养，是教育主动回应技术变革的必修课。近日，教育部印发《中小学生人工智能素养框架（2026年版）》，构建了包含价值观、知识、技能、思维四个维度、共12项指标的素养体系。今年秋季学期以来，多所高校为师生发放免费算力，推动人工智能从“进课堂”走向“进学习过程”。从中小学到大学，人工智能素养究竟意味着什么？这",
+          "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物",
+          "summary": "△黄燕萍（资料图） 英国《自然》杂志网站12月7日发布2026年度影响科学界的十大人物榜单，中国科学院高能物理研究所的粒子物理学家黄燕萍因在寻找“胶球”方面取得突破而入选。 据《自然》介绍，几十年来，科学家一直在寻找一种被称为“胶球”的亚原子粒子，它由胶子这种无质量的基本粒子构成。黄燕萍等人的研究证实了这种粒子的存在。《自然》表示，这一发现进一步巩固中国作为粒子物理学领域重要力量的地位。 什么是“",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIf6Y3DN9ANo6MfpbRd1EB261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:20:24 GMT"
-        },
+          "link": "https://news.cctv.com/2026/12/08/ARTIeT76qkT5MYiBpfrWVQie261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:35:43 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内军事",
+      "summary": "",
+      "items": [
         {
-          "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
-          "summary": "央视网消息： 据教育部网站消息，日前，教育部印发《关于做好2027届全国普通高校毕业生就业工作的通知》（以下简称《通知》），部署各地各高校深入贯彻落实党中央、国务院决策部署要求，坚持扩容量与提质量并重，一体推进拓渠道、优服务、强帮困、促适配等重点任务，全力做好2027届高校毕业生就业工作。 《通知》要求，要全力拓宽就业渠道。助力企业开发更多岗位，把挖潜拓岗作为促就业主攻方向，建设重点产业链人才供需",
+          "title": "芬兰总统称不希望俄乌冲突蔓延至波罗的海",
+          "summary": "△芬兰总统斯图布（资料图） 据芬兰方面7日消息，芬兰总统斯图布日前表示，芬兰不希望乌克兰在芬兰领海或波罗的海国际水域袭击俄罗斯船只，以免俄乌冲突从黑海蔓延至波罗的海。 斯图布说，芬兰同乌方沟通的基本立场是，芬兰不允许自身领陆和领海被用于军事行动。 芬兰国防部11月21日发布公告说，芬兰边防军当天上午在芬兰湾东部国际水域监测到一艘俄罗斯货船受损并起火，疑遭无人机袭击。俄罗斯列宁格勒州州长随后发文证实",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTI78ge1us1VEgB7KhlCl1E261207.shtml",
-          "published": "Mon, 07 Dec 2026 05:54:38 GMT"
+          "link": "https://news.cctv.com/2026/12/08/ARTIPV0gIUTwJp7LoBehfxeV261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:28:06 GMT"
         },
         {
-          "title": "多种天气预警叠加 交通部门多措并举保障路网通行“安全+顺畅”",
-          "summary": "[!--begin:htmlVideoCode--]3611898e26354f268b1dd72e9929a88b,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 此刻全国公路运行情况如何？一起跟随正在交通运输部综合调度指挥大厅的记者了解一下。 截至7日早7点 多地多路段受天气影响采取主动封闭措施 记者从交通运输部路网中心了解到，这一轮天气过程",
+          "title": "英国一军事基地发现可疑包裹 警方介入调查",
+          "summary": "△资料图 当地时间12月7日，英国警方表示，英国反恐警察部门正牵头调查6日在英格兰南部一处军事基地发现可疑包裹的事件。 事发军事基地位于英国牛津郡迪德科特。当地警方6日接报后派遣爆炸物处置人员前往现场，并出于安全考虑疏散附近居民。目前，现场警戒已解除，居民已获准返回住所。 英国国防部表示，事发区域目前已恢复安全，警方正在调查可疑包裹的来源。 目前，警方尚未公布此次事件的具体性质，也未确认该事件是否",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTImvsbDB037C6H3jGZD2T6261207.shtml",
-          "published": "Mon, 07 Dec 2026 03:29:26 GMT"
-        },
-        {
-          "title": "心肌炎冬季高发 如何与普通感冒精准区分？",
-          "summary": "新华社长沙12月7日电（记者帅才）进入冬季，低温天气叠加病毒活跃传播，心肌炎进入高发期。重症医学科医生提醒，心肌炎的早期症状可能表现为发热、乏力、头痛，与感冒症状容易混淆，早识别、早就医，是预防心肌炎重症发生的关键。 中南大学湘雅二医院重症医学科副主任医师余波介绍，冬季是呼吸道病毒、肠道病毒感染高发期，病毒性心肌炎多由普通病毒感染后诱发。常见的流感病毒、腺病毒等，既会引发感冒、咽痛、发热，也可能通",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIfyXKbQeTvzvgKrlxONBj261207.shtml",
-          "published": "Mon, 07 Dec 2026 03:26:08 GMT"
-        },
-        {
-          "title": "第十六届中国国际航空航天博览会在广东珠海开幕",
-          "summary": "第十六届中国国际航空航天博览会（中国航展）12月7日上午在广东珠海开幕。 本届航展以“一展三区”的全新面貌登场，构建起全域联动的展示新格局。吸引了来自近50个国家和地区的1100余家企业参加，参展装备超3000件。此外，一系列专业会议论坛、主题演出、发布活动也将同期登场。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIUv8elcD9vAZAf4cWYDXs261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:35:30 GMT"
-        },
-        {
-          "title": "合力共护“校园餐”安全（贯彻五中全会精神一线见闻）",
-          "summary": "清晨，黑龙江哈尔滨市第二十四中学校的食堂后厨，员工佟晶穿上工作服，按照培训要求，开始了每天例行的食品快检。刚到的新鲜菠菜，农残快检结果显示“合格”。佟晶认真填写日期、供应商等信息，一一录入市场监管电子平台，“让孩子们吃得安心、家长放心，每个环节都得坚持高标准，不能马虎。” 午餐时间，各个档口排起长队，饭菜飘香。“我们不仅严格落实责任，也要看学生吃得满不满意。”校长田晓东认真执行校长陪餐制度，基本上",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIJJI3I8Ys6qBOipepQrpf261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:28:09 GMT"
-        },
-        {
-          "title": "各地各部门以“雪”为令、闻“雪”而动 多措并举保供暖保安全保出行",
-          "summary": "[!--begin:htmlVideoCode--]415bee0271b54f1a84f2e86f49f21a64,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中央气象台12月7日早连发寒潮、大雾黄色以及暴雪、强对流天气蓝色预警。预计，7日8点到9日8点，吉林、江西、贵州、湖南等地局地降温14—18℃，局地降温可达18℃以上。此外，预计7日",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIDMXJLrpG104JXpXs2a1M261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:04:40 GMT"
-        },
-        {
-          "title": "新的一周 北方降温、降雪会继续吗？南方会不会由暖转冷？一文了解↓",
-          "summary": "[!--begin:htmlVideoCode--]ac73298c5ff04c448befa5c035453ebf,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月7日是周一，新的一周开始，北方刚经历的降温、降雪还会继续吗？南方又会不会由暖转冷呢？来看《一周气象早知道》。 7日和8日多地雨雪转换 南方谨防强对流 中国气象局气象分析师孙倩倩",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIocberEoVROHmOEj59BFM261207.shtml",
-          "published": "Mon, 07 Dec 2026 01:44:55 GMT"
-        },
-        {
-          "title": "完善党的各级组织贯通机制（学习贯彻党的二十届五中全会精神）",
-          "summary": "党的二十届五中全会通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》（以下简称《决定》）强调，完善党的各级组织贯通机制。这是深入学习贯彻习近平党建思想、落实新时代党的组织路线的重要举措，有利于体系化推进各层级各领域党组织建设，全面增强党组织政治功能和组织功能，提高党的建设整体效能，确保贯彻落实党的路线方针政策和党中央决策部署上下协同、精准高效。 一、充分认识完善党的各级组织贯通机制的",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIv3TW2Yh6CQJrFEfImdp0261207.shtml",
-          "published": "Mon, 07 Dec 2026 00:27:27 GMT"
-        },
-        {
-          "title": "我国科研人员发布目前精度最高的“地球重力图”",
-          "summary": "记者12月6日从中国测绘科学研究院获悉，我国科研人员成功构建11000阶地球重力场模型，在目前同类模型中精度最高，空间分辨率约1.85公里，局部精度较此前国际最高水平最多提升约37%。 全球大地水准面高度（中国测绘科学研究院供图） 中国测绘科学研究院2026年度科技成果推介会12月5日至6日在北京举办。团队负责人蒋涛研究员说，这项成果由中国测绘科学研究院联合武汉大学团队联合研发。此前国际地球重力场",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIHgqHYbi2HdoJxtc5ho9m261207.shtml",
-          "published": "Sun, 06 Dec 2026 23:10:54 GMT"
-        },
-        {
-          "title": "气温上演“过山车” 冷暖急转需科学防护",
-          "summary": "新华社长沙12月6日电（记者余春生、胡蓉）5日下午，长沙城区阳光浓烈，路边行道树绿意未褪，风扫过街巷，不带半点寒气。街头不少市民脱去了厚重外套，穿起短袖、单衣出行，部分行人还撑起了遮阳伞。 这样的场景并非长沙独有，近期，南方多地经历了一轮“反季节”暖热天气，部分地区最高气温突破30℃，刷新当地12月最暖纪录。就在人们感觉季节错位之时，强冷空气已蓄势待发，不少地方气温即将暴跌十余摄氏度。这场过山车式",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIop1Gi87i7NdbyRp5IyuJ261207.shtml",
-          "published": "Sun, 06 Dec 2026 23:06:33 GMT"
-        },
-        {
-          "title": "职业教育如何锚定AI时代新坐标",
-          "summary": "在人工智能重塑产业与教育的当下，与产业紧密结合的职业教育该何去何从？近日，全国高等职业学校校长联席会议2026年年会在浙江宁波举行，近1200名职教工作者、行业企业代表围绕“以产定教 融合贯通 特色发展”主题展开探讨。 “职业教育未来的核心挑战，是能否从追赶产业转向并跑，甚至在部分领域实现领跑。”浙江省教育厅二级巡视员方红峰说，“追赶靠适应，并跑靠预判，领跑靠定义。如果专业设置、层次结构、资源配置",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIStvsYJnlpHqQbpNq5ZoE261207.shtml",
-          "published": "Sun, 06 Dec 2026 22:52:26 GMT"
-        },
-        {
-          "title": "看见｜郁达夫诞辰130年，一间“客厅” 装下他由江赴海的一生",
-          "summary": "杭州富阳，位于杭州市富阳区的郁达夫公园内的郁达夫故居。故居距离正式启用的“达夫客厅”百余米，坐北朝南，初建于清朝，修建于民国时期，重建于1997年（重建时南迁15米）。图：视觉中国 2026年12月7日是郁达夫130周年诞辰。12月5日上午，浙江富阳郁达夫公园内，“达夫客厅”正式启用，首个展陈“江海行吟——郁达夫的百年独白”同步开展。 一座城市，把给作家的生日礼物，安放在离他故居百余米的地方。拿起",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-07/102512681.html",
-          "published": "Mon, 07 Dec 2026 06:37:35 GMT"
-        },
-        {
-          "title": "签证类别莫选错｜中美文化艺术交流中的法律问题（1）",
-          "summary": "美国非移民签证的基本原则，是看“去美国做什么”，而不是主要看“去多久”或“谁出钱”。签证类别一旦选错，轻则入境时被盘问，重则影响此后多年的赴美申请 近年来，中美之间的经贸往来时有起落，但两国民间的文化艺术交流一直没有中断。与此同时，美国移民法规和执法实践变化频繁，审查明显趋严，中美文化艺术交流中遇到的法律问题也越来越多。本文是这一系列的第一篇，从签证谈起。 中国艺术家受邀赴美，无论是举办个展、参加",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-07/102512632.html",
-          "published": "Mon, 07 Dec 2026 03:50:13 GMT"
+          "link": "https://news.cctv.com/2026/12/08/ARTI2p4z6XQCspfKActBQmmD261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:17:51 GMT"
         }
       ]
     },
@@ -673,60 +417,28 @@
       "summary": "",
       "items": [
         {
-          "title": "让人工智能素养随青少年一同“长大”",
-          "summary": "浙江省湖州市德清县春晖小学，学生在观看仿生机器狗表演。视觉中国供图 编者按 培养青少年的人工智能素养，是教育主动回应技术变革的必修课。近日，教育部印发《中小学生人工智能素养框架（2026年版）》，构建了包含价值观、知识、技能、思维四个维度、共12项指标的素养体系。今年秋季学期以来，多所高校为师生发放免费算力，推动人工智能从“进课堂”走向“进学习过程”。从中小学到大学，人工智能素养究竟意味着什么？这",
+          "title": "中国连续25个月增持黄金储备 11月增加64万盎司",
+          "summary": "受金价下挫影响，尽管中国近半年来单月增持黄金规模明显增加，但折算为美元后黄金储备价值已经从2026年8月的最高位3500亿美元下降至11月的2883亿美元 【财新网】 11月中国黄金储备继续增加，外汇储备规模因汇率折算等原因微降。 2026年12月7日国家外汇管理局发布的最新官方储备数据显示，截至11月末，中国官方持有黄金规模7894万盎司，较上月末增加64万盎司。这次的单月增持规模略低于10月的",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIf6Y3DN9ANo6MfpbRd1EB261207.shtml",
-          "published": "Mon, 07 Dec 2026 06:20:24 GMT"
-        },
-        {
-          "title": "“二手买家”变身网恋对象诱导投资 上海警方拦下2.6公斤黄金",
-          "summary": "中新网上海12月5日电 （记者 李姝徵）陌生男子在二手交易平台上以购买家具家电为由结识王女士，随后将聊天转至其他软件，与其发展所谓恋爱关系，并冒充证券公司内部人员推荐“黄金投资”。在虚假投资平台显示“获利7000元”后，王女士购入2600余克黄金，准备交给对方安排的“线下专员”追加投资。 记者5日从上海警方获悉，上海浦东警方日前及时劝阻一起以网络交友为切入口、以虚假投资为诱饵的电信网络诈骗，拦截黄",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTI8Vs0eVZCjTBKQuwaBTP9261207.shtml",
-          "published": "Sun, 06 Dec 2026 23:34:20 GMT"
-        },
-        {
-          "title": "粤港澳三地师生在穗“造”机器人“守护地球”",
-          "summary": "中新网广州12月6日电（记者 王坚）为期两天的第十五届广东省创意机器人大赛6日在广州落幕。来自广东及香港、澳门等地的309支队伍1800多名师生围绕“地球守护者”主题同台竞技、交流互鉴，集中呈现青少年在生态保护、环境监测、资源再生等方向上的机器人创意与实践成果。 本届大赛由广东省科学技术厅指导，广东科学中心、广东省科技馆研究会联合主办，旨在发挥广东科学中心大型科普场馆和科普资源优势，全面提升青少年",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTI0sGFmuU8F5K0IaD39pdh261207.shtml",
-          "published": "Sun, 06 Dec 2026 22:56:35 GMT"
-        }
-      ]
-    },
-    {
-      "name": "心理学",
-      "summary": "",
-      "items": [
-        {
-          "title": "中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
-          "summary": "中国消费者协会今天（7日）发布2026年“提升消费品质”消费维权年主题调查结果显示，我国消费环境整体稳中向好，消费市场正从规模扩张向品质提升深度转型。 年主题调查旨在进一步了解当前消费者对于品质消费的认知、需求与期待。共回收有效样本32492个，覆盖全国31个省、自治区、直辖市。 调查发现，70.3%的消费者愿意为优质商品服务付费，81.4%的消费者认为以旧换新政策对提升消费品质有帮助，说明以旧换",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/07/ARTIEnN5IuPoVIvNEOo74263261207.shtml",
-          "published": "Mon, 07 Dec 2026 02:05:48 GMT"
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-07/102512973.html",
+          "published": "Mon, 07 Dec 2026 13:39:17 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 83,
-    "total_collected": 60,
-    "sources": 8,
+    "total_items": 48,
+    "total_collected": 41,
+    "sources": 6,
     "source_list": [
-      "BBC中文",
-      "B站科技热门",
       "Hacker News",
+      "TechCrunch",
       "The Verge",
       "央视新闻",
-      "少数派",
       "观察者网",
       "财新网"
     ],
-    "domains": 7
+    "domains": 6
   }
 }

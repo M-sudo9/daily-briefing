@@ -1,0 +1,444 @@
+{
+  "id": "2026-12-07-21",
+  "datetime": "2026-12-07 21:29:52",
+  "date": "2026-12-07",
+  "time": "21:29",
+  "period": "晚间",
+  "summary": "本期采集 41 篇文章，来自 6 个信息源，覆盖 6 个领域，精选 48 条摘要",
+  "domains": [
+    {
+      "name": "国际军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 24 # Comments: 0",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "published": "Mon, 07 Dec 2026 21:06:26 +0000"
+        },
+        {
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 84 # Comments: 30",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://cohere.com/blog/transcribe-2",
+          "published": "Mon, 07 Dec 2026 19:49:54 +0000"
+        },
+        {
+          "title": "Disruption with GitHub Actions",
+          "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 65 # Comments: 24",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+          "published": "Mon, 07 Dec 2026 19:30:37 +0000"
+        },
+        {
+          "title": "Security Incident Follow-Up",
+          "summary": "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 20 # Comments: 5",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://hex.pm/blog/security-incident-follow-up",
+          "published": "Mon, 07 Dec 2026 18:57:37 +0000"
+        },
+        {
+          "title": "Thank You HN: Six Years of Mathematics",
+          "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time jo",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=50798828",
+          "published": "Mon, 07 Dec 2026 18:46:09 +0000"
+        },
+        {
+          "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+          "summary": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.runconverge.com/careers/product-engineer",
+          "published": "Mon, 07 Dec 2026 17:01:25 +0000"
+        },
+        {
+          "title": "They are vibecoding in the field",
+          "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 290 # Comments: 180",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "published": "Mon, 07 Dec 2026 17:00:54 +0000"
+        },
+        {
+          "title": "GitHub needs collective moderation primitives",
+          "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 148 # Comments: 70",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "published": "Mon, 07 Dec 2026 16:54:26 +0000"
+        },
+        {
+          "title": "Small acts of kindness matter more than you think (2023)",
+          "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 166 # Comments: 108",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+          "published": "Mon, 07 Dec 2026 16:44:34 +0000"
+        },
+        {
+          "title": "Little Snitch 7 is available",
+          "summary": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 195 # Comments: 109",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.obdev.at/products/littlesnitch/index.html",
+          "published": "Mon, 07 Dec 2026 16:35:15 +0000"
+        },
+        {
+          "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+          "summary": "Article URL: https://arxiv.org/abs/2612.07426 Comments URL: https://news.ycombinator.com/item?id=50797112 Points: 136 # Comments: 67",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://arxiv.org/abs/2612.07426",
+          "published": "Mon, 07 Dec 2026 16:26:54 +0000"
+        },
+        {
+          "title": "Bento: Take Software Apart",
+          "summary": "Article URL: https://takeitapart.app/ Comments URL: https://news.ycombinator.com/item?id=50796407 Points: 133 # Comments: 55",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://takeitapart.app/",
+          "published": "Mon, 07 Dec 2026 15:30:00 +0000"
+        },
+        {
+          "title": "Lawmakers Probe Data Security at ID Verification Firms",
+          "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 134 # Comments: 52",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+          "published": "Mon, 07 Dec 2026 15:19:41 +0000"
+        },
+        {
+          "title": "Materia-UI: A Final Fantasy VII UI component library",
+          "summary": "Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 653 # Comments: 133",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.materia-ui.com/",
+          "published": "Mon, 07 Dec 2026 14:32:15 +0000"
+        },
+        {
+          "title": "The Flattening of Culture Enters the A.I. Era",
+          "summary": "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 145 # Comments: 114",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+          "published": "Mon, 07 Dec 2026 13:37:15 +0000"
+        },
+        {
+          "title": "芬兰总统称不希望俄乌冲突蔓延至波罗的海",
+          "summary": "△芬兰总统斯图布（资料图） 据芬兰方面7日消息，芬兰总统斯图布日前表示，芬兰不希望乌克兰在芬兰领海或波罗的海国际水域袭击俄罗斯船只，以免俄乌冲突从黑海蔓延至波罗的海。 斯图布说，芬兰同乌方沟通的基本立场是，芬兰不允许自身领陆和领海被用于军事行动。 芬兰国防部11月21日发布公告说，芬兰边防军当天上午在芬兰湾东部国际水域监测到一艘俄罗斯货船受损并起火，疑遭无人机袭击。俄罗斯列宁格勒州州长随后发文证实",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/08/ARTIPV0gIUTwJp7LoBehfxeV261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:28:06 GMT"
+        },
+        {
+          "title": "伊朗官员称最高领袖未授权开展核谈判",
+          "summary": "△伊朗最高领袖穆杰塔巴（资料图） 当地时间7日，伊朗原子能组织主席伊斯拉米表示，伊朗最高领袖未授权开展核谈判，伊方目前也并无相关计划。 伊斯拉米说，美国执意就核问题进行谈判，但伊方没有这方面计划。目前，国际原子能机构没有任何核查人员在伊朗。 伊斯拉米表示，美国和以色列试图推动国际原子能机构赴伊核查，为美以收集伊朗受损设施的相关信息。有关伊朗制造核武器的说法旨在“蒙骗公众”，美以的真正目的是控制、遏",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/08/ARTIbzIviMy820ZeEWeePa3b261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:23:55 GMT"
+        },
+        {
+          "title": "英国一军事基地发现可疑包裹 警方介入调查",
+          "summary": "△资料图 当地时间12月7日，英国警方表示，英国反恐警察部门正牵头调查6日在英格兰南部一处军事基地发现可疑包裹的事件。 事发军事基地位于英国牛津郡迪德科特。当地警方6日接报后派遣爆炸物处置人员前往现场，并出于安全考虑疏散附近居民。目前，现场警戒已解除，居民已获准返回住所。 英国国防部表示，事发区域目前已恢复安全，警方正在调查可疑包裹的来源。 目前，警方尚未公布此次事件的具体性质，也未确认该事件是否",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/08/ARTI2p4z6XQCspfKActBQmmD261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:17:51 GMT"
+        },
+        {
+          "title": "索马里南部城市拜多阿发生战斗 至少40人死亡",
+          "summary": "中新社北京12月7日电 摩加迪沙消息：索马里南部城市拜多阿（Baidoa）当地居民和部落长老7日透露，当地时间12月6日，该地区爆发激烈武装冲突，交战双方为索马里联邦政府军队与效忠于前地方领导人的民兵武装。目前，此次冲突已造成至少40人死亡。 综合索马里“希兰在线”网站（Hiiraan Online）等媒体报道，冲突发生在12月6日，效忠于前西南州领导人阿卜迪阿齐兹·哈桑·穆罕默德·拉夫塔加林（A",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/07/ARTIh5XYJVWUCdUzI3Ox6TNm261207.shtml",
+          "published": "Mon, 07 Dec 2026 13:36:39 GMT"
+        }
+      ]
+    },
+    {
+      "name": "AI / 人工智能",
+      "summary": "",
+      "items": [
+        {
+          "title": "Ask HN: Is Learning a Waste of Time?",
+          "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon ",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=50797973",
+          "published": "Mon, 07 Dec 2026 17:37:36 +0000"
+        },
+        {
+          "title": "Little Snitch 7 is available",
+          "summary": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 195 # Comments: 109",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.obdev.at/products/littlesnitch/index.html",
+          "published": "Mon, 07 Dec 2026 16:35:15 +0000"
+        },
+        {
+          "title": "The Flattening of Culture Enters the A.I. Era",
+          "summary": "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 145 # Comments: 114",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+          "published": "Mon, 07 Dec 2026 13:37:15 +0000"
+        },
+        {
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "published": "Mon, 07 Dec 2026 21:23:35 +0000"
+        },
+        {
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "published": "Mon, 07 Dec 2026 20:00:00 +0000"
+        },
+        {
+          "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+          "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+          "published": "Mon, 07 Dec 2026 19:56:22 +0000"
+        },
+        {
+          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+          "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+          "published": "Mon, 07 Dec 2026 18:39:09 +0000"
+        },
+        {
+          "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+          "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+          "published": "Mon, 07 Dec 2026 18:37:57 +0000"
+        },
+        {
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — esse",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "published": "Mon, 07 Dec 2026 17:00:03 +0000"
+        },
+        {
+          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+          "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "published": "Mon, 07 Dec 2026 15:47:33 +0000"
+        },
+        {
+          "title": "The New York Times is acquiring Letterboxd for $330M",
+          "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+          "published": "Mon, 07 Dec 2026 14:35:25 +0000"
+        },
+        {
+          "title": "DoorDash data breach leaks over 273M users’ addresses",
+          "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "published": "Mon, 07 Dec 2026 14:33:53 +0000"
+        },
+        {
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "published": "Mon, 07 Dec 2026 14:09:15 +0000"
+        },
+        {
+          "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+          "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes b",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+          "published": "2026-12-07T16:27:55-05:00"
+        },
+        {
+          "title": "Amazon’s Echo Time is back down to its Black Friday price",
+          "summary": "The Echo Time is back at its Black Friday all-time low price in multiple colors. | Photo: Jennifer Pattison Tuohy / The Verge Amazon has brought back many Black Friday deals on its Echo smart speakers",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+          "published": "2026-12-07T15:22:14-05:00"
+        },
+        {
+          "title": "Kindle books are getting author commentaries",
+          "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Veri",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+          "published": "2026-12-07T14:58:19-05:00"
+        },
+        {
+          "title": "The PlayStation 5 is back in stock",
+          "summary": "The PS5 Pro and the original PS5 next to each other. | Photo: Vjeran Pavic / The Verge The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are ha",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+          "published": "2026-12-07T14:04:46-05:00"
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg . In an announcement on Monday , the companies comm",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "published": "2026-12-07T13:26:12-05:00"
+        },
+        {
+          "title": "Xbox now lets you sign in with a Google or Apple account",
+          "summary": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letti",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+          "published": "2026-12-07T12:57:56-05:00"
+        },
+        {
+          "title": "Reddit is now using age prediction globally",
+          "summary": "Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option t",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+          "published": "2026-12-07T12:00:00-05:00"
+        },
+        {
+          "title": "The Light Phone is getting its own kind of app store",
+          "summary": "A new radio tool on the Light Phone III. | Image: Light Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capab",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
+          "published": "2026-12-07T11:00:00-05:00"
+        },
+        {
+          "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物",
+          "summary": "△黄燕萍（资料图） 英国《自然》杂志网站12月7日发布2026年度影响科学界的十大人物榜单，中国科学院高能物理研究所的粒子物理学家黄燕萍因在寻找“胶球”方面取得突破而入选。 据《自然》介绍，几十年来，科学家一直在寻找一种被称为“胶球”的亚原子粒子，它由胶子这种无质量的基本粒子构成。黄燕萍等人的研究证实了这种粒子的存在。《自然》表示，这一发现进一步巩固中国作为粒子物理学领域重要力量的地位。 什么是“",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/08/ARTIeT76qkT5MYiBpfrWVQie261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:35:43 GMT"
+        },
+        {
+          "title": "索马里南部城市拜多阿发生战斗 至少40人死亡",
+          "summary": "中新社北京12月7日电 摩加迪沙消息：索马里南部城市拜多阿（Baidoa）当地居民和部落长老7日透露，当地时间12月6日，该地区爆发激烈武装冲突，交战双方为索马里联邦政府军队与效忠于前地方领导人的民兵武装。目前，此次冲突已造成至少40人死亡。 综合索马里“希兰在线”网站（Hiiraan Online）等媒体报道，冲突发生在12月6日，效忠于前西南州领导人阿卜迪阿齐兹·哈桑·穆罕默德·拉夫塔加林（A",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/07/ARTIh5XYJVWUCdUzI3Ox6TNm261207.shtml",
+          "published": "Mon, 07 Dec 2026 13:36:39 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "“在中国获得的知识，全球市场也能用”",
+          "summary": "null",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_07_911467_s.shtml",
+          "published": "Mon, 07 Dec 2026 14:30:00 GMT"
+        },
+        {
+          "title": "中国连续25个月增持黄金储备 11月增加64万盎司",
+          "summary": "受金价下挫影响，尽管中国近半年来单月增持黄金规模明显增加，但折算为美元后黄金储备价值已经从2026年8月的最高位3500亿美元下降至11月的2883亿美元 【财新网】 11月中国黄金储备继续增加，外汇储备规模因汇率折算等原因微降。 2026年12月7日国家外汇管理局发布的最新官方储备数据显示，截至11月末，中国官方持有黄金规模7894万盎司，较上月末增加64万盎司。这次的单月增持规模略低于10月的",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-07/102512973.html",
+          "published": "Mon, 07 Dec 2026 13:39:17 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物",
+          "summary": "△黄燕萍（资料图） 英国《自然》杂志网站12月7日发布2026年度影响科学界的十大人物榜单，中国科学院高能物理研究所的粒子物理学家黄燕萍因在寻找“胶球”方面取得突破而入选。 据《自然》介绍，几十年来，科学家一直在寻找一种被称为“胶球”的亚原子粒子，它由胶子这种无质量的基本粒子构成。黄燕萍等人的研究证实了这种粒子的存在。《自然》表示，这一发现进一步巩固中国作为粒子物理学领域重要力量的地位。 什么是“",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/08/ARTIeT76qkT5MYiBpfrWVQie261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:35:43 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "芬兰总统称不希望俄乌冲突蔓延至波罗的海",
+          "summary": "△芬兰总统斯图布（资料图） 据芬兰方面7日消息，芬兰总统斯图布日前表示，芬兰不希望乌克兰在芬兰领海或波罗的海国际水域袭击俄罗斯船只，以免俄乌冲突从黑海蔓延至波罗的海。 斯图布说，芬兰同乌方沟通的基本立场是，芬兰不允许自身领陆和领海被用于军事行动。 芬兰国防部11月21日发布公告说，芬兰边防军当天上午在芬兰湾东部国际水域监测到一艘俄罗斯货船受损并起火，疑遭无人机袭击。俄罗斯列宁格勒州州长随后发文证实",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/08/ARTIPV0gIUTwJp7LoBehfxeV261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:28:06 GMT"
+        },
+        {
+          "title": "英国一军事基地发现可疑包裹 警方介入调查",
+          "summary": "△资料图 当地时间12月7日，英国警方表示，英国反恐警察部门正牵头调查6日在英格兰南部一处军事基地发现可疑包裹的事件。 事发军事基地位于英国牛津郡迪德科特。当地警方6日接报后派遣爆炸物处置人员前往现场，并出于安全考虑疏散附近居民。目前，现场警戒已解除，居民已获准返回住所。 英国国防部表示，事发区域目前已恢复安全，警方正在调查可疑包裹的来源。 目前，警方尚未公布此次事件的具体性质，也未确认该事件是否",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/08/ARTI2p4z6XQCspfKActBQmmD261208.shtml",
+          "published": "Mon, 07 Dec 2026 18:17:51 GMT"
+        }
+      ]
+    },
+    {
+      "name": "哲学",
+      "summary": "",
+      "items": [
+        {
+          "title": "中国连续25个月增持黄金储备 11月增加64万盎司",
+          "summary": "受金价下挫影响，尽管中国近半年来单月增持黄金规模明显增加，但折算为美元后黄金储备价值已经从2026年8月的最高位3500亿美元下降至11月的2883亿美元 【财新网】 11月中国黄金储备继续增加，外汇储备规模因汇率折算等原因微降。 2026年12月7日国家外汇管理局发布的最新官方储备数据显示，截至11月末，中国官方持有黄金规模7894万盎司，较上月末增加64万盎司。这次的单月增持规模略低于10月的",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-07/102512973.html",
+          "published": "Mon, 07 Dec 2026 13:39:17 GMT"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_items": 48,
+    "total_collected": 41,
+    "sources": 6,
+    "source_list": [
+      "Hacker News",
+      "TechCrunch",
+      "The Verge",
+      "央视新闻",
+      "观察者网",
+      "财新网"
+    ],
+    "domains": 6
+  }
+}
