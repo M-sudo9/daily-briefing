@@ -1,188 +1,118 @@
 {
-  "id": "2026-12-11-14",
-  "datetime": "2026-12-11 14:00:53",
-  "date": "2026-12-11",
-  "time": "14:00",
+  "id": "2026-12-12-13",
+  "datetime": "2026-12-12 13:58:42",
+  "date": "2026-12-12",
+  "time": "13:58",
   "period": "下午",
-  "summary": "本期采集 67 篇文章，来自 9 个信息源，覆盖 7 个领域，精选 83 条摘要",
+  "summary": "本期采集 35 篇文章，来自 7 个信息源，覆盖 5 个领域，精选 49 条摘要",
   "domains": [
-    {
-      "name": "哲学",
-      "summary": "",
-      "items": [
-        {
-          "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
-          "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-          "importance": "medium",
-          "source": "少数派",
-          "link": "https://sspai.com/post/84834",
-          "published": "Fri, 11 Dec 2026 15:00:36 +0800"
-        },
-        {
-          "title": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
-          "summary": "這名處於此次資料外洩事件核心的安全研究員表示，他揭露了六個國家出入境與移民管理系統中的漏洞，這些漏洞讓他能夠存取數百萬本護照和簽證資料。",
-          "importance": "medium",
-          "source": "BBC中文",
-          "link": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 13:34:06 GMT"
-        }
-      ]
-    },
     {
       "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-          "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 283 # Comments: 105",
+          "title": "2026 全球主流 AI 大模型实测盘点",
+          "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？ 查看全文",
+          "importance": "medium",
+          "source": "少数派",
+          "link": "https://sspai.com/post/120297",
+          "published": "Sat, 12 Dec 2026 14:40:34 +0800"
+        },
+        {
+          "title": "What the Old Internet Was and Why It Was Better",
+          "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 9 # Comments: 2",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "published": "Fri, 11 Dec 2026 12:28:05 +0000"
+          "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+          "published": "Sat, 12 Dec 2026 11:29:24 +0000"
         },
         {
-          "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-          "summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 111 # Comments: 36",
+          "title": "Show HN: Building a Peer to Peer \"Internet\"",
+          "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 40 # Comments: 19",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-          "published": "Fri, 11 Dec 2026 12:16:48 +0000"
+          "link": "https://github.com/plainprince/pwb",
+          "published": "Sat, 12 Dec 2026 10:35:10 +0000"
         },
         {
-          "title": "Anthropic claims that their internal model can improve itself",
-          "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 84 # Comments: 56",
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 290 # Comments: 86",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.anthropic.com/news/risk-report-updates",
-          "published": "Fri, 11 Dec 2026 09:13:04 +0000"
+          "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "published": "Sat, 12 Dec 2026 06:09:21 +0000"
         },
         {
-          "title": "OpenFace – a permanent archive for open-source AI models",
-          "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 90 # Comments: 23",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://openface.co/",
-          "published": "Fri, 11 Dec 2026 08:57:01 +0000"
-        },
-        {
-          "title": "How to Make Real Pixel Art Games with AI",
-          "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 189 # Comments: 100",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-          "published": "Fri, 11 Dec 2026 06:19:26 +0000"
-        },
-        {
-          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-          "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-          "published": "Fri, 11 Dec 2026 07:41:20 +0000"
-        },
-        {
-          "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-          "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-          "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-          "published": "Fri, 11 Dec 2026 06:13:00 +0000"
-        },
-        {
-          "title": "Elizabeth Warren is sharpening her knives for AI industry",
-          "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives ",
+          "title": "Time to get back into Fortnite",
+          "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Insta",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-          "published": "2026-12-11T08:00:00-05:00"
+          "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+          "published": "2026-12-12T08:00:00-05:00"
         },
         {
-          "title": "2026 was a year for the film nerds",
-          "summary": "Times are strange in Hollywood. Consolidation is threatening the established order , new formats are destroying attention spans , and the murky shadow of AI looms large . All of those things, along wi",
+          "title": "AI fan films have none of their low-budget predecessors’ human charm",
+          "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the ",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/entertainment/1048359/film-2026",
-          "published": "2026-12-11T07:00:00-05:00"
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "published": "2026-12-12T07:00:00-05:00"
         },
         {
-          "title": "After outcry, Chamberlain decides it doesn’t own your data",
-          "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data , including training AI, in new MyQ Terms of Service",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-          "published": "2026-12-11T04:07:13-05:00"
-        },
-        {
-          "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
-          "summary": "人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」",
-          "importance": "medium",
-          "source": "BBC中文",
-          "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 10:07:58 GMT"
-        },
-        {
-          "title": "“根本没有这样的AI”",
-          "summary": "即便是大小姐也要Ciallo吗～(∠・ω< )⌒☆\n\n演出：千问大小姐\n作词：柑宝\n作曲：柑宝\n视频：夜色\n编曲：Suno\n——————————\n舞蹈动作参考：书记舞-辉夜大小姐想让我告白 ED",
+          "title": "【三轮喵无伤宿傩】现在的我，有着不能输的理由！【B站AI创造公开赛】",
+          "summary": "现在的我，有着不能输的理由！\n点击即玩《宇宙无敌超级霹雳咒术回战》：https://www.bilibili.com/toy/3avpeuj9fIhdehr3/index.html",
           "importance": "medium",
           "source": "B站科技热门",
-          "link": "https://www.bilibili.com/video/BV1voCszpEuj",
-          "published": "Fri, 11 Dec 2026 09:27:47 GMT"
+          "link": "https://www.bilibili.com/video/BV12qyAzSEmi",
+          "published": "Sat, 12 Dec 2026 10:31:49 GMT"
         },
         {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2开发~\n三连+关注即可畅玩所有模式！\n游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "importance": "medium",
-          "source": "B站科技热门",
-          "link": "https://www.bilibili.com/video/BV1AcC4zzEhA",
-          "published": "Fri, 11 Dec 2026 09:00:00 GMT"
-        },
-        {
-          "title": "读懂重磅会议与你我有关的三点 一文梳理→",
-          "summary": "[!--begin:htmlVideoCode--]8a13c5d67bcb4ce3a9429c6612bf08a6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中央经济工作会议部署了明年经济工作，在这些重要部署中，不少内容都和我们普通人息息相关，来看总台央视记者王雷——财经老王的分析。 老王从通稿里，找了三个与咱们有关的着力点。 工作和收入",
+          "title": "我国北斗产业应用规模持续拓展",
+          "summary": "[!--begin:htmlVideoCode--]f56dc79a24bd4fa68e36e0f6c8d0f828,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。 最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTI7bRYiKhjLxT0kPKUfwVa261211.shtml",
-          "published": "Fri, 11 Dec 2026 09:24:28 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTIly1cxF06CuWEf4yqRpUm261212.shtml",
+          "published": "Sat, 12 Dec 2026 12:03:06 GMT"
         },
         {
-          "title": "从字里行间读懂中国经济运行逻辑",
-          "summary": "[!--begin:htmlVideoCode--]2376d2339feb478d945435272159761b,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月10日闭幕的中央经济工作会议，对明年中国经济怎么干作出了部署，新闻稿里字里行间释放了怎样的信号，能看出中国经济怎样的运行逻辑？来看总台央视记者的报道。 AI如何影响就业 前沿问",
+          "title": "【学习贯彻五中全会精神在基层】北京西城：党建引领 靠前服务 助力经济高质量发展 广东广州：回应群众关切 努力提升医疗服务质量",
+          "summary": "[!--begin:htmlVideoCode--]b241177bc3d04430bc20e5f251432003,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：北京西城、广东广州深入学习贯彻党的二十届五中全会精神，努力走好新时代党的群众路线，聚焦企业发展、百姓所急所盼，推动全会精神落地落实、见行见效。 北京西城：党建引领 靠前服",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIeS2Kshh5H1cu93QcHG2k261211.shtml",
-          "published": "Fri, 11 Dec 2026 08:26:14 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTI7PQJNP69DMVtkvjaucd8261212.shtml",
+          "published": "Sat, 12 Dec 2026 11:59:30 GMT"
         },
         {
-          "title": "我国首次实现全连接量子网络突破无中继网络容量界限",
-          "summary": "记者从北京市科委、中关村管委会获悉，近日，北京量子信息科学研究院（以下简称“北京量子院”）光量子通信与器件团队联合中国人民大学、中国计量科学研究院、南京大学等单位， 在北京市实地光纤网络中成功构建长距离全连接相干量子通信网络，实现三个异地独立用户之间所有用户对的并行安全密钥分发 ，简单来说，就是三个用户之间可以“两两同时”生成安全密钥，不必再像传统通话那样“轮流切换”。 该成果密钥生成速率较此前同",
+          "title": "多项举措推动经济持续向新向优向好",
+          "summary": "[!--begin:htmlVideoCode--]8483e42c73094ec791d6f2bb166c6b13,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：记者12月12日从国家发展改革委了解到，明年将实施好积极有为的宏观政策，重点围绕扩内需稳就业、促改革惠民生等方面推出多项举措。具体包括，加快培育和激发内需潜力，2027年",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIGpo2fSC3Wjv1LcWqvniP261211.shtml",
-          "published": "Fri, 11 Dec 2026 07:41:10 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTI7A7Vjf7wKDn23R6trT36261212.shtml",
+          "published": "Sat, 12 Dec 2026 11:50:52 GMT"
         },
         {
-          "title": "壹视界·微视频丨总书记关心的“六张网”，如何连接美好生活？",
-          "summary": "[!--begin:htmlVideoCode--]7eacdd8d77384ec7b4b0b46168b9649d,6,1,9:16,newPlayer[!--end:htmlVideoCode--] “算力网是国家规划建设的‘六张网’之一，算力产业正处在加速发展阶段，前景广阔。”今年10月16日，习近平总书记在内蒙古自治区乌兰察布市考察时强调。 “六张网”，“十五五”开局之年的重要落子。 20",
+          "title": "新型导弹、机器人、无人装备集中亮相 中国航展彰显实力与自信",
+          "summary": "[!--begin:htmlVideoCode--]7f43f4a684054bcca2ec8ef82c2eb595,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 新型导弹、机器人和无人装备在中国航展上集中展示，彰显中国军力与自信。一系列硬核装备呈现出哪些发展趋势？ 西班牙《世界报》：高科技装备集中亮相 本次航展除了中国最先进的隐形战斗机和军用",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIRJH8JtEGzR47Gh48ZEnx261211.shtml",
-          "published": "Fri, 11 Dec 2026 07:25:07 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTIHIVw09vepD844s6uwHdE261212.shtml",
+          "published": "Sat, 12 Dec 2026 09:36:56 GMT"
         },
         {
-          "title": "Token需求爆发叠加算力约束，AI数据中心面临哪些挑战与机会？",
-          "summary": "AI数据中心面临电力、折旧、算力能效上的问题，但也在Token需求增加和新的技术发展下存在机会 【财新网】 随着智能体的兴起，今年以来Token（词元）需求爆发。根据信通院监测口径，截至2026年6月，国内Token（词元）日均消耗约500万亿。12月10日，润泽科技副总经理兼首席技术官沈诚、宝信数据总经理夏亮、AMD中国区云业务总经理杨晓莉、大晓机器人世界模型算法负责人游山在第二十一届中国IDC",
+          "title": "你我的工作，既是经济发展结果 也是经济向前的力量",
+          "summary": "[!--begin:htmlVideoCode--]119fa76a4b9c44db9febd6ab9248f5ee,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 就业岗位稳不稳，收入能不能增长，人工智能带来的职业变化如何应对……这些我们平时讨论的职业问题，在2026年的中央经济工作会议上都有了更具体的政策部署。 在2026年的中央经济工作会议",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIoUoYFJWcw6LfvggpXsvf261212.shtml",
+          "published": "Sat, 12 Dec 2026 06:41:29 GMT"
+        },
+        {
+          "title": "泰国拟划定数据中心专属区域 储备项目容量达8.7吉瓦",
+          "summary": "泰国拟通过开发清洁能源、推动直接购电解决供电难题，但先进芯片采购及跨境算力服务仍面临美国出口管制 【财新网】 东南亚数据中心投资面临美国先进芯片出口管制收紧、电力供应紧张等限制，泰国仍在寻求扩大数据中心投资。12月11日，泰国东部经济走廊办公室（EECO）代表Samita Temphoemphoon在北京举行的中国IDC产业年度大典上表示，泰国计划在东部经济走廊划定专门区域，集中建设数据中心，配套",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-11/102514544.html",
-          "published": "Fri, 11 Dec 2026 13:40:32 GMT"
-        },
-        {
-          "title": "印尼向中国中车增购8列新车 称中国供应链可快速满足需求｜出海·基建",
-          "summary": "此前，主要向日本及印尼国有铁路装备制造商PT INKA采购通勤列车，目前则主要向PT INKA和中国中车采购。 12月8日，印尼国家铁路公司（KAI）的全资子公司印尼通勤铁路公司宣布向中车青岛四方机车车辆股份有限公司增购8列通勤列车。 【财新网】 印尼再向中国中车采购列车。12月8日，印尼国家铁路公司（KAI）的全资子公司印尼通勤铁路公司（PT Kereta Commuter Indonesia）",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://companies.caixin.com/2026-12-11/102514530.html",
-          "published": "Fri, 11 Dec 2026 13:22:11 GMT"
+          "link": "https://www.caixin.com/2026-12-12/102514899.html",
+          "published": "Sat, 12 Dec 2026 13:21:10 GMT"
         }
       ]
     },
@@ -191,464 +121,100 @@
       "summary": "",
       "items": [
         {
-          "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-          "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 283 # Comments: 105",
+          "title": "What the Old Internet Was and Why It Was Better",
+          "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 9 # Comments: 2",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "published": "Fri, 11 Dec 2026 12:28:05 +0000"
+          "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+          "published": "Sat, 12 Dec 2026 11:29:24 +0000"
         },
         {
-          "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-          "summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 111 # Comments: 36",
+          "title": "Majority of proposed data centres in Texas do not have customers",
+          "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 28 # Comments: 10",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-          "published": "Fri, 11 Dec 2026 12:16:48 +0000"
+          "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+          "published": "Sat, 12 Dec 2026 11:27:47 +0000"
         },
         {
-          "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-          "summary": "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 142 # Comments: 67",
+          "title": "Show HN: Building a Peer to Peer \"Internet\"",
+          "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 40 # Comments: 19",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-          "published": "Fri, 11 Dec 2026 09:42:28 +0000"
+          "link": "https://github.com/plainprince/pwb",
+          "published": "Sat, 12 Dec 2026 10:35:10 +0000"
         },
         {
-          "title": "Anthropic claims that their internal model can improve itself",
-          "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 84 # Comments: 56",
+          "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+          "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 23 # Comments: 10",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.anthropic.com/news/risk-report-updates",
-          "published": "Fri, 11 Dec 2026 09:13:04 +0000"
+          "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+          "published": "Sat, 12 Dec 2026 10:20:18 +0000"
         },
         {
-          "title": "OpenFace – a permanent archive for open-source AI models",
-          "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 90 # Comments: 23",
+          "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+          "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 58 # Comments: 37",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://openface.co/",
-          "published": "Fri, 11 Dec 2026 08:57:01 +0000"
+          "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+          "published": "Sat, 12 Dec 2026 10:14:16 +0000"
         },
         {
-          "title": "Compromising Global Passport, Visa and Immigration Systems",
-          "summary": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 176 # Comments: 44",
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 290 # Comments: 86",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-          "published": "Fri, 11 Dec 2026 08:17:03 +0000"
+          "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "published": "Sat, 12 Dec 2026 06:09:21 +0000"
         },
         {
-          "title": "How to Make Real Pixel Art Games with AI",
-          "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 189 # Comments: 100",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-          "published": "Fri, 11 Dec 2026 06:19:26 +0000"
-        },
-        {
-          "title": "执政19年，第三次下台，内塔尼亚胡还能翻盘吗？",
-          "summary": "【文/观察者网 王恺雯】 内塔尼亚胡没能迎来一次体面的退场。 当地时间12月10日，以色列新政府宣誓就职前的议会会议争吵不断，多名议员被逐出议事大厅。即将卸任总理的内塔尼亚胡发言超时，面对议长的催促，他拒绝离开讲台，叫板道：“叫安保来。” 在演讲尾声，内塔尼亚胡控诉着外界对其家人的诋毁、迫害，甚至生命威胁。 “你可真是个受害者啊。”台下传来其他议员的讥讽声。 77岁的内塔尼亚胡双手颤抖，脱离了事先",
-          "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_11_912029_s.shtml",
-          "published": "Fri, 11 Dec 2026 11:37:00 GMT"
-        },
-        {
-          "title": "普京收到近270万个问题，俄罗斯人最关心什么？",
-          "summary": "【文/观察者网 安妮】 一场持续约4个小时的年度记者会，80多个现场问答，数以百万计的民众诉求。 据央视新闻报道，当地时间12月10日，俄罗斯总统普京在莫斯科举行“年度盘点”活动，就即将过去的一年进行总结，并回答俄罗斯民众及国内外记者的提问。 据俄总统新闻秘书佩斯科夫介绍，此次活动收到的提问一度接近270万条。 有一个细节：往年普京在年终大型活动中大多以经济问题开篇，今年却首先谈及俄乌。 在此次活",
-          "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_11_911976_s.shtml",
-          "published": "Fri, 11 Dec 2026 08:43:00 GMT"
-        },
-        {
-          "title": "土方称美国积极回应解决F-35战机项目问题",
-          "summary": "土耳其国防部发言人当地时间10日表示，已向美方传达了尽快采取措施解决F-35战斗机项目相关问题的意愿，并得到了积极回应。 土耳其国防部发言人泽基·阿克蒂尔克在当天举行的例行记者会上表示，相关部门正根据国家安全需求，持续推进采购F-35战斗机等行动。土方已向美国传达了希望尽快采取具体行动的意愿，并得到了积极回应。 上周，土耳其国防部表示，土美双方将就解除制裁、F-35战机项目等问题继续进行接触。 2",
+          "title": "2026年中央经济工作会议侧记",
+          "summary": "新华社北京12月12日电 题：“确保经济工作始终沿着正确方向稳步前进”——2026年中央经济工作会议侧记 新华社记者赵超、韩洁 2026年，“十五五”开局之年，时间刻度标注发展方位。 回望这一年，在以习近平同志为核心的党中央坚强领导下，中国经济稳健前行，动能向新、结构向优态势更趋明显。 展望新的一年，面对新的机遇和挑战，全党全国上下如何凝心聚力、真抓实干，绘就中国经济发展的崭新图景？ 12月9日至",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIR4RTzM9yfNBPd19vwpbF261211.shtml",
-          "published": "Fri, 11 Dec 2026 10:55:59 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTIdRyTUpTZC3xn7HijEcom261212.shtml",
+          "published": "Sat, 12 Dec 2026 13:48:23 GMT"
         },
         {
-          "title": "中美举行第20次国防部工作会晤",
-          "summary": "12月10日至11日，第20次中美国防部工作会晤在北京举行。中央军委国际军事合作办公室领导与美国防部助理国防部长帮办共同主持此次会晤。双方就落实两国元首重要共识、保持中美两军关系稳定发展、下阶段两军交往及共同关心的问题深入交换意见。",
+          "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
+          "summary": "央视网消息： 商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。 问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？ 答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。 反观美国，近年来保护主义大行其道，对中",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIXAw9z1MuPas0feVu8rB3261211.shtml",
-          "published": "Fri, 11 Dec 2026 08:25:24 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTIF9samYu07LZNUMW7jaAf261212.shtml",
+          "published": "Sat, 12 Dec 2026 10:39:47 GMT"
         },
         {
-          "title": "伊朗外长：伊朗在战争和外交两方面都做好了准备",
-          "summary": "△伊朗（资料图） 当地时间10日，伊朗外交部长阿拉格齐在伊拉克接受采访时表示，从美国中期选举结果出炉至今，伊朗一直在等待美国方面作出决定，看美方想要如何继续谈判。 阿拉格齐表示，他已经说过多次，现在必须再次强调，伊朗针对战争和外交两方面都做好了准备。伊朗通过调解方给美方的提议是“平衡且公正的”。提议涵盖了双方的要求，允许霍尔木兹海峡重新开放以及恢复谈判。根据调解方的建议，伊朗缩短了时间表，伊朗认为",
+          "title": "新型导弹、机器人、无人装备集中亮相 中国航展彰显实力与自信",
+          "summary": "[!--begin:htmlVideoCode--]7f43f4a684054bcca2ec8ef82c2eb595,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 新型导弹、机器人和无人装备在中国航展上集中展示，彰显中国军力与自信。一系列硬核装备呈现出哪些发展趋势？ 西班牙《世界报》：高科技装备集中亮相 本次航展除了中国最先进的隐形战斗机和军用",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTI2QZDb2Fm0Kyk65KXAXro261211.shtml",
-          "published": "Fri, 11 Dec 2026 07:40:57 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTIHIVw09vepD844s6uwHdE261212.shtml",
+          "published": "Sat, 12 Dec 2026 09:36:56 GMT"
         },
         {
-          "title": "美国海军宣布组建第九舰队",
-          "summary": "美国海军10日宣布组建第九舰队，以加强海军战略部队指挥。 美国海军新闻办公室当天发表声明说，第九舰队总部设在弗吉尼亚州诺福克，毗邻潜艇部队司令部，下辖6000多名现役海军官兵。该舰队负责领导美国海军在全球范围内的战略力量，包括弹道导弹核潜艇、E-6B“水星”预警机和海军战略通信设施等。与此同时，第114特遣部队将被撤销，其任务、职责及所属兵力将移交给第九舰队司令部。 此前，美国海军共有七支舰队，番",
+          "title": "2026年中央经济工作会议侧记",
+          "summary": "新华社北京12月12日电 题：“确保经济工作始终沿着正确方向稳步前进”——2026年中央经济工作会议侧记 新华社记者赵超、韩洁 2026年，“十五五”开局之年，时间刻度标注发展方位。 回望这一年，在以习近平同志为核心的党中央坚强领导下，中国经济稳健前行，动能向新、结构向优态势更趋明显。 展望新的一年，面对新的机遇和挑战，全党全国上下如何凝心聚力、真抓实干，绘就中国经济发展的崭新图景？ 12月9日至",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIi0XP2IfUdOa6On2pthbM261211.shtml",
-          "published": "Fri, 11 Dec 2026 07:40:40 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTIiLsIYtlYhUBXDkOqe7Qs261212.shtml",
+          "published": "Sat, 12 Dec 2026 08:54:42 GMT"
         },
         {
-          "title": "中英两军举行防务战略磋商",
-          "summary": "央视网消息 ：据国防部消息，12月11日，中英两军在华举行防务战略磋商，双方围绕两国两军关系、国际和地区安全形势及其他共同关心的问题深入交换意见，一致同意继续在防务领域加强战略沟通、增进了解互信、拓展交流合作。",
+          "title": "美军“乔治·华盛顿”号航母据称停靠日本横须贺基地",
+          "summary": "总台记者 自日本方面获悉，日本当地时间12日上午9时，美国海军“乔治·华盛顿”号核动力航空母舰抵达位于日本神奈川县的美军横须贺基地。 据了解，“乔治·华盛顿”号于今年5月下旬驶离横须贺基地，随后在中东地区执行任务，此次是该航母时隔约7个月返回横须贺基地。（总台记者 林博翰）",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://military.cctv.com/2026/12/11/ARTI36i4tkLSzq2IpyRI5VXV261211.shtml",
-          "published": "Fri, 11 Dec 2026 06:52:06 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTIh1OzpO1KiESZcic1QCqf261212.shtml",
+          "published": "Sat, 12 Dec 2026 06:17:19 GMT"
         },
         {
-          "title": "以色列新一届政府宣誓就职 埃森科特出任总理",
-          "summary": "当地时间10日晚，以色列第38届政府宣誓就职，正直党主席埃森科特出任第15任以色列总理。 当晚，以色列议会以58票赞成、50票反对的投票结果通过了埃森科特提出的新政府组建方案，埃森科特和新政府部长随后宣誓就职。 以色列新一届政府主要由正直党、“拥有未来”党、民主党、“以色列是我们的家园”党和圣经犹太教联盟等政党组成。 根据新政府组建方案，埃森科特兼任内政部长和宗教事务部长，“以色列是我们的家园”党",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTITPWIUbTYVpqiVTIikgdq261211.shtml",
-          "published": "Fri, 11 Dec 2026 06:35:43 GMT"
-        },
-        {
-          "title": "2021年和2026年中央经济工作会议的主要变化",
-          "summary": "当前中国经济和中国市场的总体预期已有明显改善，风险领域总体有所收敛，调结构领域的要求更加紧迫，同时供给冲击已经远去，但需求的难点依然存在 2026年中央经济工作会议于12月9日至10日在北京举行，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。2027年即将召开“中共二十一大”，政治周期引领经济周期，2027年将是承上启下的一年，也是“十五五规划”爬坡的一年。会议提出，中国经济发",
+          "title": "中再董事长：保险业增长空间聚焦科创、航运和养老",
+          "summary": "随着中国经济增长模式转变、地缘政治风险加剧和人口老龄化，保障缺口并未收窄 【财新网】 中国保险业规模持续增长，但保障缺口仍在。12月12日，在保险与精算四十人论坛2026年年会上，中再集团董事长庄乾志表示，随着中国经济增长模式转变、地缘政治风险加剧和人口老龄化，科创、航运、养老健康等领域将成为行业新的增长空间。 2025年，中国原保险保费收入超过6.1万亿元，年末保险业总资产达到41.3万亿元，较",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-11/102514477.html",
-          "published": "Fri, 11 Dec 2026 11:27:16 GMT"
-        },
-        {
-          "title": "图集｜数百公斤爆炸物案移交司法委员会 黎真主党扬言“无限期”抗议",
-          "summary": "当地时间2026年12月9日，黎巴嫩贝鲁特，真主党支持者在针对黎巴嫩政府的持续抗议活动中挥舞该组织旗帜，现场浓烟滚滚。图：Hassan Ammar/视觉中国 黎巴嫩首都贝鲁特围绕一宗涉军火移交案引发的政治与街头危机仍在发酵。截至当地时间2026年12月10日晚间，由黎巴嫩真主党支持者发起的大规模示威抗议已进入第10天。9日至10日，示威者在贝鲁特及周边多条交通动脉设置路障并围堵政府总部，一度导致通",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://photos.caixin.com/2026-12-11/102514446.html",
-          "published": "Fri, 11 Dec 2026 10:51:36 GMT"
-        }
-      ]
-    },
-    {
-      "name": "金融 / 投资",
-      "summary": "",
-      "items": [
-        {
-          "title": "普京收到近270万个问题，俄罗斯人最关心什么？",
-          "summary": "【文/观察者网 安妮】 一场持续约4个小时的年度记者会，80多个现场问答，数以百万计的民众诉求。 据央视新闻报道，当地时间12月10日，俄罗斯总统普京在莫斯科举行“年度盘点”活动，就即将过去的一年进行总结，并回答俄罗斯民众及国内外记者的提问。 据俄总统新闻秘书佩斯科夫介绍，此次活动收到的提问一度接近270万条。 有一个细节：往年普京在年终大型活动中大多以经济问题开篇，今年却首先谈及俄乌。 在此次活",
-          "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_11_911976_s.shtml",
-          "published": "Fri, 11 Dec 2026 08:43:00 GMT"
-        },
-        {
-          "title": "从中央经济工作会议看2027年经济工作如何发力",
-          "summary": "中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。 实现“十五五”良好开局 “我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化，民生保障力度加大，安全屏障持续筑牢，社会大局保持稳定，实现‘十五五’良好开局。”会议这样总结今年经济工作。 今年前三季度，我国国",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIIhCgHZDQripxU7aBB5Mu261211.shtml",
-          "published": "Fri, 11 Dec 2026 13:46:51 GMT"
-        },
-        {
-          "title": "焦点访谈｜把握好六个重大问题 中央经济工作会议释放重磅政策信号",
-          "summary": "[!--begin:htmlVideoCode--]fc8cbaf68f9d4cc6a77c5ef149c7cebb,0,0,16:9,news[!--end:htmlVideoCode--] 央视网消息 （焦点访谈）：12月9日至10日，中央经济工作会议在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。这次会议释放出很多重要的政策信",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIXR3EgHIwtaASa0HCmPl1261211.shtml",
-          "published": "Fri, 11 Dec 2026 13:32:54 GMT"
-        },
-        {
-          "title": "在时代之变中赢得发展主动",
-          "summary": "中央经济工作会议在部署明年经济工作时强调，“主动适应引领新一轮科技革命和产业变革，增强发展动力，激发社会活力，畅通经济循环”。 当今世界，科技进步日新月异，产业变革加速演进。面对一场正在深刻改变人类生产生活方式的科技革命，中国该以怎样的姿态迎接，又该以怎样的作为赢得未来？ 一 纵观近代以来的世界发展史，大国经济实力的此消彼长，往往与能否抓住科技革命和产业变革的机遇密切相关。 18世纪，蒸汽机在英国",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTImhIXYsnJMJthaIU2LhZ3261211.shtml",
-          "published": "Fri, 11 Dec 2026 13:17:54 GMT"
-        },
-        {
-          "title": "明年经济工作，要把握好这几个重大问题",
-          "summary": "中央经济工作会议12月9日至10日在北京举行。会议认为，做好明年经济工作，要把握好几个重大问题。跟随海报，一起学习领会。 总策划：钱彤、石锋 策划：令伟家 统筹：何险峰、刘雅萱 制作：刘雅萱、黄南希、陶叶",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIBoBAFUEUPVbhEZyLkizd261211.shtml",
-          "published": "Fri, 11 Dec 2026 13:13:47 GMT"
-        },
-        {
-          "title": "勠力同心、奋发进取 推动高质量发展行稳致远",
-          "summary": "[!--begin:htmlVideoCode--]a5b16fcd2e624428936ecd133cd9443e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：中央经济工作会议明确提出明年经济工作的总体要求和政策取向，系统部署经济工作重点任务。与会同志们表示，要深入学习贯彻习近平总书记重要讲话精神，抓好明年经济工作任务落实，奋力",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTI2F8YwinRMkTG3z7EdDyk261211.shtml",
-          "published": "Fri, 11 Dec 2026 11:42:48 GMT"
-        },
-        {
-          "title": "大道行丨以桥为喻 读懂G20",
-          "summary": "[!--begin:htmlVideoCode--]1694dac2aea441caa5d414a0b9a87526,0,1,16:9,news[!--end:htmlVideoCode--] “二十国集团就宛若一座桥，让大家从四面八方走到了一起。”国家主席习近平曾在G20峰会上以桥为喻，话友谊、谈合作、谋未来。 12月13日至16日，国家主席习近平将赴迈阿密出席二十国集团领导人第二十一次峰会。2",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIZepEWZUSKLXWwLBtkaWR261211.shtml",
-          "published": "Fri, 11 Dec 2026 11:42:34 GMT"
-        },
-        {
-          "title": "生态环境部等部门联合印发《工业园区水污染整治攻坚行动计划》",
-          "summary": "央视网消息 ：近日，生态环境部联合工业和信息化部、交通运输部等部门印发《工业园区水污染整治攻坚行动计划》（以下简称《行动计划》）。 制定《行动计划》是落实《群众身边水体保护治理行动方案》的重要举措，对于推动园区绿色高质量发展具有积极意义。《行动计划》坚持问题导向、分类施治、积极稳妥，聚焦工业园区等区域水污染整治工作不平衡不充分的问题，从深化水污染整治、严格环境监管、强化环境风险防范、推动水污染整治",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTI7vNqqExjlDvYPQlytiq7261211.shtml",
-          "published": "Fri, 11 Dec 2026 11:22:11 GMT"
-        },
-        {
-          "title": "新增及修改23项！新一批食品安全国标发布",
-          "summary": "近日，国家卫生健康委会同市场监管总局发布 23项食品安全国家标准及修改单 ，涵盖食品污染物、食品产品、食品添加剂、检验方法等多个领域。标准制定修订以健康为引领，以强化监管为目标，将“最严谨的标准”要求贯穿“从农田到餐桌”全链条。本批标准发布后， 我国已累计发布食品安全国家标准1797项 ，包含2万多项指标，涵盖全部340余种食品类别。 此次新发布的食品安全国家标准有四大特点： 一是聚焦短板弱项，强",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIVuelLkUVr9b7MAm7vKzO261211.shtml",
-          "published": "Fri, 11 Dec 2026 10:56:11 GMT"
-        },
-        {
-          "title": "国产大飞机C919载客突破1000万人次",
-          "summary": "记者11日从中国商飞获悉，截至12月10日，国产大飞机C919安全承运旅客突破1000万人次。 自2023年5月28日商业载客首航以来，东航、国航、南航全面参与运营C919飞机，共开通70余条航线、通航城市27座（其中境外航点1个）。在近日举行的第十六届中国国际航空航天博览会上，中国商飞与多家国内航司以及租赁公司签约，国产大飞机C919获得超200架订单。 根据日前发布的《中国商飞公司市场预测年报",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIseiQ1YfvSszDuHDH1xeJ261211.shtml",
-          "published": "Fri, 11 Dec 2026 10:55:47 GMT"
-        },
-        {
-          "title": "中国人民银行定于2027年1月5日发行2027年贺岁普通纪念币和纪念钞",
-          "summary": "央视网消息 ：中国人民银行定于2027年1月5日发行2027年贺岁普通纪念币和纪念钞，其中普通纪念币1枚，纪念钞1张，均为中华人民共和国法定货币，与同面额人民币等值流通。 一、图案 2027年贺岁普通纪念币正面图案为中华人民共和国国徽，并刊国名、年号；背面图案为彩色生肖羊形象，衬以“福”字和祥云图案，并刊“丁未”及面额“10元”字样。 正面图案 背面图案 2027年贺岁纪念钞正面主景为羊的造型图案",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTI9WYCmLD1ZldQU0whEEX5261211.shtml",
-          "published": "Fri, 11 Dec 2026 10:33:32 GMT"
-        },
-        {
-          "title": "读懂中央经济工作会议释放出的重磅信号",
-          "summary": "12月9日至10日，中央经济工作会议在北京举行。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作。 近4000字的通稿内容非常丰富。明年经济工作怎么干？有哪些重要着力点？如何落到市场和百姓身边？不妨从几个切口看起。 一 会议强调， 把实施扩大内需战略和就业优先战略摆在突出位置。 扩大内需依然是明年经济工作的重点，但与去年不同的是，今年明确把前些年已分别提出的“扩大内需战略”和“",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIoWNicW5lg1TbxmDXCttO261211.shtml",
-          "published": "Fri, 11 Dec 2026 10:01:47 GMT"
-        },
-        {
-          "title": "以开放作答 与世界共赢",
-          "summary": "今年是中国加入世界贸易组织25周年。25年的实践充分表明，加入世贸组织，既推动中国自身发展进步，也为世界经济繁荣注入持久动力，这一抉择经得起历史检验。 2001年12月11日，中国正式加入世贸组织。这是中国立足时代大势、着眼长远发展作出的重大战略抉择。时任世贸组织总干事迈克尔·穆尔表示，这对中国和国际经贸合作而言，都是一个历史性时刻。 习近平主席深刻指出，加入世界贸易组织以来，中国不断扩大开放，激",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTI915CryK8vkGcGNoTtbF4261211.shtml",
-          "published": "Fri, 11 Dec 2026 09:55:49 GMT"
-        },
-        {
-          "title": "从卖鲜果到卖品牌 看乐山如何把柑橘果变成“黄金果”",
-          "summary": "[!--begin:htmlVideoCode--]5805c973bedc454ca2773468be20ca4f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 四川乐山井研县种植柑橘约23万亩，有37个品种，年产量约31万吨，“井研柑橘”获得国家农产品地理标志认证。眼下，这里的主力柑橘产品——耙耙柑已经开始陆续上市，果园里又忙碌了起来。 现",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTICJiWIgA0CSgy2hMVKPUn261211.shtml",
-          "published": "Fri, 11 Dec 2026 09:49:33 GMT"
-        },
-        {
-          "title": "读懂重磅会议与你我有关的三点 一文梳理→",
-          "summary": "[!--begin:htmlVideoCode--]8a13c5d67bcb4ce3a9429c6612bf08a6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中央经济工作会议部署了明年经济工作，在这些重要部署中，不少内容都和我们普通人息息相关，来看总台央视记者王雷——财经老王的分析。 老王从通稿里，找了三个与咱们有关的着力点。 工作和收入",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTI7bRYiKhjLxT0kPKUfwVa261211.shtml",
-          "published": "Fri, 11 Dec 2026 09:24:28 GMT"
-        },
-        {
-          "title": "从字里行间读懂中国经济运行逻辑",
-          "summary": "[!--begin:htmlVideoCode--]2376d2339feb478d945435272159761b,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月10日闭幕的中央经济工作会议，对明年中国经济怎么干作出了部署，新闻稿里字里行间释放了怎样的信号，能看出中国经济怎样的运行逻辑？来看总台央视记者的报道。 AI如何影响就业 前沿问",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIeS2Kshh5H1cu93QcHG2k261211.shtml",
-          "published": "Fri, 11 Dec 2026 08:26:14 GMT"
-        },
-        {
-          "title": "中方将出席二十国集团领导人第二十一次峰会 外交部介绍情况",
-          "summary": "12月11日，外交部发言人毛宁主持例行记者会。 总台央视记者 提问，能否介绍中方对此次出席二十国集团领导人第二十一次峰会的期待？中方希望通过出席会议向世界传递什么信息？ 毛宁表示，当前百年变局加速演进，国际形势变乱交织，世界经济增长乏力。国际社会普遍期待二十国集团发挥国际经济合作主要论坛作用，为促进世界增长注入动力，为完善全球经济治理作出贡献。 习近平主席将出席峰会并发表重要讲话，围绕“促进经济增",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIQjDUFK0jAa8BAVwYknI7261211.shtml",
-          "published": "Fri, 11 Dec 2026 07:36:54 GMT"
-        },
-        {
-          "title": "市场监管总局公布一批民生领域违法广告典型案例",
-          "summary": "央视网消息 ：2026年，市场监管总局聚焦群众关切，依法从严查处医疗、药品、医疗器械、食品、化妆品、房地产等重点民生领域违法广告行为，以扎实的办案成效不断净化广告市场环境，守护群众消费安全，筑牢民生权益防线。2026年前11个月，全国市场监管部门共查办违法广告案件40040件，罚没金额1.99亿元。现选取13件违法广告典型案例予以公布。 一、北京市市场监管局查处北京有养成长传媒有限公司违法广告案 ",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIz4XOAorAuqeJHrZUBx3Q261211.shtml",
-          "published": "Fri, 11 Dec 2026 07:13:53 GMT"
-        },
-        {
-          "title": "电力现货市场精细化程度提高 各地形成特有电价趋势",
-          "summary": "电力市场正在通过更精细的价格信号，引导电源侧、负荷侧和更多灵活性资源调整运行方式 【财新网】 “电力现货市场形成了一些持续的价格信号。比如，一些省份具有明显的峰谷特征，在中午出现长时间的午间深谷电价，实际上给予了需求侧、供应侧更多的调节信号。” 12月11日，北京电力交易中心副总经理李竹在国网能源院主办的2026电力转型研讨会上表示，随着新能源装机占比持续提升，电力市场正在通过更精细的价格信号，引",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-11/102514533.html",
-          "published": "Fri, 11 Dec 2026 13:27:56 GMT"
-        },
-        {
-          "title": "宁德时代印尼电池工厂投产 印尼大力发展电池产业｜出海·能源",
-          "summary": "该工厂年产能6.9吉瓦时，投资额为6.7亿美元，由普勤时代、印尼国有矿业公司ANTAM与印尼电池公司IBC联合投建 【财新网】 开工一年半后，宁德时代位于印尼的合资电池工厂投产。 当地时间12月9日，印尼总统普拉博沃在印尼西爪哇省出席了卡拉旺电池工厂的揭幕仪式。这家工厂由宁德时代子公司普勤时代（CBL）、印尼国有矿业公司ANTAM与印尼电池公司IBC组成的联合体投资建设。 卡拉旺电池工厂于2025",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-11/102514523.html",
-          "published": "Fri, 11 Dec 2026 12:59:05 GMT"
-        },
-        {
-          "title": "2021年和2026年中央经济工作会议的主要变化",
-          "summary": "当前中国经济和中国市场的总体预期已有明显改善，风险领域总体有所收敛，调结构领域的要求更加紧迫，同时供给冲击已经远去，但需求的难点依然存在 2026年中央经济工作会议于12月9日至10日在北京举行，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。2027年即将召开“中共二十一大”，政治周期引领经济周期，2027年将是承上启下的一年，也是“十五五规划”爬坡的一年。会议提出，中国经济发",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-11/102514477.html",
-          "published": "Fri, 11 Dec 2026 11:27:16 GMT"
-        },
-        {
-          "title": "下周前瞻：美国主办G20峰会；日本央行议息",
-          "summary": "2026年12月14日—12月20日全球大事预报 【财新网】 12月14日 美国主办G20峰会 2026年G20峰会（二十国集团领导人第21次峰会）定于12月14日至15日在美国佛罗里达州迈阿密举办，会场设在美国总统特朗普名下的特朗普国家多拉尔度假村，这是美国自2009年后首次承办该峰会。美方将主题定为“通过放松管制、丰富能源和创新实现增长”。 港交所推出新的数码支付方案 香港交易所12月14日推",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://china.caixin.com/2026-12-11/102514472.html",
-          "published": "Fri, 11 Dec 2026 11:02:23 GMT"
-        },
-        {
-          "title": "瑞银：2027年港股IPO海外及非H股发行人料增多",
-          "summary": "该行预计，全年集资额降至3000—3500亿港元 【财新网】 2027年香港新股市场热度将从今年高位明显回落。瑞银预计，全年集资额降至3000—3500亿港元，而发行人结构的变化更值得关注，一方面，行业由聚焦科技转向更多元化，另一方面，海外发行人和非H股发行人将会增多。 据瑞银统计，2026年在香港新上市的公司超过120家，募资额超过4000亿港元，虽低于2010年4495亿港元的历史纪录，也是近",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-11/102514440.html",
-          "published": "Fri, 11 Dec 2026 10:49:55 GMT"
-        },
-        {
-          "title": "国际航协启动绿色航空燃料规模化试点 中银航空租赁加入",
-          "summary": "BOC将与波音、空客一同作为SAF环境属性的买方参与，为交易引入额外资金 【财新网】 为推动绿色燃料投资、拓宽相关采购渠道，国际航空运输协会（IATA，下称“国际航协”）启动新试点。 国际航协近日宣布，其与航司、飞机制造商、租赁商、投资机构等共同启动可持续航空燃油（SAF）市场规模化发展与风险担保试点（SAF Activation & Guarantee Pilot）。 国际航协可持续发展高级副总",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://companies.caixin.com/2026-12-11/102514433.html",
-          "published": "Fri, 11 Dec 2026 10:16:35 GMT"
-        },
-        {
-          "title": "【市场洞察】银行中期分红加码 红利资金配置生变",
-          "summary": "六家国有大行中期分红比例集体提升至约31%，但下半年银行股上涨摊薄股息率，部分银行ETF遭遇明显净赎回。年末红利指数调规调样，银行股内部配置格局亦面临调整",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-11/102514400.html",
-          "published": "Fri, 11 Dec 2026 09:13:23 GMT"
-        },
-        {
-          "title": "财新调查｜信贷修复缓慢叠加企业债发行放缓 11月新增社融或同比少增",
-          "summary": "经济学家对2026年11月新增人民币贷款的预测均值为1677亿元，对新增社会融资规模预测均值为20733亿元，两项金融数据预计均将同比少增、环比多增 【财新网】 11月新增信贷或将继续同比少增，同期企业债券规模增长放缓，将对社融形成一定拖累。 近日财新对13家境内外机构的调查显示，经济学家对2026年11月新增人民币贷款的预测均值为1677亿元，较2025年11月新增3900亿元的规模明显同比下滑",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-11/102514387.html",
-          "published": "Fri, 11 Dec 2026 08:38:46 GMT"
-        },
-        {
-          "title": "兰德报告算清了负债端，却算不清地方债的定价锚",
-          "summary": "负债端的规模可以计算，资产端的定价却必须穿透治理结构、现金流机制与跨部门博弈——这正是当前城投债定价体系最大的盲区 2026年10月，兰德公司发布《中国地方政府债务：对中美竞争的影响》，依据公开数据测算中国广义地方政府债务规模达86万亿元，占GDP的64%。报告测算方法扎实、结论比较审慎——判断中国短期不会引发系统性危机。但受报告本身所限，它的数据测算只落在负债一侧。 治理地方债的核心，从来不只是",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-11/102514386.html",
-          "published": "Fri, 11 Dec 2026 08:34:36 GMT"
-        }
-      ]
-    },
-    {
-      "name": "教育 / 升学",
-      "summary": "",
-      "items": [
-        {
-          "title": "“中国就是我的国家”，俄罗斯中小学生为什么会爱上汉语？",
-          "summary": "“我说不清为什么会喜欢这门语言，但就是想不断地学下去，学得越多，我就越喜欢。可能是因为随着中文水平不断提高，我也获得了更多动力去发掘自己的才能。”15岁的俄罗斯女孩卡米拉这样告诉观察者网。 卡米拉从小学一年级开始学习中文，那时她7岁。据她的父亲所说，学中文是卡米拉自己的意愿。 卡米拉说：“我从一开始就喜欢学中文，喜欢这门语言本身，喜欢中国的文化和历史。我希望能够自如地和中国人交流。” 今年，她参加",
-          "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_11_911957_s.shtml",
-          "published": "Fri, 11 Dec 2026 07:52:00 GMT"
-        },
-        {
-          "title": "焦点访谈｜把握好六个重大问题 中央经济工作会议释放重磅政策信号",
-          "summary": "[!--begin:htmlVideoCode--]fc8cbaf68f9d4cc6a77c5ef149c7cebb,0,0,16:9,news[!--end:htmlVideoCode--] 央视网消息 （焦点访谈）：12月9日至10日，中央经济工作会议在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。这次会议释放出很多重要的政策信",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIXR3EgHIwtaASa0HCmPl1261211.shtml",
-          "published": "Fri, 11 Dec 2026 13:32:54 GMT"
-        },
-        {
-          "title": "“雪假+场景上新”点燃冰雪旅游“热消费” 冰雪运动“南展”玩出新花样",
-          "summary": "[!--begin:htmlVideoCode--]9c713581caa148868d27b7d04e37269a,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 今年是吉林省实施冰雪假期的第二年。12月1日至20日，全省义务教育阶段学校错峰放假，3个工作日联动周末形成5天小长假。雪假一开，省内各大滑雪场成了不少家庭的首选。 在长春近郊的天定山",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIT0qWM7HWoYbcDG0fATyf261211.shtml",
-          "published": "Fri, 11 Dec 2026 12:18:40 GMT"
-        },
-        {
-          "title": "国家防减救灾委办公室、应急管理部组织多部门会商调度低温雨雪冰冻灾害防范应对工作",
-          "summary": "央视网消息 ：12月11日，国家防灾减灾救灾委员会办公室、应急管理部组织交通运输部、中国气象局、国家能源局等部门及安徽、河南、湖北等14个重点省份专题会商，研判近期寒潮和大范围雨雪冰冻天气形势，部署低温雨雪冰冻灾害防范应对工作。 会商指出，受超强厄尔尼诺事件影响，今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发。据预测，12月12日至15日、17日至20日我国中东部地区有两轮大范围雨雪冰冻过程，影响",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIkaztdgJlJx1TL6RCvUpC261211.shtml",
-          "published": "Fri, 11 Dec 2026 12:10:57 GMT"
-        },
-        {
-          "title": "官方通报云南砚山一中学生校内猝死",
-          "summary": "央视网消息 ：12月11日，云南砚山县教育体育局发布情况通报：近日，砚山县第一中学一名学生在校内猝死。经县教育体育局会同县公安机关调取监控、开展证人询问调查，现将有关情况通报如下： 2026年12月4日上午6时30分许，砚山县第一中学高中学生王某在校园内突发晕倒，值班老师第一时间查看，发现该学生身体状态异常，立即拨打120急救电话，组织人员在急救中心医护人员视频电话指导下开展急救。6时50分许，1",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIOjTbmU5PDcnXGLWXQGZf261211.shtml",
-          "published": "Fri, 11 Dec 2026 11:54:13 GMT"
-        },
-        {
-          "title": "水利部：加快构建洪水控制、洪水利用、洪水塑造体系",
-          "summary": "央视网消息 ：水利部印发《关于加快构建洪水控制、洪水利用、洪水塑造体系的指导意见》。其中提到，建立健全数字孪生水利决策支持系统。推进数字孪生流域、数字孪生水网、数字孪生工程建设。完善“天空地水工”一体化监测感知系统，全面实时动态采集洪水治理管理对象数据。研发应用基于机理揭示和规律把握、基于数理统计和数据挖掘技术的水利专业数学模型系统，开展变化流场下的“高保真”模拟，做到历史数据积累分析、实时数据同",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTI9l1P9apro0OBqLS4m7A4261211.shtml",
-          "published": "Fri, 11 Dec 2026 10:08:58 GMT"
-        },
-        {
-          "title": "从看剧到入戏，外国游客用“落地签”打开中国故事",
-          "summary": "新华社杭州12月11日电 题：从看剧到入戏，外国游客用“落地签”打开中国故事 新华社记者段菁菁、孔令杭、许舜达 冬日的一个清晨，浙江横店影视城一处仿清代宫殿内，劳拉·加西亚-莫雷·莫莱霍换上清代风格服饰，等待完成妆发后，以女主角的身份出演一部中国短剧。 开拍前，导演向她仔细讲解短剧《龙王归来》的剧情，帮助她理解这个充满东方奇幻色彩的故事，以便用母语出演。 劳拉是西班牙《理性报》旅游版块特约撰稿人。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://jingji.cctv.com/2026/12/11/ARTIuohcFd6ZvvN06tb17TqU261211.shtml",
-          "published": "Fri, 11 Dec 2026 09:48:05 GMT"
-        },
-        {
-          "title": "文化中国行·校馆弦歌 | 从藏书楼到育人场 看青年学子接续传承、守护文脉",
-          "summary": "[!--begin:htmlVideoCode--]052ef628a14b4024b50585c05a0c21b2,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 一所大学的图书馆既是支撑教学科研的知识底座，更是典籍存藏与传承的重要场域。越来越多的大学图书馆把库房变成课堂，让青年学子从读者变成守护者。今天的《文化中国行·校馆弦歌》，我们一起走进",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIYeu6FXlfKcCFbEcc196f261211.shtml",
-          "published": "Fri, 11 Dec 2026 07:59:41 GMT"
-        },
-        {
-          "title": "做好三甲医院“出城”加减法 实现更多优质医疗流向基层",
-          "summary": "[!--begin:htmlVideoCode--]4df3be14051e4d81a6f31a320ef11f23,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 近日，国务院办公厅印发《关于加快建设分级诊疗体系的若干措施》，明确要求三级医院逐步酌减常见病复诊和诊断明确、病情稳定的慢性病等普通门诊，聚焦急危重症和疑难复杂疾病。北京率先引导市区三",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIbIjTRydgcsDACWPq5DQL261211.shtml",
-          "published": "Fri, 11 Dec 2026 07:42:29 GMT"
-        },
-        {
-          "title": "我国首次实现全连接量子网络突破无中继网络容量界限",
-          "summary": "记者从北京市科委、中关村管委会获悉，近日，北京量子信息科学研究院（以下简称“北京量子院”）光量子通信与器件团队联合中国人民大学、中国计量科学研究院、南京大学等单位， 在北京市实地光纤网络中成功构建长距离全连接相干量子通信网络，实现三个异地独立用户之间所有用户对的并行安全密钥分发 ，简单来说，就是三个用户之间可以“两两同时”生成安全密钥，不必再像传统通话那样“轮流切换”。 该成果密钥生成速率较此前同",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIGpo2fSC3Wjv1LcWqvniP261211.shtml",
-          "published": "Fri, 11 Dec 2026 07:41:10 GMT"
-        },
-        {
-          "title": "4个乡村上榜“最佳旅游乡村” 古村落有“颜”有“值”焕新韵",
-          "summary": "[!--begin:htmlVideoCode--]f7fa719b027242dc9c9f1c93049b4c11,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 当地时间10日，联合国旅游组织在阿根廷公布了2026年“最佳旅游乡村”名单。我国申报的浙江径山村、安徽西溪南村、海南博后村、云南芒景村入选。至此，我国“最佳旅游乡村”总数达到23个。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTI4OIoq7g3COuhsHErPmzf261211.shtml",
-          "published": "Fri, 11 Dec 2026 06:59:00 GMT"
-        },
-        {
-          "title": "浙江宁波一厂房火灾致3死33伤 企业涉事人员被控制",
-          "summary": "12月10日14时52分，浙江宁波北仑区大碶街道宁波德业科技有限公司一车间和宁波睿诺包装材料有限公司起火。火情发生后，当地成立现场应急指挥部，全力开展人员搜救、现场排险等工作，迅速组织医疗专家开展伤员救治。 火灾现场为单层大跨度钢结构厂房，堆放珍珠棉等大量易燃可燃材料，燃烧蔓延快 、处置难度大。 经全力扑救，火情于11日3时39分扑灭。截至目前， 火灾造成3人死亡、33人受伤，伤者正在医院接受救治",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIO370F63XogFjgTJpF9nG261211.shtml",
-          "published": "Fri, 11 Dec 2026 06:34:03 GMT"
+          "link": "https://finance.caixin.com/2026-12-12/102514807.html",
+          "published": "Sat, 12 Dec 2026 09:11:17 GMT"
         }
       ]
     },
@@ -657,77 +223,225 @@
       "summary": "",
       "items": [
         {
-          "title": "土方称美国积极回应解决F-35战机项目问题",
-          "summary": "土耳其国防部发言人当地时间10日表示，已向美方传达了尽快采取措施解决F-35战斗机项目相关问题的意愿，并得到了积极回应。 土耳其国防部发言人泽基·阿克蒂尔克在当天举行的例行记者会上表示，相关部门正根据国家安全需求，持续推进采购F-35战斗机等行动。土方已向美国传达了希望尽快采取具体行动的意愿，并得到了积极回应。 上周，土耳其国防部表示，土美双方将就解除制裁、F-35战机项目等问题继续进行接触。 2",
+          "title": "“有了中国建的铁路，回家不用翻那么久的山了”",
+          "summary": "【文/观察者网 柳白】 从马来西亚首都吉隆坡出发，翻越纵贯马来半岛的群山，再沿着面向南海的东海岸一路北上。 每逢节假日，这条返乡路上，总有不少归心似箭的马来西亚人。遇上堵车，原本七八个小时的车程，走走停停，十多个小时也未必能到家。 不过这个年底，归乡的人们有了新的选择。 “我们凌晨1点开车来到这里，就是为了体验首班列车！” 12月12日早上6时不到，位于马来西亚彭亨州首府关丹的苏丹阿末沙城站，已聚",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIR4RTzM9yfNBPd19vwpbF261211.shtml",
-          "published": "Fri, 11 Dec 2026 10:55:59 GMT"
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_12_912123_s.shtml",
+          "published": "Sat, 12 Dec 2026 10:28:00 GMT"
         },
         {
-          "title": "读懂中央经济工作会议释放出的重磅信号",
-          "summary": "12月9日至10日，中央经济工作会议在北京举行。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作。 近4000字的通稿内容非常丰富。明年经济工作怎么干？有哪些重要着力点？如何落到市场和百姓身边？不妨从几个切口看起。 一 会议强调， 把实施扩大内需战略和就业优先战略摆在突出位置。 扩大内需依然是明年经济工作的重点，但与去年不同的是，今年明确把前些年已分别提出的“扩大内需战略”和“",
+          "title": "14名中国公民受塞尔维亚军工厂爆炸波及留院治疗",
+          "summary": "据中国驻塞尔维亚大使馆12日消息，受当天凌晨发生在塞尔维亚首都贝尔格莱德郊区的军工厂爆炸事故波及，目前有14名中国公民留院治疗。",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIoWNicW5lg1TbxmDXCttO261211.shtml",
-          "published": "Fri, 11 Dec 2026 10:01:47 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTIunYr9QjyR3I2ucLwHpHy261212.shtml",
+          "published": "Sat, 12 Dec 2026 12:03:58 GMT"
         },
         {
-          "title": "中美举行第20次国防部工作会晤",
-          "summary": "12月10日至11日，第20次中美国防部工作会晤在北京举行。中央军委国际军事合作办公室领导与美国防部助理国防部长帮办共同主持此次会晤。双方就落实两国元首重要共识、保持中美两军关系稳定发展、下阶段两军交往及共同关心的问题深入交换意见。",
+          "title": "新型导弹、机器人、无人装备集中亮相 中国航展彰显实力与自信",
+          "summary": "[!--begin:htmlVideoCode--]7f43f4a684054bcca2ec8ef82c2eb595,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 新型导弹、机器人和无人装备在中国航展上集中展示，彰显中国军力与自信。一系列硬核装备呈现出哪些发展趋势？ 西班牙《世界报》：高科技装备集中亮相 本次航展除了中国最先进的隐形战斗机和军用",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIXAw9z1MuPas0feVu8rB3261211.shtml",
-          "published": "Fri, 11 Dec 2026 08:25:24 GMT"
-        },
-        {
-          "title": "中英两军举行防务战略磋商",
-          "summary": "央视网消息 ：据国防部消息，12月11日，中英两军在华举行防务战略磋商，双方围绕两国两军关系、国际和地区安全形势及其他共同关心的问题深入交换意见，一致同意继续在防务领域加强战略沟通、增进了解互信、拓展交流合作。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://military.cctv.com/2026/12/11/ARTI36i4tkLSzq2IpyRI5VXV261211.shtml",
-          "published": "Fri, 11 Dec 2026 06:52:06 GMT"
-        },
-        {
-          "title": "以色列新一届政府宣誓就职 埃森科特出任总理",
-          "summary": "当地时间10日晚，以色列第38届政府宣誓就职，正直党主席埃森科特出任第15任以色列总理。 当晚，以色列议会以58票赞成、50票反对的投票结果通过了埃森科特提出的新政府组建方案，埃森科特和新政府部长随后宣誓就职。 以色列新一届政府主要由正直党、“拥有未来”党、民主党、“以色列是我们的家园”党和圣经犹太教联盟等政党组成。 根据新政府组建方案，埃森科特兼任内政部长和宗教事务部长，“以色列是我们的家园”党",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTITPWIUbTYVpqiVTIikgdq261211.shtml",
-          "published": "Fri, 11 Dec 2026 06:35:43 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTIHIVw09vepD844s6uwHdE261212.shtml",
+          "published": "Sat, 12 Dec 2026 09:36:56 GMT"
         }
       ]
     },
     {
-      "name": "心理学",
+      "name": "教育 / 升学",
       "summary": "",
       "items": [
         {
-          "title": "“小托育”关乎“大民生” 各地探索多元模式托举“小小孩”幸福童年",
-          "summary": "[!--begin:htmlVideoCode--]f8fd929e2e774fccae0028dd99e1bbe4,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 如何帮助有娃家庭缓解育儿焦虑、减轻养育压力？前不久，四部门联合印发的《“一老一小”服务体系建设实施方案》明确提出，合理布局建设托育机构，打造“一刻钟托育服务圈”；支持有条件的幼儿园实",
+          "title": "三个视角看一点四四万亿斤",
+          "summary": "国家统计局12月11日发布数据显示，2026年全国粮食产量约1.44万亿斤，较上年增加149.4亿斤，增长1.0%，再次实现高位增产，连续3年保持在1.4万亿斤以上。 习近平总书记强调：“越是面对风险挑战，越要稳住农业，越要确保粮食和重要副食品安全。” 如何看待“十五五”时期的首次全年粮食丰收？从种粮人到产能根基，再到新质生产力，从这三个视角观察，不断筑牢粮食安全根基。 一位站上联合国领奖台的种粮",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/11/ARTIMMU2zTf3NK5NTEfBRnuk261211.shtml",
-          "published": "Fri, 11 Dec 2026 06:16:52 GMT"
+          "link": "https://news.cctv.com/2026/12/12/ARTINhCrGrlxaEEl9EUwUIwd261212.shtml",
+          "published": "Sat, 12 Dec 2026 13:48:44 GMT"
+        },
+        {
+          "title": "延安警方通报“15岁女生遭群殴”",
+          "summary": "央视网消息： 12月12日下午，延安市公安局宝塔分局发布警情通报称，经核查，该视频反映事件11月1日发生在当地一学校女生宿舍内。事发后，警方立即立案并开展了调查取证工作。 经调查，学生李某某（女，16岁）与受害人沙某某（女，15岁）发生口角，李某某等7名同学对沙某某实施打骂、侮辱行为，并录制视频。根据《治安管理处罚法》有关规定，公安机关已对7名相关违法人员给予治安拘留处罚。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIx455Ar1V76KxdXIAdzyt261212.shtml",
+          "published": "Sat, 12 Dec 2026 10:44:47 GMT"
+        },
+        {
+          "title": "回应期盼！家庭教育，家长和孩子有话说……",
+          "summary": "[!--begin:htmlVideoCode--]1d0b19b0dffa42d6a1878d13abf912dd,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 为推进“十五五”时期家庭教育工作高质量发展，着力培养德智体美劳全面发展的社会主义建设者和接班人。12月12日，全国妇联、中央宣传部、中央政法委等18部门联合印发《家庭教育发展“十五五",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTInY8zkRKKNVIMRK46GJ3z261212.shtml",
+          "published": "Sat, 12 Dec 2026 09:35:41 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "2026年中央经济工作会议侧记",
+          "summary": "新华社北京12月12日电 题：“确保经济工作始终沿着正确方向稳步前进”——2026年中央经济工作会议侧记 新华社记者赵超、韩洁 2026年，“十五五”开局之年，时间刻度标注发展方位。 回望这一年，在以习近平同志为核心的党中央坚强领导下，中国经济稳健前行，动能向新、结构向优态势更趋明显。 展望新的一年，面对新的机遇和挑战，全党全国上下如何凝心聚力、真抓实干，绘就中国经济发展的崭新图景？ 12月9日至",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIdRyTUpTZC3xn7HijEcom261212.shtml",
+          "published": "Sat, 12 Dec 2026 13:48:23 GMT"
+        },
+        {
+          "title": "医保惠民举措叠加发力 持续减轻百姓医药负担",
+          "summary": "[!--begin:htmlVideoCode--]f834a7120385413882f6caea95cf25c5,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：记者12月12日从国家医保局获悉，2026年全国基本医保基金运行平稳，多项医保惠民政策落地见效，切实减轻群众医药负担。 2026年，医保药品持续扩容，国家医保药品目录新增",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTI8WZIz6v7EzWcoOIuwSqZ261212.shtml",
+          "published": "Sat, 12 Dec 2026 12:03:13 GMT"
+        },
+        {
+          "title": "【学习贯彻五中全会精神在基层】北京西城：党建引领 靠前服务 助力经济高质量发展 广东广州：回应群众关切 努力提升医疗服务质量",
+          "summary": "[!--begin:htmlVideoCode--]b241177bc3d04430bc20e5f251432003,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：北京西城、广东广州深入学习贯彻党的二十届五中全会精神，努力走好新时代党的群众路线，聚焦企业发展、百姓所急所盼，推动全会精神落地落实、见行见效。 北京西城：党建引领 靠前服",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTI7PQJNP69DMVtkvjaucd8261212.shtml",
+          "published": "Sat, 12 Dec 2026 11:59:30 GMT"
+        },
+        {
+          "title": "多项举措推动经济持续向新向优向好",
+          "summary": "[!--begin:htmlVideoCode--]8483e42c73094ec791d6f2bb166c6b13,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：记者12月12日从国家发展改革委了解到，明年将实施好积极有为的宏观政策，重点围绕扩内需稳就业、促改革惠民生等方面推出多项举措。具体包括，加快培育和激发内需潜力，2027年",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTI7A7Vjf7wKDn23R6trT36261212.shtml",
+          "published": "Sat, 12 Dec 2026 11:50:52 GMT"
+        },
+        {
+          "title": "凝心聚力 真抓实干 不断续写“两大奇迹”新篇章——中央经济工作会议精神引发热烈反响",
+          "summary": "[!--begin:htmlVideoCode--]7824ab6ce8db4f20b4556c03537683b9,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：连日来，习近平总书记在中央经济工作会议上的重要讲话，在中央和国家机关广大党员干部中引发热烈反响。大家表示，明年经济工作方向已定，要更加紧密团结在以习近平同志为核心的党中央",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTI0d6EBKiRab0pXoQicduG261212.shtml",
+          "published": "Sat, 12 Dec 2026 11:46:16 GMT"
+        },
+        {
+          "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
+          "summary": "央视网消息： 商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。 问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？ 答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。 反观美国，近年来保护主义大行其道，对中",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIF9samYu07LZNUMW7jaAf261212.shtml",
+          "published": "Sat, 12 Dec 2026 10:39:47 GMT"
+        },
+        {
+          "title": "与规则同行，中国用25年写下一份全面履行“入世”承诺的答卷",
+          "summary": "[!--begin:htmlVideoCode--]f59d293f0dfc41a8a46c48e18cf7c245,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 从“复关”到“入世”，15年谈判是中国融入多边贸易体制的关键一跃。入世25年来，中国以遵守规则、履行承诺回应世界，在当下的逆全球化风浪中，中国把“规则”二字看得比什么都重。 在瑞士日",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIGzkGErPSJuoVBzOl87Hn261212.shtml",
+          "published": "Sat, 12 Dec 2026 09:37:14 GMT"
+        },
+        {
+          "title": "新型导弹、机器人、无人装备集中亮相 中国航展彰显实力与自信",
+          "summary": "[!--begin:htmlVideoCode--]7f43f4a684054bcca2ec8ef82c2eb595,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 新型导弹、机器人和无人装备在中国航展上集中展示，彰显中国军力与自信。一系列硬核装备呈现出哪些发展趋势？ 西班牙《世界报》：高科技装备集中亮相 本次航展除了中国最先进的隐形战斗机和军用",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIHIVw09vepD844s6uwHdE261212.shtml",
+          "published": "Sat, 12 Dec 2026 09:36:56 GMT"
+        },
+        {
+          "title": "中国航展开放合作底色鲜明 国外展商看好中国市场期待拓展在华业务",
+          "summary": "[!--begin:htmlVideoCode--]7083df530d604ec2a47930fbeab0d335,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 本届航展汇聚来自近50个国家和地区的1100余家参展企业，国际参展阵容持续扩容，开放合作底色鲜明。不少国外展商表示看好中国市场，并期待借助航展平台深化交流合作、拓展在华业务。 202",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIIw5ONhQ23xiA9zu88x6y261212.shtml",
+          "published": "Sat, 12 Dec 2026 09:36:45 GMT"
+        },
+        {
+          "title": "2026年中央经济工作会议侧记",
+          "summary": "新华社北京12月12日电 题：“确保经济工作始终沿着正确方向稳步前进”——2026年中央经济工作会议侧记 新华社记者赵超、韩洁 2026年，“十五五”开局之年，时间刻度标注发展方位。 回望这一年，在以习近平同志为核心的党中央坚强领导下，中国经济稳健前行，动能向新、结构向优态势更趋明显。 展望新的一年，面对新的机遇和挑战，全党全国上下如何凝心聚力、真抓实干，绘就中国经济发展的崭新图景？ 12月9日至",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIiLsIYtlYhUBXDkOqe7Qs261212.shtml",
+          "published": "Sat, 12 Dec 2026 08:54:42 GMT"
+        },
+        {
+          "title": "全力守护群众冬日安宁 北京警方织密岁末社会治安防控网",
+          "summary": "年终岁尾人流车流交织、各类季节性治安风险凸显。北京警方紧扣冬季社会治安规律特点，以平安行动“冬季攻势”为抓手，聚焦商圈市场、道路交通、社区安防等领域，从严落实打防管控各项措施，持续织密社会面安全防控网，全力守护群众冬日平安。 强化商圈动态巡防 守护人流密集区域平安 聚焦岁末人员流动特点，北京警方加大商圈市场巡防力度，科学调配警力，优化巡逻路线，紧盯人员密集点位，持续开展动态巡防、隐患排查和秩序维护",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIbr2BgdjhUqUywLqPfb6n261212.shtml",
+          "published": "Sat, 12 Dec 2026 08:21:56 GMT"
+        },
+        {
+          "title": "种粮人捧得住产量，鼓得起腰包，丰收的分量落到农民心坎上！",
+          "summary": "[!--begin:htmlVideoCode--]7fd45012f6fb45f1b811f6fc46dbd95c,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 国家统计局12月11日发布数据，2026年全国粮食产量14446.9亿斤，比上年增加149.4亿斤，连续三年稳定在1.4万亿斤以上，高位增产、再创新高。 中央经济工作会议部署2027",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTILLyvosQMY4oXTNLh1nra261212.shtml",
+          "published": "Sat, 12 Dec 2026 06:42:15 GMT"
+        },
+        {
+          "title": "你我的工作，既是经济发展结果 也是经济向前的力量",
+          "summary": "[!--begin:htmlVideoCode--]119fa76a4b9c44db9febd6ab9248f5ee,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 就业岗位稳不稳，收入能不能增长，人工智能带来的职业变化如何应对……这些我们平时讨论的职业问题，在2026年的中央经济工作会议上都有了更具体的政策部署。 在2026年的中央经济工作会议",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/12/ARTIoUoYFJWcw6LfvggpXsvf261212.shtml",
+          "published": "Sat, 12 Dec 2026 06:41:29 GMT"
+        },
+        {
+          "title": "泰国拟划定数据中心专属区域 储备项目容量达8.7吉瓦",
+          "summary": "泰国拟通过开发清洁能源、推动直接购电解决供电难题，但先进芯片采购及跨境算力服务仍面临美国出口管制 【财新网】 东南亚数据中心投资面临美国先进芯片出口管制收紧、电力供应紧张等限制，泰国仍在寻求扩大数据中心投资。12月11日，泰国东部经济走廊办公室（EECO）代表Samita Temphoemphoon在北京举行的中国IDC产业年度大典上表示，泰国计划在东部经济走廊划定专门区域，集中建设数据中心，配套",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-12/102514899.html",
+          "published": "Sat, 12 Dec 2026 13:21:10 GMT"
+        },
+        {
+          "title": "科创板再现欺诈发行、多家外资机构中招 晶华微造假案启动先行赔付",
+          "summary": "晶华微共有逾8000户股东，前十大流通股东中以外资机构为主，包括摩根士丹利国际、摩根大通证券、瑞银集团、美林国际等 12月11日晚间，中国证监会发布消息称，近日已对晶华微财务造假案件作出行政处罚事先告知。图：视觉中国 【财新网】 2022年7月才登陆科创板的杭州晶华微电子股份有限公司（688130.SH，下称“晶华微”） 晶华微，上市四年就因IPO欺诈发行将面临强制退市。8000余名个人投资者及多",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-12/102514892.html",
+          "published": "Sat, 12 Dec 2026 12:58:31 GMT"
+        },
+        {
+          "title": "中国发布全球首个法定数字货币ISO国际标准 明确硬件钱包的安全要求",
+          "summary": "为各国央行、运营机构、相关产业厂商等开展法定数字货币设计开发与安全治理提供了统一的国际参考规范 【财新网】 2026年12月11日，中国人民银行官网消息称，由我国牵头制定的全球首个法定数字货币ISO国际标准——《数字货币硬件钱包安全参考模型》（ISO 13133:2026）于近日经国际标准化组织（ISO）批准发布。 标准明确了法定数字货币硬件钱包的分类方法、系统架构、安全要求等，为各国央行、运营机",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-12/102514887.html",
+          "published": "Sat, 12 Dec 2026 12:46:04 GMT"
+        },
+        {
+          "title": "中再董事长：保险业增长空间聚焦科创、航运和养老",
+          "summary": "随着中国经济增长模式转变、地缘政治风险加剧和人口老龄化，保障缺口并未收窄 【财新网】 中国保险业规模持续增长，但保障缺口仍在。12月12日，在保险与精算四十人论坛2026年年会上，中再集团董事长庄乾志表示，随着中国经济增长模式转变、地缘政治风险加剧和人口老龄化，科创、航运、养老健康等领域将成为行业新的增长空间。 2025年，中国原保险保费收入超过6.1万亿元，年末保险业总资产达到41.3万亿元，较",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-12/102514807.html",
+          "published": "Sat, 12 Dec 2026 09:11:17 GMT"
+        },
+        {
+          "title": "《售电公司管理办法》即将实施 首例电网企业退出售电业务落地",
+          "summary": "要求电网企业退出售电业务，意在规范售电市场竞争秩序，减少电网企业利用资源优势参与竞争可能带来的不公平问题 【财新网】 新版《售电公司管理办法》（下称《办法》）出台当日，国内首例电网企业下属售电公司被要求退出市场化售电业务。地方电力交易机构执行新规，电网企业所属售电公司开展市场化售电业务受到限制， 12月9日，贵州电力交易中心向贵安新区配售电有限公司（下称贵安配售电）发函，称由于该公司属于电网企业控",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-12/102514801.html",
+          "published": "Sat, 12 Dec 2026 08:11:23 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 83,
-    "total_collected": 67,
-    "sources": 9,
+    "total_items": 49,
+    "total_collected": 35,
+    "sources": 7,
     "source_list": [
-      "BBC中文",
       "B站科技热门",
       "Hacker News",
-      "TechCrunch",
       "The Verge",
       "央视新闻",
       "少数派",
       "观察者网",
       "财新网"
     ],
-    "domains": 7
+    "domains": 5
   }
 }
