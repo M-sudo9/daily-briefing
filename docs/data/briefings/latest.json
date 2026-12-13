@@ -1,102 +1,126 @@
 {
-  "id": "2026-12-13-05",
-  "datetime": "2026-12-13 05:34:23",
+  "id": "2026-12-13-23",
+  "datetime": "2026-12-13 23:33:25",
   "date": "2026-12-13",
-  "time": "05:34",
-  "period": "凌晨",
-  "summary": "本期采集 45 篇文章，来自 4 个信息源，覆盖 7 个领域，精选 60 条摘要",
+  "time": "23:33",
+  "period": "晚间",
+  "summary": "本期采集 28 篇文章，来自 5 个信息源，覆盖 6 个领域，精选 40 条摘要",
   "domains": [
     {
       "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-          "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 15 # Comments: 1",
+          "title": "Native macOS on OnePlus Pad 2 Pro",
+          "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 69 # Comments: 24",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-          "published": "Sun, 13 Dec 2026 04:34:55 +0000"
+          "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+          "published": "Sun, 13 Dec 2026 21:00:41 +0000"
         },
         {
-          "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-          "summary": "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-fro",
+          "title": "OpenDNS Service Unavailable to Users in Belgium",
+          "summary": "Article URL: https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519 Comments URL: https://news.ycombinator.com/item?id=50881179 Points: 12 ",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-          "published": "Sun, 13 Dec 2026 01:05:38 +0000"
+          "link": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+          "published": "Sun, 13 Dec 2026 21:00:34 +0000"
         },
         {
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 274 # Comments: 144",
+          "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+          "summary": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://math.mit.edu/~drew/erh/",
-          "published": "Sat, 12 Dec 2026 22:48:46 +0000"
+          "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+          "published": "Sun, 13 Dec 2026 21:00:31 +0000"
         },
         {
-          "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-          "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points:",
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 292 # Comments: 215",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-          "published": "Sat, 12 Dec 2026 22:26:36 +0000"
+          "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "published": "Sun, 13 Dec 2026 19:06:06 +0000"
         },
         {
-          "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
-          "summary": "中國國家主席習近平週日（12月13日）上午乘專機離開北京，赴美國邁阿密出席二十國集團（G20）領導人第二十一次峰會。這是習近平今年第二次訪美，也是中美元首今年的第四次會晤。",
+          "title": "Claude users’ biggest request is AI safety",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
           "importance": "medium",
-          "source": "BBC中文",
-          "link": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 13 Dec 2026 03:08:13 GMT"
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "published": "Sun, 13 Dec 2026 19:33:17 +0000"
         },
         {
-          "title": "机器人“闻”出味道 新一代国产传感器加速赋能多元场景",
-          "summary": "[!--begin:htmlVideoCode--]a11055edeef04441a074aad456ec4917,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月12日，2026传感器大会在郑州开幕。一批融合前沿工艺与人工智能的新一代传感器集中亮相，多项自主技术突破正推动感知技术加速走进多元场景。 展区里，工作人员把一杯可乐凑近一台机器",
+          "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTITpPV8zsDTeAJmNJ4c8NW261213.shtml",
-          "published": "Sun, 13 Dec 2026 04:35:59 GMT"
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+          "published": "Sun, 13 Dec 2026 17:05:00 +0000"
         },
         {
-          "title": "国际人士瞩目中央经济工作会议为世界发展注入稳定性",
-          "summary": "新华社北京12月12日电（记者杜静 俞懋峰）中央经济工作会议日前在北京闭幕，会议释放的鲜明信号牵动世界目光。国际人士认为，会议对当前经济形势的判断客观务实，提出的工作要求方向明确，将进一步坚定发展信心、稳定发展预期。在变乱交织的世界中，持续保持定力、不断积聚发展动能的中国本身，就是世界经济的稳定力量和机遇所在。 以良好开局稳定预期 从机械臂翻转的智能车间，到货轮穿梭的港口码头，从烟火升腾的特色消费",
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIqtHFYozwllV0meIpm1T7261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:49:02 GMT"
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "published": "Sun, 13 Dec 2026 16:00:00 +0000"
         },
         {
-          "title": "“为世界共同繁荣注入更多正能量”",
-          "summary": "在习近平主席即将出席二十国集团领导人第二十一次峰会之际，非盟委员会前副主席姆温查接受本报记者专访并表示，从通过高质量共建“一带一路”助力非洲夯实发展根基，到率先支持非盟加入二十国集团，再到携手广大发展中国家推动全球治理改革，中国始终站在全球南方一边，以实打实的行动为发展中国家争取发展权益、拓宽发展空间。 二十国集团是多边主义的重要平台。姆温查认为，全球经济正面临能源、粮食、供应链多重压力，没有任何",
+          "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+          "summary": "Nintendo Switch Sports Resort features a variety of games that use the console’s motion controls, such as thumb wrestling. | Image: Nintendo If you’re looking for last-minute deals on Nintendo games a",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIMQOwXWqIHLwKou34OGdv261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:46:17 GMT"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+          "published": "2026-12-13T10:34:23-05:00"
         },
         {
-          "title": "从“练得好”到“教得好”，这场研修全面赋能！",
-          "summary": "砺剑先砺师，强训先强教 警务实战训练，教官是关键 日前 中国人民公安大学举办 警务实战教官研修班（第五期） 来自全国公安机关、公安院校和 人民法院司法警察部门的 105名警务实战教官、业务骨干开展研修 政治引领铸魂、实战实训砺能、教学相长强教 为助力提升公安机关新质战斗力注入强劲动能 政治引领，五个模块科学施训 研修班以“提升实战教学水平，锻造高素质教官队伍”为目标，围绕习近平总书记关于新时代公安",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIrh6aEf59gnhYHwRfpIFo261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:09:07 GMT"
-        },
-        {
-          "title": "AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？",
-          "summary": "近日，AI续写经典影视剧成为社交平台的热门话题。B站一位UP主以“如果《我爱我家》在2026年拍摄”为设定，用AI续写了原剧第121、122集，把新式养生骗局、网络直播等当下议题放进视频中，视频播放量突破百万；更早之前，另一位UP主用AI补拍了《爱情公寓》里“关谷悠悠婚礼”的剧情，播放量超过1500万。 从《我爱我家》到《爱情公寓》，AI续写并不是孤立的热点。像《西游记》《三国演义》《红楼梦》《甄",
+          "title": "我国加速推进人工智能赋能科学研究",
+          "summary": "[!--begin:htmlVideoCode--]e1dd941845004eeba2589c5831035537,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 当前，人工智能前沿技术的快速突破正加速其在科研各领域的深度应用。我国持续强化顶层部署、统筹研发力量、拓展科研场景，助力人工智能改变科研范式，为科学研究注入新动能。",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTImKwpFs8y8o2GrXhM2zbE261213.shtml",
-          "published": "Sun, 13 Dec 2026 02:19:10 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTICMzeDHnul4obFn9IJ8wM261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:58:46 GMT"
         },
         {
-          "title": "从凯撒到奥古斯都｜日耳曼人早年那些事⑦",
-          "summary": "公元前44年3月15日，凯撒出席元老院会议，刚踏进会场，就被元老布鲁图斯拔剑相向，其他同谋的十多位元老也一拥而上。凯撒身中23剑，当场身亡。年仅18岁的养子屋大维从希腊返回罗马，正式成为凯撒的继承人 凯撒遇刺（法国画家热罗姆，1867年油画）。图片来源：Jean-Léon Gérôme, Walters Art Museum, Public Domain, via Wikimedia Common",
+          "title": "“六张网”上的中国",
+          "summary": "[!--begin:htmlVideoCode--]10676be587e9421595b95b5e0ad845ad,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： “六张网”纳入国家顶层部署，出自2026年4月28日中央政治局会议，会议明确提出加强水网、新型电网、算力网、新一代通信网、城市地下管网、物流网规划建设。据国家发展改革委初步估算，20",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIteAiTgUuJydNuuTpVrJK261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:53:45 GMT"
+        },
+        {
+          "title": "深入推进“人工智能+”行动！2027年应用普及率将超70%→",
+          "summary": "[!--begin:htmlVideoCode--]b0dfd4f68e9c4e7298844021397c76e6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 中央经济工作会议提出，深入推进“人工智能+”行动。按照国务院《关于深入实施“人工智能+”行动的意见》， 到2027年，人工智能将与科技、产业、消费、民生、治理、全球合作等6大重点领域广泛深度融合，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTI4zfR4miNiQbmIEbuIvce261213.shtml",
+          "published": "Sun, 13 Dec 2026 18:07:15 GMT"
+        },
+        {
+          "title": "报告料未来五年全球岗位净增，但转岗很难",
+          "summary": "AI是创造和替代就业岗位的最大单项因素，但带来的净增岗位仅约40万个；从绝对数量看，增量主要来自实体经济和照护经济领域的一线岗位，人口老龄化是推动照护类岗位增长的重要因素之一 医疗健康养老服务中心的工作人员正在照护老人。未来五年，人口老龄化是推动照护类岗位增长的重要因素之一。图：视觉中国 【财新网】 雇主预计未来五年新增就业岗位将多于被替代的岗位，但许多劳动者将缺乏转入新岗位所需的技能或途径。AI",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-13/102514927.html",
-          "published": "Sun, 13 Dec 2026 01:42:07 GMT"
+          "link": "https://www.caixin.com/2026-12-14/102514983.html",
+          "published": "Sun, 13 Dec 2026 23:00:00 GMT"
+        },
+        {
+          "title": "AI加剧作弊风险 全球考场上演攻防战｜教育观察",
+          "summary": "从教学到评价，全球传统教育体系正承受巨大的变革压力 当地时间2026年12月7日，韩国大邱，庆北女子高中一年级教室内，教师在期末考试开始前，监考老师使用金属探测器检查作弊物品。图：视觉中国 【财新网】 当地时间12月10日，英国资格与考试监管办公室（Ofqual，Office of Qualifications and Examinations Regulation）发布2026年夏季系列考试舞弊",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-14/102514878.html",
+          "published": "Sun, 13 Dec 2026 23:00:00 GMT"
+        },
+        {
+          "title": "财经早知道｜财政部：将适当提高养老金",
+          "summary": "推荐：近1.2万亿元房企纳入化债安排 信用修复仍待破局；英伟达拟调整区域性云厂商供货模式 AI服务器“只租不售”？ 早上好，今天是12月14日星期一。过去24小时，哪些财经新闻对普通人影响更大，未来又有什么焦点事件被市场密切关注，早知道栏目从新闻汇总到快速解读，为你一网打尽。 24小时热点 12月13日上午， 国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密出席二十国集团领导人第二十一",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-14/102514996.html",
+          "published": "Sun, 13 Dec 2026 22:56:16 GMT"
         }
       ]
     },
@@ -105,266 +129,116 @@
       "summary": "",
       "items": [
         {
-          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-          "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 15 # Comments: 1",
+          "title": "Native macOS on OnePlus Pad 2 Pro",
+          "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 69 # Comments: 24",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-          "published": "Sun, 13 Dec 2026 04:34:55 +0000"
+          "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+          "published": "Sun, 13 Dec 2026 21:00:41 +0000"
         },
         {
-          "title": "SSH-only operating system for the Macintosh SE",
-          "summary": "Article URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/ Comments URL: https://news.ycombinator.com/item?id=50872481 Points",
+          "title": "OpenDNS Service Unavailable to Users in Belgium",
+          "summary": "Article URL: https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519 Comments URL: https://news.ycombinator.com/item?id=50881179 Points: 12 ",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-          "published": "Sun, 13 Dec 2026 03:11:46 +0000"
+          "link": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+          "published": "Sun, 13 Dec 2026 21:00:34 +0000"
         },
         {
-          "title": "Unblockable Communication with Gravity [pdf]",
-          "summary": "Article URL: https://arxiv.org/abs/2511.16710 Comments URL: https://news.ycombinator.com/item?id=50872467 Points: 10 # Comments: 4",
+          "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+          "summary": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://arxiv.org/abs/2511.16710",
-          "published": "Sun, 13 Dec 2026 03:09:09 +0000"
+          "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+          "published": "Sun, 13 Dec 2026 21:00:31 +0000"
         },
         {
-          "title": "Where does P-256 live in a passport?",
-          "summary": "Article URL: https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/ Comments URL: https://news.ycombinator.com/item?id=50872367 Points: 20 # Comments: 1",
+          "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+          "summary": "Article URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/ Comments URL: https://news.ycombinator.com/item?id=50880582 Points: 49 # Comments: 4",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
-          "published": "Sun, 13 Dec 2026 02:51:43 +0000"
+          "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+          "published": "Sun, 13 Dec 2026 20:14:45 +0000"
         },
         {
-          "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-          "summary": "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-fro",
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 107 # Comments: 384",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-          "published": "Sun, 13 Dec 2026 01:05:38 +0000"
+          "link": "https://news.ycombinator.com/item?id=50880426",
+          "published": "Sun, 13 Dec 2026 19:58:37 +0000"
         },
         {
-          "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-          "summary": "Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/ Comments URL: https://news.ycombinator.com/item?id=50",
+          "title": "Global Azure Outage",
+          "summary": "Article URL: https://azure.status.microsoft/en-us/status Comments URL: https://news.ycombinator.com/item?id=50880412 Points: 132 # Comments: 25",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-          "published": "Sun, 13 Dec 2026 01:03:29 +0000"
+          "link": "https://azure.status.microsoft/en-us/status",
+          "published": "Sun, 13 Dec 2026 19:57:19 +0000"
         },
         {
-          "title": "Installing PWA just became way easier",
-          "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 114 # Commen",
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 263 # Comments: 119",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-          "published": "Sun, 13 Dec 2026 00:21:40 +0000"
+          "link": "https://gravitylinux.org/blog/m4-release/",
+          "published": "Sun, 13 Dec 2026 19:39:58 +0000"
         },
         {
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 274 # Comments: 144",
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 292 # Comments: 215",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://math.mit.edu/~drew/erh/",
-          "published": "Sat, 12 Dec 2026 22:48:46 +0000"
+          "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "published": "Sun, 13 Dec 2026 19:06:06 +0000"
         },
         {
-          "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-          "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points:",
+          "title": "Google Fi adds Verizon as a second 5G network",
+          "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 135 ",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-          "published": "Sat, 12 Dec 2026 22:26:36 +0000"
+          "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+          "published": "Sun, 13 Dec 2026 18:56:23 +0000"
         },
         {
-          "title": "BMDS – Bare Metal Do Stuff",
-          "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 63 # Comments: 14",
+          "title": "Consider the Lobster (2004) [pdf]",
+          "summary": "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf Comments URL: https://news.ycombinator.com/item?id=50879699 Points: 96 # Comments: 27",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/jthwho/bmds",
-          "published": "Sat, 12 Dec 2026 22:17:45 +0000"
+          "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+          "published": "Sun, 13 Dec 2026 18:50:14 +0000"
         },
         {
-          "title": "I found re-used images in Alzheimer's papers",
-          "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 429 # Comments: 195",
+          "title": "A Language for Nobody",
+          "summary": "Article URL: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/ Comments URL: https://news.ycombinator.com/item?id=50878383 Points: 57 # Comments: 24",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://science.caseyhandmer.com/alzheimers/",
-          "published": "Sat, 12 Dec 2026 21:44:48 +0000"
+          "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+          "published": "Sun, 13 Dec 2026 16:38:05 +0000"
         },
         {
-          "title": "【让历史说话】那就是一场大屠杀，不容置疑！",
-          "summary": "[!--begin:htmlVideoCode--]d0c3b5619424459fb92e5bf36c18e70d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 在日本神奈川县川崎市的明治大学生田校区内，有一座由侵华日军研究设施改建而成的资料馆，这里曾是日军登户研究所所在地。战争期间，登户研究所从事秘密战相关武器和器材的研究开发，涉及毒物、特",
+          "title": "Rust Needs to Decentralize",
+          "summary": "Article URL: https://jyn.dev/rust-needs-to-decentralize/ Comments URL: https://news.ycombinator.com/item?id=50877748 Points: 145 # Comments: 85",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIjgCsPwHm4MWzCJm0uRTt261213.shtml",
-          "published": "Sun, 13 Dec 2026 04:35:38 GMT"
+          "source": "Hacker News",
+          "link": "https://jyn.dev/rust-needs-to-decentralize/",
+          "published": "Sun, 13 Dec 2026 15:46:35 +0000"
         },
         {
-          "title": "“由一代代美中青年接力守护的民间友谊”",
-          "summary": "日前，美国杜立特突袭者子女协会代表及杜立特行动亲历者后代分3批来到浙江衢州。他们走进防空洞、老宅、纪念馆、校园，一次次停下脚步，一次次红了眼眶。 1942年4月18日，美军杜立特中校率领16架B—25轰炸机从位于太平洋的“大黄蜂”号航空母舰起飞，奔袭日本。按原定计划，机队完成轰炸后将飞抵衢州机场集结。但返航途中，通信中断、油料耗尽，大部分机组人员在浙江、江西、安徽等地迫降或跳伞。唯独8号机因燃油消",
+          "title": "9岁学生骨折 在家长群遭接龙驱逐 校方：老师已抑郁",
+          "summary": "2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。 这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女士的排斥。 在学校的斡旋下，同年赫某转入A班。但当年10月11日，因认为新班主任处理纠纷不",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIJmpvxA2nlU9tNczH4sQo261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:48:37 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIxIkqVML5ppgSN7b9BeWN261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:48:09 GMT"
         },
         {
-          "title": "抹不掉的侵略历史罪状，藏不住的再军事化野心",
-          "summary": "新华社北京12月12日电 12月13日，是南京大屠杀死难者国家公祭日。中华儿女深切缅怀30万遇难同胞。 然而，就在前不久，日本长崎市却公布长崎核爆资料馆更新版展陈资料，将有关南京大屠杀的展陈解说文案篡改为“南京事件”。 一边以“核爆受害者”之姿呼吁铭记苦难，一边却在官方展陈中极力淡化自身作为加害者的罪行。这种公然开历史倒车的行径，正是当前日本右翼势力在历史认知问题上顽固拒绝反省的缩影，更是日本政治",
+          "title": "韩国涉毒犯罪年轻化 警方发起专项打击",
+          "summary": "△韩国警察厅（资料图） 韩国警察厅13日宣布，将于14日启动为期三个多月的毒品专项打击行动，重点整治年轻群体涉毒犯罪。 韩国警察厅厅长金钟哲表示，这次专项打击行动将持续至明年3月31日，警方将全力打击毒品犯罪，呼吁民众积极举报相关线索。他说：“毒品不再是局限于特定阶层或场所的问题，而是正以各种形式和手段渗透进人们的日常生活。我们将对涉毒犯罪发动一场全面战争。” 警方介绍，这次专项打击行动将重点加强",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIbviiZrs1PzMVTkTGRJoR261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:46:14 GMT"
-        },
-        {
-          "title": "侵华日军第七三一部队罪证陈列馆开展国家公祭日悼念活动",
-          "summary": "在第十三个南京大屠杀死难者国家公祭日到来之际，为缅怀遇难同胞，侵华日军第七三一部队罪证陈列馆组织开展国家公祭日悼念活动。 上午9时30分，悼念活动在馆内“特别移送”展厅举行。参加本次活动的有陈列馆全体工作人员、受邀嘉宾以及志愿者、青年学生代表，共计约100人。全体人员整齐肃立，为在日本侵华战争中遇难的无辜同胞默哀。默哀结束后，大家依次缓步上前敬献鲜花，以朴素庄重的方式寄托哀思，深切缅怀逝去同胞。 ",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIomzO36HOWwkdfVF0DE3H261213.shtml",
-          "published": "Sun, 13 Dec 2026 02:16:05 GMT"
-        },
-        {
-          "title": "【8点见】2027年居民医保个人缴费标准公布",
-          "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·暴雪蓝色预警！中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应。 ·2027年居民医保个人缴费标准明确为400元，在财政补助持续增长的同时，实现居民医保个人缴费最低标准三年不涨。 ·国家医保局：支持医保个账资金购买符合条件的商保产品。 ·中国人民银行公告：定于2027年1月5日发行2027年贺岁普通纪念币和纪念",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIC3g6SxTEYx2h4QRfeFlj261212.shtml",
-          "published": "Sun, 13 Dec 2026 00:00:46 GMT"
-        },
-        {
-          "title": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡",
-          "summary": "也门海岸警卫队12日发表声明说，胡塞武装当天下午袭击其位于亚丁市塔瓦希区的总部及巡逻艇码头，造成人员伤亡和“严重财产损失”。 声明说，也门海岸警卫队此前拦截并扣押一艘涉嫌关联走私网络的船只。该走私网络涉嫌向胡塞武装走私燃料、武器、军事装备和导弹零部件。 一名也门政府消息人士12日表示，胡塞武装当天对也门海岸警卫队总部的袭击造成4名士兵死亡、7名士兵受伤，另有2人失踪。另据亚丁当地一名安全部门消息人",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTICr9I5O1Ss584AjUVJRXf261213.shtml",
-          "published": "Sat, 12 Dec 2026 22:38:24 GMT"
-        },
-        {
-          "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
-          "summary": "当地时间12日，伊朗伊斯兰革命卫队宣布，一架美军MQ-9无人机被识别、拦截并击落。事件发生时，该无人机侵入了伊朗位于布什尔以南的领空。 伊朗伊斯兰革命卫队警告称，伊朗领空是该国武装力量的“红线”，任何敌方飞行器对该领空的侵犯或违规进入，都将遭到坚决的防空反击。（总台记者 李健南）",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTI5Nh6HBvrOGS0nG58qBct261213.shtml",
-          "published": "Sat, 12 Dec 2026 22:34:56 GMT"
-        },
-        {
-          "title": "特朗普签署短期拨款法案 避免美国政府停摆",
-          "summary": "△美国总统特朗普（资料图） 当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。 美国国会参议院11日晚在午夜拨款截止期限前数小时通过该法案。随着民主党在11月中期选举中赢得国会两院多数席位，新一轮政府拨款谈判将在民主党掌控国会后展开。 根据该法案，美国退伍军人事务部、军事建设项目及国会立法部门将获得本财年全年拨款，其余政府",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIcYBrpMh1HlJ6efU8ceiC261213.shtml",
-          "published": "Sat, 12 Dec 2026 22:33:08 GMT"
-        },
-        {
-          "title": "从凯撒到奥古斯都｜日耳曼人早年那些事⑦",
-          "summary": "公元前44年3月15日，凯撒出席元老院会议，刚踏进会场，就被元老布鲁图斯拔剑相向，其他同谋的十多位元老也一拥而上。凯撒身中23剑，当场身亡。年仅18岁的养子屋大维从希腊返回罗马，正式成为凯撒的继承人 凯撒遇刺（法国画家热罗姆，1867年油画）。图片来源：Jean-Léon Gérôme, Walters Art Museum, Public Domain, via Wikimedia Common",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-13/102514927.html",
-          "published": "Sun, 13 Dec 2026 01:42:07 GMT"
-        }
-      ]
-    },
-    {
-      "name": "教育 / 升学",
-      "summary": "",
-      "items": [
-        {
-          "title": "“维爱同行”公益行云南站：优质医疗资源下沉惠及当地群众",
-          "summary": "[!--begin:htmlVideoCode--]12613a5835ff41c29b5113fdb40e1ac3,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 12月11日，“维爱同行”公益行全国义诊活动在北京大学肿瘤医院云南医院（云南省肿瘤医院自贸医院）举行。时值国家肿瘤区域医疗中心建设项目新院区开诊一周年，本次义诊特邀北京大学肿瘤医院专家团队坐诊，聚",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIGgdVqVaTNWBBXXfIpPlt261213.shtml",
-          "published": "Sun, 13 Dec 2026 05:02:00 GMT"
-        },
-        {
-          "title": "北京专项整治网约车“臭车” 从只罚到奖惩并举 能否破解老难题？",
-          "summary": "入冬以来，不少网友晒出自己打到“臭车”的经历：车门一开，迎面而来的往往不是暖风，而是一股说不清道不明的味道。为了躲开它，还有人总结出“自救指南”：上车前先看司机评价，上车后礼貌沟通开窗。 近日，北京市交通委指导多家网约车平台开展冬季车内异味治理，把改善车内环境与保障司机权益一体考虑。各平台提出了哪些治理举措？“臭车”整改难的老问题能否迎来破解？ 冬季打车时，车内气味是乘客最直接的感受。车门一开，味",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIGwagEH5QJSyz9ePz5Z40261213.shtml",
-          "published": "Sun, 13 Dec 2026 04:46:25 GMT"
-        },
-        {
-          "title": "菲律宾发生运钞车劫案",
-          "summary": "据菲律宾方面13日消息，该国甲米地省日前发生一起运钞车劫案，7名武装人员劫持运钞车并抢走大约2亿菲律宾比索（约合312万美元）的现金，目前案件正在调查中。 据悉，被抢运钞车属于当地一家专业安保运输公司。初步调查显示，运钞工作人员10日晚在押运途中将车停在一处商场旁，随后去就餐，返回车辆时遭不明身份武装人员劫持。劫匪在抢走上述金额现金后，释放了运钞车工作人员。 菲律宾警方称，目前当地警方已调取沿途监",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTISvi51hksD1Ak2s39lA01261213.shtml",
-          "published": "Sun, 13 Dec 2026 04:36:26 GMT"
-        },
-        {
-          "title": "【让历史说话】那就是一场大屠杀，不容置疑！",
-          "summary": "[!--begin:htmlVideoCode--]d0c3b5619424459fb92e5bf36c18e70d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 在日本神奈川县川崎市的明治大学生田校区内，有一座由侵华日军研究设施改建而成的资料馆，这里曾是日军登户研究所所在地。战争期间，登户研究所从事秘密战相关武器和器材的研究开发，涉及毒物、特",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIjgCsPwHm4MWzCJm0uRTt261213.shtml",
-          "published": "Sun, 13 Dec 2026 04:35:38 GMT"
-        },
-        {
-          "title": "“由一代代美中青年接力守护的民间友谊”",
-          "summary": "日前，美国杜立特突袭者子女协会代表及杜立特行动亲历者后代分3批来到浙江衢州。他们走进防空洞、老宅、纪念馆、校园，一次次停下脚步，一次次红了眼眶。 1942年4月18日，美军杜立特中校率领16架B—25轰炸机从位于太平洋的“大黄蜂”号航空母舰起飞，奔袭日本。按原定计划，机队完成轰炸后将飞抵衢州机场集结。但返航途中，通信中断、油料耗尽，大部分机组人员在浙江、江西、安徽等地迫降或跳伞。唯独8号机因燃油消",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIJmpvxA2nlU9tNczH4sQo261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:48:37 GMT"
-        },
-        {
-          "title": "从“练得好”到“教得好”，这场研修全面赋能！",
-          "summary": "砺剑先砺师，强训先强教 警务实战训练，教官是关键 日前 中国人民公安大学举办 警务实战教官研修班（第五期） 来自全国公安机关、公安院校和 人民法院司法警察部门的 105名警务实战教官、业务骨干开展研修 政治引领铸魂、实战实训砺能、教学相长强教 为助力提升公安机关新质战斗力注入强劲动能 政治引领，五个模块科学施训 研修班以“提升实战教学水平，锻造高素质教官队伍”为目标，围绕习近平总书记关于新时代公安",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIrh6aEf59gnhYHwRfpIFo261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:09:07 GMT"
-        },
-        {
-          "title": "一字之差，优惠力度更大！福建平潭主岛实施货物“一线”放开“二线”管住",
-          "summary": "[!--begin:htmlVideoCode--]93cada2aada24c78b6a4152feb3d1c96,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 经国务院同意，财政部、海关总署、税务总局近日联合印发通知，自2027年1月1日起，福建平潭主岛实施货物“一线”放开、“二线”管住的税收政策。 政策明确，福建平潭主岛与中华人民共和国关",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIWO78awUWBVYEoQBDoUId261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:03:07 GMT"
-        },
-        {
-          "title": "跟着冰雪“热力图”沉浸式“追雪游” 玩法上“新”引爆冬日消费热潮",
-          "summary": "[!--begin:htmlVideoCode--]4665afcb90874ee6bee607a84b20b752,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 入冬以来，北方多地持续打造新场景、新业态，带动冰雪旅游持续升温。 近日，多项高规格冰雪赛事在河北崇礼举行，专业运动员的精彩对决，引来不少滑雪爱好者一边观赛、一边体验滑雪。 这个新雪季",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIuoBhLFnM52Ng3q21fyql261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:02:56 GMT"
-        },
-        {
-          "title": "“冰淇淋小番茄”走红网络 味道如何 育种家们都做了什么",
-          "summary": "听到“冰淇淋小番茄”，您想尝一口吗？最近，这种口感软糯绵密、吃起来像冰激凌一样的小番茄在社交媒体上火了，光听名字就让人忍不住想试试。其实，如今市面上的小番茄早已琳琅满目，颜色五花八门，口感也越来越丰富。 那么，冰淇淋小番茄究竟是怎么培育出来的？小番茄未来还能变出什么新花样？ 线上购物平台的“冰淇淋小番茄” 当我们在不停寻找大番茄小时候的味道时，会发现市场上小番茄的种类越来越多。 颜色上，有鲜红、深",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTImGnZOZDdVtNv89uVv3Du261213.shtml",
-          "published": "Sun, 13 Dec 2026 02:00:22 GMT"
-        },
-        {
-          "title": "浙江绍兴越城区仓桥直街：古韵新潮相得益彰",
-          "summary": "【文化中国行】 光明日报记者 刘习 陆健 粉墙黛瓦林立、青石板路交错，乌篷船摇曳，荡起层层涟漪。河两岸，会稽音声声入耳，共同交织成一幅烟火氤氲的水乡生活画卷。行走在浙江省绍兴市越城区仓桥直街，目之所及，皆是斑驳古意，想象中的江南景象就在眼前，让人不时有种“穿越”之感。 浙江绍兴市越城区仓桥直街水上戏曲表演。图片由浙江绍兴市越城区委宣传部提供 “留人、见物、有生活，正是我们所追求的古城、古街保护目标",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIrQT3nJpaQZBD6FoNxtwv261213.shtml",
-          "published": "Sun, 13 Dec 2026 00:22:42 GMT"
-        },
-        {
-          "title": "“减肥针致失明”是真的吗 使用这类药物要注意什么",
-          "summary": "前几天，“减肥针或致永久失明”冲上热搜。记者查了原文，问了专家： 使用GLP-1类药物可能增加一种罕见眼病的发生风险，而这种眼病严重时可能造成永久性视力损伤。但这并不代表使用这类药物就一定会失明。 临床数据显示，接受GLP-1 RA治疗的患者，这类罕见眼病的发生率为每10万人年6.4例；接受安慰剂的对照组，则为每10万人年3.8例。发生率略有升高，但极为罕见。真正需要重视的是，这种眼病一旦发生，可",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIys5niladOxZ2mspy6Nr6261213.shtml",
-          "published": "Sat, 12 Dec 2026 23:04:54 GMT"
-        },
-        {
-          "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
-          "summary": "央视网消息： 据“中国驻塞尔维亚大使馆”微信公众号消息，塞尔维亚当地时间12月12日凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。 中国驻塞尔维亚大使馆迅速启动应急处置机制，紧急",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIMGxt5wRlfQb7kTNBGoTd261213.shtml",
-          "published": "Sat, 12 Dec 2026 22:23:42 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIjbZ995nwwNXWqFJB9BxX261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:36:56 GMT"
         }
       ]
     },
@@ -373,116 +247,90 @@
       "summary": "",
       "items": [
         {
-          "title": "国际人士瞩目中央经济工作会议为世界发展注入稳定性",
-          "summary": "新华社北京12月12日电（记者杜静 俞懋峰）中央经济工作会议日前在北京闭幕，会议释放的鲜明信号牵动世界目光。国际人士认为，会议对当前经济形势的判断客观务实，提出的工作要求方向明确，将进一步坚定发展信心、稳定发展预期。在变乱交织的世界中，持续保持定力、不断积聚发展动能的中国本身，就是世界经济的稳定力量和机遇所在。 以良好开局稳定预期 从机械臂翻转的智能车间，到货轮穿梭的港口码头，从烟火升腾的特色消费",
+          "title": "推动经济转型发展 加快建设现代化产业体系",
+          "summary": "[!--begin:htmlVideoCode--]c0ba3074e99041f4a830c27ee619712d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 当前，我国正加快构建以先进制造业为骨干的现代化产业体系，巩固壮大实体经济根基。无论是传统产业的优化提升，还是新兴产业和未来产业的培育壮大，各个领域都在朝着智能化、绿色化、融合化的方向",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIqtHFYozwllV0meIpm1T7261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:49:02 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIPb6kK5dQC2a2MrT5vQSh261214.shtml",
+          "published": "Sun, 13 Dec 2026 23:02:22 GMT"
         },
         {
-          "title": "“为世界共同繁荣注入更多正能量”",
-          "summary": "在习近平主席即将出席二十国集团领导人第二十一次峰会之际，非盟委员会前副主席姆温查接受本报记者专访并表示，从通过高质量共建“一带一路”助力非洲夯实发展根基，到率先支持非盟加入二十国集团，再到携手广大发展中国家推动全球治理改革，中国始终站在全球南方一边，以实打实的行动为发展中国家争取发展权益、拓宽发展空间。 二十国集团是多边主义的重要平台。姆温查认为，全球经济正面临能源、粮食、供应链多重压力，没有任何",
+          "title": "“六张网”上的中国",
+          "summary": "[!--begin:htmlVideoCode--]10676be587e9421595b95b5e0ad845ad,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： “六张网”纳入国家顶层部署，出自2026年4月28日中央政治局会议，会议明确提出加强水网、新型电网、算力网、新一代通信网、城市地下管网、物流网规划建设。据国家发展改革委初步估算，20",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIMQOwXWqIHLwKou34OGdv261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:46:17 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIteAiTgUuJydNuuTpVrJK261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:53:45 GMT"
         },
         {
-          "title": "跟着冰雪“热力图”沉浸式“追雪游” 玩法上“新”引爆冬日消费热潮",
-          "summary": "[!--begin:htmlVideoCode--]4665afcb90874ee6bee607a84b20b752,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 入冬以来，北方多地持续打造新场景、新业态，带动冰雪旅游持续升温。 近日，多项高规格冰雪赛事在河北崇礼举行，专业运动员的精彩对决，引来不少滑雪爱好者一边观赛、一边体验滑雪。 这个新雪季",
+          "title": "在实践中总结经验、把握规律",
+          "summary": "（一） “要因地制宜发展新质生产力”“促进经济实现质的有效提升和量的合理增长”…… 日前举行的中央经济工作会议全面部署2027年经济工作，进一步深化了我们党对经济工作的规律性认识。 认识规律、尊重规律、运用规律，是我们党治国理政的宝贵经验，是习近平新时代中国特色社会主义思想一以贯之的方法论。 《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》要求：“推动干部在实践中总结经验、把握规律，增强",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIuoBhLFnM52Ng3q21fyql261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:02:56 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIrbEPXGpoTgv0crF6BR35261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:52:18 GMT"
         },
         {
-          "title": "定调2027，技术惠民、科技向善 让百姓享受科技发展红利",
-          "summary": "[!--begin:htmlVideoCode--]8d743cc0dac4459295beb2f9b6ace2df,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中央经济工作会议日前在北京举行，会议提出要聚焦群众急难愁盼，扎实办好民生实事，在高质量发展中扎实推进共同富裕，其中对于如何稳就业、促进资本市场平稳健康发展等都有具体的部署。 稳就业就",
+          "title": "深入推进“人工智能+”行动！2027年应用普及率将超70%→",
+          "summary": "[!--begin:htmlVideoCode--]b0dfd4f68e9c4e7298844021397c76e6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 中央经济工作会议提出，深入推进“人工智能+”行动。按照国务院《关于深入实施“人工智能+”行动的意见》， 到2027年，人工智能将与科技、产业、消费、民生、治理、全球合作等6大重点领域广泛深度融合，",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIgltPX7OWKzUXSImAKqbi261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:02:25 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTI4zfR4miNiQbmIEbuIvce261213.shtml",
+          "published": "Sun, 13 Dec 2026 18:07:15 GMT"
         },
         {
-          "title": "2027年哪些新惠民举措持续减轻百姓医药负担？ | 解读梳理→",
-          "summary": "[!--begin:htmlVideoCode--]35a322b906dd479b941aa1702d5c4459,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月12日，2026年全国医疗保障工作会议召开。2026年的医保“成绩单”怎么样？2027年将有哪些新的惠民举措持续减轻百姓医药负担？ 医保药品持续扩容 数量创新高 2026年，全",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTI9PBytDe1G9qKIIKslgrO261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:02:12 GMT"
-        },
-        {
-          "title": "“冰淇淋小番茄”走红网络 味道如何 育种家们都做了什么",
-          "summary": "听到“冰淇淋小番茄”，您想尝一口吗？最近，这种口感软糯绵密、吃起来像冰激凌一样的小番茄在社交媒体上火了，光听名字就让人忍不住想试试。其实，如今市面上的小番茄早已琳琅满目，颜色五花八门，口感也越来越丰富。 那么，冰淇淋小番茄究竟是怎么培育出来的？小番茄未来还能变出什么新花样？ 线上购物平台的“冰淇淋小番茄” 当我们在不停寻找大番茄小时候的味道时，会发现市场上小番茄的种类越来越多。 颜色上，有鲜红、深",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTImGnZOZDdVtNv89uVv3Du261213.shtml",
-          "published": "Sun, 13 Dec 2026 02:00:22 GMT"
-        },
-        {
-          "title": "一见·聚焦发展，“G20时间”的中国声音",
-          "summary": "应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。 [!--begin:htmlVideoCode--]294c3567ced248b7a13f73c4917fee35,6,1,9:16,newPlayer[!--end:htmlVideoCode--] 10年前，G20杭州峰会，“首次将发展议题放到宏观经济政策协调的中心位置”。中国将",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIET0T4RSxDmfmOq4f0xnn261213.shtml",
-          "published": "Sun, 13 Dec 2026 00:42:58 GMT"
-        },
-        {
-          "title": "【8点见】2027年居民医保个人缴费标准公布",
-          "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·暴雪蓝色预警！中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应。 ·2027年居民医保个人缴费标准明确为400元，在财政补助持续增长的同时，实现居民医保个人缴费最低标准三年不涨。 ·国家医保局：支持医保个账资金购买符合条件的商保产品。 ·中国人民银行公告：定于2027年1月5日发行2027年贺岁普通纪念币和纪念",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIC3g6SxTEYx2h4QRfeFlj261212.shtml",
-          "published": "Sun, 13 Dec 2026 00:00:46 GMT"
-        },
-        {
-          "title": "从“一线”放宽到“一线”放开 平潭开放融合增加新动力",
-          "summary": "6月30日，在福建平潭海域拍摄的海上风电场和陆上风电场。新华社记者 林善传 摄 新华社福州12月12日电 题：从“一线”放宽到“一线”放开 平潭开放融合增加新动力 新华社记者李慧颖、宓盈婷 财政部、海关总署和税务总局11日联合发布通知，优化调整平潭综合实验区货物进出口税收政策，从2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。 根据通知，平潭主岛与中华人民共和国关境外其",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIRSyffqN8Nva1qaJquGoL261213.shtml",
-          "published": "Sat, 12 Dec 2026 23:20:40 GMT"
-        },
-        {
-          "title": "定调2027 中国经济这样干",
-          "summary": "[!--begin:htmlVideoCode--]8d743cc0dac4459295beb2f9b6ace2df,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中央经济工作会议日前在北京举行，会议提出要聚焦群众急难愁盼，扎实办好民生实事，在高质量发展中扎实推进共同富裕，其中对于如何稳就业、促进资本市场平稳健康发展等都有具体的部署。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIz4BRSbJOz5vQxwXLSZV3261213.shtml",
-          "published": "Sat, 12 Dec 2026 23:04:32 GMT"
-        },
-        {
-          "title": "直面陌生彼岸，重新学习如何生存｜带着问题去读书",
-          "summary": "所谓“直面陌生彼岸”，从来不是一句浪漫的口号，而是要真刀真枪地在法律的刀尖上，重新学习如何生存 【 前记：《远行》是一部人文经济纪实作品，以作者从央视主持人到内容创业者、再到海外重新出发的经历为主线，记录他在职业转型、创业探索与跨文化生活中的真实见闻。书中不只写个人选择，也写时代变化：全球商业秩序的调整、跨境从业者的处境、供应链与市场的重构，以及普通人在不确定环境中如何重新定位自己。 】 过去几年",
+          "title": "报告料未来五年全球岗位净增，但转岗很难",
+          "summary": "AI是创造和替代就业岗位的最大单项因素，但带来的净增岗位仅约40万个；从绝对数量看，增量主要来自实体经济和照护经济领域的一线岗位，人口老龄化是推动照护类岗位增长的重要因素之一 医疗健康养老服务中心的工作人员正在照护老人。未来五年，人口老龄化是推动照护类岗位增长的重要因素之一。图：视觉中国 【财新网】 雇主预计未来五年新增就业岗位将多于被替代的岗位，但许多劳动者将缺乏转入新岗位所需的技能或途径。AI",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-13/102514935.html",
-          "published": "Sun, 13 Dec 2026 03:30:08 GMT"
+          "link": "https://www.caixin.com/2026-12-14/102514983.html",
+          "published": "Sun, 13 Dec 2026 23:00:00 GMT"
         },
         {
-          "title": "34家出险房企近1.2万亿元纳入化债安排 信用修复仍待破局",
-          "summary": "多家房企完成重组后再度违约，发债新规对仍处持续违约状态的房企作用有限 【财新网】 自2021年下半年房地产行业爆发债务危机以来，大型出险房企累计纳入化债安排的债务规模已接近1.2万亿元。上海易居房地产研究院在12月11日晚间发布的报告显示，34家大型出险房企已公开明确的化债金额合计为11945亿元，其中包括境内2950亿元，占25%；境外1267亿美元，约合人民币约8995亿元，占75%。 该报告",
+          "title": "财经早知道｜财政部：将适当提高养老金",
+          "summary": "推荐：近1.2万亿元房企纳入化债安排 信用修复仍待破局；英伟达拟调整区域性云厂商供货模式 AI服务器“只租不售”？ 早上好，今天是12月14日星期一。过去24小时，哪些财经新闻对普通人影响更大，未来又有什么焦点事件被市场密切关注，早知道栏目从新闻汇总到快速解读，为你一网打尽。 24小时热点 12月13日上午， 国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密出席二十国集团领导人第二十一",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-13/102514931.html",
-          "published": "Sun, 13 Dec 2026 02:05:45 GMT"
+          "link": "https://finance.caixin.com/2026-12-14/102514996.html",
+          "published": "Sun, 13 Dec 2026 22:56:16 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "9岁学生骨折 在家长群遭接龙驱逐 校方：老师已抑郁",
+          "summary": "2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。 这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女士的排斥。 在学校的斡旋下，同年赫某转入A班。但当年10月11日，因认为新班主任处理纠纷不",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIxIkqVML5ppgSN7b9BeWN261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:48:09 GMT"
         },
         {
-          "title": "中国车企在欧盟进入本地化阶段 合规能力将面临大考",
-          "summary": "欧委会明确要求，中资企业不仅需要投资欧洲，还需要深度嵌入欧洲产业生态 【财新网】 中资企业在欧洲推进本地化，已是欧盟政策压力、竞争格局与自身战略需求三重力量共同驱动下的必然选择。欧洲当地时间12月11日，欧盟中国商会在《中国企业在欧盟发展报告2026/2027》中作出上述判断。 中国车企也不例外。2024年10月，欧盟委员会（下称“欧委会”）开始对中国产电动汽车加征反补贴关税，期限为五年。2026",
+          "title": "韩国涉毒犯罪年轻化 警方发起专项打击",
+          "summary": "△韩国警察厅（资料图） 韩国警察厅13日宣布，将于14日启动为期三个多月的毒品专项打击行动，重点整治年轻群体涉毒犯罪。 韩国警察厅厅长金钟哲表示，这次专项打击行动将持续至明年3月31日，警方将全力打击毒品犯罪，呼吁民众积极举报相关线索。他说：“毒品不再是局限于特定阶层或场所的问题，而是正以各种形式和手段渗透进人们的日常生活。我们将对涉毒犯罪发动一场全面战争。” 警方介绍，这次专项打击行动将重点加强",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-13/102514918.html",
-          "published": "Sun, 13 Dec 2026 00:19:46 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIjbZ995nwwNXWqFJB9BxX261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:36:56 GMT"
         },
         {
-          "title": "首笔债券二次展期未获通过 万科称将研究完善举措继续沟通",
-          "summary": "2026年12月3日披露的二次展期条款不如首次展期。万科此次持有人会议表决结果基本在市场预期之内 【财新网】 万科集团（000002.SZ/02202.HK，下称“万科”）首笔债券二次展期遭遇波折。2026年12月11日，该公司通过主承销商向“22万科MTN004”的债券持有人披露持有人会议决议。公告显示，已有足额持有人投票，允许“22万科MTN004”设置30个工作日的宽限期。但“22万科MTN",
+          "title": "如何推进“四个农业” 三位院士用科研实践作答",
+          "summary": "如何推进“四个农业”？ 第五届“金扁担”农业现代化论坛上 三位中国工程院院士 用科研实践作答 [!--begin:htmlVideoCode--]f3645fd9661541ee8f4c0eb0a47c1633,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 喻景权院士扎根新疆戈壁 攻坚番茄品种改良 做强科技农业 邹学校院士深耕辣椒育种三十载 以良种提品质、以",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIAAZz65mMpGMAVjRiWXhP261213.shtml",
+          "published": "Sun, 13 Dec 2026 16:51:22 GMT"
+        },
+        {
+          "title": "AI加剧作弊风险 全球考场上演攻防战｜教育观察",
+          "summary": "从教学到评价，全球传统教育体系正承受巨大的变革压力 当地时间2026年12月7日，韩国大邱，庆北女子高中一年级教室内，教师在期末考试开始前，监考老师使用金属探测器检查作弊物品。图：视觉中国 【财新网】 当地时间12月10日，英国资格与考试监管办公室（Ofqual，Office of Qualifications and Examinations Regulation）发布2026年夏季系列考试舞弊",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-13/102514915.html",
-          "published": "Sun, 13 Dec 2026 00:12:34 GMT"
+          "link": "https://www.caixin.com/2026-12-14/102514878.html",
+          "published": "Sun, 13 Dec 2026 23:00:00 GMT"
         }
       ]
     },
@@ -491,26 +339,12 @@
       "summary": "",
       "items": [
         {
-          "title": "抹不掉的侵略历史罪状，藏不住的再军事化野心",
-          "summary": "新华社北京12月12日电 12月13日，是南京大屠杀死难者国家公祭日。中华儿女深切缅怀30万遇难同胞。 然而，就在前不久，日本长崎市却公布长崎核爆资料馆更新版展陈资料，将有关南京大屠杀的展陈解说文案篡改为“南京事件”。 一边以“核爆受害者”之姿呼吁铭记苦难，一边却在官方展陈中极力淡化自身作为加害者的罪行。这种公然开历史倒车的行径，正是当前日本右翼势力在历史认知问题上顽固拒绝反省的缩影，更是日本政治",
+          "title": "9岁学生骨折 在家长群遭接龙驱逐 校方：老师已抑郁",
+          "summary": "2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。 这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女士的排斥。 在学校的斡旋下，同年赫某转入A班。但当年10月11日，因认为新班主任处理纠纷不",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIbviiZrs1PzMVTkTGRJoR261213.shtml",
-          "published": "Sun, 13 Dec 2026 03:46:14 GMT"
-        }
-      ]
-    },
-    {
-      "name": "哲学",
-      "summary": "",
-      "items": [
-        {
-          "title": "北京：中国国家博物馆展出清代点翠簪饰展品",
-          "summary": "北京：中国国家博物馆展出清代点翠簪饰展品 这是点翠鹦哥架簪。 近日，中国国家博物馆展出多件清代点翠镶宝发簪、钗饰，包含点翠鹦哥架簪、点翠镶珠宝花蝶钗、点翠镶宝凤穿花钗等馆藏文物，展现古代点翠技艺与传统首饰美学。视觉中国 北京：中国国家博物馆展出清代点翠簪饰展品 这是点翠镶宝凤穿花钗。 近日，中国国家博物馆展出多件清代点翠镶宝发簪、钗饰，包含点翠鹦哥架簪、点翠镶珠宝花蝶钗、点翠镶宝凤穿花钗等馆藏文物",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://photo.cctv.com/2026/12/13/PHOANmdQedwd8D1cl6yYXx0D261213.shtml",
-          "published": "Sun, 13 Dec 2026 02:00:44 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIxIkqVML5ppgSN7b9BeWN261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:48:09 GMT"
         }
       ]
     },
@@ -519,26 +353,27 @@
       "summary": "",
       "items": [
         {
-          "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
-          "summary": "央视网消息： 据“中国驻塞尔维亚大使馆”微信公众号消息，塞尔维亚当地时间12月12日凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。 中国驻塞尔维亚大使馆迅速启动应急处置机制，紧急",
+          "title": "塞尔维亚军工厂爆炸事故已致14人遇难 现场趋稳 灭火仍在持续",
+          "summary": "当地时间13日，塞尔维亚方面发布消息称，该国军工厂爆炸事故遇难人数已升至14人。事故现场正趋于稳定，灭火工作仍在继续。 塞尔维亚已就此次事故启动调查，但尚未公布调查结果。 目前，事故现场的搜救工作和受灾居民安置工作仍在进行，塞多地民众开始为受灾居民募集应急物资。 事故已致14人死亡 1700余人受伤 综合塞尔维亚官方此前通报以及塞看守政府内务部长达契奇13日晚在记者会上最新公布的消息， 巴里奇“第",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/13/ARTIMGxt5wRlfQb7kTNBGoTd261213.shtml",
-          "published": "Sat, 12 Dec 2026 22:23:42 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTI46XAsS2Gj0POcrgDJjo1261214.shtml",
+          "published": "Sun, 13 Dec 2026 22:35:41 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 60,
-    "total_collected": 45,
-    "sources": 4,
+    "total_items": 40,
+    "total_collected": 28,
+    "sources": 5,
     "source_list": [
-      "BBC中文",
       "Hacker News",
+      "TechCrunch",
+      "The Verge",
       "央视新闻",
       "财新网"
     ],
-    "domains": 7
+    "domains": 6
   }
 }
