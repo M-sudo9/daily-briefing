@@ -1,126 +1,102 @@
 {
-  "id": "2026-12-13-23",
-  "datetime": "2026-12-13 23:33:25",
-  "date": "2026-12-13",
-  "time": "23:33",
-  "period": "晚间",
-  "summary": "本期采集 28 篇文章，来自 5 个信息源，覆盖 6 个领域，精选 40 条摘要",
+  "id": "2026-12-14-12",
+  "datetime": "2026-12-14 12:56:46",
+  "date": "2026-12-14",
+  "time": "12:56",
+  "period": "下午",
+  "summary": "本期采集 46 篇文章，来自 5 个信息源，覆盖 7 个领域，精选 59 条摘要",
   "domains": [
     {
       "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "Native macOS on OnePlus Pad 2 Pro",
-          "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 69 # Comments: 24",
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 204 # Comments: 15",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-          "published": "Sun, 13 Dec 2026 21:00:41 +0000"
+          "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "published": "Mon, 14 Dec 2026 11:52:31 +0000"
         },
         {
-          "title": "OpenDNS Service Unavailable to Users in Belgium",
-          "summary": "Article URL: https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519 Comments URL: https://news.ycombinator.com/item?id=50881179 Points: 12 ",
+          "title": "TortillaGit: TortoiseGit for Everyone!",
+          "summary": "Article URL: https://tortillagit.org Comments URL: https://news.ycombinator.com/item?id=50885546 Points: 50 # Comments: 63",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
-          "published": "Sun, 13 Dec 2026 21:00:34 +0000"
+          "link": "https://tortillagit.org",
+          "published": "Mon, 14 Dec 2026 05:10:43 +0000"
         },
         {
-          "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-          "summary": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-          "published": "Sun, 13 Dec 2026 21:00:31 +0000"
-        },
-        {
-          "title": "AI is writing the equivalent of the public internet every 15 days",
-          "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 292 # Comments: 215",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-          "published": "Sun, 13 Dec 2026 19:06:06 +0000"
-        },
-        {
-          "title": "Claude users’ biggest request is AI safety",
-          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-          "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-          "published": "Sun, 13 Dec 2026 19:33:17 +0000"
-        },
-        {
-          "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-          "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-          "published": "Sun, 13 Dec 2026 17:05:00 +0000"
-        },
-        {
-          "title": "There’s more to the AI viking slop that’s circulating the internet",
-          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-          "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-          "published": "Sun, 13 Dec 2026 16:00:00 +0000"
-        },
-        {
-          "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-          "summary": "Nintendo Switch Sports Resort features a variety of games that use the console’s motion controls, such as thumb wrestling. | Image: Nintendo If you’re looking for last-minute deals on Nintendo games a",
+          "title": "The best games of 2026",
+          "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI -shaped shadow descended over the industry and much of pop culture. Since then, it's been",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-          "published": "2026-12-13T10:34:23-05:00"
+          "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+          "published": "2026-12-14T07:00:00-05:00"
+        },
+        {
+          "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+          "summary": "Xbox moderation didn’t like GTA 6’s tits and ass. | Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity af",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+          "published": "2026-12-14T05:36:50-05:00"
         },
         {
           "title": "我国加速推进人工智能赋能科学研究",
-          "summary": "[!--begin:htmlVideoCode--]e1dd941845004eeba2589c5831035537,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 当前，人工智能前沿技术的快速突破正加速其在科研各领域的深度应用。我国持续强化顶层部署、统筹研发力量、拓展科研场景，助力人工智能改变科研范式，为科学研究注入新动能。",
+          "summary": "[!--begin:htmlVideoCode--]cf67f8457edb45f388fdc6e372ae5ffb,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：当前，人工智能前沿技术的快速突破正加速其在科研各领域的深度应用。我国持续强化顶层部署、统筹研发力量、拓展科研场景，助力人工智能改变科研范式，为科学研究注入新动能。 在中科",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTICMzeDHnul4obFn9IJ8wM261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:58:46 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTI5JZWny1JGgBGj9RTsuOj261214.shtml",
+          "published": "Mon, 14 Dec 2026 12:06:25 GMT"
         },
         {
-          "title": "“六张网”上的中国",
-          "summary": "[!--begin:htmlVideoCode--]10676be587e9421595b95b5e0ad845ad,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： “六张网”纳入国家顶层部署，出自2026年4月28日中央政治局会议，会议明确提出加强水网、新型电网、算力网、新一代通信网、城市地下管网、物流网规划建设。据国家发展改革委初步估算，20",
+          "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+          "summary": "中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作，指引中国经济航船始终沿着正确方向稳步前进。 当前经济形势怎么看？明年经济工作如何推进？聚焦舆论热点关切，中央财办有关负责同志会后第一时间接受中央主要媒体采访，通过十问十答深入解读中央经济工作会议精神。 一问：“十五五”开局之年中国经济运行总体态势如何？",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIteAiTgUuJydNuuTpVrJK261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:53:45 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTI31BEx0TlU4s12T8IFb7l261214.shtml",
+          "published": "Mon, 14 Dec 2026 10:49:51 GMT"
         },
         {
-          "title": "深入推进“人工智能+”行动！2027年应用普及率将超70%→",
-          "summary": "[!--begin:htmlVideoCode--]b0dfd4f68e9c4e7298844021397c76e6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 中央经济工作会议提出，深入推进“人工智能+”行动。按照国务院《关于深入实施“人工智能+”行动的意见》， 到2027年，人工智能将与科技、产业、消费、民生、治理、全球合作等6大重点领域广泛深度融合，",
+          "title": "博物馆成青少年“第二课堂” 实景研学塑造“大思政课”",
+          "summary": "今年以来，“强国复兴有我”群众性主题宣传教育活动在全国各地火热开展，主题丰富、形式多样的宣教活动引导人们弘扬主流价值、厚植家国情怀。在北京，随着“博识铸魂”活动的持续推进，7家红色展馆面向中小学生开展常态化主题研学，将博物馆打造成青少年的“第二课堂”。 [!--begin:htmlVideoCode--]3480817e484f48979824ac4018fcbde5,0,1,16:9,newPl",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTI4zfR4miNiQbmIEbuIvce261213.shtml",
-          "published": "Sun, 13 Dec 2026 18:07:15 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIYGCKAOCRhp9xchSVpUWd261214.shtml",
+          "published": "Mon, 14 Dec 2026 05:11:08 GMT"
         },
         {
-          "title": "报告料未来五年全球岗位净增，但转岗很难",
-          "summary": "AI是创造和替代就业岗位的最大单项因素，但带来的净增岗位仅约40万个；从绝对数量看，增量主要来自实体经济和照护经济领域的一线岗位，人口老龄化是推动照护类岗位增长的重要因素之一 医疗健康养老服务中心的工作人员正在照护老人。未来五年，人口老龄化是推动照护类岗位增长的重要因素之一。图：视觉中国 【财新网】 雇主预计未来五年新增就业岗位将多于被替代的岗位，但许多劳动者将缺乏转入新岗位所需的技能或途径。AI",
+          "title": "超级铁路马东铁一期投入运营 泛亚铁路网关键一子落地｜出海·基建",
+          "summary": "马来西亚交通部长陆兆福表示，中马已同意将马东铁从哥打巴鲁延伸至泰国。 【财新网】 十年波折后，中国与马来西亚规模最大的经贸合作项目——马来西亚东海岸铁路（下称“马东铁”，East Coast Rail Link）一期近日正式开通运营。 12月12日，马来西亚总理安瓦尔·易卜拉欣在雪兰莪州鹅唛综合交通终站主持马东铁商业运营启动仪式，中国人大常委会副委员长肖捷应马方邀请出席仪式。 一同参加的还有马来西",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-14/102514983.html",
-          "published": "Sun, 13 Dec 2026 23:00:00 GMT"
+          "link": "https://companies.caixin.com/2026-12-14/102515372.html",
+          "published": "Mon, 14 Dec 2026 11:27:09 GMT"
         },
         {
-          "title": "AI加剧作弊风险 全球考场上演攻防战｜教育观察",
-          "summary": "从教学到评价，全球传统教育体系正承受巨大的变革压力 当地时间2026年12月7日，韩国大邱，庆北女子高中一年级教室内，教师在期末考试开始前，监考老师使用金属探测器检查作弊物品。图：视觉中国 【财新网】 当地时间12月10日，英国资格与考试监管办公室（Ofqual，Office of Qualifications and Examinations Regulation）发布2026年夏季系列考试舞弊",
+          "title": "华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万",
+          "summary": "财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。”近日，华为轮值董事长徐直军在2026全球核心供应伙伴大会上透露。时隔六年，华为今年的营业收入有望超越2020年创下的8914亿元的历史纪录。 营收重回历史高点的背后，是华为过去数年的持续研发投入和业务结构调",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-14/102514878.html",
-          "published": "Sun, 13 Dec 2026 23:00:00 GMT"
+          "link": "https://www.caixin.com/2026-12-14/102515234.html",
+          "published": "Mon, 14 Dec 2026 07:56:13 GMT"
         },
         {
-          "title": "财经早知道｜财政部：将适当提高养老金",
-          "summary": "推荐：近1.2万亿元房企纳入化债安排 信用修复仍待破局；英伟达拟调整区域性云厂商供货模式 AI服务器“只租不售”？ 早上好，今天是12月14日星期一。过去24小时，哪些财经新闻对普通人影响更大，未来又有什么焦点事件被市场密切关注，早知道栏目从新闻汇总到快速解读，为你一网打尽。 24小时热点 12月13日上午， 国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密出席二十国集团领导人第二十一",
+          "title": "“豆包手机”下线系统级智能体服务 “智能体手机”难跑通",
+          "summary": "“豆包手机”推出以来搭载于两款产品之上，此前二代产品已面向公众发售 【财新网】 12月14日，字节跳动豆包手机助手团队在社区发布公告称，因功能调整，豆包手机助手将于当日22时下线系统级智能体服务，包括图形界面智能体（GUI）等功能。 GUI是豆包手机助手的智能体技术路线，相当于AI直接读取屏幕来理解手机界面，再像人类一样点击按键、操作手机。本次服务下线，意味着“豆包手机”丧失了智能体能力这一核心卖",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-14/102514996.html",
-          "published": "Sun, 13 Dec 2026 22:56:16 GMT"
+          "link": "https://www.caixin.com/2026-12-14/102515231.html",
+          "published": "Mon, 14 Dec 2026 07:54:09 GMT"
+        },
+        {
+          "title": "从未披上白大褂的医生｜AI历史⑬",
+          "summary": "60年代那批AI先驱，一心想要造出全知全能的机械智者，最终没能如愿。肖特利夫和他的导师瞄准了一个更具体、也更有冲击力的目标：一台能够救人的医学顾问 MYCIN专家系统的主要缔造者爱德华·肖特利夫在计算机终端前工作。 《AI历史》“财新mini+”连载中，查看 已更新内容 “我们懂得的，永远比能说出口的更多。” ——迈克尔・波兰尼，《默会维度》，1966 到 20 世纪 70 年代初，第一场 AI ",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-14/102515183.html",
+          "published": "Mon, 14 Dec 2026 06:36:28 GMT"
         }
       ]
     },
@@ -129,170 +105,100 @@
       "summary": "",
       "items": [
         {
-          "title": "Native macOS on OnePlus Pad 2 Pro",
-          "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 69 # Comments: 24",
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 204 # Comments: 15",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-          "published": "Sun, 13 Dec 2026 21:00:41 +0000"
+          "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "published": "Mon, 14 Dec 2026 11:52:31 +0000"
         },
         {
-          "title": "OpenDNS Service Unavailable to Users in Belgium",
-          "summary": "Article URL: https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519 Comments URL: https://news.ycombinator.com/item?id=50881179 Points: 12 ",
+          "title": "Advent of NT4",
+          "summary": "Article URL: https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html Comments URL: https://news.ycombinator.com/item?id=50888384 Points: 32 # Comments: 5",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
-          "published": "Sun, 13 Dec 2026 21:00:34 +0000"
+          "link": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+          "published": "Mon, 14 Dec 2026 11:23:15 +0000"
         },
         {
-          "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-          "summary": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0",
+          "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+          "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 78 # Comments: 31",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-          "published": "Sun, 13 Dec 2026 21:00:31 +0000"
+          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+          "published": "Mon, 14 Dec 2026 10:40:24 +0000"
         },
         {
-          "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
-          "summary": "Article URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/ Comments URL: https://news.ycombinator.com/item?id=50880582 Points: 49 # Comments: 4",
+          "title": "TortillaGit: TortoiseGit for Everyone!",
+          "summary": "Article URL: https://tortillagit.org Comments URL: https://news.ycombinator.com/item?id=50885546 Points: 50 # Comments: 63",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
-          "published": "Sun, 13 Dec 2026 20:14:45 +0000"
+          "link": "https://tortillagit.org",
+          "published": "Mon, 14 Dec 2026 05:10:43 +0000"
         },
         {
-          "title": "Ask HN: What are you working on? (December 2026)",
-          "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 107 # Comments: 384",
+          "title": "美俄土这个大难题，如今要靠印尼来解？",
+          "summary": "（文/观察者网 唐船风） 七年前，土耳其不顾美国强烈反对，坚持引进俄罗斯S-400防空导弹系统，试图在美俄之间争取更大的战略回旋空间。然而，这笔军购不仅让土耳其失去了获得美国F-35隐形战斗机的机会，还给其对美关系留下了一个多年未解的难题。 如今，远在东南亚的印度尼西亚，可能成为解开这一难题的关键角色。 12月12日，多名知情官员透露，土耳其已与印尼就出售俄制S-400防空导弹系统达成协议，俄罗斯",
           "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://news.ycombinator.com/item?id=50880426",
-          "published": "Sun, 13 Dec 2026 19:58:37 +0000"
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_14_912378_s.shtml",
+          "published": "Mon, 14 Dec 2026 10:15:00 GMT"
         },
         {
-          "title": "Global Azure Outage",
-          "summary": "Article URL: https://azure.status.microsoft/en-us/status Comments URL: https://news.ycombinator.com/item?id=50880412 Points: 132 # Comments: 25",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://azure.status.microsoft/en-us/status",
-          "published": "Sun, 13 Dec 2026 19:57:19 +0000"
-        },
-        {
-          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 263 # Comments: 119",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://gravitylinux.org/blog/m4-release/",
-          "published": "Sun, 13 Dec 2026 19:39:58 +0000"
-        },
-        {
-          "title": "AI is writing the equivalent of the public internet every 15 days",
-          "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 292 # Comments: 215",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-          "published": "Sun, 13 Dec 2026 19:06:06 +0000"
-        },
-        {
-          "title": "Google Fi adds Verizon as a second 5G network",
-          "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 135 ",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-          "published": "Sun, 13 Dec 2026 18:56:23 +0000"
-        },
-        {
-          "title": "Consider the Lobster (2004) [pdf]",
-          "summary": "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf Comments URL: https://news.ycombinator.com/item?id=50879699 Points: 96 # Comments: 27",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-          "published": "Sun, 13 Dec 2026 18:50:14 +0000"
-        },
-        {
-          "title": "A Language for Nobody",
-          "summary": "Article URL: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/ Comments URL: https://news.ycombinator.com/item?id=50878383 Points: 57 # Comments: 24",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-          "published": "Sun, 13 Dec 2026 16:38:05 +0000"
-        },
-        {
-          "title": "Rust Needs to Decentralize",
-          "summary": "Article URL: https://jyn.dev/rust-needs-to-decentralize/ Comments URL: https://news.ycombinator.com/item?id=50877748 Points: 145 # Comments: 85",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://jyn.dev/rust-needs-to-decentralize/",
-          "published": "Sun, 13 Dec 2026 15:46:35 +0000"
-        },
-        {
-          "title": "9岁学生骨折 在家长群遭接龙驱逐 校方：老师已抑郁",
-          "summary": "2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。 这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女士的排斥。 在学校的斡旋下，同年赫某转入A班。但当年10月11日，因认为新班主任处理纠纷不",
+          "title": "以色列政府批准设立2023年10月7日袭击事件国家调查委员会",
+          "summary": "△以色列总理埃森科特（资料图） 当地时间14日， 总台记者 获悉，以色列内阁批准了一项由以色列新任总理埃森科特提交的提案，正式决定就2023年10月7日巴勒斯坦伊斯兰抵抗运动（哈马斯）袭击以色列事件及随后的加沙地带冲突设立国家调查委员会。以色列总理办公室在社交媒体上证实了这一消息，但暂未披露该委员会的具体人员组成及调查时间表等细节。 据以色列方面消息，该委员会将依据以色列《调查委员会法》设立，由5",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIxIkqVML5ppgSN7b9BeWN261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:48:09 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIQZ3JGYWSSLAZXQdtQ2my261214.shtml",
+          "published": "Mon, 14 Dec 2026 10:05:00 GMT"
         },
         {
-          "title": "韩国涉毒犯罪年轻化 警方发起专项打击",
-          "summary": "△韩国警察厅（资料图） 韩国警察厅13日宣布，将于14日启动为期三个多月的毒品专项打击行动，重点整治年轻群体涉毒犯罪。 韩国警察厅厅长金钟哲表示，这次专项打击行动将持续至明年3月31日，警方将全力打击毒品犯罪，呼吁民众积极举报相关线索。他说：“毒品不再是局限于特定阶层或场所的问题，而是正以各种形式和手段渗透进人们的日常生活。我们将对涉毒犯罪发动一场全面战争。” 警方介绍，这次专项打击行动将重点加强",
+          "title": "伊朗警方称捣毁一个从事军用级武器运输与非法销售的团伙",
+          "summary": "当地时间14日，伊朗德黑兰省警方信息中心宣布，近期其查明并捣毁了一个从事军用级武器走私及非法销售的团伙。 伊朗德黑兰警方称该团伙从伊朗西部地区获取武器，将其运往德黑兰，并提供给犯罪分子。（总台记者 李健南）",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIjbZ995nwwNXWqFJB9BxX261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:36:56 GMT"
-        }
-      ]
-    },
-    {
-      "name": "金融 / 投资",
-      "summary": "",
-      "items": [
-        {
-          "title": "推动经济转型发展 加快建设现代化产业体系",
-          "summary": "[!--begin:htmlVideoCode--]c0ba3074e99041f4a830c27ee619712d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 当前，我国正加快构建以先进制造业为骨干的现代化产业体系，巩固壮大实体经济根基。无论是传统产业的优化提升，还是新兴产业和未来产业的培育壮大，各个领域都在朝着智能化、绿色化、融合化的方向",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIPb6kK5dQC2a2MrT5vQSh261214.shtml",
-          "published": "Sun, 13 Dec 2026 23:02:22 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIHvUTsPz9EgqD8AIVA5Ok261214.shtml",
+          "published": "Mon, 14 Dec 2026 08:02:58 GMT"
         },
         {
-          "title": "“六张网”上的中国",
-          "summary": "[!--begin:htmlVideoCode--]10676be587e9421595b95b5e0ad845ad,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： “六张网”纳入国家顶层部署，出自2026年4月28日中央政治局会议，会议明确提出加强水网、新型电网、算力网、新一代通信网、城市地下管网、物流网规划建设。据国家发展改革委初步估算，20",
+          "title": "科威特谴责伊朗无人机袭击 警告局势“危险升级”",
+          "summary": "△科威特（资料图） 科威特外交部14日在社交媒体上发表声明，谴责伊朗多次对科威特领土发动袭击，称最新发生的无人机袭击威胁科威特及地区安全与稳定。 声明说，持续发生的袭击构成“危险升级”。根据《联合国宪章》第51条，科威特保留采取一切必要措施的充分权利，以保卫本国领土和重要基础设施。 科威特军方当天早些时候发表声明说，科威特防空系统正在应对“敌对无人机”袭击，但未透露无人机来源。 上述两份声明均未透",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIteAiTgUuJydNuuTpVrJK261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:53:45 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIfsPyKufV2xxoTKHHJVFc261214.shtml",
+          "published": "Mon, 14 Dec 2026 08:01:35 GMT"
         },
         {
-          "title": "在实践中总结经验、把握规律",
-          "summary": "（一） “要因地制宜发展新质生产力”“促进经济实现质的有效提升和量的合理增长”…… 日前举行的中央经济工作会议全面部署2027年经济工作，进一步深化了我们党对经济工作的规律性认识。 认识规律、尊重规律、运用规律，是我们党治国理政的宝贵经验，是习近平新时代中国特色社会主义思想一以贯之的方法论。 《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》要求：“推动干部在实践中总结经验、把握规律，增强",
+          "title": "世界变局中，看见中国经济的确定性力量",
+          "summary": "今年前10个月，中国进口全球货物18.8万亿元，港口货物吞吐量达140亿吨，机电产品出口超16万亿元，新设外商投资企业约5.3万家…… “十五五”开局之年，面对外部风云变幻，作为世界第二大经济体的中国，以更加自信开放的姿态，与世界深度交融、携手向前。 “不断增强我国发展的确定性和可持续性”“为变乱交织的世界注入更多确定性和正能量”……习近平主席铿锵有力的话语，彰显中国同世界共享机遇、共谋发展的贡献",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIrbEPXGpoTgv0crF6BR35261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:52:18 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIgDDuZ9lFiVQW6Cp3ulNR261214.shtml",
+          "published": "Mon, 14 Dec 2026 07:56:51 GMT"
         },
         {
-          "title": "深入推进“人工智能+”行动！2027年应用普及率将超70%→",
-          "summary": "[!--begin:htmlVideoCode--]b0dfd4f68e9c4e7298844021397c76e6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 中央经济工作会议提出，深入推进“人工智能+”行动。按照国务院《关于深入实施“人工智能+”行动的意见》， 到2027年，人工智能将与科技、产业、消费、民生、治理、全球合作等6大重点领域广泛深度融合，",
+          "title": "伊朗称摧毁美军在科威特一处无人机通信中心",
+          "summary": "伊朗伊斯兰革命卫队14日发表声明说，其航空航天部队使用导弹和无人机打击并摧毁了美军在科威特的一处无人机通信中心。 声明说，美国和以色列方面13日夜间“侵犯伊朗南部亨加姆岛领空”，对该岛一座通信塔发动空袭，但未成功。作为回应，革命卫队航空航天部队对美军位于科威特阿里·萨利姆空军基地内一处无人机通信中心发动打击。该中心所服务的美军无人机为“石油走私”活动提供支持。 声明强调，任何侵犯伊朗领空的行为都将",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTI4zfR4miNiQbmIEbuIvce261213.shtml",
-          "published": "Sun, 13 Dec 2026 18:07:15 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIfQG6BKTL3HSK5kpVQGPQ261214.shtml",
+          "published": "Mon, 14 Dec 2026 06:38:49 GMT"
         },
         {
-          "title": "报告料未来五年全球岗位净增，但转岗很难",
-          "summary": "AI是创造和替代就业岗位的最大单项因素，但带来的净增岗位仅约40万个；从绝对数量看，增量主要来自实体经济和照护经济领域的一线岗位，人口老龄化是推动照护类岗位增长的重要因素之一 医疗健康养老服务中心的工作人员正在照护老人。未来五年，人口老龄化是推动照护类岗位增长的重要因素之一。图：视觉中国 【财新网】 雇主预计未来五年新增就业岗位将多于被替代的岗位，但许多劳动者将缺乏转入新岗位所需的技能或途径。AI",
+          "title": "博物馆成青少年“第二课堂” 实景研学塑造“大思政课”",
+          "summary": "今年以来，“强国复兴有我”群众性主题宣传教育活动在全国各地火热开展，主题丰富、形式多样的宣教活动引导人们弘扬主流价值、厚植家国情怀。在北京，随着“博识铸魂”活动的持续推进，7家红色展馆面向中小学生开展常态化主题研学，将博物馆打造成青少年的“第二课堂”。 [!--begin:htmlVideoCode--]3480817e484f48979824ac4018fcbde5,0,1,16:9,newPl",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIYGCKAOCRhp9xchSVpUWd261214.shtml",
+          "published": "Mon, 14 Dec 2026 05:11:08 GMT"
+        },
+        {
+          "title": "图集｜塞尔维亚军工厂爆炸致14人死1772人伤 波及周边中企",
+          "summary": "当地时间2026年12月12日，塞尔维亚巴里奇，普瓦斯克拉炸药厂发生剧烈爆炸后，废墟中仍有火焰在燃烧。此次爆炸造成多人受伤，多栋房屋受损，当地居民被迫疏散。图：Djordje Kostic/视觉中国 据美联社（AP）报道，当地时间2026年12月12日凌晨3时30分至3时40分许，位于贝尔格莱德西南约29公里处的巴里奇镇（Barič），塞尔维亚国防工业上游核心企业“第一火花”（Prva Iskra",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-14/102514983.html",
-          "published": "Sun, 13 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "title": "财经早知道｜财政部：将适当提高养老金",
-          "summary": "推荐：近1.2万亿元房企纳入化债安排 信用修复仍待破局；英伟达拟调整区域性云厂商供货模式 AI服务器“只租不售”？ 早上好，今天是12月14日星期一。过去24小时，哪些财经新闻对普通人影响更大，未来又有什么焦点事件被市场密切关注，早知道栏目从新闻汇总到快速解读，为你一网打尽。 24小时热点 12月13日上午， 国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密出席二十国集团领导人第二十一",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-14/102514996.html",
-          "published": "Sun, 13 Dec 2026 22:56:16 GMT"
+          "link": "https://photos.caixin.com/2026-12-14/102515277.html",
+          "published": "Mon, 14 Dec 2026 09:32:56 GMT"
         }
       ]
     },
@@ -301,50 +207,258 @@
       "summary": "",
       "items": [
         {
-          "title": "9岁学生骨折 在家长群遭接龙驱逐 校方：老师已抑郁",
-          "summary": "2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。 这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女士的排斥。 在学校的斡旋下，同年赫某转入A班。但当年10月11日，因认为新班主任处理纠纷不",
+          "title": "我国加速推进人工智能赋能科学研究",
+          "summary": "[!--begin:htmlVideoCode--]cf67f8457edb45f388fdc6e372ae5ffb,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：当前，人工智能前沿技术的快速突破正加速其在科研各领域的深度应用。我国持续强化顶层部署、统筹研发力量、拓展科研场景，助力人工智能改变科研范式，为科学研究注入新动能。 在中科",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIxIkqVML5ppgSN7b9BeWN261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:48:09 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTI5JZWny1JGgBGj9RTsuOj261214.shtml",
+          "published": "Mon, 14 Dec 2026 12:06:25 GMT"
         },
         {
-          "title": "韩国涉毒犯罪年轻化 警方发起专项打击",
-          "summary": "△韩国警察厅（资料图） 韩国警察厅13日宣布，将于14日启动为期三个多月的毒品专项打击行动，重点整治年轻群体涉毒犯罪。 韩国警察厅厅长金钟哲表示，这次专项打击行动将持续至明年3月31日，警方将全力打击毒品犯罪，呼吁民众积极举报相关线索。他说：“毒品不再是局限于特定阶层或场所的问题，而是正以各种形式和手段渗透进人们的日常生活。我们将对涉毒犯罪发动一场全面战争。” 警方介绍，这次专项打击行动将重点加强",
+          "title": "国家卫生健康委迅速支持开展会宁5.8级地震医疗救治工作",
+          "summary": "央视网消息： 据国家卫生健康委，12月14日5时13分，甘肃白银市会宁县发生5.8级地震，造成人员伤亡。国家卫生健康委迅速派员赶赴当地，全力支持地震灾区做好伤员医疗救治、心理疏导和卫生防疫等工作。派出创伤、重症、骨科和心理等6个专业共15名国家专家赶赴灾区、进驻收治医院，集结5支国家紧急医学救援队伍待命，尽最大努力减少损失。 事件发生后，当地卫生健康部门第一时间调派237名医务人员和67辆救护车驻",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIjbZ995nwwNXWqFJB9BxX261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:36:56 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIKQ7FIlsugt95hEW7Feqd261214.shtml",
+          "published": "Mon, 14 Dec 2026 11:10:18 GMT"
         },
         {
-          "title": "如何推进“四个农业” 三位院士用科研实践作答",
-          "summary": "如何推进“四个农业”？ 第五届“金扁担”农业现代化论坛上 三位中国工程院院士 用科研实践作答 [!--begin:htmlVideoCode--]f3645fd9661541ee8f4c0eb0a47c1633,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 喻景权院士扎根新疆戈壁 攻坚番茄品种改良 做强科技农业 邹学校院士深耕辣椒育种三十载 以良种提品质、以",
+          "title": "文化中国行·校馆弦歌 | 赓续报国初心 把学问做到国家需要的地方",
+          "summary": "[!--begin:htmlVideoCode--]5b09601bc8624cdca6fee47019e50c47,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 文脉赓续，弦歌不辍。高校图书馆以一卷卷典籍、一幅幅工程档案，记录着一代代学人把学问做在国家需要的地方。今天的《文化中国行·校馆弦歌》，一起品读图书馆里的家国情。 走进河海大学江宁校区",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIAAZz65mMpGMAVjRiWXhP261213.shtml",
-          "published": "Sun, 13 Dec 2026 16:51:22 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIWIOBNN1sDePVsPM5ottv261214.shtml",
+          "published": "Mon, 14 Dec 2026 08:21:17 GMT"
         },
         {
-          "title": "AI加剧作弊风险 全球考场上演攻防战｜教育观察",
-          "summary": "从教学到评价，全球传统教育体系正承受巨大的变革压力 当地时间2026年12月7日，韩国大邱，庆北女子高中一年级教室内，教师在期末考试开始前，监考老师使用金属探测器检查作弊物品。图：视觉中国 【财新网】 当地时间12月10日，英国资格与考试监管办公室（Ofqual，Office of Qualifications and Examinations Regulation）发布2026年夏季系列考试舞弊",
+          "title": "我国载人深潜取得新突破",
+          "summary": "12月14日，中国科学院重大科技基础设施“载人潜水器与海上作业母船”用户委员会2026年度会议在宁波召开。会上，中国科学院深海科学与工程研究所发布了“深海勇士”号、“奋斗者”号载人潜水器及“探索”系列支持母船2026年度运行应用进展。 在科学技术部、自然资源部、国家自然科学基金委、中国科学院等有关部门和海南省人民政府等地方支持下，2026年度，“深海勇士”号已完成113个潜次，平均下潜深度2266",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-14/102514878.html",
-          "published": "Sun, 13 Dec 2026 23:00:00 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIJaOJG8A005XhIQDqq443261214.shtml",
+          "published": "Mon, 14 Dec 2026 07:01:19 GMT"
+        },
+        {
+          "title": "民生一件事 | 让失能老人照护“有依靠” “喘息服务”惠及千家万户",
+          "summary": "[!--begin:htmlVideoCode--]bed83241ea6a4f70a9141319403d1fc8,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 四川省依托社区养老服务综合体，面向失能老年人家庭照护者，提供临时托养、居家上门照护、照护者技能培训等“喘息服务”，为长期照护失能老年人的家庭成员提供短期休整机会。 85岁的雷耀棋患有",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTItxkucnLlNqVvv7UwOE15261214.shtml",
+          "published": "Mon, 14 Dec 2026 05:46:25 GMT"
+        },
+        {
+          "title": "这种病毒全人群普遍易感 冬春季需留意（不是流感）",
+          "summary": "进入冬季 全国多地迎来呼吸道疾病高发期 除了流感 一种容易被忽视的呼吸道病毒 也需要警惕 △第49周（11月29日~12月6日）呼吸道样本主要病原体核酸检测显示，人偏肺病毒阳性率居第二位，仅次于流感。图源：中国疾控中心 近日，中国疾病预防控制中心监测数据显示， 人偏肺病毒感染阳性率呈连续上升趋势，尤其在低龄儿童群体中，就诊量明显增多。 这个听起来有些陌生的病毒是什么？感染后有哪些症状？传染性强不强",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIPFJO8NKhDcNzJZ8yt708261214.shtml",
+          "published": "Mon, 14 Dec 2026 05:22:49 GMT"
+        },
+        {
+          "title": "骗子借WPS协作引流设“钓鱼”陷阱 警方起底新型电诈骗局",
+          "summary": "临近年底，正是高校各类助学金、助学贷款陆续发放的节点。如果你在常用的办公软件WPS里，突然收到“文档助手”发来的一条协作邀请，文档标题还以你所在学校的通知命名，你会点开填写吗？近日，沈阳警方发现一起利用WPS协作文档发送诈骗信息的电信网络诈骗案件，一名大学生因此被盗刷3500元。诈骗分子是如何利用办公软件设下陷阱的？我们又该如何识破？ 近期，沈阳某大学研一学生小张在使用WPS软件时，看到“文档助手",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIdm2pp03EvrI4Pqh0D1Y1261214.shtml",
+          "published": "Mon, 14 Dec 2026 05:14:26 GMT"
+        },
+        {
+          "title": "博物馆成青少年“第二课堂” 实景研学塑造“大思政课”",
+          "summary": "今年以来，“强国复兴有我”群众性主题宣传教育活动在全国各地火热开展，主题丰富、形式多样的宣教活动引导人们弘扬主流价值、厚植家国情怀。在北京，随着“博识铸魂”活动的持续推进，7家红色展馆面向中小学生开展常态化主题研学，将博物馆打造成青少年的“第二课堂”。 [!--begin:htmlVideoCode--]3480817e484f48979824ac4018fcbde5,0,1,16:9,newPl",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIYGCKAOCRhp9xchSVpUWd261214.shtml",
+          "published": "Mon, 14 Dec 2026 05:11:08 GMT"
         }
       ]
     },
     {
-      "name": "心理学",
+      "name": "金融 / 投资",
       "summary": "",
       "items": [
         {
-          "title": "9岁学生骨折 在家长群遭接龙驱逐 校方：老师已抑郁",
-          "summary": "2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。 这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女士的排斥。 在学校的斡旋下，同年赫某转入A班。但当年10月11日，因认为新班主任处理纠纷不",
+          "title": "共建“一带一路”国家能源合作成果丰硕",
+          "summary": "[!--begin:htmlVideoCode--]3892e8b92dc941968c1bb8425aaa1797,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：记者从国家能源局了解到，共建“一带一路”国家能源合作不断走深走实，取得丰硕成果。 互联互通网络不断深化，中亚天然气管道累计输送天然气约5000亿立方米，澜湄区域建成16条",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTIxIkqVML5ppgSN7b9BeWN261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:48:09 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTISf68yqUVtU8UrEYPRmXq261214.shtml",
+          "published": "Mon, 14 Dec 2026 12:01:15 GMT"
+        },
+        {
+          "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
+          "summary": "[!--begin:htmlVideoCode--]e311c664a75b42d483b806bd711d2db4,0,1,16:9,news[!--end:htmlVideoCode--] 当地时间12月13日晚，国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。 习近平指出，中方一贯高度重视中欧关系，对欧政策保持连续性，始终视欧盟为伙伴，支持欧盟战",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIkPMfrm9DyFyuZzUevPAB261214.shtml",
+          "published": "Mon, 14 Dec 2026 11:30:06 GMT"
+        },
+        {
+          "title": "习近平会见德国总理默茨",
+          "summary": "[!--begin:htmlVideoCode--]403b598dba1f40d4a5a51798d1486569,0,1,16:9,news[!--end:htmlVideoCode--] 当地时间12月13日晚，国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。 习近平指出，中德建交以来，两国关系发展成就显著。中德友谊根植于人民友好，务实合作源于彼此需要。明年中德将迎来建交55周",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTI9mJ0nT4jNk8bxYnCscRV261214.shtml",
+          "published": "Mon, 14 Dec 2026 11:27:11 GMT"
+        },
+        {
+          "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+          "summary": "中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作，指引中国经济航船始终沿着正确方向稳步前进。 当前经济形势怎么看？明年经济工作如何推进？聚焦舆论热点关切，中央财办有关负责同志会后第一时间接受中央主要媒体采访，通过十问十答深入解读中央经济工作会议精神。 一问：“十五五”开局之年中国经济运行总体态势如何？",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTI31BEx0TlU4s12T8IFb7l261214.shtml",
+          "published": "Mon, 14 Dec 2026 10:49:51 GMT"
+        },
+        {
+          "title": "外贸数据有力驳斥所谓中国“只卖不买”论调 外交部回应",
+          "summary": "12月14日，外交部发言人郭嘉昆主持例行记者会。 总台央视记者 提问，近期发布的数据显示，今年前11个月，中国货物贸易进出口总值延续良好增长态势，其中进口增速高于出口。部分外媒关注到，按美元计，中国11月进口增长创下2021年5月以来最快增速。有评论称，这有力驳斥了所谓中国“只卖不买、单向挤压”的论调，发言人对此有何评论？ 郭嘉昆表示，近年来，中国依托超大市场规模和完整产业体系，持续释放内需潜力，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIn89rJKoEDokzW4C3K55s261214.shtml",
+          "published": "Mon, 14 Dec 2026 08:22:20 GMT"
+        },
+        {
+          "title": "市场监管总局集中纠治限制商品要素自由流动卡点堵点问题",
+          "summary": "央视网消息： 据“市说新语”公众号消息，12月14日，市场监管总局公布第三批共6起专项行动案件，聚焦纠治限制商品要素自由流动卡点堵点，涉及工业设备购置更新、学生饮用奶供应、林产品购销、政府投资基金管理等多个领域。主要表现为以下三种类型： 一是通过发布地区性行业、商品推荐目录等方式，要求优先采购本地产品。有的行政机关制定企业项目清单、商品推介目录、产品供需目录，引导资源、采购需求向名单内企业、产品集",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIzrfG4i5WiPtFJdAO1vky261214.shtml",
+          "published": "Mon, 14 Dec 2026 08:15:48 GMT"
+        },
+        {
+          "title": "财政部、海关总署、税务总局有关司负责人就调整消费税征收环节等有关事项答记者问",
+          "summary": "央视网消息： 近日，财政部、海关总署、税务总局发布了《关于调整消费税征收环节等有关事项的公告》（以下简称《公告》）。财政部、海关总署、税务总局有关司负责人就此回答了记者提问： 一、调整消费税部分应税品目的征收环节、税目和税率的背景是什么？ 答： 1994年，我国建立消费税制度，目前包括烟、酒、成品油、小汽车等15个应税品目，主要目的是促进资源节约和环境保护、引导健康合理消费。大多数品目消费税在生产",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIquAwfDiJTyETJvyjMIZE261214.shtml",
+          "published": "Mon, 14 Dec 2026 08:12:07 GMT"
+        },
+        {
+          "title": "习近平会见德国总理默茨",
+          "summary": "[!--begin:htmlVideoCode--]e06d9c1d24cb42be9293ff9e8f740cab,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 当地时间12月13日晚，国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。 习近平指出，中德建交以来，两国关系发展成就显著。中德友谊根植于人民友好，务实合作源于彼此需要。明年中德将迎来",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIN2KcmJGpo8ye6tY7e4FV261214.shtml",
+          "published": "Mon, 14 Dec 2026 08:02:19 GMT"
+        },
+        {
+          "title": "玉渊谭天丨经济时势：如何看待统筹近中远期问题",
+          "summary": "明年的日子，会过得怎么样？ 每到年底，家家户户都会盘点自家的情况，这正是很多人关心国家经济走向的原因。 所以，中央经济工作会议召开后，不少人第一时间去看新闻稿，也忙着看各种解读。这份关注的背后，是相信国家的宏观规划能够回应现实关切，也想从这些部署中，找到与自己工作、生意和生活有关的答案。 过去48小时里，市场展开了密集解读。 谭主梳理了10家券商的解读，发现一个值得关注的现象： 对于明年经济工作的",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIdUqfgupySm8dYetlI5SG261214.shtml",
+          "published": "Mon, 14 Dec 2026 07:59:11 GMT"
+        },
+        {
+          "title": "市场监管总局曝光一批严厉打击售卖论文违法经营主体典型案例",
+          "summary": "央视网消息： 据“市说新语”公众号消息，12月14日，市场监管总局集中曝光一批因售卖论文被依法行政处罚的违法经营主体，旨在坚决整治售卖论文黑灰产业链，切实维护良好科研环境和市场秩序。 一、北京市市场监管局对提供论文代写服务的北京斯笔客教育咨询有限公司作出行政处罚 北京斯笔客教育咨询有限公司主要向海内外留学生提供一站式写作服务，包括留学申请咨询、课业辅导、论文与语言语法润色、选课咨询指导等。北京市市",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIfEXpOWxayiBy4ASHMnXx261214.shtml",
+          "published": "Mon, 14 Dec 2026 07:57:32 GMT"
+        },
+        {
+          "title": "更好统筹发展和安全——论学习贯彻中央经济工作会议精神",
+          "summary": "在全局上谋势、关键处落子，胸怀两个大局是我们谋划工作的基本出发点。 “更好统筹国内国际两个大局，更好统筹发展和安全”，中央经济工作会议明确明年经济工作的总体要求和政策取向，鲜明提出“两个更好统筹”的重大要求，强调持续防范化解重点领域风险，这对于我们做好明年经济工作、保持经济平稳健康发展具有重大指导意义。 统筹发展和安全，增强忧患意识，做到居安思危，是我们党治国理政的一个重大原则。习近平总书记深刻警",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIHkL17OUkZtiGVjDIfFDt261214.shtml",
+          "published": "Mon, 14 Dec 2026 07:57:17 GMT"
+        },
+        {
+          "title": "在实践中总结经验、把握规律",
+          "summary": "（一） “要因地制宜发展新质生产力”“促进经济实现质的有效提升和量的合理增长”…… 日前举行的中央经济工作会议全面部署2027年经济工作，进一步深化了我们党对经济工作的规律性认识。 认识规律、尊重规律、运用规律，是我们党治国理政的宝贵经验，是习近平新时代中国特色社会主义思想一以贯之的方法论。 《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》要求：“推动干部在实践中总结经验、把握规律，增强",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIPggRLDWwD5QQBhyaXKPE261214.shtml",
+          "published": "Mon, 14 Dec 2026 07:57:09 GMT"
+        },
+        {
+          "title": "世界变局中，看见中国经济的确定性力量",
+          "summary": "今年前10个月，中国进口全球货物18.8万亿元，港口货物吞吐量达140亿吨，机电产品出口超16万亿元，新设外商投资企业约5.3万家…… “十五五”开局之年，面对外部风云变幻，作为世界第二大经济体的中国，以更加自信开放的姿态，与世界深度交融、携手向前。 “不断增强我国发展的确定性和可持续性”“为变乱交织的世界注入更多确定性和正能量”……习近平主席铿锵有力的话语，彰显中国同世界共享机遇、共谋发展的贡献",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIgDDuZ9lFiVQW6Cp3ulNR261214.shtml",
+          "published": "Mon, 14 Dec 2026 07:56:51 GMT"
+        },
+        {
+          "title": "我国载人深潜取得新突破",
+          "summary": "12月14日，中国科学院重大科技基础设施“载人潜水器与海上作业母船”用户委员会2026年度会议在宁波召开。会上，中国科学院深海科学与工程研究所发布了“深海勇士”号、“奋斗者”号载人潜水器及“探索”系列支持母船2026年度运行应用进展。 在科学技术部、自然资源部、国家自然科学基金委、中国科学院等有关部门和海南省人民政府等地方支持下，2026年度，“深海勇士”号已完成113个潜次，平均下潜深度2266",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIJaOJG8A005XhIQDqq443261214.shtml",
+          "published": "Mon, 14 Dec 2026 07:01:19 GMT"
+        },
+        {
+          "title": "整治职业技能评价“包过”“代考”等乱象 国家出手了",
+          "summary": "针对职业技能评价领域虚假宣传、假冒权威、违规收费等乱象，人力资源社会保障部、中央网信办、中央编办、工业和信息化部、公安部、民政部、市场监管总局等部门日前联合发布《关于加强职业技能评价协同监管的通知》。 一是严查违规字样和标识 ，严禁违规使用国徽、政府部门徽标及“国家”“全国”等字样； 二是严打虚假营销 ，重点整治使用“包过”“代考”“免考”“内部推荐”“挂靠”等噱头进行欺诈的行为； 三是规范收费发",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIp402iPg1JFZwTiA905Xp261214.shtml",
+          "published": "Mon, 14 Dec 2026 06:21:00 GMT"
+        },
+        {
+          "title": "国家发展改革委安排1亿元支持甘肃会宁5.8级地震灾害灾后应急恢复",
+          "summary": "央视网消息： 据国家发展改革委公众号消息，12月14日5时13分，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡和财产损失，国家防减救灾委、应急管理部启动国家自然灾害救助二级应急响应。 根据《国家自然灾害救助应急预案》和甘肃、宁夏灾害损失情况，国家发展改革委紧急安排1亿元中央预算内投资，支持灾区基础设施和公共服务设施等灾后应急恢复建设。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIGqex8jEQs3RYsa0Jam3I261214.shtml",
+          "published": "Mon, 14 Dec 2026 06:07:22 GMT"
+        },
+        {
+          "title": "骗子借WPS协作引流设“钓鱼”陷阱 警方起底新型电诈骗局",
+          "summary": "临近年底，正是高校各类助学金、助学贷款陆续发放的节点。如果你在常用的办公软件WPS里，突然收到“文档助手”发来的一条协作邀请，文档标题还以你所在学校的通知命名，你会点开填写吗？近日，沈阳警方发现一起利用WPS协作文档发送诈骗信息的电信网络诈骗案件，一名大学生因此被盗刷3500元。诈骗分子是如何利用办公软件设下陷阱的？我们又该如何识破？ 近期，沈阳某大学研一学生小张在使用WPS软件时，看到“文档助手",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIdm2pp03EvrI4Pqh0D1Y1261214.shtml",
+          "published": "Mon, 14 Dec 2026 05:14:26 GMT"
+        },
+        {
+          "title": "数字人民币身份DCID上线 身份证明“握在自己手里”",
+          "summary": "DCID并非将身份证照片存进APP，而是把身份信息和凭证加密后保存在用户手机本地，商业银行和人民银行均不存储 【财新网】 12月14日，数字人民币运营管理中心联合业务运营机构，推出数字人民币身份（Digital Currency Identity，下称DCID），用户可在数字人民币APP开通，用于身份核验。这一举措解决了长期以来网络身份核验中反复上传身份证件、身份信息分散留存、数据泄露风险加剧、信",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-14/102515387.html",
+          "published": "Mon, 14 Dec 2026 12:50:59 GMT"
+        },
+        {
+          "title": "投入逾34亿、拿地八年未开发 “中国证券大厦”六大“国”字头股东撤退",
+          "summary": "银河证券与五大会管机构均选择将所持股权与对丽泽置业的债权捆绑转让，股权转让底价均为象征性的1元，债权转入底价合计约20.57亿元 【财新网】 一项曾承载着银河证券（601881.SH）和多家会管机构办公需求的地产投资，拿地多年未开发。如今，六家股东选择将项目公司股权及债权捆绑出清。 北京产权交易所日前挂出一则产权转让正式披露信息显示，中证丽泽置业（北京）有限责任公司（下称“丽泽置业”）股东拟转让其",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-14/102515352.html",
+          "published": "Mon, 14 Dec 2026 10:56:46 GMT"
+        },
+        {
+          "title": "【量化观察】十一月A股先抑后扬，成长因子反弹领涨",
+          "summary": "预测2026年12月低风险及估值等因子表现更优 视觉中国",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-14/102515249.html",
+          "published": "Mon, 14 Dec 2026 08:00:29 GMT"
+        },
+        {
+          "title": "华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万",
+          "summary": "财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。”近日，华为轮值董事长徐直军在2026全球核心供应伙伴大会上透露。时隔六年，华为今年的营业收入有望超越2020年创下的8914亿元的历史纪录。 营收重回历史高点的背后，是华为过去数年的持续研发投入和业务结构调",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-14/102515234.html",
+          "published": "Mon, 14 Dec 2026 07:56:13 GMT"
+        },
+        {
+          "title": "【今日盘面】消费板块持续景气 红利资产内部分化",
+          "summary": "机构指出，中央经济工作会议把培育内需潜力列首位，体验消费、文旅康养和零售提升工程提供依据；元旦出行预期也带动旅游酒店等方向。交易集中在线下消费、出行和家电等内需方向 2026年7月6日至10日，受中东局势再度恶化，中报披露期开启、韩股扰动增多等多重因素影响，A股配置难度进一步加大。",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-14/102515217.html",
+          "published": "Mon, 14 Dec 2026 07:11:32 GMT"
+        },
+        {
+          "title": "梁建章：建议国家给妈妈发工资",
+          "summary": "让生育养育孩子的家庭获得与其付出相适应的收入，给养育孩子的妈妈发工资，不仅是对她们辛勤付出的认可与回报，更是破解低生育率困境、推动“投资于人”战略落地的关键举措 2026年12月9日至10日，中央经济工作会议在北京举行。会议在部署明年经济工作时提出，落实养老和生育支持政策。会议还强调，胸怀远期目标，促进人口长期均衡可持续发展。 2026年10月23日，国务院常务会议也提出，要加快建设生育友好型社会",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-14/102515181.html",
+          "published": "Mon, 14 Dec 2026 06:25:39 GMT"
         }
       ]
     },
@@ -353,27 +467,71 @@
       "summary": "",
       "items": [
         {
-          "title": "塞尔维亚军工厂爆炸事故已致14人遇难 现场趋稳 灭火仍在持续",
-          "summary": "当地时间13日，塞尔维亚方面发布消息称，该国军工厂爆炸事故遇难人数已升至14人。事故现场正趋于稳定，灭火工作仍在继续。 塞尔维亚已就此次事故启动调查，但尚未公布调查结果。 目前，事故现场的搜救工作和受灾居民安置工作仍在进行，塞多地民众开始为受灾居民募集应急物资。 事故已致14人死亡 1700余人受伤 综合塞尔维亚官方此前通报以及塞看守政府内务部长达契奇13日晚在记者会上最新公布的消息， 巴里奇“第",
+          "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
+          "summary": "[!--begin:htmlVideoCode--]984be0f6c1b44e8a917aa1a91bec9f2c,0,1,16:9,news[!--end:htmlVideoCode--] 习近平对甘肃白银市会宁县5.8级地震作出重要指示强调 全力做好人员搜救、伤员救治等工作 最大限度减少人员伤亡　确保群众温暖过冬 李强作出批示 12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/14/ARTI46XAsS2Gj0POcrgDJjo1261214.shtml",
-          "published": "Sun, 13 Dec 2026 22:35:41 GMT"
+          "link": "https://news.cctv.com/2026/12/14/ARTIqb1LGnZlEXYabgG9aPeB261214.shtml",
+          "published": "Mon, 14 Dec 2026 11:18:41 GMT"
+        },
+        {
+          "title": "塞尔维亚军工厂大爆炸已致上千人受伤14人死亡 当局不排除遭蓄意破坏",
+          "summary": "受事故波及，目前有14名中国公民留院治疗 【财新网】 当地时间 12月12日凌晨，位于塞尔维亚首都贝尔格莱德西南郊区巴里奇地区的“第一火花”（Prva Iskra）军工厂发生剧烈爆炸，波及周边多处民宅及其他设施，已致14人遇难，逾1700人受伤。 12月13日的卫星图像显示，当地大片区域遭破坏，原本厂区已经化为焦黑废墟。巴里奇地区共有约6000位居民，均已撤离。 塞尔维亚代理内政部长伊维察·达契奇",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-14/102515368.html",
+          "published": "Mon, 14 Dec 2026 11:15:25 GMT"
+        },
+        {
+          "title": "图集｜塞尔维亚军工厂爆炸致14人死1772人伤 波及周边中企",
+          "summary": "当地时间2026年12月12日，塞尔维亚巴里奇，普瓦斯克拉炸药厂发生剧烈爆炸后，废墟中仍有火焰在燃烧。此次爆炸造成多人受伤，多栋房屋受损，当地居民被迫疏散。图：Djordje Kostic/视觉中国 据美联社（AP）报道，当地时间2026年12月12日凌晨3时30分至3时40分许，位于贝尔格莱德西南约29公里处的巴里奇镇（Barič），塞尔维亚国防工业上游核心企业“第一火花”（Prva Iskra",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://photos.caixin.com/2026-12-14/102515277.html",
+          "published": "Mon, 14 Dec 2026 09:32:56 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "国家卫生健康委迅速支持开展会宁5.8级地震医疗救治工作",
+          "summary": "央视网消息： 据国家卫生健康委，12月14日5时13分，甘肃白银市会宁县发生5.8级地震，造成人员伤亡。国家卫生健康委迅速派员赶赴当地，全力支持地震灾区做好伤员医疗救治、心理疏导和卫生防疫等工作。派出创伤、重症、骨科和心理等6个专业共15名国家专家赶赴灾区、进驻收治医院，集结5支国家紧急医学救援队伍待命，尽最大努力减少损失。 事件发生后，当地卫生健康部门第一时间调派237名医务人员和67辆救护车驻",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIKQ7FIlsugt95hEW7Feqd261214.shtml",
+          "published": "Mon, 14 Dec 2026 11:10:18 GMT"
+        }
+      ]
+    },
+    {
+      "name": "哲学",
+      "summary": "",
+      "items": [
+        {
+          "title": "博物馆成青少年“第二课堂” 实景研学塑造“大思政课”",
+          "summary": "今年以来，“强国复兴有我”群众性主题宣传教育活动在全国各地火热开展，主题丰富、形式多样的宣教活动引导人们弘扬主流价值、厚植家国情怀。在北京，随着“博识铸魂”活动的持续推进，7家红色展馆面向中小学生开展常态化主题研学，将博物馆打造成青少年的“第二课堂”。 [!--begin:htmlVideoCode--]3480817e484f48979824ac4018fcbde5,0,1,16:9,newPl",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/14/ARTIYGCKAOCRhp9xchSVpUWd261214.shtml",
+          "published": "Mon, 14 Dec 2026 05:11:08 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 40,
-    "total_collected": 28,
+    "total_items": 59,
+    "total_collected": 46,
     "sources": 5,
     "source_list": [
       "Hacker News",
-      "TechCrunch",
       "The Verge",
       "央视新闻",
+      "观察者网",
       "财新网"
     ],
-    "domains": 6
+    "domains": 7
   }
 }
