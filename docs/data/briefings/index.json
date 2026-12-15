@@ -1,6 +1,28 @@
 {
   "briefings": [
     {
+      "id": "2026-12-15-11",
+      "datetime": "2026-12-15 11:14:46",
+      "date": "2026-12-15",
+      "time": "11:14",
+      "period": "上午",
+      "summary": "本期采集 52 篇文章，来自 6 个信息源，覆盖 7 个领域，精选 78 条摘要",
+      "stats": {
+        "total_items": 78,
+        "total_collected": 52,
+        "sources": 6,
+        "source_list": [
+          "BBC中文",
+          "B站科技热门",
+          "Hacker News",
+          "TechCrunch",
+          "央视新闻",
+          "财新网"
+        ],
+        "domains": 7
+      }
+    },
+    {
       "id": "2026-12-14-12",
       "datetime": "2026-12-14 12:56:46",
       "date": "2026-12-14",
@@ -4388,30 +4410,6 @@
           "央视新闻",
           "少数派",
           "财新网"
-        ],
-        "domains": 7
-      }
-    },
-    {
-      "id": "2026-09-15-03",
-      "datetime": "2026-09-15 03:53:07",
-      "date": "2026-09-15",
-      "time": "03:53",
-      "period": "凌晨",
-      "summary": "本期采集 67 篇文章，来自 8 个信息源，覆盖 7 个领域，精选 89 条摘要",
-      "stats": {
-        "total_items": 89,
-        "total_collected": 67,
-        "sources": 8,
-        "source_list": [
-          "BBC中文",
-          "Hacker News",
-          "TechCrunch",
-          "The Verge",
-          "华尔街见闻",
-          "央视新闻",
-          "少数派",
-          "观察者网"
         ],
         "domains": 7
       }
