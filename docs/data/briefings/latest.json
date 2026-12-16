@@ -1,620 +1,214 @@
 {
-  "id": "2026-12-15-11",
-  "datetime": "2026-12-15 11:14:46",
-  "date": "2026-12-15",
-  "time": "11:14",
-  "period": "上午",
-  "summary": "本期采集 52 篇文章，来自 6 个信息源，覆盖 7 个领域，精选 78 条摘要",
+  "id": "2026-12-16-05",
+  "datetime": "2026-12-16 05:40:39",
+  "date": "2026-12-16",
+  "time": "05:40",
+  "period": "凌晨",
+  "summary": "本期采集 60 篇文章，来自 8 个信息源，覆盖 7 个领域，精选 75 条摘要",
   "domains": [
     {
       "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "Beal's Conjecture Solved [pdf]",
-          "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50902382 Points",
+          "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+          "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。 查看全文",
           "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-          "published": "Tue, 15 Dec 2026 08:37:12 +0000"
+          "source": "少数派",
+          "link": "https://sspai.com/post/118379",
+          "published": "Wed, 16 Dec 2026 11:08:23 +0800"
         },
         {
-          "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
-          "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+          "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+          "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。 查看全文",
+          "importance": "medium",
+          "source": "少数派",
+          "link": "https://sspai.com/post/120800",
+          "published": "Wed, 16 Dec 2026 09:30:35 +0800"
+        },
+        {
+          "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+          "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in you",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://sparkyniner.github.io/undertone/",
+          "published": "Wed, 16 Dec 2026 04:43:43 +0000"
+        },
+        {
+          "title": "AI attack tools are making margin calls on tech debt",
+          "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 80 # Comments: 46",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "published": "Wed, 16 Dec 2026 03:26:39 +0000"
+        },
+        {
+          "title": "Way faster lossless compression with LLMs",
+          "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 80 # Comments: 27",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+          "published": "Wed, 16 Dec 2026 01:42:12 +0000"
+        },
+        {
+          "title": "Gemini Decision 2",
+          "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 313 # Comments: 93",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "published": "Tue, 15 Dec 2026 22:07:20 +0000"
+        },
+        {
+          "title": "AI was cheap until we couldn't work without it",
+          "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 152 # Comments: 194",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+          "published": "Tue, 15 Dec 2026 21:57:34 +0000"
+        },
+        {
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "summary": "Muse app will be available only on iOS in India at launch",
           "importance": "medium",
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
-          "published": "Tue, 15 Dec 2026 11:00:00 +0000"
+          "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "published": "Wed, 16 Dec 2026 03:42:00 +0000"
         },
         {
-          "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
-          "summary": "17歲的奈扎亞·加迪斯特（Naizaya Gaddist）將以成年人身份在刑事法庭受審，另外兩名分別13歲和15歲的疑犯則會在家事法庭面對控罪。",
+          "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+          "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+          "published": "Wed, 16 Dec 2026 00:30:00 +0000"
+        },
+        {
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "published": "Tue, 15 Dec 2026 23:48:41 +0000"
+        },
+        {
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000"
+        },
+        {
+          "title": "Sky blue is the future of LG’s RGB LED TVs",
+          "summary": "This image LG shared is labeled “AI-generated,” but it’s unclear if that referred only to the picture on the TV or to the entire photo. | Image: LG LG will show the next evolution of its RGB LED TVs a",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+          "published": "2026-12-15T20:00:00-05:00"
+        },
+        {
+          "title": "Gemini’s computer use is now free on Mac",
+          "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live pre",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "published": "2026-12-15T16:45:14-05:00"
+        },
+        {
+          "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+          "summary": "Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。",
           "importance": "medium",
           "source": "BBC中文",
-          "link": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 06:17:36 GMT"
+          "link": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 04:48:17 GMT"
         },
         {
-          "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
-          "summary": "阻碍可能来自各个方面：敌人，环境，甚至…盟友。\n举起锋刃，一并扫除吧。\n \n中文CV：\n薇斯纳——龟娘\n达妮卡——朱婧\n\n日文CV：\n薇斯纳——平野绫\n达妮卡——原由实\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+          "title": "《异环》妮夏角色PV丨努力",
+          "summary": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n\n完成抓捕任务，做好工作总结和述职报告，努力给E.T.D六队的前辈们帮上忙！\n即便现在还不够成熟，自己也已经准备好了迎接未来的一切挑战……\n至少此刻，妮夏还这么认为。",
           "importance": "medium",
           "source": "B站科技热门",
-          "link": "https://www.bilibili.com/video/BV1WBUAz9ERF",
-          "published": "Tue, 15 Dec 2026 04:00:00 GMT"
+          "link": "https://www.bilibili.com/video/BV1g9kZz6Ejm",
+          "published": "Wed, 16 Dec 2026 03:00:00 GMT"
         },
         {
-          "title": "新一代全国产超节点发布 进一步提升我国高端算力供给能力",
-          "summary": "[!--begin:htmlVideoCode--]8fc46f2bc4564a12ae5171e025a36037,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 记者从国家先进计算产业创新中心了解到，新一代全国产超节点12月15日发布，将促进我国高端算力供给能力进一步提升，为算力网建设提供技术支撑。 超节点是一种新型算力系统，将众多算力卡连接",
+          "title": "习近平出席美国总统特朗普举行的晚宴",
+          "summary": "新华社美国迈阿密12月15日电（记者李忠发 韩墨）当地时间12月15日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。 习近平感谢特朗普总统热情友好接待，祝贺二十国集团峰会取得成功。习近平指出，今年是中美关系历史性、标志性的一年。我同特朗普总统4次会晤，共同引领双方积极探索中美两个大国正确相处之道，确立了基于尊重、",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIyf8zpNOJwZvx5ZofRui9261215.shtml",
-          "published": "Tue, 15 Dec 2026 08:51:33 GMT"
+          "link": "https://news.cctv.com/2026/12/16/ARTIS0kehqReCq3ks92FqxTi261216.shtml",
+          "published": "Wed, 16 Dec 2026 04:09:09 GMT"
         },
         {
-          "title": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
-          "summary": "12月14日至15日，二十国集团（G20）领导人第二十一次峰会在美国迈阿密举行。莫斯科国立国际关系学院国际问题研究所首席研究员丹尼斯·库兹涅佐夫接受人民网记者采访表示，俄罗斯和中国在G20、金砖国家等多边平台密切协调立场，有助于加强多边主义，推动“全球南方”国家更深入参与全球决策。 库兹涅佐夫表示，中方提出的全球治理倡议践行共商共建共享的全球治理观。这一理念强调，国际规则应由各方共同参与制定，全球",
+          "title": "习近平会见巴西总统卢拉",
+          "summary": "[!--begin:htmlVideoCode--]50459984da5a486ba671057a139870c0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。 当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。 习近平再次祝贺卢",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIUA5RVcs43sdbLjeHhNA9261215.shtml",
-          "published": "Tue, 15 Dec 2026 08:18:47 GMT"
+          "link": "https://news.cctv.com/2026/12/16/ARTIkUsWdmCJ0CbHjASJPnD5261216.shtml",
+          "published": "Wed, 16 Dec 2026 00:54:41 GMT"
         },
         {
-          "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
-          "summary": "新华社北京12月15日电　12月16日出版的第24期《求是》杂志将发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节录。 文章指出，现代化产业体系是现代化国家的物质技术基础，必须把发展经济的着力点放在实体经济上，为实现第二个百年奋斗目标提供坚强物质支撑。把建设现代化产业体系摆在“十五五”时期",
+          "title": "习近平会见巴西总统卢拉",
+          "summary": "当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。 习近平再次祝贺卢拉当选连任巴西总统。 习近平指出，中巴关系近年来实现从全面战略伙伴到命运共同体的跨越式发展，双方政治互信更加牢固，互利合作成果更加丰硕，就事关世界和平稳定的重大问题紧密协作。巩固好、发展好中巴关系，是两国人民所盼、各自发展所需、全球南方所愿。双方要推动中巴命运共同体建设百尺竿头、更进一步，为两",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIcJgLwhu5PsFcQ9bH5jiT261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:07:03 GMT"
+          "link": "https://news.cctv.com/2026/12/16/ARTI2jc7WcUNqhf2nYeH0yjY261216.shtml",
+          "published": "Tue, 15 Dec 2026 23:54:11 GMT"
         },
         {
-          "title": "重构育人逻辑推进未来学校建设",
-          "summary": "重庆市铜梁区第一实验小学学生利用平板电脑自主设计作品方案。学校供图 当前，教育强国建设进入加快推进的关键阶段，中共中央、国务院印发的《教育强国建设规划纲要（2024—2035年）》明确提出“促进人工智能助力教育变革”。在这一背景下，“未来学校”成为教育理论界与实践界关注的热词。然而，不少讨论将未来学校等同于智能化校园的技术升级，或停留于愿景描绘而缺乏路径支撑，未来学校建设是时代发展的要求，需要作系",
+          "title": "习近平会见巴西总统卢拉",
+          "summary": "新华社美国迈阿密12月15日电（记者万方　乔继红）当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。 习近平再次祝贺卢拉当选连任巴西总统。 习近平指出，中巴关系近年来实现从全面战略伙伴到命运共同体的跨越式发展，双方政治互信更加牢固，互利合作成果更加丰硕，就事关世界和平稳定的重大问题紧密协作。巩固好、发展好中巴关系，是两国人民所盼、各自发展所需、全球南方所愿。双",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIbOQNUeTOkZs5lXScuatq261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:25:25 GMT"
+          "link": "https://news.cctv.com/2026/12/16/ARTImIunclChrsSH2AjPdhry261216.shtml",
+          "published": "Tue, 15 Dec 2026 23:04:07 GMT"
         },
         {
-          "title": "习近平会见英国首相伯纳姆",
-          "summary": "[!--begin:htmlVideoCode--]3bc61b94b5fe409bbcbc71eedfa23d37,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见英国首相伯纳姆。 习近平指出，相互尊重是大国良性互动的基石。历史经验表明，中英两国在相互尊重基础上推进互利合作最符合双方共",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIrRqBUJgFURHzFJU0w5Lr261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:26:12 GMT"
-        },
-        {
-          "title": "习近平会见法国总统马克龙",
-          "summary": "[!--begin:htmlVideoCode--]d25c488ace64418fb0e339dfc5041769,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见法国总统马克龙。 习近平指出，中法关系经受国际风云变幻考验，为促进大国良性互动、维护世界和平发挥了重要作用。中方历来重视法",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIYGN8ijkAAIwUmUNU3nJq261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:21:35 GMT"
-        },
-        {
-          "title": "古特雷斯告别演说：以沉重心情离开联合国",
-          "summary": "即将卸任的联合国秘书长古特雷斯14日在联大发表告别演说时表示，自己怀着沉重的心情离开联合国。 联合国大会14日下午举行全会，通过一项向古特雷斯致敬的决议。决议指出，古特雷斯在政治、外交和组织工作方面取得的成就值得铭记。第81届联大主席拉赫曼和地区组织代表分别发言，向古特雷斯表达敬意。古特雷斯随后发表告别演说。 古特雷斯说，10年前他在联大会堂宣誓就职时曾说起当时的世界充满分裂和不确定性。而在即将离",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIFfPvqgQAjRmYSR8zcPRU261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:18:41 GMT"
-        },
-        {
-          "title": "【权益周观察】海外AI信仰松动 A股资金为何纷纷抢筹大消费？",
-          "summary": "市场整固期，因获得政策、旺季预期与红利属性的多重加持，大消费年尾获资金追捧",
+          "title": "字节跳动大模型业务ARR超500亿元 豆包工作日活1200万",
+          "summary": "字节跳动称所有推理Token里，视频生成的Token消耗仅占1.4% 【财新网】 12月16日上午，字节跳动CEO梁汝波首次现场参与火山引擎的发布会，并在演讲中披露：“豆包工作”上线四个月，日活跃用户已突破1200万，飞书与“豆包工作”的企业客户ARR（年度经常性收入）合计超过65亿元。 办公智能体作为明确的AI产品方向，国内各家产品正激烈抢占份额，既重启互联网行业比拼用户数量的惯用做法，又按照A",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-15/102515691.html",
-          "published": "Tue, 15 Dec 2026 07:23:57 GMT"
+          "link": "https://www.caixin.com/2026-12-16/102516060.html",
+          "published": "Wed, 16 Dec 2026 05:04:09 GMT"
         },
         {
-          "title": "Warsh put：美联储转鸽的时机与条件",
-          "summary": "展望2027年，若不考虑金融风险，通胀与就业风险的再平衡或将主要由核心通胀降温的斜率决定；如果出现金融风险事件，防风险或阶段性成为美联储优先事项，但流动性支持工具和加息可以兼容 12月FOMC例会鹰派加息，点阵图指引2027年再加息2-3次、2028年重启降息。展望2027年，1月和3月会否连续加息、加息路径会否进一步上修，AI风险及美股波动加剧背景下，能否期待沃什“看跌期权”？ Fed put ",
+          "title": "观势｜AI视频模型集中发布新版本 各厂商开打价格战",
+          "summary": "视频长度更长、画面更稳定，但价格更低，字节跳动Seedance遭竞对围堵 【财新网】 AI视频模型现新版本发布高峰。12月16日上午，字节跳动的最新视频生成模型Seedance 2.6在火山引擎发布会上压轴登场，并预告将推出Seedance 3.0。字节跳动还邀请法国知名导演吕克·贝松、动作演员李连杰以共创视频形式为新模型推广。 此前，已有四家国产模型厂商抢先发布新版视频模型，面向专业影视创作和广",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-15/102515688.html",
-          "published": "Tue, 15 Dec 2026 07:22:51 GMT"
+          "link": "https://www.caixin.com/2026-12-16/102515963.html",
+          "published": "Wed, 16 Dec 2026 05:02:25 GMT"
         },
         {
-          "title": "稳就业｜调查指企业陆续新设“AI岗” 替代效应如何落地？",
-          "summary": "调查显示越来越多的企业已应用 AI，企业管理难题将从工具转向规则与岗位重构 未来，企业之间的差别更多取决于组织能否把AI纳入稳定的工作秩序。图：IC photo 【财新网】 国产大模型陆续开源、调用价格持续下降，显著降低了企业使用AI的门槛。AI在中国企业的应用范围持续扩大。 人力资源服务商前程无忧近日发布的《2026企业AI应用概况调查》（以下简称“调查”）显示，在604家企业中，超九成已经使用",
+          "title": "纽约联储行长威廉姆斯：2027年美国应该继续收紧货币政策",
+          "summary": "人工智能热潮带来的价格压力已经成为通胀的持续驱动因素，人工智能供应链的供需平衡可能需要相当长的时间才能恢复 【财新网】 在12月加息之后，美联储联邦公开市场委员会（FOMC）成员继续密集释放鹰派信号。12月15日，纽约联储行长威廉姆斯在一场演讲中表示，2027年美联储应该继续收紧货币政策。 威廉姆斯在纽约举办的中央银行家学院研讨会上表示，美国处于双轨经济状态，一方面人工智能推动了强劲的消费支持，另",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-15/102515616.html",
-          "published": "Tue, 15 Dec 2026 06:17:11 GMT"
+          "link": "https://international.caixin.com/2026-12-16/102515939.html",
+          "published": "Wed, 16 Dec 2026 03:53:35 GMT"
         },
         {
-          "title": "美国新增量子及半导体领域四类物项出口管制 商务部称美方滥用出口管制措施",
-          "summary": "继收紧先进芯片及算力获取渠道后，美国扩大对上游研发和制造技术的出口管制，新增管制物项适用全球出口许可要求 当地时间12月11日，美国商务部工业与安全局（BIS）在《联邦纪事》提前公开一项新规，对量子、半导体领域四类物项新增实施出口管制。图：视觉中国 【财新网】 美国进一步扩大对量子计算和先进半导体相关技术的出口管制范围。当地时间12月11日，美国商务部工业与安全局（BIS）在《联邦纪事》提前公开一",
+          "title": "从“数据可信”到“智能可信”：以可信AI空间释放医保数据要素价值",
+          "summary": "医保数据体量庞大、连续性强、价值密度高。如何在确保数据安全的前提下，用好AI工具，成为医保数智赋能必须回应的命题。医保行业可信AI空间的构想，正是在这一背景下提出的系统性解决方案 2026年11月，国家医保局2026创新药高质量发展大会提出，国家医保局将加快培育可信数据空间，构建医保行业可信AI空间，推动基础科学数据集、高质量语料库汇聚，促进人工智能等创新科研范式应用，为民众健康福祉作出医保贡献。",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-15/102515611.html",
-          "published": "Tue, 15 Dec 2026 06:07:58 GMT"
+          "link": "https://opinion.caixin.com/2026-12-16/102515925.html",
+          "published": "Wed, 16 Dec 2026 02:56:43 GMT"
         },
         {
-          "title": "图集｜“Zuck No，Meta！” 纽约民众抗议AI智能眼镜侵犯民权",
-          "summary": "【财新网】 当地时间2026年12月13日，数十名抗议者集结在美国纽约市Meta实验室（Meta Lab）零售门店外举行示威活动，抨击科技巨头Meta不断扩张人工智能驱动的监控技术，抗议日益普及的AI智能眼镜正对个人隐私与公民自由构成实质性威胁。 此次抗议由纽约本土草根行动团体“崛起与抵抗”（Rise and Resist）发起。抗议者高举写有“扎克不行，Meta不行”（Zuck No, Meta",
+          "title": "【华尔街原声】安联首席经济顾问：美国已无财政空间救助科技业",
+          "summary": "市场低估AI行业循环融资及隐性杠杆风险，一旦发生危机，美联储亦缺乏直接干预工具",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://photos.caixin.com/2026-12-15/102515579.html",
-          "published": "Tue, 15 Dec 2026 05:41:49 GMT"
-        }
-      ]
-    },
-    {
-      "name": "国际军事",
-      "summary": "",
-      "items": [
-        {
-          "title": "Beal's Conjecture Solved [pdf]",
-          "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50902382 Points",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-          "published": "Tue, 15 Dec 2026 08:37:12 +0000"
+          "link": "https://database.caixin.com/2026-12-16/102515916.html",
+          "published": "Wed, 16 Dec 2026 02:39:49 GMT"
         },
         {
-          "title": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
-          "summary": "12月14日至15日，二十国集团（G20）领导人第二十一次峰会在美国迈阿密举行。莫斯科国立国际关系学院国际问题研究所首席研究员丹尼斯·库兹涅佐夫接受人民网记者采访表示，俄罗斯和中国在G20、金砖国家等多边平台密切协调立场，有助于加强多边主义，推动“全球南方”国家更深入参与全球决策。 库兹涅佐夫表示，中方提出的全球治理倡议践行共商共建共享的全球治理观。这一理念强调，国际规则应由各方共同参与制定，全球",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIUA5RVcs43sdbLjeHhNA9261215.shtml",
-          "published": "Tue, 15 Dec 2026 08:18:47 GMT"
-        },
-        {
-          "title": "白俄罗斯称俄乌计划15日至16日进行大规模战俘交换",
-          "summary": "当地时间15日，白俄罗斯方面宣布，俄罗斯与乌克兰计划于2026年12月15日至16日开展大规模战俘交换，由白俄罗斯承担相关组织协调与后勤保障工作。 白俄罗斯方面表示，各项交通运输准备工作已经就绪，将为参与交换的战俘提供热餐以及必要的医疗救助。 当天稍晚时，据白俄罗斯方面消息，由俄罗斯人权事务专员兰特拉托娃率领的俄罗斯代表团已抵达白俄罗斯戈梅利。 11月，俄罗斯、美国和乌克兰在阿联酋首都阿布扎比进行",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIJoQF2D5pZlJoA6yLy0z5261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:53:55 GMT"
-        },
-        {
-          "title": "国防部：强大的祖国和人民军队才是台湾最坚实的靠山",
-          "summary": "央视网消息： 12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。 记者： 据报道，有关民调显示，若中国大陆攻打台湾，仅11%美国受访者赞成派遣美军保卫台湾；另一项美国智库民调也指出，支持美军出兵“协防台湾”的美国民众从52%大幅下滑至38%。请问对此有何评论？ 蒋斌： 长期以来，民进党当局违逆历史大势、背弃民族大义，顽固坚持“台独”分裂立场，为谋取一己政治私利，甘愿沦为“棋子”任人",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIwibZjvNutGNQmxKpJkry261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:32:32 GMT"
-        },
-        {
-          "title": "白俄罗斯称俄乌计划15日至16日进行大规模战俘交换",
-          "summary": "当地时间15日，白俄罗斯方面宣布，俄罗斯与乌克兰计划于2026年12月15日至16日开展大规模战俘交换，由白俄罗斯承担相关组织协调与后勤保障工作。 白俄罗斯方面表示，各项交通运输准备工作已经就绪，将为参与交换的战俘提供热餐以及必要的医疗救助。 当天稍晚时，据白俄罗斯方面消息，由俄罗斯人权事务专员兰特拉托娃率领的俄罗斯代表团已抵达白俄罗斯戈梅利。 11月，俄罗斯、美国和乌克兰在阿联酋首都阿布扎比进行",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIq3PRiyypu2O4V7r0wD8s261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:30:06 GMT"
-        },
-        {
-          "title": "国防部：日本右翼势力不择手段狂热推进“新型军国主义”",
-          "summary": "央视网消息： 12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。 记者： 据报道，日本首相高市早苗宣布今后5年防卫预算总额为66.3万亿日元；若加上其他“安保相关经费”，预算总额将达到约90万亿日元，较前5年预算翻了1倍。日本防卫大臣小泉进次郎宣布，日方正式将“25式高速滑翔弹”部署在北海道。请问对此有何评论？ 蒋斌： 近段时间以来，日本现政权加快修订“安保三文件”，推动大幅提升防",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTILFC4MCQ3euBck34kyTVz261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:29:34 GMT"
-        },
-        {
-          "title": "子弟兵昼夜奋战救灾一线 全力守护人民群众生命财产安全",
-          "summary": "[!--begin:htmlVideoCode--]8944f5c36ead46bc91a6b1d6db20ce20,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 甘肃会宁5.8级地震发生后，西部战区统筹组织战区陆军、武警部队、国防动员等力量投入抗震救灾，连夜深入海拔高、位置偏、灾情重的受灾村，通宵达旦展开救灾行动。 地震发生时，陇东地区已连续",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTITPAHHmKpnDXXqbODcfL2261215.shtml",
-          "published": "Tue, 15 Dec 2026 06:42:45 GMT"
-        },
-        {
-          "title": "美国战略石油储备降至40多年来最低水平",
-          "summary": "美国能源部当地时间14日公布的数据显示， 上周美国战略石油储备继续走低，已降至1982年5月以来最低水平。 数据显示，截至12月11日，美国战略石油储备规模为2.631亿桶，比一周前减少约400万桶。从今年2月底至今，美国战略石油储备已累计减少超1.48亿桶。 美国能源部3月11日发表声明说，将在大约120天内释放1.72亿桶战略石油储备，以应对美国和以色列对伊朗实施军事打击引发的油价上涨。 美国",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIqZETIySKWPt5winSg7Oq261215.shtml",
-          "published": "Tue, 15 Dec 2026 06:11:26 GMT"
-        },
-        {
-          "title": "“铭记历史 珍爱和平”二战历史图片展在菲律宾举行",
-          "summary": "近日，一场以“铭记历史 珍爱和平”为主题的二战历史图片展在菲律宾首都马尼拉举行。 展览通过历史照片等揭露二战期间日军在东南亚犯下的战争罪行：包括巴丹死亡行军、泰缅“死亡铁路”、强征“慰安妇”等暴行。 展览组织者表示，希望通过此次展览，让年轻一代铭记历史，警惕军国主义带来的灾难。只有正视历史、汲取教训，才能更好地守护和平。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIDZAHAFKY6BHAAfBvbNoT261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:31:20 GMT"
-        },
-        {
-          "title": "“铭记历史 珍爱和平”二战历史图片展在菲律宾举行",
-          "summary": "近日，一场以“铭记历史 珍爱和平”为主题的二战历史图片展在菲律宾首都马尼拉举行。 展览通过历史照片等揭露二战期间日军在东南亚犯下的战争罪行：包括巴丹死亡行军、泰缅“死亡铁路”、强征“慰安妇”等暴行。 展览组织者表示，希望通过此次展览，让年轻一代铭记历史，警惕军国主义带来的灾难。只有正视历史、汲取教训，才能更好地守护和平。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIV0llv3533YVC1G7rROax261215.shtml",
-          "published": "Tue, 15 Dec 2026 04:32:28 GMT"
-        },
-        {
-          "title": "古特雷斯告别演说：以沉重心情离开联合国",
-          "summary": "即将卸任的联合国秘书长古特雷斯14日在联大发表告别演说时表示，自己怀着沉重的心情离开联合国。 联合国大会14日下午举行全会，通过一项向古特雷斯致敬的决议。决议指出，古特雷斯在政治、外交和组织工作方面取得的成就值得铭记。第81届联大主席拉赫曼和地区组织代表分别发言，向古特雷斯表达敬意。古特雷斯随后发表告别演说。 古特雷斯说，10年前他在联大会堂宣誓就职时曾说起当时的世界充满分裂和不确定性。而在即将离",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIFfPvqgQAjRmYSR8zcPRU261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:18:41 GMT"
-        },
-        {
-          "title": "美越贸易协定在G20峰会达成 86层河内特朗普大厦项目快速获批",
-          "summary": "越南还将开出逾百亿美元采购大单 【财新网】 当地时间12月14日，美国与越南在迈阿密G20峰会举行之际签署了联合声明，宣布两国政府基本完成历时一年多的贸易谈判。 美国总统特朗普称，这一协定将取消对几乎所有美国输往越南商品所征收的关税，且越南还同意采购价值26亿美元的美国农产品和规模“创纪录”的美国防务产品，并购买和租赁价值逾百亿美元的数十架波音飞机。 另越南政府同日宣布，拟在该国首都河内建设的，投",
+          "title": "【华尔街原声】纽约联储主席：2027年或有必要进一步加息",
+          "summary": "AI投资热潮带来的价格压力已具有持续性，预计美国通胀率直至2029年才会回落至2%",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://international.caixin.com/2026-12-15/102515740.html",
-          "published": "Tue, 15 Dec 2026 09:57:18 GMT"
-        },
-        {
-          "title": "2027年原油价格如何演绎？对中国经济增长有何影响？",
-          "summary": "预计2027年油价运行中枢将位于85美元/桶附近，较2026年小幅回落但仍显著高于美伊冲突爆发前的水平，对中国经济增长的扰动料将逐步走弱，但仍产生不可忽视的影响 2027年原油价格展望 2026年原油市场的定价主线经历了剧烈切换，2月底美伊冲突爆发后，霍尔木兹海峡的封锁使得全球原油面临部分断供风险，布伦特原油在4月份一度突破120美元/桶，地缘风险溢价成为了主导全年原油价格走势的核心变量。 展望2",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-15/102515719.html",
-          "published": "Tue, 15 Dec 2026 08:25:03 GMT"
-        },
-        {
-          "title": "美国新增量子及半导体领域四类物项出口管制 商务部称美方滥用出口管制措施",
-          "summary": "继收紧先进芯片及算力获取渠道后，美国扩大对上游研发和制造技术的出口管制，新增管制物项适用全球出口许可要求 当地时间12月11日，美国商务部工业与安全局（BIS）在《联邦纪事》提前公开一项新规，对量子、半导体领域四类物项新增实施出口管制。图：视觉中国 【财新网】 美国进一步扩大对量子计算和先进半导体相关技术的出口管制范围。当地时间12月11日，美国商务部工业与安全局（BIS）在《联邦纪事》提前公开一",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-15/102515611.html",
-          "published": "Tue, 15 Dec 2026 06:07:58 GMT"
-        }
-      ]
-    },
-    {
-      "name": "教育 / 升学",
-      "summary": "",
-      "items": [
-        {
-          "title": "《生产安全事故隐患排查治理条例》公布 明年1月1日起施行",
-          "summary": "《生产安全事故隐患排查治理条例》（以下简称《条例》）日前公布，自2027年1月1日起施行。 《条例》旨在深入排查治理生产安全事故隐患，提升排查治理质量和效果，推动安全生产治理模式向事前预防转型，防止和减少生产安全事故，保障人民群众生命和财产安全。《条例》共6章60条，主要规定了以下内容。 一是明确总体要求。事故隐患排查治理工作坚持人民至上、生命至上，树牢安全发展理念，实行管行业必须管安全、管业务必",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTI2LDBxEdmNR2VlQKLQ7zK261215.shtml",
-          "published": "Tue, 15 Dec 2026 09:23:59 GMT"
-        },
-        {
-          "title": "特写：风雪里的震区救援",
-          "summary": "12月14日5时13分许，甘肃省白银市会宁县发生5.8级地震。地震发生后，各方救援力量冒着严寒和风雪，第一时间驰援震区，多支专业消防救援队伍与民间救援力量从各地赶来。 14日6时，记者从甘肃省兰州市出发，一路上可以看到，应急、消防等专业救援力量正火速赶往地震灾区。通往灾区的道路上雪花不断，道路结冰。原本约两个小时的路程，记者用了近4个小时才抵达。 10时，记者赶到受灾较为严重的会宁县老君坡镇柳家岔",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIBBLdfAcVKiAdpidnqRrW261215.shtml",
-          "published": "Tue, 15 Dec 2026 08:19:06 GMT"
-        },
-        {
-          "title": "文化中国行·校馆弦歌 | 让古籍在青年指尖“活”起来",
-          "summary": "[!--begin:htmlVideoCode--]c3fa1d7d66854a3fa47044ff1a23e9eb,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 高校图书馆是古籍典藏的守护者，也是文脉传承的接力者。北京师范大学以手工传习守住匠心，以数字资源赋能学术研究；南京大学借科技之力守护珍贵典籍，搭建云端平台联通中外。今天的《文化中国行校",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIKBrk11TLGPmFxO6jdIkH261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:46:20 GMT"
-        },
-        {
-          "title": "子弟兵昼夜奋战救灾一线 全力守护人民群众生命财产安全",
-          "summary": "[!--begin:htmlVideoCode--]8944f5c36ead46bc91a6b1d6db20ce20,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 甘肃会宁5.8级地震发生后，西部战区统筹组织战区陆军、武警部队、国防动员等力量投入抗震救灾，连夜深入海拔高、位置偏、灾情重的受灾村，通宵达旦展开救灾行动。 地震发生时，陇东地区已连续",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTITPAHHmKpnDXXqbODcfL2261215.shtml",
-          "published": "Tue, 15 Dec 2026 06:42:45 GMT"
-        },
-        {
-          "title": "内蒙古多所中学兴起“排球热”",
-          "summary": "12月10日，内蒙古自治区包头市第一中学振生排球馆，包头一中女排总教练郝振生与队员们交流。王鹏/摄 12月的内蒙古，天寒地冻，但中青报·中青网记者近日走访的包头一中、呼和浩特一中、鄂尔多斯一中、鄂尔多斯三中，学校排球训练馆内都是一派火热景象。四所中学，四支队伍，在排球育人的道路上有着相同的理念：训练课与文化课兼顾，升学与成材并重。体教融合在这里有了鲜活的展现。 走进包头一中振生排球馆，15个大字格",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIVV5rAgpMRe0ii1YKnm9F261215.shtml",
-          "published": "Tue, 15 Dec 2026 06:19:23 GMT"
-        },
-        {
-          "title": "重构育人逻辑推进未来学校建设",
-          "summary": "重庆市铜梁区第一实验小学学生利用平板电脑自主设计作品方案。学校供图 当前，教育强国建设进入加快推进的关键阶段，中共中央、国务院印发的《教育强国建设规划纲要（2024—2035年）》明确提出“促进人工智能助力教育变革”。在这一背景下，“未来学校”成为教育理论界与实践界关注的热词。然而，不少讨论将未来学校等同于智能化校园的技术升级，或停留于愿景描绘而缺乏路径支撑，未来学校建设是时代发展的要求，需要作系",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIbOQNUeTOkZs5lXScuatq261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:25:25 GMT"
-        },
-        {
-          "title": "一项冷门运动为何能在高校接力40年",
-          "summary": "2026年11月，清北联队与中国男子手球队在清华大学进行友谊赛。郑少鹏/摄 1977年恢复高考，一大批年轻人背着行囊走进重新焕发生机的大学校园。课堂之外，操场成了他们另一个去处：跑跳、对抗、凑成一支支队伍，那些被搁置的精力和心气，在球场上被一点点找了回来。 手球就是在这样的背景下悄悄落进几所高校生根发芽的。20世纪80年代初，同济大学建筑工程分校（现同济大学）、安徽工学院（现合肥工业大学）、清华大",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIm2iDumZjTHZGqr04BKa9261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:18:24 GMT"
-        },
-        {
-          "title": "“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破",
-          "summary": "记者从湖南科技大学获悉，在国家重点研发计划“深海和极地关键技术与装备”重点专项支持下，由湖南科技大学牵头，联合中天科技海缆股份有限公司和中国船舶集团有限公司第七〇四研究所研发的 世界首套全海深海底取芯钻机系统——“海牛Ⅲ号”圆满完成海上试验任务。 此次海上试验历时23天，“海牛Ⅲ号”在水深7681米至7742.5米的太平洋底完成了4个试验孔的地质钻探作业，实现了超深水钻探重大突破， 将世界深海地质",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIbjctrTMkqZTm1e7ZlhrR261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:29:37 GMT"
-        },
-        {
-          "title": "旅韩双胞胎大熊猫今日启程回国 爱宝乐园举行欢送仪式",
-          "summary": "韩国爱宝乐园15日为2023年7月在韩国出生的双胞胎大熊猫姐妹“睿宝”和“辉宝”举行欢送仪式，送别这对陪伴了韩国民众1258天的熊猫姐妹，祝愿它们开启新的幸福生活。 当天上午，“睿宝”和“辉宝”乘坐特制减震车辆离开熊猫馆，在爱宝乐园玫瑰园一带与数千名粉丝作最后告别。爱宝乐园通过大屏幕播放“睿宝”和“辉宝”的成长影像及粉丝祝福，陪伴熊猫姐妹成长的4名饲养员也向粉丝表达感谢。其中，饲养员宋永宽将全程陪",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTI0bskojJsmuLOmbWkoaQj261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:23:08 GMT"
-        },
-        {
-          "title": "施一公团队两篇论文被指数据重复 作者承认整理失误",
-          "summary": "一篇在《自然》在线首发，一篇发表于《自然-通讯》。两篇论文的共同通讯作者近日承认数据整理时发生误复制，并称已联系或将联系期刊进行更正 【财新网】 中国科学院院士、知名生物学家施一公担任共同通讯作者的两篇论文，因部分图表源数据重复受到质疑。针对相关问题，两篇论文的共同通讯作者宿强、于勇近日分别在学术评论平台PubPeer作出回应。两人承认数据整理时发生误复制，表示更正数据不影响论文结论，并称已联系或",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://science.caixin.com/2026-12-15/102515712.html",
-          "published": "Tue, 15 Dec 2026 07:51:41 GMT"
-        }
-      ]
-    },
-    {
-      "name": "金融 / 投资",
-      "summary": "",
-      "items": [
-        {
-          "title": "从前11个月“成绩单”看中国经济“稳中有进”向新向优",
-          "summary": "[!--begin:htmlVideoCode--]d72ce6ab11ac4b98a655de4a80f9863f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 国家统计局发布的最新数据显示，全年全国粮食产量14447亿斤，比上年增加149.4亿斤，增长1.0%，连续3年稳定在1.4万亿斤以上。 工业领域，11月份，全国规模以上工业增加值同比",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIomXeZXXJDYBpUABLXBSG261215.shtml",
-          "published": "Tue, 15 Dec 2026 09:08:50 GMT"
-        },
-        {
-          "title": "原四川银监局党委书记、局长王筠权一审被判无期徒刑",
-          "summary": "央视网消息： 2026年12月15日，四川省遂宁市中级人民法院一审公开宣判原四川银监局党委书记、局长王筠权受贿案，对被告人王筠权以受贿罪判处无期徒刑，剥夺政治权利终身，并处没收个人全部财产；对查扣在案的王筠权受贿所得财物及孳息依法予以追缴，上缴国库。 经审理查明：2004年至2017年期间，被告人王筠权利用担任四川银监局党委书记、局长职务上的便利，为他人在入股商业银行、银行增资扩股、工程承揽、授信",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTI4hjWCECdOV596ncOnCSu261215.shtml",
-          "published": "Tue, 15 Dec 2026 09:00:34 GMT"
-        },
-        {
-          "title": "除了产品还有场景，更多人“为感觉买单”（推动消费扩容提质）",
-          "summary": "机器人互动、致力于优化睡眠体验的健康管理、营造沉浸性公共空间的茶馆，体验消费正以更加多元的形态融入日常生活。这些体验消费新业态、新场景有哪些独特魅力？它们又如何打开消费新空间？记者在多地体验“为感觉买单”。 “展示机器人‘能做什么’，推动更多机器人从展厅走向市场” 走进位于北京亦庄的智能机器人4S店，天工、宇树、优必选……来自不同厂家的机器人让人目不暇接。作为全球首家具身智能机器人4S店，该店提供",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIwdPv5DomZpVC1cp1JNPB261215.shtml",
-          "published": "Tue, 15 Dec 2026 08:18:56 GMT"
-        },
-        {
-          "title": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
-          "summary": "12月14日至15日，二十国集团（G20）领导人第二十一次峰会在美国迈阿密举行。莫斯科国立国际关系学院国际问题研究所首席研究员丹尼斯·库兹涅佐夫接受人民网记者采访表示，俄罗斯和中国在G20、金砖国家等多边平台密切协调立场，有助于加强多边主义，推动“全球南方”国家更深入参与全球决策。 库兹涅佐夫表示，中方提出的全球治理倡议践行共商共建共享的全球治理观。这一理念强调，国际规则应由各方共同参与制定，全球",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIUA5RVcs43sdbLjeHhNA9261215.shtml",
-          "published": "Tue, 15 Dec 2026 08:18:47 GMT"
-        },
-        {
-          "title": "中国气象局：我国完成3.5万余公里高速公路风险地图绘制",
-          "summary": "记者从中国气象局获悉，截至目前，我国累计完成3.5万余公里高速公路浓雾、道路结冰风险地图绘制，覆盖23个省（自治区、直辖市），推动提升恶劣天气交通预警处置精准化、制度化、规范化水平，为交通气象精细化服务和公路安全风险管控提供有力支撑。 中国气象局公共气象服务中心（以下简称公共服务中心）与公安部道路交通安全研究中心于2025年12月联合发布覆盖京哈、京港澳2条高速公路和长三角区域12条高速公路的14",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTI8nlGeu4awdvWvucj56xn261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:30:29 GMT"
-        },
-        {
-          "title": "国防部：日本右翼势力不择手段狂热推进“新型军国主义”",
-          "summary": "央视网消息： 12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。 记者： 据报道，日本首相高市早苗宣布今后5年防卫预算总额为66.3万亿日元；若加上其他“安保相关经费”，预算总额将达到约90万亿日元，较前5年预算翻了1倍。日本防卫大臣小泉进次郎宣布，日方正式将“25式高速滑翔弹”部署在北海道。请问对此有何评论？ 蒋斌： 近段时间以来，日本现政权加快修订“安保三文件”，推动大幅提升防",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTILFC4MCQ3euBck34kyTVz261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:29:34 GMT"
-        },
-        {
-          "title": "扎扎实实建设现代化产业体系",
-          "summary": "扎扎实实建设现代化产业体系 ※ 习近平 一 我国经济已由高速增长阶段转向高质量发展阶段，正处在转变发展方式、优化经济结构、转换增长动力的攻关期，建设现代化经济体系是跨越关口的迫切要求和我国发展的战略目标。必须坚持质量第一、效益优先，以供给侧结构性改革为主线，推动经济发展质量变革、效率变革、动力变革，提高全要素生产率，着力加快建设实体经济、科技创新、现代金融、人力资源协同发展的产业体系，着力构建市场",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIUZSBJU3qCIrf5Rp28Ben261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:16:27 GMT"
-        },
-        {
-          "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
-          "summary": "新华社北京12月15日电　12月16日出版的第24期《求是》杂志将发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节录。 文章指出，现代化产业体系是现代化国家的物质技术基础，必须把发展经济的着力点放在实体经济上，为实现第二个百年奋斗目标提供坚强物质支撑。把建设现代化产业体系摆在“十五五”时期",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIcJgLwhu5PsFcQ9bH5jiT261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:07:03 GMT"
-        },
-        {
-          "title": "11月份经济运行总体平稳 动能向新、结构向优态势明显",
-          "summary": "[!--begin:htmlVideoCode--]41066fae502b46328010740d39d48311,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 国务院新闻办公室12月15日上午举行新闻发布会，国家统计局发布最新数据。数据显示：11月份，国民经济运行总体平稳，动能向新、结构向优态势明显。 全年粮食增产丰收，全年全国粮食产量14",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIVfBg0kloFrNyxBjjsWLH261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:50:26 GMT"
-        },
-        {
-          "title": "除甲醛市场乱象丛生 消费者如何分清营销套路和健康风险？",
-          "summary": "近年来，室内空气质量安全受到越来越多消费者的关注，特别是新装修的房屋，人造板、油漆涂料等材料的使用，易导致甲醛等有害物质释放，而甲醛已被国际癌症研究机构列为明确致癌物， 长期接触可能引发慢性呼吸道疾病、免疫力下降 等问题，这让不少消费者对室内甲醛浓度格外在意。 近日，中国消费者协会、中国市场监督管理学会、中国合格评定国家认可委员会发布提醒称，当前室内空气甲醛检测和治理市场乱象丛生，一些企业通过制造",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIFuXLZjJVZRnlqiz00S85261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:29:57 GMT"
-        },
-        {
-          "title": "桥下闲置空间变身便民菜场 “心”举措守住城市“面子”兜住民生“里子”",
-          "summary": "[!--begin:htmlVideoCode--]c724214a9ec64fc3917a0c361b8e014e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 位于四川成都简阳市的沱四桥片区人口密集，过去不少流动摊贩占道经营形成“马路菜市场”，带来环境问题和安全隐患。本月初，当地利用辖区立交桥下闲置空间改造的便民菜市场投入使用，让流动摊贩有",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIwbo8pT1PucOlU7JyesGU261215.shtml",
-          "published": "Tue, 15 Dec 2026 04:10:20 GMT"
-        },
-        {
-          "title": "习近平会见英国首相伯纳姆",
-          "summary": "[!--begin:htmlVideoCode--]3bc61b94b5fe409bbcbc71eedfa23d37,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见英国首相伯纳姆。 习近平指出，相互尊重是大国良性互动的基石。历史经验表明，中英两国在相互尊重基础上推进互利合作最符合双方共",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIrRqBUJgFURHzFJU0w5Lr261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:26:12 GMT"
-        },
-        {
-          "title": "渝万高铁进入运行试验阶段",
-          "summary": "12月15日9时20分，随着55902次检测列车从重庆东站驶出， 新建重庆至万州高速铁路正式进入运行试验阶段 ，为后续开通运营奠定坚实基础。 运行试验期间，将主要通过列车运行图参数测试、故障模拟和应急救援演练等，检验各系统在正常与非正常条件下运输组织的适应性，为开通运营做准备。 渝万高铁起自重庆东站，终至万州北站，正线全长约254公里，设计时速350公里。 是我国“八纵八横”高铁网包（银）海、京昆",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTI82vkrowCloCLM7Kr7KXM261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:26:02 GMT"
-        },
-        {
-          "title": "于逆风中坚守 在开放中共赢——中国为维护多边贸易体制、推动构建开放型世界经济发挥引领作用",
-          "summary": "世界经济向何处去，多边贸易体制朝何方发展，成为当前各国的共同关切。作为国际经济合作主要论坛，二十国集团领导人第二十一次峰会被国际社会寄予引领世界经济沿着正确轨道前行的厚望。 习近平主席指出：“作为世界主要经济体领导人，我们有责任在关键时刻为世界经济和全球治理把准航向，为市场增强信心，给人民带来希望。” 从习近平主席2013年第一次出席二十国集团领导人峰会，呼吁共同维护和建设开放型世界经济；到在布宜",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIfNu2PooqRDEwN2ZaArou261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:23:14 GMT"
-        },
-        {
-          "title": "推进百年变局下高水平对外开放——论学习贯彻中央经济工作会议精神",
-          "summary": "中央经济工作会议围绕“推进百年变局下高水平对外开放”作出重大部署，强调努力塑造对外开放新格局。从统筹国内国际两个大局的战略高度，把握好这个重大问题，对于做好明年经济工作十分重要。 开放是中国式现代化的鲜明标识。习近平总书记深刻指出：“不断扩大对外开放、提高对外开放水平，以开放促改革、促发展，是我国发展不断取得新成就的重要法宝。” 从23个自贸试验区“雁阵齐飞”，到进博会、广交会、服贸会等形成“会展",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIYFIWoO601iCfKZvQh1nN261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:23:05 GMT"
-        },
-        {
-          "title": "习近平会见法国总统马克龙",
-          "summary": "[!--begin:htmlVideoCode--]d25c488ace64418fb0e339dfc5041769,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见法国总统马克龙。 习近平指出，中法关系经受国际风云变幻考验，为促进大国良性互动、维护世界和平发挥了重要作用。中方历来重视法",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIYGN8ijkAAIwUmUNU3nJq261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:21:35 GMT"
-        },
-        {
-          "title": "专访法国外长巴罗：欧洲愿做中国可信赖的经济伙伴",
-          "summary": "巴罗表示：“法国积极发挥引领作用，与欧盟一道推动与中国开展密切对话与合作。” 【财新网】 “我们的目标积极且着眼于未来，那就是建立一种长期平衡、互惠互利、故而可持续的经济关系。”12月初，在开启12月10日-11日对中国的访问之前，法国欧洲和外交部部长让-诺埃尔·巴罗接受财新书面专访，就当前热点问题阐述了法方观点与立场。他表示，就中法、中欧关系而言，法国以及欧盟的目标，在于与中国建立可持续的、互惠",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://international.caixin.com/2026-12-15/102515756.html",
-          "published": "Tue, 15 Dec 2026 10:30:42 GMT"
-        },
-        {
-          "title": "美越贸易协定在G20峰会达成 86层河内特朗普大厦项目快速获批",
-          "summary": "越南还将开出逾百亿美元采购大单 【财新网】 当地时间12月14日，美国与越南在迈阿密G20峰会举行之际签署了联合声明，宣布两国政府基本完成历时一年多的贸易谈判。 美国总统特朗普称，这一协定将取消对几乎所有美国输往越南商品所征收的关税，且越南还同意采购价值26亿美元的美国农产品和规模“创纪录”的美国防务产品，并购买和租赁价值逾百亿美元的数十架波音飞机。 另越南政府同日宣布，拟在该国首都河内建设的，投",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://international.caixin.com/2026-12-15/102515740.html",
-          "published": "Tue, 15 Dec 2026 09:57:18 GMT"
-        },
-        {
-          "title": "【今日盘面】成长指数探底翻红 机器人产业链领涨",
-          "summary": "高端制造及科技硬件板块表现活跃，旅游、食品饮料等消费板块走弱，市场成交进一步收缩",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-15/102515720.html",
-          "published": "Tue, 15 Dec 2026 08:26:07 GMT"
-        },
-        {
-          "title": "2027年原油价格如何演绎？对中国经济增长有何影响？",
-          "summary": "预计2027年油价运行中枢将位于85美元/桶附近，较2026年小幅回落但仍显著高于美伊冲突爆发前的水平，对中国经济增长的扰动料将逐步走弱，但仍产生不可忽视的影响 2027年原油价格展望 2026年原油市场的定价主线经历了剧烈切换，2月底美伊冲突爆发后，霍尔木兹海峡的封锁使得全球原油面临部分断供风险，布伦特原油在4月份一度突破120美元/桶，地缘风险溢价成为了主导全年原油价格走势的核心变量。 展望2",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-15/102515719.html",
-          "published": "Tue, 15 Dec 2026 08:25:03 GMT"
-        },
-        {
-          "title": "【权益周观察】海外AI信仰松动 A股资金为何纷纷抢筹大消费？",
-          "summary": "市场整固期，因获得政策、旺季预期与红利属性的多重加持，大消费年尾获资金追捧",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-15/102515691.html",
-          "published": "Tue, 15 Dec 2026 07:23:57 GMT"
-        },
-        {
-          "title": "Warsh put：美联储转鸽的时机与条件",
-          "summary": "展望2027年，若不考虑金融风险，通胀与就业风险的再平衡或将主要由核心通胀降温的斜率决定；如果出现金融风险事件，防风险或阶段性成为美联储优先事项，但流动性支持工具和加息可以兼容 12月FOMC例会鹰派加息，点阵图指引2027年再加息2-3次、2028年重启降息。展望2027年，1月和3月会否连续加息、加息路径会否进一步上修，AI风险及美股波动加剧背景下，能否期待沃什“看跌期权”？ Fed put ",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-15/102515688.html",
-          "published": "Tue, 15 Dec 2026 07:22:51 GMT"
-        },
-        {
-          "title": "1至11月投资降幅扩大至8.9% 持续低于市场预期",
-          "summary": "延续新旧分化的趋势，制造业、基础设施、房地产投资降幅均扩大。中央财办负责同志表示，要研究合理调降中央项目地方配套比例，减轻地方筹资压力，支持符合条件的民营企业参与国家重大项目 【财新网】 2026年8月中旬以来稳投资政策持续加码，尚未带动投资止跌回稳。1至11月，中国固定资产投资同比降幅继续扩大，低于市场预期。 国家统计局12月15日公布的数据显示，1至11月全国固定资产投资累计同比下降8.9%，",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://economy.caixin.com/2026-12-15/102515624.html",
-          "published": "Tue, 15 Dec 2026 06:39:34 GMT"
-        },
-        {
-          "title": "美国新增量子及半导体领域四类物项出口管制 商务部称美方滥用出口管制措施",
-          "summary": "继收紧先进芯片及算力获取渠道后，美国扩大对上游研发和制造技术的出口管制，新增管制物项适用全球出口许可要求 当地时间12月11日，美国商务部工业与安全局（BIS）在《联邦纪事》提前公开一项新规，对量子、半导体领域四类物项新增实施出口管制。图：视觉中国 【财新网】 美国进一步扩大对量子计算和先进半导体相关技术的出口管制范围。当地时间12月11日，美国商务部工业与安全局（BIS）在《联邦纪事》提前公开一",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-15/102515611.html",
-          "published": "Tue, 15 Dec 2026 06:07:58 GMT"
-        }
-      ]
-    },
-    {
-      "name": "国内军事",
-      "summary": "",
-      "items": [
-        {
-          "title": "国防部：强大的祖国和人民军队才是台湾最坚实的靠山",
-          "summary": "央视网消息： 12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。 记者： 据报道，有关民调显示，若中国大陆攻打台湾，仅11%美国受访者赞成派遣美军保卫台湾；另一项美国智库民调也指出，支持美军出兵“协防台湾”的美国民众从52%大幅下滑至38%。请问对此有何评论？ 蒋斌： 长期以来，民进党当局违逆历史大势、背弃民族大义，顽固坚持“台独”分裂立场，为谋取一己政治私利，甘愿沦为“棋子”任人",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIwibZjvNutGNQmxKpJkry261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:32:32 GMT"
-        },
-        {
-          "title": "国防部：日本右翼势力不择手段狂热推进“新型军国主义”",
-          "summary": "央视网消息： 12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。 记者： 据报道，日本首相高市早苗宣布今后5年防卫预算总额为66.3万亿日元；若加上其他“安保相关经费”，预算总额将达到约90万亿日元，较前5年预算翻了1倍。日本防卫大臣小泉进次郎宣布，日方正式将“25式高速滑翔弹”部署在北海道。请问对此有何评论？ 蒋斌： 近段时间以来，日本现政权加快修订“安保三文件”，推动大幅提升防",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTILFC4MCQ3euBck34kyTVz261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:29:34 GMT"
-        },
-        {
-          "title": "扎扎实实建设现代化产业体系",
-          "summary": "扎扎实实建设现代化产业体系 ※ 习近平 一 我国经济已由高速增长阶段转向高质量发展阶段，正处在转变发展方式、优化经济结构、转换增长动力的攻关期，建设现代化经济体系是跨越关口的迫切要求和我国发展的战略目标。必须坚持质量第一、效益优先，以供给侧结构性改革为主线，推动经济发展质量变革、效率变革、动力变革，提高全要素生产率，着力加快建设实体经济、科技创新、现代金融、人力资源协同发展的产业体系，着力构建市场",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIUZSBJU3qCIrf5Rp28Ben261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:16:27 GMT"
-        },
-        {
-          "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
-          "summary": "新华社北京12月15日电　12月16日出版的第24期《求是》杂志将发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节录。 文章指出，现代化产业体系是现代化国家的物质技术基础，必须把发展经济的着力点放在实体经济上，为实现第二个百年奋斗目标提供坚强物质支撑。把建设现代化产业体系摆在“十五五”时期",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIcJgLwhu5PsFcQ9bH5jiT261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:07:03 GMT"
-        },
-        {
-          "title": "子弟兵昼夜奋战救灾一线 全力守护人民群众生命财产安全",
-          "summary": "[!--begin:htmlVideoCode--]8944f5c36ead46bc91a6b1d6db20ce20,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 甘肃会宁5.8级地震发生后，西部战区统筹组织战区陆军、武警部队、国防动员等力量投入抗震救灾，连夜深入海拔高、位置偏、灾情重的受灾村，通宵达旦展开救灾行动。 地震发生时，陇东地区已连续",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTITPAHHmKpnDXXqbODcfL2261215.shtml",
-          "published": "Tue, 15 Dec 2026 06:42:45 GMT"
-        }
-      ]
-    },
-    {
-      "name": "心理学",
-      "summary": "",
-      "items": [
-        {
-          "title": "多名中国公民因涉嫌违法携带管制品被拘留 驻马达加斯加使馆发布提醒",
-          "summary": "央视网消息： 据“中国驻马达加斯加大使馆直通车”微信公众号消息，12月15日，中国驻马达加斯加使馆发布“关于提醒中国公民严格遵守马达加斯加出入境法律法规”的领事提醒，具体内容如下： 近期，马达加斯加政府持续加大对非法携带管制品出境的打击力度，多名中国公民因涉嫌违法携带黄金、宝石及海马等濒危动植物制品被马海关依法拘留并接受司法审查。 根据马达加斯加《海关通关指南》，严禁携带濒危动植物及其制品出境；携",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIkU5HPANVh5VVLVmGCLSb261215.shtml",
-          "published": "Tue, 15 Dec 2026 07:04:21 GMT"
-        },
-        {
-          "title": "除甲醛市场乱象丛生 消费者如何分清营销套路和健康风险？",
-          "summary": "近年来，室内空气质量安全受到越来越多消费者的关注，特别是新装修的房屋，人造板、油漆涂料等材料的使用，易导致甲醛等有害物质释放，而甲醛已被国际癌症研究机构列为明确致癌物， 长期接触可能引发慢性呼吸道疾病、免疫力下降 等问题，这让不少消费者对室内甲醛浓度格外在意。 近日，中国消费者协会、中国市场监督管理学会、中国合格评定国家认可委员会发布提醒称，当前室内空气甲醛检测和治理市场乱象丛生，一些企业通过制造",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIFuXLZjJVZRnlqiz00S85261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:29:57 GMT"
-        },
-        {
-          "title": "重构育人逻辑推进未来学校建设",
-          "summary": "重庆市铜梁区第一实验小学学生利用平板电脑自主设计作品方案。学校供图 当前，教育强国建设进入加快推进的关键阶段，中共中央、国务院印发的《教育强国建设规划纲要（2024—2035年）》明确提出“促进人工智能助力教育变革”。在这一背景下，“未来学校”成为教育理论界与实践界关注的热词。然而，不少讨论将未来学校等同于智能化校园的技术升级，或停留于愿景描绘而缺乏路径支撑，未来学校建设是时代发展的要求，需要作系",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIbOQNUeTOkZs5lXScuatq261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:25:25 GMT"
+          "link": "https://database.caixin.com/2026-12-16/102515914.html",
+          "published": "Wed, 16 Dec 2026 02:36:10 GMT"
         }
       ]
     },
@@ -623,66 +217,450 @@
       "summary": "",
       "items": [
         {
-          "title": "《家在澳门》今晚登陆CCTV-1黄金档首播！",
-          "summary": "当代都市青春剧《家在澳门》今日登陆CCTV-1晚间黄金档首播。 剧集将镜头对准澳门街巷中的普通人家，围绕四个家庭展开叙事，把青年人的事业选择放进街坊邻里的日常往来之中，讲述了一段既有生活考验、也有人情温度的成长故事。 电视剧《家在澳门》由吴祎琏（吴宣仪）、赵志伟领衔主演，集结马德钟、恬妞、汤镇业、李子雄、谭咏麟等众多资深演员，通过极具生活质感的群像叙事，勾勒出青年成长的不同侧面。 四条逐梦路 见证",
+          "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+          "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。 查看全文",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIQfqhe9WqltFjRMXZUDe4261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:37:32 GMT"
+          "source": "少数派",
+          "link": "https://sspai.com/post/118379",
+          "published": "Wed, 16 Dec 2026 11:08:23 +0800"
         },
         {
-          "title": "重构育人逻辑推进未来学校建设",
-          "summary": "重庆市铜梁区第一实验小学学生利用平板电脑自主设计作品方案。学校供图 当前，教育强国建设进入加快推进的关键阶段，中共中央、国务院印发的《教育强国建设规划纲要（2024—2035年）》明确提出“促进人工智能助力教育变革”。在这一背景下，“未来学校”成为教育理论界与实践界关注的热词。然而，不少讨论将未来学校等同于智能化校园的技术升级，或停留于愿景描绘而缺乏路径支撑，未来学校建设是时代发展的要求，需要作系",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIbOQNUeTOkZs5lXScuatq261215.shtml",
-          "published": "Tue, 15 Dec 2026 05:25:25 GMT"
-        },
-        {
-          "title": "于逆风中坚守 在开放中共赢——中国为维护多边贸易体制、推动构建开放型世界经济发挥引领作用",
-          "summary": "世界经济向何处去，多边贸易体制朝何方发展，成为当前各国的共同关切。作为国际经济合作主要论坛，二十国集团领导人第二十一次峰会被国际社会寄予引领世界经济沿着正确轨道前行的厚望。 习近平主席指出：“作为世界主要经济体领导人，我们有责任在关键时刻为世界经济和全球治理把准航向，为市场增强信心，给人民带来希望。” 从习近平主席2013年第一次出席二十国集团领导人峰会，呼吁共同维护和建设开放型世界经济；到在布宜",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIfNu2PooqRDEwN2ZaArou261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:23:14 GMT"
-        },
-        {
-          "title": "续写中美友好的青春故事",
-          "summary": "“未来5年，中方将邀请10万名美国青少年来华交流学习。”继“5年5万”倡议目标提前实现后，今年9月，习近平主席在对美国进行国事访问期间，又一次向美国青少年发出邀约。 “5年10万”倡议提出以来，近千名美国青少年踏上神州大地，走进校园、深入城乡、亲近山川，与中国的同龄人交流互鉴，续写两国友好的青春新篇。 相知相亲 赓续友谊 江西庐山西海风景区，匹克球馆内，击球声、脚步声、欢呼声此起彼伏。 “虽然我们",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/15/ARTIdD71QQ960OPlcEs4Lmji261215.shtml",
-          "published": "Tue, 15 Dec 2026 03:22:58 GMT"
-        },
-        {
-          "title": "美越贸易协定在G20峰会达成 86层河内特朗普大厦项目快速获批",
-          "summary": "越南还将开出逾百亿美元采购大单 【财新网】 当地时间12月14日，美国与越南在迈阿密G20峰会举行之际签署了联合声明，宣布两国政府基本完成历时一年多的贸易谈判。 美国总统特朗普称，这一协定将取消对几乎所有美国输往越南商品所征收的关税，且越南还同意采购价值26亿美元的美国农产品和规模“创纪录”的美国防务产品，并购买和租赁价值逾百亿美元的数十架波音飞机。 另越南政府同日宣布，拟在该国首都河内建设的，投",
+          "title": "从“数据可信”到“智能可信”：以可信AI空间释放医保数据要素价值",
+          "summary": "医保数据体量庞大、连续性强、价值密度高。如何在确保数据安全的前提下，用好AI工具，成为医保数智赋能必须回应的命题。医保行业可信AI空间的构想，正是在这一背景下提出的系统性解决方案 2026年11月，国家医保局2026创新药高质量发展大会提出，国家医保局将加快培育可信数据空间，构建医保行业可信AI空间，推动基础科学数据集、高质量语料库汇聚，促进人工智能等创新科研范式应用，为民众健康福祉作出医保贡献。",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://international.caixin.com/2026-12-15/102515740.html",
-          "published": "Tue, 15 Dec 2026 09:57:18 GMT"
+          "link": "https://opinion.caixin.com/2026-12-16/102515925.html",
+          "published": "Wed, 16 Dec 2026 02:56:43 GMT"
         },
         {
-          "title": "炳灵寺石窟：中国佛教石窟艺术史上的百科全书｜黄河两岸⑯",
-          "summary": "作为中国佛教艺术史上的瑰宝，炳灵寺石窟在多个层面都具有不可替代的重要地位。其价值不仅在于其艺术成就本身，更在于它所承载的丰富历史信息和文化内涵 炳灵寺石窟位于甘肃省临夏回族自治州永靖县西南约40公里处小积石山的大寺沟内，是丝绸之路上第一座黄河石窟，与敦煌莫高窟、天水麦积山石窟并称甘肃三大石窟。 炳灵寺石窟从西秦开始大规模开窟造像，历经北魏、北周、隋、唐、宋、元、明、清等历史时期，持续营建1600余",
+          "title": "张学良的悲剧：从个人伦理到政治理性｜纪念",
+          "summary": "个人道德不能代替政治理性，个人情谊不能代替政治保障。在政治舞台上，真正能够制约权力的，不是掌权者的个人善意，而是足以制衡权力的政治力量和制度机制 1991年6月4日，本文作者（左一）陪父亲吕正操在纽约与张学良会面，右边蓝衣女是张学良侄女。 1991年6月4日，我陪父亲吕正操在纽约会见了与他阔别半个多世纪的张学良。当时，我正在哈佛大学做博士后研究。刚满90岁的少帅，看上去不过是一个普普通通的老人。经",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-15/102515564.html",
-          "published": "Tue, 15 Dec 2026 05:13:56 GMT"
+          "link": "https://mini.caixin.com/2026-12-16/102515920.html",
+          "published": "Wed, 16 Dec 2026 02:48:54 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国际军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+          "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 17 # Comments: 11",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+          "published": "Wed, 16 Dec 2026 04:54:00 +0000"
+        },
+        {
+          "title": "MacKenzie Scott donates $1B to Feeding America",
+          "summary": "Article URL: https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756 Comments URL: https://news.ycombinator.com/item?id=50914597 Points: 56 # Comments: 30",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+          "published": "Wed, 16 Dec 2026 03:48:44 +0000"
+        },
+        {
+          "title": "AI attack tools are making margin calls on tech debt",
+          "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 80 # Comments: 46",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "published": "Wed, 16 Dec 2026 03:26:39 +0000"
+        },
+        {
+          "title": "Way faster lossless compression with LLMs",
+          "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 80 # Comments: 27",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+          "published": "Wed, 16 Dec 2026 01:42:12 +0000"
+        },
+        {
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 573 # Comments: 229",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://openintelligence.foundation/protect-open-models/",
+          "published": "Wed, 16 Dec 2026 00:36:57 +0000"
+        },
+        {
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 408 # Comments: 85",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+          "published": "Wed, 16 Dec 2026 00:26:59 +0000"
+        },
+        {
+          "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+          "summary": "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 80 # Comments: 63",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+          "published": "Wed, 16 Dec 2026 00:03:43 +0000"
+        },
+        {
+          "title": "Gemini Decision 2",
+          "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 313 # Comments: 93",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "published": "Tue, 15 Dec 2026 22:07:20 +0000"
+        },
+        {
+          "title": "AI was cheap until we couldn't work without it",
+          "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 152 # Comments: 194",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+          "published": "Tue, 15 Dec 2026 21:57:34 +0000"
+        },
+        {
+          "title": "各路救援力量汇集 伤员救治、群众安置、基础设施修复有序推进",
+          "summary": "[!--begin:htmlVideoCode--]b0cd0add969a4cba8f17d423aac0d8f0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 关注甘肃省白银市会宁县5.8级地震救援进展。从12月14日晚到12月15日，伤员救治、群众安置、基础设施修复等各项工作加紧展开。 截至12月15日下午 消防已完成三轮排查搜救 会宁5",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIjB1y4nqKETJR70nfYwpl261216.shtml",
+          "published": "Wed, 16 Dec 2026 04:36:37 GMT"
+        },
+        {
+          "title": "英媒：泽连斯基称如能停战愿下台且不再参选",
+          "summary": "新华社基辅12月15日电　乌克兰总统泽连斯基15日在接受路透社专访时称，如有助于结束与俄罗斯的战争，他愿意下台且不再寻求连任。 泽连斯基在接受采访时说，举行选举需要至少60至90天的停火。如果他下台有助于结束战争，他可以立即离开。 “如果（停战的）代价是我，我昨天就准备好了。”泽连斯基说，“我会离开，并会说我将永远不参加选举。”",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTI64wWYyazMUUWin5hy4Wc261216.shtml",
+          "published": "Wed, 16 Dec 2026 02:05:02 GMT"
+        },
+        {
+          "title": "乌克兰首都基辅遭弹道导弹袭击 7人死亡",
+          "summary": "新华社基辅12月15日电（记者李东旭）据乌克兰首都基辅市市长克利奇科15日晚发布的消息，俄罗斯军队当晚对基辅市发动的弹道导弹袭击已造成7人死亡，另有12人受伤。 乌军当晚在社交媒体发文称，俄军向基辅市和第聂伯罗彼得罗夫斯克州的第聂伯市发射了多枚弹道导弹。 泽连斯基当晚也发文称，上述两个城市的能源设施、购物中心以及车辆在袭击中受损，袭击还造成第聂伯市一人死亡。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTI8hI1lCg0UkY6XiJsPmDO261216.shtml",
+          "published": "Wed, 16 Dec 2026 00:39:04 GMT"
+        },
+        {
+          "title": "【8点见】未开放文保单位存在私自游览问题 官方通报",
+          "summary": "央视网消息 ：每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·国家统计局：11月我国经济运行总体平稳、向新向优态势明显。 ·11月份我国工业机器人产量同比增长17.2%。 ·11月一线城市商品住宅销售价格同比由降转涨，二三线城市同比降幅继续收窄。 ·截至2025年末，国际中餐市场规模已突破3900亿美元。 ·第四次全国农业普查将于明年1月1日启动现场登记。 ·7742.5米！“海牛",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIimRE8vIgwnzGRmMtcA7m261216.shtml",
+          "published": "Wed, 16 Dec 2026 00:03:13 GMT"
+        },
+        {
+          "title": "也门胡塞武装称打击沙特多个目标",
+          "summary": "△沙特首都利雅得（资料图） 当地时间15日，也门胡塞武装发表声明称，胡塞武装当天实施了6次军事行动，打击了沙特首都利雅得的费萨利亚塔、利雅得电站、利雅得炼油厂、位于沙特西部的吉达港、位于东部省朱拜勒的萨达拉石化公司，以及沙特在吉赞省一处军事基地内集结的兵力。 胡塞武装在声明中称，只要也门首都萨那及其他省份继续面临军事打击威胁，沙特首都就不会安全；只要也门港口继续关闭，沙特港口就不会保持开放。 沙特",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTI1VtUOxvx9qBjhyi6FeQO261216.shtml",
+          "published": "Tue, 15 Dec 2026 22:25:06 GMT"
+        },
+        {
+          "title": "视线｜30年三起三落，内塔尼亚胡是怎样炼成的？",
+          "summary": "当地时间2026年12月2日，耶路撒冷，以色列总理本雅明·内塔尼亚胡在以色列议会出席议会会议。图：Leo Correa/视觉中国 当地时间2026年12月14日，上任4天的以色列新政府开始调查前任总理内塔尼亚胡：批准成立“10·7事件”独立国家调查委员会，以调查内塔尼亚胡政府在2023年哈马斯恐怖袭击事件前后所犯下的安全和政策失误；恢复对内塔尼亚胡贪腐案的正常司法审理；对2023加沙战争以来的特别",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://photos.caixin.com/2026-12-16/102515958.html",
+          "published": "Wed, 16 Dec 2026 04:53:55 GMT"
+        },
+        {
+          "title": "张学良的悲剧：从个人伦理到政治理性｜纪念",
+          "summary": "个人道德不能代替政治理性，个人情谊不能代替政治保障。在政治舞台上，真正能够制约权力的，不是掌权者的个人善意，而是足以制衡权力的政治力量和制度机制 1991年6月4日，本文作者（左一）陪父亲吕正操在纽约与张学良会面，右边蓝衣女是张学良侄女。 1991年6月4日，我陪父亲吕正操在纽约会见了与他阔别半个多世纪的张学良。当时，我正在哈佛大学做博士后研究。刚满90岁的少帅，看上去不过是一个普普通通的老人。经",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-16/102515920.html",
+          "published": "Wed, 16 Dec 2026 02:48:54 GMT"
+        },
+        {
+          "title": "征服日耳曼的雄心｜日耳曼人早年那些事⑧",
+          "summary": "奥古斯都决定要征服日耳曼人，把西起莱茵河，东到易北河，南起多瑙河，北至北海，这片方圆35万平方公里的土地收入囊中。这个重任交给谁呢？奥古斯都想了半天，决定派他的两个继子提比略和德鲁苏斯带兵出征 《日耳曼人早年那些事》“财新mini+”连载中，查看 已更新内容 奥古斯都时期罗马帝国的领土扩张（公元前31年—公元14年）。图：Vikarna，Wikimedia Commons，CC BY-SA 4.0",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-16/102515897.html",
+          "published": "Wed, 16 Dec 2026 02:11:59 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "“升级设备+创新场景”让观影从“看片”延伸为可互动的线下文化消费",
+          "summary": "[!--begin:htmlVideoCode--]a8be272d096448439a2db489c72c2fe8,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 眼下，70余部影片陆续登陆贺岁档，题材丰富、类型多元。不少影院还推出主题观影活动，把观影从单纯看片变成沉浸式体验，点燃年末观影热潮。 在北京朝阳区的一家影院，影院大厅里摆满了各种电影",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTI5kMQe8OgIJL7Z6IgABEr261216.shtml",
+          "published": "Wed, 16 Dec 2026 04:37:15 GMT"
+        },
+        {
+          "title": "中消协发布警惕虚假设奖套路消费提醒：认清六大套路",
+          "summary": "央视网消息 ：中消协今天（12月16日）发布有关警惕虚假设奖套路的消费提醒显示，不法商家为谋取利益，通过虚构奖项、伪造抽奖机制、隐瞒兑奖规则等手段，利用消费者“抽奖中奖”的侥幸心理诱导消费，严重损害消费者合法权益。为提升消费者防范意识，中国消费者协会提醒广大消费者：认清虚假设奖六大套路，别让“中奖”变“上当”。 无中生有，画饼诱骗 “抽奖即送百万现金”“100%赢取豪华汽车”……按照《中华人民共和",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIFNrXi0RHZ5YPr3uYbI6E261216.shtml",
+          "published": "Wed, 16 Dec 2026 02:04:36 GMT"
+        },
+        {
+          "title": "未经审视的经济学不值得读｜带着问题去读书",
+          "summary": "阅读之旅并不必然需要长久坚持，而可以只在一念之间，经由翻开书页或者滑动屏幕，开启或然、应然与实然之间的连接，触及心智与感受温度 《指尖上的经济学：心智与温度》 庞溟 著 【前记： 这是一部以学理为骨、以经验为证的经济学札记。作者以经济学为线索、以跨学科方法为路径，对个体行为、社会结构、全球变迁展开观察和研究，主张经济学必须回到制度约束、行为逻辑与历史演化的真实场景，避免技术化抽象与情绪化判断。】 ",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-16/102515948.html",
+          "published": "Wed, 16 Dec 2026 04:17:41 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "“借地建港”“一片园区”“一个格局” 透过经济热词感受“全国统一大市场”建设加速跑",
+          "summary": "[!--begin:htmlVideoCode--]6d181a792a0f40f5847401e43dc6d8bd,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2026年的中央经济工作会议明确提出，产业转型升级是大势所趋。在2027年的经济工作中，要推动经济转型发展，出台实施全国统一大市场建设“一个条例、三张清单”。 当前，纵深推进全国统一",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIoB4BkqMzm4fAZMJcCyfc261216.shtml",
+          "published": "Wed, 16 Dec 2026 04:36:59 GMT"
+        },
+        {
+          "title": "11月我国涉外交易规模上升 跨境投融资更趋活跃",
+          "summary": "[!--begin:htmlVideoCode--]975cb20410224568856453b45554ad9f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月15日，国家外汇管理局公布了11月外汇市场相关数据。多项指标显示，11月，我国涉外交易规模上升，跨境投融资更趋活跃。 国家外汇管理局表示，11月以来，全球科技股继续调整，美元指",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTILYo02U7CrKTJolOwGVNO261216.shtml",
+          "published": "Wed, 16 Dec 2026 04:36:13 GMT"
+        },
+        {
+          "title": "前11月上海进出口4.89万亿元 已超去年全年总额",
+          "summary": "记者16日从上海海关获悉， 今年前11个月上海市进出口4.89万亿元，同比增长19.1% ， 外贸规模已超过4.51万亿元的去年全年总额 。其中出口2.26万亿元，增长23.5%，进口2.63万亿元，增长15.6%。11月份，上海进出口4797.6亿元，增长23.7%，其中出口2334.5亿元，增长25.2%；进口2463.1亿元，增长22.3%。 新质动能加快集聚 高端制造带动力强 上海高端制造",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIynmhpELUt3rpBE7MJ33w261216.shtml",
+          "published": "Wed, 16 Dec 2026 03:34:30 GMT"
+        },
+        {
+          "title": "黄河以南大范围雨雪冰冻来袭 文化和旅游部紧急提示",
+          "summary": "文化和旅游部市场管理司今日发布提示：根据气象部门预报， 预计12月17日夜间至19日，黄河以南大部地区将出现大范围雨雪冰冻过程，需高度重视。 其中，西北地区东南部、黄淮西部、江汉、江淮西部、江南北部、贵州北部、重庆东部等地有大到暴雪，安徽大别山、湖北南部、湖南西北部等局地有大暴雪；江南、华南有中到大雨、局地暴雨，湖北南部、湖南中西部、贵州中北部等地有冻雨。21日前，中东部大部气温明显偏低，河南、湖",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIoCJRdITusLbo4f27wu84261216.shtml",
+          "published": "Wed, 16 Dec 2026 03:19:30 GMT"
+        },
+        {
+          "title": "中央经济工作会议举行引发台湾各界高度关注 国台办回应",
+          "summary": "12月16日，国务院台办举行例行新闻发布会。有记者问：中央经济工作会议12月9日至10日在北京举行，岛内舆论、台湾各界高度关注。请问国务院台办将如何贯彻落实中央经济工作会议部署，支持台湾同胞在大陆发展，深化两岸经济交流合作、融合发展？ 发言人陈斌华表示，国务院台办将把学习好、贯彻好中央经济工作会议精神，作为当前和今后一个时期一项重大政治任务。积极向广大台商、台胞宣介中央经济工作会议精神，帮助台商、",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIpkYQCQYjuki3ngp5utE4261216.shtml",
+          "published": "Wed, 16 Dec 2026 02:19:48 GMT"
+        },
+        {
+          "title": "“重生产”→“促消费” 消费税改革到底改了啥？",
+          "summary": "2027年起消费税调整，普通人买车、买首饰会变更贵吗？消费税改革，究竟是为了什么？ 消费税调整 买车买首饰会变贵吗？ 备受关注的消费税改革正迎来重要进展。财政部、海关总署、税务总局日前发布公告， 明确从明年起，对小汽车、摩托车、游艇、鞭炮焰火、其他贵重首饰和珠宝玉石等5个品目 消费税后移征收环节， 同时调整部分消费税税目、税率。 消息一出，不少消费者第一时间就要问：以后我买车、买首饰会不会变得更贵",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTI0HufRpNkvOIQQT0ag5uo261216.shtml",
+          "published": "Wed, 16 Dec 2026 01:53:41 GMT"
+        },
+        {
+          "title": "超4000万部手机定位信息泄露 这个权限建议用完即关",
+          "summary": "央视网消息 ：据国家安全部消息，近日，《日经亚洲》一项调查披露：海量日本手机定位数据在海外数据市场上流通贩卖，涉及首相官邸、国会议事堂、内阁官房、防卫省及陆海空自卫队等300余处设施。相关数据时间跨度约一个月，涵盖超过4000万条手机标识符记录，部分人员身份信息和部队行动模式存在被分析推断的风险。定位授权看似平常，背后却连着个人隐私、单位安全乃至国家安全，需高度警惕、注意防范。 位置信息授权，为何",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIZRBhg3YEgNmfjY2GHtpY261216.shtml",
+          "published": "Wed, 16 Dec 2026 01:20:28 GMT"
+        },
+        {
+          "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+          "summary": "[!--begin:htmlVideoCode--]53620224bb604c55947f3cbc117f0dca,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。 当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIyHcIHMKPItdYWGyH2PBB261216.shtml",
+          "published": "Wed, 16 Dec 2026 00:46:46 GMT"
+        },
+        {
+          "title": "【8点见】未开放文保单位存在私自游览问题 官方通报",
+          "summary": "央视网消息 ：每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·国家统计局：11月我国经济运行总体平稳、向新向优态势明显。 ·11月份我国工业机器人产量同比增长17.2%。 ·11月一线城市商品住宅销售价格同比由降转涨，二三线城市同比降幅继续收窄。 ·截至2025年末，国际中餐市场规模已突破3900亿美元。 ·第四次全国农业普查将于明年1月1日启动现场登记。 ·7742.5米！“海牛",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIimRE8vIgwnzGRmMtcA7m261216.shtml",
+          "published": "Wed, 16 Dec 2026 00:03:13 GMT"
+        },
+        {
+          "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
+          "summary": "新华社美国迈阿密12月15日电 让创新造福全人类 ——在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话 （2026年12月15日，迈阿密） 中华人民共和国主席　习近平 当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。新华社记者 谢环驰 摄 当前，世界百年变局加速演进，科技创新和产业创新方兴未艾，世界发展格",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTI3DpyBfyTIrKTy3tJTGdb261216.shtml",
+          "published": "Tue, 15 Dec 2026 22:20:46 GMT"
+        },
+        {
+          "title": "习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）",
+          "summary": "新华社美国迈阿密12月15日电 加强全球能源合作　共创清洁美丽世界 ——在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话 （2026年12月15日，迈阿密） 中华人民共和国主席　习近平 当前，国际能源格局深度调整，机遇和挑战交织叠加。二十国集团应当坚持多措并举，合力实现全球能源共享富足的美好愿景。中方愿提出4点主张。 第一，大力提高能源可及性。优先关注解决发展中国家需求，坚持人民",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIxWpITFSmD5cc7WDmK4k5261216.shtml",
+          "published": "Tue, 15 Dec 2026 22:18:30 GMT"
+        },
+        {
+          "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+          "summary": "当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。 习近平指出，当前国际能源格局深度调整，机遇和挑战交织叠加。二十国集团应当坚持多措并举，合力实现全球能源共享富足的美好愿景。一是大力提高能源可及性，优先关注解决发展中国家需求，建设高效、普惠、可负担、有韧性的国际能源供给体系；二是切实维护能源安全，加强政策沟通和协调，维护",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIWXQhCO6CjSrj63vQSC4I261216.shtml",
+          "published": "Tue, 15 Dec 2026 22:12:29 GMT"
+        },
+        {
+          "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+          "summary": "新华社美国迈阿密12月15日电（记者朱基钗　刘亚南）当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。 习近平指出，当前国际能源格局深度调整，机遇和挑战交织叠加。二十国集团应当坚持多措并举，合力实现全球能源共享富足的美好愿景。一是大力提高能源可及性，优先关注解决发展中国家需求，建设高效、普惠、可负担、有韧性的国际能源供给",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIKfD4N4VB90pt0Up9GYel261216.shtml",
+          "published": "Tue, 15 Dec 2026 22:06:52 GMT"
+        },
+        {
+          "title": "未经审视的经济学不值得读｜带着问题去读书",
+          "summary": "阅读之旅并不必然需要长久坚持，而可以只在一念之间，经由翻开书页或者滑动屏幕，开启或然、应然与实然之间的连接，触及心智与感受温度 《指尖上的经济学：心智与温度》 庞溟 著 【前记： 这是一部以学理为骨、以经验为证的经济学札记。作者以经济学为线索、以跨学科方法为路径，对个体行为、社会结构、全球变迁展开观察和研究，主张经济学必须回到制度约束、行为逻辑与历史演化的真实场景，避免技术化抽象与情绪化判断。】 ",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-16/102515948.html",
+          "published": "Wed, 16 Dec 2026 04:17:41 GMT"
+        },
+        {
+          "title": "能源内参｜协鑫集团及实控人朱共山因涉嫌信披违法被立案调查；迈阿密G20峰会通过共同宣言 未提淘汰石化能源目标",
+          "summary": "四川航空系统又一高管被查 近一年已有9人落马；京沪高铁再提速10分钟 最快4小时8分钟 【财新网】 协鑫集团及实控人朱共山因涉嫌信披违法被立案调查 协鑫集成（002506.SZ）12月15日消息，协鑫集成、控股股东协鑫集团及实际控制人朱共山先生于当日收到中国证监会《立案告知书》，因涉嫌信息披露违法违规，证监会决定对三方立案调查。该公司在公告中称，公司目前尚未收到中国证监会的最终调查结论，立案调查事",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-16/102515942.html",
+          "published": "Wed, 16 Dec 2026 03:57:37 GMT"
+        },
+        {
+          "title": "纽约联储行长威廉姆斯：2027年美国应该继续收紧货币政策",
+          "summary": "人工智能热潮带来的价格压力已经成为通胀的持续驱动因素，人工智能供应链的供需平衡可能需要相当长的时间才能恢复 【财新网】 在12月加息之后，美联储联邦公开市场委员会（FOMC）成员继续密集释放鹰派信号。12月15日，纽约联储行长威廉姆斯在一场演讲中表示，2027年美联储应该继续收紧货币政策。 威廉姆斯在纽约举办的中央银行家学院研讨会上表示，美国处于双轨经济状态，一方面人工智能推动了强劲的消费支持，另",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-16/102515939.html",
+          "published": "Wed, 16 Dec 2026 03:53:35 GMT"
+        },
+        {
+          "title": "【市场动态】美国核心生产者价格稳健上涨能源冲击持续传导",
+          "summary": "PPI中的若干分项尤其受到美联储关注，因为这些分项被纳入其看重的通胀指标个人消费支出(PCE)价格指数的计算",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-16/102515924.html",
+          "published": "Wed, 16 Dec 2026 02:55:05 GMT"
+        },
+        {
+          "title": "【市场动态】巴西、加拿大和墨西哥拟组建联盟 抗衡特朗普在美洲扩大影响力",
+          "summary": "一位知情人士称，卢拉上个月与卡尼会晤后提议举行三方会议",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-16/102515918.html",
+          "published": "Wed, 16 Dec 2026 02:45:12 GMT"
+        },
+        {
+          "title": "【华尔街原声】安联首席经济顾问：美国已无财政空间救助科技业",
+          "summary": "市场低估AI行业循环融资及隐性杠杆风险，一旦发生危机，美联储亦缺乏直接干预工具",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-16/102515916.html",
+          "published": "Wed, 16 Dec 2026 02:39:49 GMT"
+        },
+        {
+          "title": "【华尔街原声】纽约联储主席：2027年或有必要进一步加息",
+          "summary": "AI投资热潮带来的价格压力已具有持续性，预计美国通胀率直至2029年才会回落至2%",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-16/102515914.html",
+          "published": "Wed, 16 Dec 2026 02:36:10 GMT"
+        },
+        {
+          "title": "【市场动态】人民币2011年来最长连涨面临考验 结汇与利差逆风或拖慢明年升势",
+          "summary": "人民币本轮涨势有望创下2011年以来最长季度连涨纪录，持续时间已超过2016年底以来的前三轮周期",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-16/102515911.html",
+          "published": "Wed, 16 Dec 2026 02:18:53 GMT"
+        },
+        {
+          "title": "年末经济运行有何不同：11月经济数据解读",
+          "summary": "工业生产环比有所加快，新增订单和原材料采购却未同步改善；消费进入传统旺季，社零同比增速却低于前三季度；投资环比降幅有所收窄，建筑安装工程投资同比降幅仍在扩大 年末经济活动的变化，为观察当前经济运行及其后续走势提供了一个重要窗口。临近年底，企业通常加快生产交付，商家集中促销备货，建设项目加紧施工。今年11月，这些季节性特征仍然存在，但部分领域的旺季表现与往年有所不同。工业生产环比有所加快，新增订单和",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-16/102515908.html",
+          "published": "Wed, 16 Dec 2026 02:14:32 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "各路救援力量汇集 伤员救治、群众安置、基础设施修复有序推进",
+          "summary": "[!--begin:htmlVideoCode--]b0cd0add969a4cba8f17d423aac0d8f0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 关注甘肃省白银市会宁县5.8级地震救援进展。从12月14日晚到12月15日，伤员救治、群众安置、基础设施修复等各项工作加紧展开。 截至12月15日下午 消防已完成三轮排查搜救 会宁5",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIjB1y4nqKETJR70nfYwpl261216.shtml",
+          "published": "Wed, 16 Dec 2026 04:36:37 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "除冰机器人“啃”冰保障高铁安全运行 多地降雪落区重叠需做好科学防范",
+          "summary": "[!--begin:htmlVideoCode--]20a90fd3b18c414a9e36b13cda5c20b2,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月15日，我国中东部大范围雨雪冰冻天气仍在持续，中央气象台12月15日发布暴雪、冰冻黄色预警和低温蓝色预警。各地相关部门积极应对天气影响，全力保障交通出行。 12月15日再迎降雪",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTIh0MSCBeR1YegaiEs2qME261216.shtml",
+          "published": "Wed, 16 Dec 2026 04:36:01 GMT"
+        },
+        {
+          "title": "会宁5.8级地震灾区中小学校有序恢复教学",
+          "summary": "记者从甘肃省会宁县教育局获悉，受会宁5.8级地震影响暂停教学的会宁县7个乡镇32所中小学校，于16日有序恢复教学。其中6个乡镇的28所中小学校恢复线下上课，剩余1个乡镇的4所中小学校于16日下午开启线上教学，待条件具备后恢复线下教学。 据甘肃省会宁县教育局相关负责人介绍，各中小学校在恢复教学前已制定各自方案，将根据实际情况调整教学计划，合理补齐停课期间的教学内容。 甘肃省教育厅相关负责人表示，恢复",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/16/ARTI7cxKqwpjwRK6kHsHQMVm261216.shtml",
+          "published": "Wed, 16 Dec 2026 02:43:37 GMT"
+        },
+        {
+          "title": "观势｜AI视频模型集中发布新版本 各厂商开打价格战",
+          "summary": "视频长度更长、画面更稳定，但价格更低，字节跳动Seedance遭竞对围堵 【财新网】 AI视频模型现新版本发布高峰。12月16日上午，字节跳动的最新视频生成模型Seedance 2.6在火山引擎发布会上压轴登场，并预告将推出Seedance 3.0。字节跳动还邀请法国知名导演吕克·贝松、动作演员李连杰以共创视频形式为新模型推广。 此前，已有四家国产模型厂商抢先发布新版视频模型，面向专业影视创作和广",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-16/102515963.html",
+          "published": "Wed, 16 Dec 2026 05:02:25 GMT"
+        },
+        {
+          "title": "张学良的悲剧：从个人伦理到政治理性｜纪念",
+          "summary": "个人道德不能代替政治理性，个人情谊不能代替政治保障。在政治舞台上，真正能够制约权力的，不是掌权者的个人善意，而是足以制衡权力的政治力量和制度机制 1991年6月4日，本文作者（左一）陪父亲吕正操在纽约与张学良会面，右边蓝衣女是张学良侄女。 1991年6月4日，我陪父亲吕正操在纽约会见了与他阔别半个多世纪的张学良。当时，我正在哈佛大学做博士后研究。刚满90岁的少帅，看上去不过是一个普普通通的老人。经",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-16/102515920.html",
+          "published": "Wed, 16 Dec 2026 02:48:54 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 78,
-    "total_collected": 52,
-    "sources": 6,
+    "total_items": 75,
+    "total_collected": 60,
+    "sources": 8,
     "source_list": [
       "BBC中文",
       "B站科技热门",
       "Hacker News",
       "TechCrunch",
+      "The Verge",
       "央视新闻",
+      "少数派",
       "财新网"
     ],
     "domains": 7
