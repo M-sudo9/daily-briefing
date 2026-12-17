@@ -1,174 +1,38 @@
 {
-  "id": "2026-12-16-18",
-  "datetime": "2026-12-16 18:42:06",
-  "date": "2026-12-16",
-  "time": "18:42",
-  "period": "晚间",
-  "summary": "本期采集 57 篇文章，来自 5 个信息源，覆盖 7 个领域，精选 81 条摘要",
+  "id": "2026-12-17-04",
+  "datetime": "2026-12-17 04:58:58",
+  "date": "2026-12-17",
+  "time": "04:58",
+  "period": "凌晨",
+  "summary": "本期采集 53 篇文章，来自 7 个信息源，覆盖 7 个领域，精选 69 条摘要",
   "domains": [
     {
-      "name": "国际军事",
+      "name": "哲学",
       "summary": "",
       "items": [
         {
-          "title": "SDR32 – A Modern RTL-SDR Alternative",
-          "summary": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative Comments URL: https://news.ycombinator.com/item?id=50923155 Points: 5 # Comments: 2",
+          "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+          "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
           "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-          "published": "Wed, 16 Dec 2026 17:54:12 +0000"
+          "source": "少数派",
+          "link": "https://sspai.com/post/120537",
+          "published": "Thu, 17 Dec 2026 11:30:39 +0800"
         },
         {
-          "title": "Toronto approves one-year data centre moratorium",
-          "summary": "Article URL: https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/ Comments URL: https://news.ycombinator.com/item?id=50923141 Points: 9 # Comments: 4",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
-          "published": "Wed, 16 Dec 2026 17:53:23 +0000"
-        },
-        {
-          "title": "LoomNano: Three tiny transformers you can train from scratch",
-          "summary": "Article URL: https://github.com/kaicianflone/LoomNano Comments URL: https://news.ycombinator.com/item?id=50922922 Points: 4 # Comments: 0",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://github.com/kaicianflone/LoomNano",
-          "published": "Wed, 16 Dec 2026 17:40:07 +0000"
-        },
-        {
-          "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-          "summary": "Article URL: https://www.workatastartup.com/jobs/130698 Comments URL: https://news.ycombinator.com/item?id=50922351 Points: 0 # Comments: 0",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.workatastartup.com/jobs/130698",
-          "published": "Wed, 16 Dec 2026 17:00:27 +0000"
-        },
-        {
-          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-          "summary": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 70 # Comments: 23",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-          "published": "Wed, 16 Dec 2026 16:53:55 +0000"
-        },
-        {
-          "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-          "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 86 # Comments: 89",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-          "published": "Wed, 16 Dec 2026 16:24:50 +0000"
-        },
-        {
-          "title": "AI undermines decades of research on effective problem solving",
-          "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 72 # Comments: 28",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-          "published": "Wed, 16 Dec 2026 16:23:17 +0000"
-        },
-        {
-          "title": "Allstate has been attacked almost continuously by AI tools",
-          "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 193 # Comments: 131",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.allstate.com/serviceupdate",
-          "published": "Wed, 16 Dec 2026 16:22:03 +0000"
-        },
-        {
-          "title": "Gemini Titanium",
-          "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 373 # C",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "published": "Wed, 16 Dec 2026 16:03:28 +0000"
-        },
-        {
-          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-          "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 302 # Comm",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-          "published": "Wed, 16 Dec 2026 15:54:59 +0000"
-        },
-        {
-          "title": "Opensky – Open-source alternative to OpenAI Skydive",
-          "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 212 # Comments: 62",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://github.com/saadkamal/opensky",
-          "published": "Wed, 16 Dec 2026 15:19:06 +0000"
-        },
-        {
-          "title": "Micron and Apple expand partnership with American-made memory",
-          "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 250 # Comments: 9",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-          "published": "Wed, 16 Dec 2026 14:29:14 +0000"
-        },
-        {
-          "title": "Decoupling the Unix Dynamic Linker from the C Library",
-          "summary": "Article URL: https://arxiv.org/abs/2612.23815 Comments URL: https://news.ycombinator.com/item?id=50919789 Points: 153 # Comments: 48",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://arxiv.org/abs/2612.23815",
-          "published": "Wed, 16 Dec 2026 14:01:47 +0000"
-        },
-        {
-          "title": "OpenAI: Dynamic Weird Machine Programming",
-          "summary": "Article URL: https://openai.com/index/dynamic-weird-machine-programming/ Comments URL: https://news.ycombinator.com/item?id=50919046 Points: 75 # Comments: 41",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://openai.com/index/dynamic-weird-machine-programming/",
-          "published": "Wed, 16 Dec 2026 13:05:07 +0000"
-        },
-        {
-          "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-          "summary": "Article URL: https://blog.ui.com/article/introducing-unifi-remote Comments URL: https://news.ycombinator.com/item?id=50918356 Points: 212 # Comments: 85",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://blog.ui.com/article/introducing-unifi-remote",
-          "published": "Wed, 16 Dec 2026 12:02:30 +0000"
-        },
-        {
-          "title": "以军误击叙利亚南部联合国设施 造成维和人员伤亡",
-          "summary": "总台记者 当地时间16日自以色列方面获悉，初步调查显示，以军炮兵当天误击了位于叙利亚一侧附近的一处联合国哨所。消息称，袭击造成多名联合国维和人员受伤，另有至少两人死亡。部分受伤人员已被送往以色列医院接受救治。 以色列国防军稍晚时发表声明，证实当天以军炮火误击叙利亚南部一处联合国设施。声明称，以军部队当天在叙利亚南部靠近戈兰高地一带其单方面设立的所谓“安全区”开展行动时，其发射的一枚炮弹误击了联合国",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIsBuyDYv1IZ0Fm0QiIWYC261216.shtml",
-          "published": "Wed, 16 Dec 2026 16:27:07 GMT"
-        },
-        {
-          "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
-          "summary": "新华社美国迈阿密12月16日电 运筹帷幄谋大势　自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会 2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。行程结束之际，中共中央政治局委员、外交部长王毅向随行记者介绍此访情况。 王毅说，继今年9月成功对美国进行国事访问后，时隔不到3个月，习近平主席再次",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIxVQI2QiYiyWreGfDWSwo261216.shtml",
-          "published": "Wed, 16 Dec 2026 15:11:34 GMT"
-        },
-        {
-          "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
-          "summary": "[!--begin:htmlVideoCode--]204b34abad4b4bb183b3736e568cc67d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 12月14日，国家主席习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电。 习近平表示，惊悉塞尔维亚奥布雷诺瓦茨市不幸发生国防军工厂爆炸事故，造成重大人员伤亡。我谨代表中国政府和中国人民",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTI5VtlHhwnN23IJ3T23Zx1261216.shtml",
-          "published": "Wed, 16 Dec 2026 11:52:48 GMT"
-        },
-        {
-          "title": "美国数十家政府网站被黑客攻击 AI加剧安防难度",
-          "summary": "攻击者还试图利用漏洞入侵至少1386台美军服务器，但所有尝试均告失败 【财新网】 黑客利用微软漏洞，大规模攻入美国政府网站。近期，美国、以色列和英国的网络安全公司纷纷发布报告称，从黑客的工作记录中发现其利用微软系统的漏洞，攻入了美国联邦及地方政府机构的约80个网站服务器。 本次攻击源于一个新漏洞的发现。12月初，网络漏洞搜索机构Searchlight Cyber的研究员亚当·库斯（Adam Kue",
+          "title": "具身智能之思：技术的价值在人的边界之外",
+          "summary": "从自动门到飞机，再到人形机器人，技术可以做什么，与一个应用场景究竟有多大价值，是两个不同的问题 人形机器人越来越像人类：能走路、开门、握手，甚至可以在镜头前完成一串连贯的动作。看到这样的画面，人很容易产生一种判断：既然机器连人能做的事都会做，它必然会创造巨大的价值。但技术能力和应用价值之间，并没有这么直接的等号。一个机器人能像人一样拧开门把手，是重要的工程进展，但是否为此值得生产、采购和维护，是另",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-16/102516266.html",
-          "published": "Wed, 16 Dec 2026 15:34:30 GMT"
+          "link": "https://opinion.caixin.com/2026-12-17/102516349.html",
+          "published": "Thu, 17 Dec 2026 03:17:46 GMT"
         },
         {
-          "title": "火线评论｜中美互动大年收官 特朗普涉台重大表态再创罕例",
-          "summary": "时隔半年后，特朗普再一次就其反对“台独”的立场，做出更明确，且直指到具体个人的重要表态 【财新网】/火线评论 中美历史上首见的元首层级高密度交往，终于在2026年12月中旬，于迈阿密近郊的多拉尔庄园圆满收官。 2026年这一年里，中美两国元首破纪录地两度互访对方国家，既进行了聚焦双边关系深化发展的国事访问，也互相支持并出席了由对方担任东道主的APEC经济体领导人非正式会晤和G20峰会这两场多边活动",
+          "title": "【市场动态】中国债牛料将延续至2027年 屡创新低的10年国债收益率仍有下行空间",
+          "summary": "得益于基本面偏弱预期以及货币政策基调维持适度宽松的大环境，2027年中国国债依然是最具有配置价值的人民币资产之一 机构普遍认为明年债牛将继续昂首向前，10年期收益率有望下探至1.4%甚至更低水平。图：视觉中国",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-16/102516225.html",
-          "published": "Wed, 16 Dec 2026 12:27:23 GMT"
+          "link": "https://database.caixin.com/2026-12-17/102516331.html",
+          "published": "Thu, 17 Dec 2026 01:57:40 GMT"
         }
       ]
     },
@@ -177,358 +41,258 @@
       "summary": "",
       "items": [
         {
-          "title": "LoomNano: Three tiny transformers you can train from scratch",
-          "summary": "Article URL: https://github.com/kaicianflone/LoomNano Comments URL: https://news.ycombinator.com/item?id=50922922 Points: 4 # Comments: 0",
+          "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+          "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
           "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://github.com/kaicianflone/LoomNano",
-          "published": "Wed, 16 Dec 2026 17:40:07 +0000"
+          "source": "少数派",
+          "link": "https://sspai.com/post/120876",
+          "published": "Thu, 17 Dec 2026 08:40:09 +0800"
         },
         {
-          "title": "Why is there such glee for AI subsuming humanity?",
-          "summary": "I ask this here, because I see it here so often.  HN seems to be biased in favor of AI, possibly through bots, or possibly authentically.  I don't have enough information to differentiate.  For some t",
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance t",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://news.ycombinator.com/item?id=50922488",
-          "published": "Wed, 16 Dec 2026 17:10:35 +0000"
+          "link": "https://news.ycombinator.com/item?id=50927980",
+          "published": "Wed, 16 Dec 2026 23:44:46 +0000"
         },
         {
-          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-          "summary": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 70 # Comments: 23",
+          "title": "I don't want your goddamn Claude output",
+          "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as ",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-          "published": "Wed, 16 Dec 2026 16:53:55 +0000"
+          "link": "https://news.ycombinator.com/item?id=50927814",
+          "published": "Wed, 16 Dec 2026 23:28:40 +0000"
         },
         {
-          "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-          "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 86 # Comments: 89",
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not ",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-          "published": "Wed, 16 Dec 2026 16:24:50 +0000"
+          "link": "https://wisdomtable.ai/",
+          "published": "Wed, 16 Dec 2026 23:02:25 +0000"
         },
         {
-          "title": "AI undermines decades of research on effective problem solving",
-          "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 72 # Comments: 28",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-          "published": "Wed, 16 Dec 2026 16:23:17 +0000"
-        },
-        {
-          "title": "Allstate has been attacked almost continuously by AI tools",
-          "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 193 # Comments: 131",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.allstate.com/serviceupdate",
-          "published": "Wed, 16 Dec 2026 16:22:03 +0000"
-        },
-        {
-          "title": "Gemini Titanium",
-          "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 373 # C",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "published": "Wed, 16 Dec 2026 16:03:28 +0000"
-        },
-        {
-          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-          "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 302 # Comm",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-          "published": "Wed, 16 Dec 2026 15:54:59 +0000"
-        },
-        {
-          "title": "Opensky – Open-source alternative to OpenAI Skydive",
-          "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 212 # Comments: 62",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://github.com/saadkamal/opensky",
-          "published": "Wed, 16 Dec 2026 15:19:06 +0000"
-        },
-        {
-          "title": "OpenAI: Dynamic Weird Machine Programming",
-          "summary": "Article URL: https://openai.com/index/dynamic-weird-machine-programming/ Comments URL: https://news.ycombinator.com/item?id=50919046 Points: 75 # Comments: 41",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://openai.com/index/dynamic-weird-machine-programming/",
-          "published": "Wed, 16 Dec 2026 13:05:07 +0000"
-        },
-        {
-          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-          "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
           "importance": "medium",
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-          "published": "Wed, 16 Dec 2026 18:00:00 +0000"
+          "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "published": "Thu, 17 Dec 2026 04:53:24 +0000"
         },
         {
-          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-          "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
           "importance": "medium",
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-          "published": "Wed, 16 Dec 2026 17:39:53 +0000"
+          "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+          "published": "Thu, 17 Dec 2026 01:25:21 +0000"
         },
         {
-          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-          "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
           "importance": "medium",
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-          "published": "Wed, 16 Dec 2026 15:54:58 +0000"
+          "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "published": "Thu, 17 Dec 2026 01:09:22 +0000"
         },
         {
-          "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-          "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
           "importance": "medium",
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-          "published": "Wed, 16 Dec 2026 15:43:42 +0000"
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "published": "Thu, 17 Dec 2026 00:21:58 +0000"
         },
         {
-          "title": "Orange Collective has a new playbook for AI-native venture capital",
-          "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
           "importance": "medium",
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-          "published": "Wed, 16 Dec 2026 15:15:05 +0000"
+          "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "published": "Wed, 16 Dec 2026 22:40:04 +0000"
         },
         {
-          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+          "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+          "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
           "importance": "medium",
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-          "published": "Wed, 16 Dec 2026 14:00:00 +0000"
+          "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+          "published": "Wed, 16 Dec 2026 21:51:20 +0000"
         },
         {
-          "title": "You can talk to Muse on Meta’s AI smart glasses now",
-          "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for t",
+          "title": "《异环》妮夏EP丨Halfway to Somewhere",
+          "summary": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n\n我留下的回忆 是否依旧存在\n如果愈合需要慢慢来\n我会侧耳 静静等待",
           "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-          "published": "2026-12-16T13:30:00-05:00"
+          "source": "B站科技热门",
+          "link": "https://www.bilibili.com/video/BV1g9kZz6Euo",
+          "published": "Thu, 17 Dec 2026 03:00:00 GMT"
         },
         {
-          "title": "Google scraps plan to force schools to allow AI summaries to use search",
-          "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-          "published": "2026-12-16T13:20:59-05:00"
-        },
-        {
-          "title": "Even Apple can’t make ‘health age’ a good idea",
-          "summary": "The new Health app says my age has ranged from -1 to +4 years in 2026. I remain 38. | Photo: Victoria Song / The Verge This is Optimizer , a weekly newsletter sent from Verge senior reviewer Victoria ",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-          "published": "2026-12-16T13:00:00-05:00"
-        },
-        {
-          "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-          "summary": "The AirPods Pro 3 are $100 off once again. | Photo: Amelia Holowaty Krales / The Verge With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a ",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-          "published": "2026-12-16T12:26:06-05:00"
-        },
-        {
-          "title": "OpenAI thinks AI agents need to get simpler",
-          "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-          "published": "2026-12-16T11:33:19-05:00"
-        },
-        {
-          "title": "Photoshop and Lightroom will let you disable generative AI",
-          "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely . The company is introducing a new setting that turns off \"all gene",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-          "published": "2026-12-16T10:45:27-05:00"
-        },
-        {
-          "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-          "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI . If you haven’t purchased it yet because ",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-          "published": "2026-12-16T10:09:30-05:00"
-        },
-        {
-          "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-          "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truc",
-          "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-          "published": "2026-12-16T09:59:53-05:00"
-        },
-        {
-          "title": "四时入碗，中餐里中国人的“时间哲学”",
-          "summary": "“冬吃萝卜夏吃姜，不用医生开药方。”这句广为流传的老话，常被误读成硬性的“饮食规矩”。湖南省康复医院副院长张件云说，它源自《黄帝内经》“春夏养阳、秋冬养阴”的思想，内核是顺应时节寒热变化调和身体，而非萝卜、生姜只能在某个季节上桌。 图片由AI辅助生成。 12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表作名录。“中餐”的食养智慧成为人类共享文化遗",
+          "title": "AI算力“无限额度教程”几元兜售 靠谱吗？记者调查",
+          "summary": "最近不少打工人早上打开豆包桌面版的第一件事不是工作，而是点开左下角的弹窗“今日签到领额度”进行打卡。为什么使用AI智能体，也要开始打卡了？ 今年5月，豆包上线68元至500元/月分层订阅套餐；11月，DeepSeek开始限额，“服务器繁忙，使用额度已达上限”冲上热搜…… 算力资源收紧之下，以几元到几十元不等的价格售卖的“无限额度教程”“额度补充包”“限额破解”开始在各大购物平台出现，这些低价“权益",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIX47T5hQrRNh8p33Uodbg261217.shtml",
-          "published": "Wed, 16 Dec 2026 18:18:31 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTIszZKFjkX20gQtzMLcJng261217.shtml",
+          "published": "Wed, 16 Dec 2026 22:54:56 GMT"
         },
         {
-          "title": "围绕世界经济增长、能源富足以及人工智能发展，习近平主席阐述中国主张",
-          "summary": "当地时间12月14日至15日，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会，围绕“增长和去监管”“能源富足”和“创新”议题发表重要讲话。 总监制丨王涵 监制丨李浙 制片人丨王兴栋 主编丨张志达 黄绪甜 视觉丨孟祥龙 编辑丨谭瑶",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIJUumTu9Yh1b2sSTLq41h261216.shtml",
-          "published": "Wed, 16 Dec 2026 12:51:36 GMT"
-        },
-        {
-          "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
-          "summary": "[!--begin:htmlVideoCode--]4a79ad42bc3c4f589832bf73d6a7c30a,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 12月16日出版的第24期《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTImW0npaoigF6nL2LEMpZu261216.shtml",
-          "published": "Wed, 16 Dec 2026 11:52:29 GMT"
-        },
-        {
-          "title": "习近平会见巴西总统卢拉",
-          "summary": "[!--begin:htmlVideoCode--]b15db06d51284ed4b9eed30baeffc3a9,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。 习近平再次祝贺卢拉当选连任巴西总统。 习近平指出，中巴关系近年来实现从全面战略伙伴到命运共同体的跨越式发展",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIFAo6yoLGr2EOSgumOvQX261216.shtml",
-          "published": "Wed, 16 Dec 2026 11:49:56 GMT"
-        },
-        {
-          "title": "美国数十家政府网站被黑客攻击 AI加剧安防难度",
-          "summary": "攻击者还试图利用漏洞入侵至少1386台美军服务器，但所有尝试均告失败 【财新网】 黑客利用微软漏洞，大规模攻入美国政府网站。近期，美国、以色列和英国的网络安全公司纷纷发布报告称，从黑客的工作记录中发现其利用微软系统的漏洞，攻入了美国联邦及地方政府机构的约80个网站服务器。 本次攻击源于一个新漏洞的发现。12月初，网络漏洞搜索机构Searchlight Cyber的研究员亚当·库斯（Adam Kue",
+          "title": "【华尔街原声】美国401(k)养老金服务商遭网络攻击 AI或涉其中",
+          "summary": "客户账户服务中断约12天后恢复，未发现客户资金被盗，但部分客户个人信息可能泄露",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-16/102516266.html",
-          "published": "Wed, 16 Dec 2026 15:34:30 GMT"
+          "link": "https://database.caixin.com/2026-12-17/102516368.html",
+          "published": "Thu, 17 Dec 2026 03:25:13 GMT"
         },
         {
-          "title": "中兴通讯向长鑫科技配售募资26.44亿港元 用于算力产品研发",
-          "summary": "与英伟达入股诺基亚类似，长鑫科技此次亦通过入股通信设备厂商拓展AI基础设施业务 【财新网】 国内存储芯片厂商长鑫科技拟入股中兴通讯。12月16日晚间，中兴通讯（000063.SZ；00763.HK）发布公告称，公司与长鑫科技（688825.HK）全资子公司长鑫存储技术（香港）有限公司（下称“长鑫香港”）签订股份认购协议，拟向后者定向发行约1.48亿股新H股，预计募集资金总额及净额均为26.44亿港",
+          "title": "生成式人工智能与中国制造业的智能化变革",
+          "summary": "人形机器人的工业应用或许还有争议，但是人工智能大模型与中国多样的制造业场景与丰富的制造经验相结合，即将为中国制造业打开全新的升级之路 今天的中国制造业虽然面临国内需求不振、国际地缘政治急剧变化等诸多挑战，但其完善的产业链配套能力和生产效率，与二三十年前相比早已判若云泥。另一方面，人工智能最近十年突破奇点、飞速发展，正在以前所未有的速度扩展人类的认知边界。生成式人工智能与人类在物理世界积累的制造经验",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-16/102516258.html",
-          "published": "Wed, 16 Dec 2026 15:06:24 GMT"
+          "link": "https://opinion.caixin.com/2026-12-17/102516341.html",
+          "published": "Thu, 17 Dec 2026 02:51:09 GMT"
         },
         {
-          "title": "英伟达暂停对华供应多款非管制芯片 涉及L20、RTX PRO 5000等产品",
-          "summary": "停供芯片此前主要用于模型推理，消费级产品不受影响，但高性能数据中心芯片需美国政府逐案审批，目前基本停滞 【财新网】 英伟达（NASDAQ：NVDA）对华芯片供应持续收紧。近日，多名知情人士向财新证实，英伟达已通知中国客户，将暂停向中国供应多款符合美国出口管制要求的AI芯片，包括L20、RTX PRO 5000及RTX PRO 6000D。一名互联网云厂商人士对财新表示，在11月16日BIS新规发布",
+          "title": "【市场动态】2027年投资布局料不再局限于AI 日本股市渐受全球基金青睐",
+          "summary": "这一转变凸显出科技股领涨的行情让位于抛售潮后，全球投资者如何重新审视亚洲市场",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-16/102516220.html",
-          "published": "Wed, 16 Dec 2026 11:59:31 GMT"
+          "link": "https://database.caixin.com/2026-12-17/102516337.html",
+          "published": "Thu, 17 Dec 2026 02:12:34 GMT"
+        },
+        {
+          "title": "【市场动态】东南亚股市势将迈入熊市 受芯片限制措施和强势美元影响",
+          "summary": "MSCI东南亚指数周四一度下跌1%，较9月高点的跌幅扩大至20%以上",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-17/102516336.html",
+          "published": "Thu, 17 Dec 2026 02:09:51 GMT"
+        },
+        {
+          "title": "【华尔街原声】OpenAI据报最快2027年2月公开提交IPO申请",
+          "summary": "公司目标于2027年上半年上市，具体时间表仍将取决于市场环境及新产品表现",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-17/102516329.html",
+          "published": "Thu, 17 Dec 2026 01:56:54 GMT"
+        },
+        {
+          "title": "【市场动态】城堡证券警告AI使用量激增未能带动支出增长 杰文斯悖论效应或在减弱",
+          "summary": "这让AI技术研发企业的盈利能力受到质疑",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-17/102516328.html",
+          "published": "Thu, 17 Dec 2026 01:55:53 GMT"
+        },
+        {
+          "title": "芯片亦宏观",
+          "summary": "2027年，美对华科技管制整体趋于强化，或加剧全球AI资产估值调整的复杂性 随着中期选举的结束，美对华的科技管制似呈强化态势。作为中美博弈的关键领域，芯片等“卡脖子”将多大程度影响中国相关产业的发展？与此同时，“国产替代”能否有效抵补？更宏观地，若超越两国产业竞争的范畴，如此格局对世界最终意味着什么？ 对华管制会多强 历史来看，美国国会民主党席位的增加易于强化对华的鹰派倾向。尤其是“小院高墙”政策",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-17/102516316.html",
+          "published": "Thu, 17 Dec 2026 01:47:44 GMT"
+        },
+        {
+          "title": "今日开盘：两市双双高开 沪指涨幅0.15%",
+          "summary": "沪指开盘报3627.66点，涨幅0.15%；深成指报10853.66点，涨幅0.44% 财新网12月17日电: 沪指开盘报3627.66点，涨幅 0.15%。 深成指报10853.66点，涨幅 0.44%；创业板指报2375.04点，涨幅 0.67%；中小板指报6900.99点，涨幅 0.46%。 盘面上，电子领涨，综合、石油石化、建筑材料、基础化工、通信等板块涨幅居前，银行领跌，食品饮料、农林牧",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-17/102516309.html",
+          "published": "Thu, 17 Dec 2026 01:29:53 GMT"
+        },
+        {
+          "title": "T早报｜英伟达暂停对华供应多款非管制芯片；字节跳动大模型业务ARR超500亿元；Anthropic联合创始人预计2027年AI进展加速",
+          "summary": "推荐：火山引擎称算力比较紧张；特斯拉辅助驾驶系统获欧盟批准；2027年逾5000万部智能手机将搭载翻新存储芯片 【财新网】 亚马逊与意法半导体达成数十亿美元激光芯片供应协议 12月16日，欧洲半导体厂商意法半导体（NYSE：STM）宣布与亚马逊云科技（AWS）达成第二项多年期、数十亿美元商业协议，将开发并规模化供应磷化铟连续波激光器，用于AI数据中心的光互连平台。公司同时向AWS授予最多1360万",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-17/102516294.html",
+          "published": "Thu, 17 Dec 2026 00:19:10 GMT"
         }
       ]
     },
     {
-      "name": "心理学",
+      "name": "国际军事",
       "summary": "",
       "items": [
         {
-          "title": "四时入碗，中餐里中国人的“时间哲学”",
-          "summary": "“冬吃萝卜夏吃姜，不用医生开药方。”这句广为流传的老话，常被误读成硬性的“饮食规矩”。湖南省康复医院副院长张件云说，它源自《黄帝内经》“春夏养阳、秋冬养阴”的思想，内核是顺应时节寒热变化调和身体，而非萝卜、生姜只能在某个季节上桌。 图片由AI辅助生成。 12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表作名录。“中餐”的食养智慧成为人类共享文化遗",
+          "title": "A woman buried in France 23k years ago carried Siberian DNA",
+          "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinato",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIX47T5hQrRNh8p33Uodbg261217.shtml",
-          "published": "Wed, 16 Dec 2026 18:18:31 GMT"
+          "source": "Hacker News",
+          "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+          "published": "Thu, 17 Dec 2026 01:49:38 +0000"
         },
         {
-          "title": "2030年我国基层医疗卫生服务网络将进一步健全",
-          "summary": "新华社北京12月16日电（记者彭韵佳）每个乡镇办好一所卫生院、一个行政村设置一所村卫生室……国家卫生健康委等7部门12月16日发布的《基层卫生健康发展“十五五”规划》明确，到2030年，覆盖城乡、布局合理、均衡普惠、优质高效的基层医疗卫生服务网络进一步健全。 规划共分为8个部分，对健全基层医疗卫生服务体系、发展壮大基层医疗卫生队伍、提升基层日常疾病诊疗能力等重点任务作出明确要求。 在健全基层医疗卫",
+          "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+          "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 89 # Comments: 11",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIpoza8oWEsGNt2BrGWLMC261217.shtml",
-          "published": "Wed, 16 Dec 2026 17:52:56 GMT"
-        }
-      ]
-    },
-    {
-      "name": "哲学",
-      "summary": "",
-      "items": [
-        {
-          "title": "四时入碗，中餐里中国人的“时间哲学”",
-          "summary": "“冬吃萝卜夏吃姜，不用医生开药方。”这句广为流传的老话，常被误读成硬性的“饮食规矩”。湖南省康复医院副院长张件云说，它源自《黄帝内经》“春夏养阳、秋冬养阴”的思想，内核是顺应时节寒热变化调和身体，而非萝卜、生姜只能在某个季节上桌。 图片由AI辅助生成。 12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表作名录。“中餐”的食养智慧成为人类共享文化遗",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIX47T5hQrRNh8p33Uodbg261217.shtml",
-          "published": "Wed, 16 Dec 2026 18:18:31 GMT"
-        }
-      ]
-    },
-    {
-      "name": "教育 / 升学",
-      "summary": "",
-      "items": [
-        {
-          "title": "2030年我国基层医疗卫生服务网络将进一步健全",
-          "summary": "新华社北京12月16日电（记者彭韵佳）每个乡镇办好一所卫生院、一个行政村设置一所村卫生室……国家卫生健康委等7部门12月16日发布的《基层卫生健康发展“十五五”规划》明确，到2030年，覆盖城乡、布局合理、均衡普惠、优质高效的基层医疗卫生服务网络进一步健全。 规划共分为8个部分，对健全基层医疗卫生服务体系、发展壮大基层医疗卫生队伍、提升基层日常疾病诊疗能力等重点任务作出明确要求。 在健全基层医疗卫",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIpoza8oWEsGNt2BrGWLMC261217.shtml",
-          "published": "Wed, 16 Dec 2026 17:52:56 GMT"
+          "source": "Hacker News",
+          "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+          "published": "Thu, 17 Dec 2026 01:12:08 +0000"
         },
         {
-          "title": "为生育养育减负 多地打出政策“组合拳”",
-          "summary": "新华社杭州12月16日电 题：为生育养育减负 多地打出政策“组合拳” 新华社记者田晓航、李恒 两年来，全国已累计审核发放育儿补贴超6000万人次——12月16日于浙江杭州举行的全国生育支持工作经验交流会上，国家卫生健康委有关负责人通报了这一惠民政策落地的最新进展。 从儿童医疗、普惠托育，到住房支持、婚育环境，作为普惠性、基础性、兜底性民生工程，生育支持重在减轻家庭生育养育负担，回应群众育儿急难愁盼",
+          "title": "Linux privilege escalation on every kernel from v4.20",
+          "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 222 # Comments: 70",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIZizjqAn2JZ83hYUZmTbX261217.shtml",
-          "published": "Wed, 16 Dec 2026 17:26:03 GMT"
+          "source": "Hacker News",
+          "link": "https://seclists.org/oss-sec/2026/q4/1214",
+          "published": "Thu, 17 Dec 2026 00:04:32 +0000"
         },
         {
-          "title": "从“标准答案”到“真实生活”——各地探索以科学教育激发学生好奇心想象力",
-          "summary": "新华社北京12月16日电 题：从“标准答案”到“真实生活”——各地探索以科学教育激发学生好奇心想象力 新华社记者王明玉 “‘太阳系是怎么形成的？’‘太阳系中有没有别的星球存在生命？’……带着好奇提出猜想，是我科学实践的起点。”北京门头沟区新桥路中学学生葛靖轩热情介绍着自己设计的软件“太阳系漫游图”。 冬日，走进北京第一实验学校，全国中小学科学教育“慧问慧答”成果展上，孩子们的作品从生活观察而来，充",
+          "title": "CU scientists discover first new land mammal from the US in 8 decades",
+          "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 58 # Comments: 5",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTI5OtgbpB16DP7OJcGKBsw261217.shtml",
-          "published": "Wed, 16 Dec 2026 16:49:12 GMT"
+          "source": "Hacker News",
+          "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+          "published": "Wed, 16 Dec 2026 23:45:36 +0000"
         },
         {
-          "title": "会宁5.8级地震抗震救灾工作有序推进",
-          "summary": "[!--begin:htmlVideoCode--]109e093fceca4106ad741cdabbaa70b6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 ：会宁5.8级地震抗震救灾各项工作稳步推进，各路救援力量积极做好受灾群众转移安置，千方百计保障灾区群众基本生活。 甘肃会宁：受灾地区板房搭建工作加紧进行 12月16日，甘肃会宁县受灾地",
+          "title": "Windscribe Is Leaving Canada",
+          "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 189 # Comments: 22",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIOgw9awUKqlePCAmF8B7o261217.shtml",
-          "published": "Wed, 16 Dec 2026 16:33:46 GMT"
+          "source": "Hacker News",
+          "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+          "published": "Wed, 16 Dec 2026 22:05:48 +0000"
         },
         {
-          "title": "冰雪微笑曲线｜冰雪为媒联动发展 青春同行共赴盛会",
-          "summary": "央视网消息 （记者/宫宇）：12月16日，“开局之年看中国·冰雪微笑曲线——共赴大冬会青春之约”网络主题宣传活动启动仪式在吉林长春举行。活动以长春2027第33届世界大学生冬季运动会开幕倒计时30天为契机，汇聚多地媒体传播力量，以冰雪为纽带、以赛事为窗口、以网络为桥梁，深入探访中国冰雪产业发展新图景，展现冰雪经济蓬勃发展的时代气象，为即将到来的国际冰雪盛会营造浓厚氛围。 本次活动由中央网信办网络传",
+          "title": "以色列新政府首次批准在约旦河西岸扩建犹太人定居点",
+          "summary": "约旦河西岸（资料图） 当地时间16日，以色列国防部下属负责审批以色列犹太人定居点建设的委员会批准在约旦河西岸多个定居点推进新住房建设规划。这是以色列总理埃森科特领导的新政府12月10日宣誓就职以来首次批准扩建以色列犹太人定居点。 据悉，该委员会当天最终批准建造938套犹太人定居点住房，并推进另外2090套住房的早期规划。获批项目分布在约旦河西岸中部和北部多个定居点，其中包括前任政府在约旦河西岸北部",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIQNzjUv5PnFkWFe9IzJwF261216.shtml",
-          "published": "Wed, 16 Dec 2026 12:24:01 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTILuJqfM3midQWle0t7Yzm261217.shtml",
+          "published": "Thu, 17 Dec 2026 02:29:02 GMT"
         },
         {
-          "title": "港大上海教研基地项目学历认证遇阻校方称正与相关部门协调",
-          "summary": "港大张江基地在办学性质上有别于香港中文大学（深圳）、香港科技大学（广州）等经教育部批准设立、具有独立法人资格的高校 【财新网】 香港大学探索港沪两地联合培养人才的教学模式，正面临学历认证难题。12月初，港大计算与数据科学学院科技沉浸计划（Delta X）的首批硕士生陆续拿到毕业证，部分内地学生向教育部留学服务中心（下称“留服中心”）申请学历学位认证时却未能通过。 12月16日，香港大学回复财新查询",
+          "title": "以军误击致在叙维和人员伤亡 联合国发声、叙利亚谴责",
+          "summary": "当地时间12月16日，以军在叙利亚南部开展军事行动期间，一枚炮弹误击联合国脱离接触观察员部队一处设施，造成维和人员伤亡。 以方称对此“深表遗憾”，并已成立调查委员会；联合国方面称已获悉相关事件；叙利亚方面则予以强烈谴责。 以军承认误击联合国设施 根据以军16日发表的声明，以军部队当天在叙利亚南部靠近戈兰高地一带其单方面设立的所谓“安全区”开展行动时，其发射的一枚炮弹误击了联合国的一处设施。 以色列",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIIDgGdk9TpAhmAdBSJSbJ261217.shtml",
+          "published": "Wed, 16 Dec 2026 22:33:40 GMT"
+        },
+        {
+          "title": "泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点",
+          "summary": "当地时间12月16日，乌克兰总统泽连斯基在接受法国方面采访时，拒绝了俄罗斯总统普京提出的前往莫斯科举行谈判的邀请。 泽连斯基表示，俄罗斯、乌克兰和白俄罗斯均不适合作为双方会晤的地点。他认为，邀请普京前往基辅谈判同样不现实，乌方无法保证其安全。 泽连斯基表示，双方可以选择瑞士、沙特阿拉伯、阿联酋、卡塔尔、土耳其等国举行会晤，法国和美国也可以作为会晤地点。 泽连斯基还呼吁举行三方会晤，并邀请欧洲方面参",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIsfIjRzPBmVPyON5xeZ8J261217.shtml",
+          "published": "Wed, 16 Dec 2026 22:31:03 GMT"
+        },
+        {
+          "title": "生成式人工智能与中国制造业的智能化变革",
+          "summary": "人形机器人的工业应用或许还有争议，但是人工智能大模型与中国多样的制造业场景与丰富的制造经验相结合，即将为中国制造业打开全新的升级之路 今天的中国制造业虽然面临国内需求不振、国际地缘政治急剧变化等诸多挑战，但其完善的产业链配套能力和生产效率，与二三十年前相比早已判若云泥。另一方面，人工智能最近十年突破奇点、飞速发展，正在以前所未有的速度扩展人类的认知边界。生成式人工智能与人类在物理世界积累的制造经验",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://china.caixin.com/2026-12-16/102516230.html",
-          "published": "Wed, 16 Dec 2026 13:06:20 GMT"
+          "link": "https://opinion.caixin.com/2026-12-17/102516341.html",
+          "published": "Thu, 17 Dec 2026 02:51:09 GMT"
         },
         {
-          "title": "英伟达暂停对华供应多款非管制芯片 涉及L20、RTX PRO 5000等产品",
-          "summary": "停供芯片此前主要用于模型推理，消费级产品不受影响，但高性能数据中心芯片需美国政府逐案审批，目前基本停滞 【财新网】 英伟达（NASDAQ：NVDA）对华芯片供应持续收紧。近日，多名知情人士向财新证实，英伟达已通知中国客户，将暂停向中国供应多款符合美国出口管制要求的AI芯片，包括L20、RTX PRO 5000及RTX PRO 6000D。一名互联网云厂商人士对财新表示，在11月16日BIS新规发布",
+          "title": "王毅：中国不追求势力范围和“大国共治”，而要国际协调与伙伴关系",
+          "summary": "中国谋求的不是势力范围，而是伙伴关系；中国倡导的不是你输我赢，而是互利共赢 【财新网】 2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。行程结束之际，中共中央政治局委员、外交部长王毅向随行记者介绍此访情况。 据外交部官网，王毅说，继今年9月成功对美国进行国事访问后，时隔不到3个月，习近平主席再次跨越太平洋，赴美国迈阿密出席G20峰会并同特朗普总",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-16/102516220.html",
-          "published": "Wed, 16 Dec 2026 11:59:31 GMT"
-        },
-        {
-          "title": "智驾供应商持续搏杀 文远知行创始人“卖车忙”",
-          "summary": "智能辅助驾驶加速普及，行业竞争日趋激烈，但市场集中度不升反降，后来者仍在寻找突围机会 【财新网】 韩旭是自动驾驶技术公司文远知行（NASDAQ: WRD/ 00800.HK）的创始人。最近，他投入大量时间向个人用户推销汽车。 “i60、N60和越7真的是好车，大家可以去广汽4S店试驾一下。”12月初的一天，韩旭一大早就在一个行业微信群中为合作伙伴“打广告”。一周前，他刚刚在同一个微信群中发出过几乎",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-16/102516214.html",
-          "published": "Wed, 16 Dec 2026 11:30:51 GMT"
+          "link": "https://international.caixin.com/2026-12-17/102516300.html",
+          "published": "Thu, 17 Dec 2026 00:51:57 GMT"
         }
       ]
     },
@@ -537,132 +301,288 @@
       "summary": "",
       "items": [
         {
-          "title": "充电宝乘机新规征求意见，旧的还能上飞机吗？专家解读",
-          "summary": "近日，民航局发布《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》，引发公众关注。 这份《征求意见稿》跟现行规则有哪些不同？民航对充电宝的管控为什么持续收紧？相关专家对此进行了解读。 《征求意见稿》有哪些新变化？ 为加强源头治理，工信部于2026年3月31日正式发布移动电源新国标，将于2027年4月1日起实施；市场监管总局已将新国标纳入CCC认证依据并换版实施规则。结合充电宝起火冒烟事件发展",
+          "title": "航展三十年盛会之外，特区珠海还“特”在哪？",
+          "summary": "【文 / 观察者网 林铃锦】 12月13日，第十六届中国航展在珠海落下帷幕。 今年恰逢航展创办三十周年，展期首次延长至七天。主会场珠海国际航展中心之外，斗门莲洲无人装备演示区、高栏港海上装备展示区同步启用，首次形成“一展三区”格局，海军现役装备大规模集中亮相，空警-600、歼-35、歼-15T三型舰载机首度在中国航展同框飞行。整场航展成交额2980亿元，主展区吸引55.4万人次。这座常住人口不足三",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIVpxLERnFLXxO8YMOEUoj261217.shtml",
-          "published": "Wed, 16 Dec 2026 17:48:10 GMT"
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/ChengShi/2026_12_17_912257_s.shtml",
+          "published": "Thu, 17 Dec 2026 03:58:00 GMT"
         },
         {
-          "title": "为生育养育减负 多地打出政策“组合拳”",
-          "summary": "新华社杭州12月16日电 题：为生育养育减负 多地打出政策“组合拳” 新华社记者田晓航、李恒 两年来，全国已累计审核发放育儿补贴超6000万人次——12月16日于浙江杭州举行的全国生育支持工作经验交流会上，国家卫生健康委有关负责人通报了这一惠民政策落地的最新进展。 从儿童医疗、普惠托育，到住房支持、婚育环境，作为普惠性、基础性、兜底性民生工程，生育支持重在减轻家庭生育养育负担，回应群众育儿急难愁盼",
+          "title": "时政微观察丨习主席的G20时间，这些关键词贯穿始终",
+          "summary": "“我希望先请习主席来开场，他深受大家尊敬，尤其是我。” 12月13日至16日，国家主席习近平应美国总统特朗普邀请，赴迈阿密出席二十国集团（G20）领导人第二十一次峰会。在14日举行的第一阶段会议上，特朗普总统首先邀请习主席发表讲话。 当前，百年变局加速演进，国际形势变乱交织，世界经济增长乏力。“世界怎么了、我们怎么办”的时代之问愈加迫切。国际社会期待听到中国声音，看到中国方案。 △当地时间12月1",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIZizjqAn2JZ83hYUZmTbX261217.shtml",
-          "published": "Wed, 16 Dec 2026 17:26:03 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTIvfjrl7oAFtbUhGH11APm261217.shtml",
+          "published": "Thu, 17 Dec 2026 04:42:43 GMT"
         },
         {
-          "title": "我国将深入实施“三北”工程集中攻坚行动",
-          "summary": "[!--begin:htmlVideoCode--]d1384121d7744064a6e215bf5bf12424,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 ：记者从国家林业和草原局了解到，“三北”工程攻坚战启动3年来，取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。 最新数据显示，“三北”工程攻坚战启动3年来，已累计安排中央投资9",
+          "title": "解读观察 | “自主推动”“安全韧性”“合作共赢” 借助关键词透视对外开放新格局",
+          "summary": "[!--begin:htmlVideoCode--]23b838617f944976bfad909c99a03ef4,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中央经济工作会议深入分析国际国内环境出现的新变化，提出推进百年变局下高水平对外开放，努力塑造自主推动、安全韧性、合作共赢的对外开放新格局。三个关键词，勾勒出怎样的对外开放的新格局？ ",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/17/ARTIKRotScUKVCgFIvHsOCiI261217.shtml",
-          "published": "Wed, 16 Dec 2026 17:11:55 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTIaLICZg35wLjlGrt7pHND261217.shtml",
+          "published": "Thu, 17 Dec 2026 04:03:01 GMT"
         },
         {
-          "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
-          "summary": "新华社美国迈阿密12月16日电 运筹帷幄谋大势　自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会 2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。行程结束之际，中共中央政治局委员、外交部长王毅向随行记者介绍此访情况。 王毅说，继今年9月成功对美国进行国事访问后，时隔不到3个月，习近平主席再次",
+          "title": "从“China Travel”到“China Haul” 中国吸引力随着行李箱“走向”世界",
+          "summary": "[!--begin:htmlVideoCode--]ddda75c294934c3b8a658f7e7ecbf41e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中央经济工作会议提出，扩大高水平自主开放，大力发展服务贸易，创新发展绿色贸易和数字贸易。随着人员往来更加便利、消费场景日益丰富，中国市场的吸引力也在不断增强。 最近，海外社交平台上，",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIxVQI2QiYiyWreGfDWSwo261216.shtml",
-          "published": "Wed, 16 Dec 2026 15:11:34 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTIUsCbjlux6bEckdoPUTso261217.shtml",
+          "published": "Thu, 17 Dec 2026 04:02:45 GMT"
         },
         {
-          "title": "焦点访谈｜合作范围不断扩大 中国以自身发展为世界提供新机遇",
-          "summary": "[!--begin:htmlVideoCode--]fb5991ab6a824d7aa9619d65d956152a,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （焦点访谈）：当地时间12月14日至15日，二十国集团领导人第二十一次峰会在美国迈阿密举行。几天来，中国国家主席习近平参加了各个阶段的会议并发表讲话。在以“增长和去监管”为议题的第一阶",
+          "title": "通关提速、外资扎根 外企从单一制造向研发、采购、分拨、结算全链条延伸",
+          "summary": "[!--begin:htmlVideoCode--]b2bc418c86ef46a6ac2e3c7118f6a130,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2026年的中央经济工作会议明确提出，推进百年变局下高水平对外开放，扩大高水平自主开放，深入实施贸易投资一体化战略。从实物商品到绿色航运，再到外资企业加码布局，中国正以更高效的贸易服",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIKoOn6g5EnNCVvttLFKfG261216.shtml",
-          "published": "Wed, 16 Dec 2026 13:16:11 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTIsK1xQ8R7C3SNkaHsIwwK261217.shtml",
+          "published": "Thu, 17 Dec 2026 04:02:35 GMT"
         },
         {
-          "title": "围绕世界经济增长、能源富足以及人工智能发展，习近平主席阐述中国主张",
-          "summary": "当地时间12月14日至15日，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会，围绕“增长和去监管”“能源富足”和“创新”议题发表重要讲话。 总监制丨王涵 监制丨李浙 制片人丨王兴栋 主编丨张志达 黄绪甜 视觉丨孟祥龙 编辑丨谭瑶",
+          "title": "欧盟：明年1月再议对乌克兰额外援助问题",
+          "summary": "资料图 欧盟今年最后一次峰会16日在布鲁塞尔举行。欧洲理事会主席科斯塔当天宣布，欧盟领导人预计将在明年1月举行的下次峰会上就向乌克兰提供额外援助作出决定。 欧盟今年最后一次峰会会期缩短为一天，主要讨论对乌克兰的支持和提升欧洲经济竞争力问题。 欧盟委员会主席冯德莱恩说，除欧盟此前已安排的900亿欧元贷款外，欧委会已提议2027年再向乌克兰提供450亿欧元贷款，欧盟领导人将于明年1月讨论这一提议。 科",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIJUumTu9Yh1b2sSTLq41h261216.shtml",
-          "published": "Wed, 16 Dec 2026 12:51:36 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTI9MWs233clzqX9lTbGVHl261217.shtml",
+          "published": "Thu, 17 Dec 2026 03:46:34 GMT"
         },
         {
-          "title": "冰雪微笑曲线｜冰雪为媒联动发展 青春同行共赴盛会",
-          "summary": "央视网消息 （记者/宫宇）：12月16日，“开局之年看中国·冰雪微笑曲线——共赴大冬会青春之约”网络主题宣传活动启动仪式在吉林长春举行。活动以长春2027第33届世界大学生冬季运动会开幕倒计时30天为契机，汇聚多地媒体传播力量，以冰雪为纽带、以赛事为窗口、以网络为桥梁，深入探访中国冰雪产业发展新图景，展现冰雪经济蓬勃发展的时代气象，为即将到来的国际冰雪盛会营造浓厚氛围。 本次活动由中央网信办网络传",
+          "title": "机器人将有数字身份！《机器人产品标识码》国标正式发布",
+          "summary": "记者12月17日了解到，市场监管总局批准发布《机器人产品标识码》国家标准， 于2027年2月1日起实施。 随着产业快速发展，工业、服务、特种机器人广泛应用于生产生活各类场景。由于产品类型多样、技术形态差异大、应用领域相互交叉，质量追溯与安全监管面临突出挑战。 针对上述行业痛点，该标准明确了机器人产品标识码的编制原则，规定了标识码编码规则、标识方式和标识位置等要求。其中， 机器人产品标识码采用20位",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIQNzjUv5PnFkWFe9IzJwF261216.shtml",
-          "published": "Wed, 16 Dec 2026 12:24:01 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTIKDmLixVVRpOB0VHATyOG261217.shtml",
+          "published": "Thu, 17 Dec 2026 03:07:49 GMT"
         },
         {
-          "title": "时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤",
-          "summary": "当地时间12月15日，习近平主席的美国之行进入格外繁忙的第三天。 这一天，习主席在迈阿密继续出席二十国集团（G20）领导人第二十一次峰会、同美国总统特朗普举行会晤、会见巴西总统卢拉……既运筹多边外交，又谋划双边关系；既引领全球治理，又密切大国互动，多场重要活动释放鲜明信息。《时政新闻眼》与你共同关注。 [!--begin:htmlVideoCode--]a6afb5c5f41f4e1692148a",
+          "title": "最高人民法院发布依法惩处洗钱犯罪典型案例",
+          "summary": "央视网消息 ：近年来，随着我国犯罪形势的结构发生变化，洗钱犯罪与相关犯罪交织共生，手段不断翻新、升级，模式快速迭代，呈团伙化、专业化趋势，隐蔽性和复杂性明显增强，严重破坏金融管理秩序、危害国家金融安全，社会危害性大，应依法从严惩处。 党中央高度重视反洗钱工作，习近平总书记多次作出重要指示批示，为打击治理工作指明了方向、提供了根本遵循。人民法院充分发挥审判职能作用，坚持全链条打击，依法从严惩处洗钱犯",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIU11DCuwjskfCYGB7rbUg261216.shtml",
-          "published": "Wed, 16 Dec 2026 12:23:38 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTIoVBL1KEty1lJk0ZjOdIg261217.shtml",
+          "published": "Thu, 17 Dec 2026 02:14:55 GMT"
         },
         {
-          "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
-          "summary": "[!--begin:htmlVideoCode--]4a79ad42bc3c4f589832bf73d6a7c30a,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 12月16日出版的第24期《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节",
+          "title": "消费纠纷就近快处 京津冀三地联合设立服务冰雪经济联络站",
+          "summary": "记者12月17日从北京市市场监督管理局获悉，针对冬季冰雪消费场景，近日， 京津冀三地消协组织在河北省张家口市崇礼区设立京津冀服务冰雪经济联络站，建立冰雪消费跨区域维权处置机制，推动京津冀三地消协组织协同办理滑雪消费纠纷，维护消费者合法权益。 冰雪消费需求增长 消费纠纷就近快处 雪季开启，京津冀冰雪消费进入旺季。冰雪消费链条长、环节多，雪具定损、押金退还、票务退改、教练课时履约等纠纷时有发生。这类纠",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTImW0npaoigF6nL2LEMpZu261216.shtml",
-          "published": "Wed, 16 Dec 2026 11:52:29 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTIQEiqphbz719688pqxw9e261217.shtml",
+          "published": "Thu, 17 Dec 2026 01:22:56 GMT"
         },
         {
-          "title": "习近平继续出席二十国集团领导人第二十一次峰会",
-          "summary": "[!--begin:htmlVideoCode--]a6afb5c5f41f4e1692148adf8b106195,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。 习近平指出，当前国际能源格局深度调整，机遇和挑战交织叠加。二十国集",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIQIakFKFnr4EEvgBA11iR261216.shtml",
-          "published": "Wed, 16 Dec 2026 11:32:02 GMT"
-        },
-        {
-          "title": "多部门向甘肃调拨1000套救灾板房",
-          "summary": "央视网消息 ：12月16日，国家防灾减灾救灾委员会办公室、应急管理部针对甘肃会宁5.8级地震灾害影响，在前期向甘肃、宁夏调拨1.4万件中央救灾物资，调拨协调2400余套救灾板房基础上，会同国家粮食和物资储备局向甘肃增加调拨500套中央救灾物资板房，协调中国红十字会总会、中华社会救助基金会、爱德基金会、壹基金公益基金会、中华思源工程基金会援助500套救灾板房，支持灾区切实做好受灾群众过渡期安置工作，",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIsRvwfV4u1GICDzlhFBfU261216.shtml",
-          "published": "Wed, 16 Dec 2026 11:09:22 GMT"
-        },
-        {
-          "title": "中兴通讯向长鑫科技配售募资26.44亿港元 用于算力产品研发",
-          "summary": "与英伟达入股诺基亚类似，长鑫科技此次亦通过入股通信设备厂商拓展AI基础设施业务 【财新网】 国内存储芯片厂商长鑫科技拟入股中兴通讯。12月16日晚间，中兴通讯（000063.SZ；00763.HK）发布公告称，公司与长鑫科技（688825.HK）全资子公司长鑫存储技术（香港）有限公司（下称“长鑫香港”）签订股份认购协议，拟向后者定向发行约1.48亿股新H股，预计募集资金总额及净额均为26.44亿港",
+          "title": "乡村儿童财商教育的云南样本｜亲历（中）",
+          "summary": "提升金融素养有两条重要途径，第一条可以简单理解为先学后做，第二条则是“做中学” （上接前文：《 乡村儿童财商教育的云南样本｜亲历（上） 》） “提升金融素养有两条途径” 中央财经大学北京社会建设研究中心主任、教授方舒领衔主编的《中国金融社会工作案例选编》（格致出版社，2026年10月出版）在第二章《乡村儿童金融教育项目案例》中介绍，在汇丰银行（中国）有限公司的公益支持下，由中国社会福利基金会与上海",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-16/102516258.html",
-          "published": "Wed, 16 Dec 2026 15:06:24 GMT"
+          "link": "https://mini.caixin.com/2026-12-17/102516376.html",
+          "published": "Thu, 17 Dec 2026 04:20:47 GMT"
         },
         {
-          "title": "国寿资产于泳：明年险资投资重在稳收益、控波动",
-          "summary": "经历今年权益市场的剧烈波动后，保险机构需要总结经验、吸取教训；资负联动和匹配管理能力将成为保险公司的核心竞争力 【财新网】 2026年权益市场的剧烈波动，令保险公司开始重新审视投资端的配置策略。 “今年是一个很深刻的教训。”12月12日，在保险与精算四十人论坛2026年年会上，国内最大资管机构、合并管理规模达9万亿元的国寿资产总经理于泳表示。 他指出，过去两年，权益市场的阶段性上涨，虽然带动了保险",
+          "title": "具身智能之思：技术的价值在人的边界之外",
+          "summary": "从自动门到飞机，再到人形机器人，技术可以做什么，与一个应用场景究竟有多大价值，是两个不同的问题 人形机器人越来越像人类：能走路、开门、握手，甚至可以在镜头前完成一串连贯的动作。看到这样的画面，人很容易产生一种判断：既然机器连人能做的事都会做，它必然会创造巨大的价值。但技术能力和应用价值之间，并没有这么直接的等号。一个机器人能像人一样拧开门把手，是重要的工程进展，但是否为此值得生产、采购和维护，是另",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-16/102516251.html",
-          "published": "Wed, 16 Dec 2026 15:02:12 GMT"
+          "link": "https://opinion.caixin.com/2026-12-17/102516349.html",
+          "published": "Thu, 17 Dec 2026 03:17:46 GMT"
         },
         {
-          "title": "乡村儿童财商教育的云南样本｜亲历（上）",
-          "summary": "公益机构调研发现，相对于城市儿童，欠发达地区儿童的财经素养偏低。成年后，财商素养偏低或更易导致其陷入经济困境 农场经营类的游戏——奇乐小鸡财商桌游 【财新网】 11月底，中国有名的咖啡产地——云南保山正值旱季，白天日照充足，昼夜温差较大。 保山市隆阳区的潞江镇位于高黎贡山东麓、怒江干热河谷地带，是“保山小粒咖啡”国家地理标志核心产区。镇里的新寨村更是被誉为“中国咖啡第一村”，有70多年的咖啡种植历",
+          "title": "【市场动态】2027年投资布局料不再局限于AI 日本股市渐受全球基金青睐",
+          "summary": "这一转变凸显出科技股领涨的行情让位于抛售潮后，全球投资者如何重新审视亚洲市场",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-16/102516244.html",
-          "published": "Wed, 16 Dec 2026 14:20:24 GMT"
+          "link": "https://database.caixin.com/2026-12-17/102516337.html",
+          "published": "Thu, 17 Dec 2026 02:12:34 GMT"
         },
         {
-          "title": "火线评论｜中美互动大年收官 特朗普涉台重大表态再创罕例",
-          "summary": "时隔半年后，特朗普再一次就其反对“台独”的立场，做出更明确，且直指到具体个人的重要表态 【财新网】/火线评论 中美历史上首见的元首层级高密度交往，终于在2026年12月中旬，于迈阿密近郊的多拉尔庄园圆满收官。 2026年这一年里，中美两国元首破纪录地两度互访对方国家，既进行了聚焦双边关系深化发展的国事访问，也互相支持并出席了由对方担任东道主的APEC经济体领导人非正式会晤和G20峰会这两场多边活动",
+          "title": "【市场动态】东南亚股市势将迈入熊市 受芯片限制措施和强势美元影响",
+          "summary": "MSCI东南亚指数周四一度下跌1%，较9月高点的跌幅扩大至20%以上",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-16/102516225.html",
-          "published": "Wed, 16 Dec 2026 12:27:23 GMT"
+          "link": "https://database.caixin.com/2026-12-17/102516336.html",
+          "published": "Thu, 17 Dec 2026 02:09:51 GMT"
         },
         {
-          "title": "智驾供应商持续搏杀 文远知行创始人“卖车忙”",
-          "summary": "智能辅助驾驶加速普及，行业竞争日趋激烈，但市场集中度不升反降，后来者仍在寻找突围机会 【财新网】 韩旭是自动驾驶技术公司文远知行（NASDAQ: WRD/ 00800.HK）的创始人。最近，他投入大量时间向个人用户推销汽车。 “i60、N60和越7真的是好车，大家可以去广汽4S店试驾一下。”12月初的一天，韩旭一大早就在一个行业微信群中为合作伙伴“打广告”。一周前，他刚刚在同一个微信群中发出过几乎",
+          "title": "【市场动态】中国债牛料将延续至2027年 屡创新低的10年国债收益率仍有下行空间",
+          "summary": "得益于基本面偏弱预期以及货币政策基调维持适度宽松的大环境，2027年中国国债依然是最具有配置价值的人民币资产之一 机构普遍认为明年债牛将继续昂首向前，10年期收益率有望下探至1.4%甚至更低水平。图：视觉中国",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-16/102516214.html",
-          "published": "Wed, 16 Dec 2026 11:30:51 GMT"
+          "link": "https://database.caixin.com/2026-12-17/102516331.html",
+          "published": "Thu, 17 Dec 2026 01:57:40 GMT"
+        },
+        {
+          "title": "【华尔街原声】OpenAI据报最快2027年2月公开提交IPO申请",
+          "summary": "公司目标于2027年上半年上市，具体时间表仍将取决于市场环境及新产品表现",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-17/102516329.html",
+          "published": "Thu, 17 Dec 2026 01:56:54 GMT"
+        },
+        {
+          "title": "【市场动态】城堡证券警告AI使用量激增未能带动支出增长 杰文斯悖论效应或在减弱",
+          "summary": "这让AI技术研发企业的盈利能力受到质疑",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-17/102516328.html",
+          "published": "Thu, 17 Dec 2026 01:55:53 GMT"
+        },
+        {
+          "title": "【市场动态】贝森特：美联储过于关注过去",
+          "summary": "美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-17/102516317.html",
+          "published": "Thu, 17 Dec 2026 01:49:47 GMT"
+        },
+        {
+          "title": "芯片亦宏观",
+          "summary": "2027年，美对华科技管制整体趋于强化，或加剧全球AI资产估值调整的复杂性 随着中期选举的结束，美对华的科技管制似呈强化态势。作为中美博弈的关键领域，芯片等“卡脖子”将多大程度影响中国相关产业的发展？与此同时，“国产替代”能否有效抵补？更宏观地，若超越两国产业竞争的范畴，如此格局对世界最终意味着什么？ 对华管制会多强 历史来看，美国国会民主党席位的增加易于强化对华的鹰派倾向。尤其是“小院高墙”政策",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-17/102516316.html",
+          "published": "Thu, 17 Dec 2026 01:47:44 GMT"
+        },
+        {
+          "title": "【市场动态】美国参议院通过为期15年的中国汽车禁令法案 将送回众议院表决",
+          "summary": "法案经过修订，以避免波及梅赛德斯-奔驰集团，该公司近20%的股权由中资持有 当地时间2026年11月25日，美国华盛顿特区，车辆行驶在公路上。图：视觉中国",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-17/102516313.html",
+          "published": "Thu, 17 Dec 2026 01:40:27 GMT"
+        },
+        {
+          "title": "王毅：中国不追求势力范围和“大国共治”，而要国际协调与伙伴关系",
+          "summary": "中国谋求的不是势力范围，而是伙伴关系；中国倡导的不是你输我赢，而是互利共赢 【财新网】 2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。行程结束之际，中共中央政治局委员、外交部长王毅向随行记者介绍此访情况。 据外交部官网，王毅说，继今年9月成功对美国进行国事访问后，时隔不到3个月，习近平主席再次跨越太平洋，赴美国迈阿密出席G20峰会并同特朗普总",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-17/102516300.html",
+          "published": "Thu, 17 Dec 2026 00:51:57 GMT"
+        },
+        {
+          "title": "协鑫集团及实控人朱共山被立案调查 协鑫系上市公司大跌",
+          "summary": "协鑫集成前三季度资产负债率升至95%， 财务基本面孱弱 【财新网】 12月16日，协鑫集团旗下四家上市公司股价集体大跌。A股上市公司协鑫集成（002506.SZ）、协鑫能科（002015.SZ）均以跌停收盘，分别报1.81元/股和10.11元/股。港股上市公司协鑫科技（03800.HK）、时代数字（00451.HK，原名协鑫新能源）分别收跌25.25%和14.29%，报0.37港元/股和0.33港",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-17/102516291.html",
+          "published": "Thu, 17 Dec 2026 00:17:26 GMT"
+        },
+        {
+          "title": "网坛名将李娜谈投资：赚钱不易 警惕回报率3%以上项目",
+          "summary": "调查显示，目前中国高净值家庭的投资组合中约有18%投在海外，且他们有计划在未来三年将这一比例提高 【财新网】 亚洲第一位网球大满贯单打冠军李娜12月16日出席公开活动后对财新分享投资观称，赚钱不易，故投资最注重稳健，回报太高的项目第一反应是拒绝，对回报率3%以上的项目都会提高警惕。 “钱是辛辛苦苦赚来的，不能很随意去挥霍。”她坦言。 据国际女子网球协会（WTA）披露，2014年9月宣布退役的李娜，",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-17/102516283.html",
+          "published": "Wed, 16 Dec 2026 23:04:22 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "通关提速、外资扎根 外企从单一制造向研发、采购、分拨、结算全链条延伸",
+          "summary": "[!--begin:htmlVideoCode--]b2bc418c86ef46a6ac2e3c7118f6a130,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2026年的中央经济工作会议明确提出，推进百年变局下高水平对外开放，扩大高水平自主开放，深入实施贸易投资一体化战略。从实物商品到绿色航运，再到外资企业加码布局，中国正以更高效的贸易服",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIsK1xQ8R7C3SNkaHsIwwK261217.shtml",
+          "published": "Thu, 17 Dec 2026 04:02:35 GMT"
+        },
+        {
+          "title": "各地爱心捐赠物资陆续汇聚 多部门拨付救灾资金保障震区多重需求",
+          "summary": "[!--begin:htmlVideoCode--]109e093fceca4106ad741cdabbaa70b6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 会宁5.8级地震抗震救灾各项工作稳步推进，各路救援力量积极做好受灾群众转移安置，千方百计保障灾区群众基本生活。 受灾地区板房搭建工作加紧进行 12月16日，甘肃会宁县受灾地区板房搭建",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTI4AdHPcycCwnhbH3ny7MD261217.shtml",
+          "published": "Thu, 17 Dec 2026 03:10:57 GMT"
+        },
+        {
+          "title": "会宁5.8级地震 | “一对一”关爱帮扶 保障学生平安返校、安心学习",
+          "summary": "[!--begin:htmlVideoCode--]483caf047c9d445c97c557c70bbf9c4e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 受地震影响，甘肃会宁县7个乡镇32所中小学校暂时停课。12月16日，经专业人员开展校舍安全鉴定核查，老君坡镇等6个乡镇的28所中小学恢复线下教学，平头川镇的4所中小学校也在下午开启线",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIOZhPzOEUgNNmvDpwbgbp261217.shtml",
+          "published": "Thu, 17 Dec 2026 03:10:46 GMT"
+        },
+        {
+          "title": "最高检发布未成年人保护公益诉讼典型案例",
+          "summary": "央视网消息 ：12月17日，最高人民检察院公开发布未成年人保护公益诉讼典型案例。该批典型案例共7件，直面校园饮水安全、未成年人医美、成瘾性药物滥用、游乐设施安全、个人信息保护、未成年人人格权保护、新兴业态治理等群众高度关注的热点问题，用法律监督回应民生关切。 此次发布的7件案例分别为：江西省赣州市上犹县人民检察院督促整治学校饮用水安全隐患行政公益诉讼案，浙江省温州市人民检察院督促整治向未成年人提供",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIJeCToMGExS7r0MjBbXbb261217.shtml",
+          "published": "Thu, 17 Dec 2026 02:21:49 GMT"
+        },
+        {
+          "title": "最高人民法院发布依法惩处洗钱犯罪典型案例",
+          "summary": "央视网消息 ：近年来，随着我国犯罪形势的结构发生变化，洗钱犯罪与相关犯罪交织共生，手段不断翻新、升级，模式快速迭代，呈团伙化、专业化趋势，隐蔽性和复杂性明显增强，严重破坏金融管理秩序、危害国家金融安全，社会危害性大，应依法从严惩处。 党中央高度重视反洗钱工作，习近平总书记多次作出重要指示批示，为打击治理工作指明了方向、提供了根本遵循。人民法院充分发挥审判职能作用，坚持全链条打击，依法从严惩处洗钱犯",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIoVBL1KEty1lJk0ZjOdIg261217.shtml",
+          "published": "Thu, 17 Dec 2026 02:14:55 GMT"
+        },
+        {
+          "title": "2027研考在即 教育部公布招考违法违规行为举报电话",
+          "summary": "央视网消息： 据“微言教育”微信公众号消息，2027年全国硕士研究生招生考试在即。为严肃考风考纪，维护国家教育考试公平和考生合法权益，国家教育统一考试工作部际联席会议有关成员单位联合部署、齐抓共管，严厉打击涉考违法违规活动，坚持零容忍，发现一起、查处一起，绝不姑息，坚决维护考试公平公正。 现向社会公布2027年全国硕士研究生招生考试违法违规行为举报电话，欢迎广大考生和公众参与监督，共同营造风清气正",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIkfUT2EkG1PQ8ZJxSLbpx261217.shtml",
+          "published": "Thu, 17 Dec 2026 01:26:25 GMT"
+        },
+        {
+          "title": "消费纠纷就近快处 京津冀三地联合设立服务冰雪经济联络站",
+          "summary": "记者12月17日从北京市市场监督管理局获悉，针对冬季冰雪消费场景，近日， 京津冀三地消协组织在河北省张家口市崇礼区设立京津冀服务冰雪经济联络站，建立冰雪消费跨区域维权处置机制，推动京津冀三地消协组织协同办理滑雪消费纠纷，维护消费者合法权益。 冰雪消费需求增长 消费纠纷就近快处 雪季开启，京津冀冰雪消费进入旺季。冰雪消费链条长、环节多，雪具定损、押金退还、票务退改、教练课时履约等纠纷时有发生。这类纠",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIQEiqphbz719688pqxw9e261217.shtml",
+          "published": "Thu, 17 Dec 2026 01:22:56 GMT"
+        },
+        {
+          "title": "复旦大学回应副教授李某论文数据造假：举报属实",
+          "summary": "2026年12月16日，澎湃新闻从复旦大学党委宣传部获悉，针对近日网络上对该校教师李某相关论文数据存疑的反映，学校高度重视，学校学术规范委员会已立案调查，认定被举报的论文数据存在伪造、篡改情形，且李某无法提供原始数据，被举报问题属实，李某存在学术不端行为。 复旦大学表示，学校对违背科研诚信行为始终坚持“零容忍”态度，坚决抵制任何学术不端行为，对于李某的处分、处理工作正依法依规严肃推进。学校将进一步",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIwcefUlOHueSHzaeJMwX4261217.shtml",
+          "published": "Wed, 16 Dec 2026 23:01:09 GMT"
+        },
+        {
+          "title": "乡村儿童财商教育的云南样本｜亲历（中）",
+          "summary": "提升金融素养有两条重要途径，第一条可以简单理解为先学后做，第二条则是“做中学” （上接前文：《 乡村儿童财商教育的云南样本｜亲历（上） 》） “提升金融素养有两条途径” 中央财经大学北京社会建设研究中心主任、教授方舒领衔主编的《中国金融社会工作案例选编》（格致出版社，2026年10月出版）在第二章《乡村儿童金融教育项目案例》中介绍，在汇丰银行（中国）有限公司的公益支持下，由中国社会福利基金会与上海",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-17/102516376.html",
+          "published": "Thu, 17 Dec 2026 04:20:47 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "会宁5.8级地震 | “一对一”关爱帮扶 保障学生平安返校、安心学习",
+          "summary": "[!--begin:htmlVideoCode--]483caf047c9d445c97c557c70bbf9c4e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 受地震影响，甘肃会宁县7个乡镇32所中小学校暂时停课。12月16日，经专业人员开展校舍安全鉴定核查，老君坡镇等6个乡镇的28所中小学恢复线下教学，平头川镇的4所中小学校也在下午开启线",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/17/ARTIOZhPzOEUgNNmvDpwbgbp261217.shtml",
+          "published": "Thu, 17 Dec 2026 03:10:46 GMT"
+        },
+        {
+          "title": "《奈里之国》：对民主失灵的反思｜南高加索文学之旅（8）",
+          "summary": "恰伦茨警告世人：光有史诗般的悲壮热情是不够的，现代国家需要理性的制度建设与清醒的自我认知 《南高加索文学之旅》“财新mini+”连载中，查看 已更新内容 在亚美尼亚旅游， “圣山” 亚拉拉特山（Mount Ararat）是必看的景观。在首都埃里温一带有好几个著名景点都能看到白雪覆盖的圣山，最有意趣的则是通过恰伦茨拱门（Charents' Arch）眺望。 拱门建于1957年，由亚美尼亚著名建筑师拉",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-17/102516399.html",
+          "published": "Thu, 17 Dec 2026 04:47:04 GMT"
+        },
+        {
+          "title": "生成式人工智能与中国制造业的智能化变革",
+          "summary": "人形机器人的工业应用或许还有争议，但是人工智能大模型与中国多样的制造业场景与丰富的制造经验相结合，即将为中国制造业打开全新的升级之路 今天的中国制造业虽然面临国内需求不振、国际地缘政治急剧变化等诸多挑战，但其完善的产业链配套能力和生产效率，与二三十年前相比早已判若云泥。另一方面，人工智能最近十年突破奇点、飞速发展，正在以前所未有的速度扩展人类的认知边界。生成式人工智能与人类在物理世界积累的制造经验",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-17/102516341.html",
+          "published": "Thu, 17 Dec 2026 02:51:09 GMT"
         }
       ]
     },
@@ -671,41 +591,27 @@
       "summary": "",
       "items": [
         {
-          "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
-          "summary": "[!--begin:htmlVideoCode--]204b34abad4b4bb183b3736e568cc67d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 12月14日，国家主席习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电。 习近平表示，惊悉塞尔维亚奥布雷诺瓦茨市不幸发生国防军工厂爆炸事故，造成重大人员伤亡。我谨代表中国政府和中国人民",
+          "title": "以色列新政府首次批准在约旦河西岸扩建犹太人定居点",
+          "summary": "约旦河西岸（资料图） 当地时间16日，以色列国防部下属负责审批以色列犹太人定居点建设的委员会批准在约旦河西岸多个定居点推进新住房建设规划。这是以色列总理埃森科特领导的新政府12月10日宣誓就职以来首次批准扩建以色列犹太人定居点。 据悉，该委员会当天最终批准建造938套犹太人定居点住房，并推进另外2090套住房的早期规划。获批项目分布在约旦河西岸中部和北部多个定居点，其中包括前任政府在约旦河西岸北部",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTI5VtlHhwnN23IJ3T23Zx1261216.shtml",
-          "published": "Wed, 16 Dec 2026 11:52:48 GMT"
-        },
-        {
-          "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
-          "summary": "[!--begin:htmlVideoCode--]4a79ad42bc3c4f589832bf73d6a7c30a,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 12月16日出版的第24期《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTImW0npaoigF6nL2LEMpZu261216.shtml",
-          "published": "Wed, 16 Dec 2026 11:52:29 GMT"
-        },
-        {
-          "title": "习近平对高校思想政治工作作出重要指示",
-          "summary": "[!--begin:htmlVideoCode--]d2eaf3d7cda148b0b4e91aff251e9fd5,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 习近平对高校思想政治工作作出重要指示强调 实施新时代立德树人工程 努力培养合格的社会主义建设者和接班人 丁薛祥出席全国高校思想政治工作会议并讲话 中共中央总书记、国家主席、中央军委主席习近平近日对",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/16/ARTIXitZGUUESMFX1oX4Wz8V261216.shtml",
-          "published": "Wed, 16 Dec 2026 11:50:39 GMT"
+          "link": "https://news.cctv.com/2026/12/17/ARTILuJqfM3midQWle0t7Yzm261217.shtml",
+          "published": "Thu, 17 Dec 2026 02:29:02 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 81,
-    "total_collected": 57,
-    "sources": 5,
+    "total_items": 69,
+    "total_collected": 53,
+    "sources": 7,
     "source_list": [
+      "B站科技热门",
       "Hacker News",
       "TechCrunch",
-      "The Verge",
       "央视新闻",
+      "少数派",
+      "观察者网",
       "财新网"
     ],
     "domains": 7
