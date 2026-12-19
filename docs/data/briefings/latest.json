@@ -1,30 +1,180 @@
 {
-  "id": "2026-12-19-13",
-  "datetime": "2026-12-19 13:55:20",
+  "id": "2026-12-19-18",
+  "datetime": "2026-12-19 18:09:30",
   "date": "2026-12-19",
-  "time": "13:55",
-  "period": "下午",
-  "summary": "本期采集 34 篇文章，来自 4 个信息源，覆盖 6 个领域，精选 48 条摘要",
+  "time": "18:09",
+  "period": "晚间",
+  "summary": "本期采集 36 篇文章，来自 4 个信息源，覆盖 7 个领域，精选 51 条摘要",
   "domains": [
+    {
+      "name": "国际军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+          "summary": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+          "published": "Sat, 19 Dec 2026 17:41:49 +0000"
+        },
+        {
+          "title": "Google releases an open-source tool that reduces coding agent token usage",
+          "summary": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 25 # Comme",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "published": "Sat, 19 Dec 2026 16:58:16 +0000"
+        },
+        {
+          "title": "Low Tech Webring Directory",
+          "summary": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 37 # Comments: 6",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://emreed.net/LowTech_Directory",
+          "published": "Sat, 19 Dec 2026 16:16:56 +0000"
+        },
+        {
+          "title": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 511 # Comments: 170",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/the-shop/mitnc",
+          "published": "Sat, 19 Dec 2026 16:14:51 +0000"
+        },
+        {
+          "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+          "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 107 # Comments: 28",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+          "published": "Sat, 19 Dec 2026 15:58:33 +0000"
+        },
+        {
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 874 # Comments: 348",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://twitter.com/mark_k/status/2134189805395120497",
+          "published": "Sat, 19 Dec 2026 14:06:24 +0000"
+        },
+        {
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 246 # Comments: 150",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "published": "Sat, 19 Dec 2026 13:39:22 +0000"
+        },
+        {
+          "title": "The Wastefulness of Tech",
+          "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 320 # Comments: 211",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+          "published": "Sat, 19 Dec 2026 13:30:02 +0000"
+        },
+        {
+          "title": "孟加拉国安全部队与前总理哈西娜支持者冲突致5死",
+          "summary": "新华社达卡12月19日电（记者陈冬书）据孟加拉国媒体19日报道，该国安全部队当天在该国中部与前总理哈西娜的支持者发生冲突，造成5人死亡、50多人受伤。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/20/ARTIodiunEFonqy2ZId7Bu2j261220.shtml",
+          "published": "Sat, 19 Dec 2026 16:49:45 GMT"
+        },
+        {
+          "title": "东观军情 | 一边喊缺钱 一边扩舰队：日本打的什么算盘？",
+          "summary": "刚刚暴涨军费的日本怎么突然说缺钱了？有媒体报道，由于面临预算压力，日本政府不得不重新考虑军费支出的优先次序。有消息人士透露，日本正打算将替换四艘老旧“宙斯盾”防空导弹驱逐舰的时间推迟数年。 老旧的“金刚”级“宙斯盾”驱逐舰延期服役，究竟藏着什么谋算？ 总台环球资讯《东观军情》 为您解读。 [!--begin:htmlVideoCode--]5ad6d1c58e81410f9ba80736ffc9d",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/20/ARTIX8BXE1uhaF1sEFMoFbwv261220.shtml",
+          "published": "Sat, 19 Dec 2026 16:13:21 GMT"
+        },
+        {
+          "title": "7名军人在俄军方医院火灾中死亡",
+          "summary": "俄罗斯南部军区19日通报称，伏尔加格勒一处军方医院当天发生火灾，造成7名军人死亡。 通报说，莫斯科时间19日凌晨4时许，该医院内一座独立木制建筑起火，该建筑内设有结核病隔离病房。事故导致7名军人死亡。 初步调查显示，起火原因为电线短路。目前大火已被扑灭。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIgo5m7P8aTRR3oL6rhb84261219.shtml",
+          "published": "Sat, 19 Dec 2026 15:09:46 GMT"
+        },
+        {
+          "title": "苏林：永远铭记中国对越南抗法战争的宝贵支持",
+          "summary": "当地时间19日，越共中央总书记、国家主席苏林在首都河内举行的“全国抗战日”80周年纪念典礼上发表讲话表示，越南永远铭记中国等国家和国际友人给予的宝贵支持。 苏林在讲话中回顾抗法历史，表示越南永远铭记中国等社会主义兄弟国家和国际友人给予的宝贵支持和巨大帮助，深切感谢世界各地珍视和平与正义的人士支持越南人民正义事业。未来将秉持“全国抗战日”的精神和意志，坚定捍卫独立自由，维护和平，建设和发展强大繁荣的",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIdUxonva4E9gVmgS3wR2W261219.shtml",
+          "published": "Sat, 19 Dec 2026 14:02:47 GMT"
+        },
+        {
+          "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+          "summary": "新华社东京12月18日电（记者陈泽安 梁晨 李子越）日本政府18日召开内阁会议正式通过新版“安保三文件”，谋求进一步强化远程攻击、持续作战等军事能力，鼓吹通过发展军工产业刺激经济增长，并在涉核问题上搞小动作。 分析人士认为，新版“安保三文件”是日本在再军事化道路上迈出的又一步，折射出日本政府推动构建“总体战体制”的意图，标志着和平宪法的“专守防卫”原则被进一步掏空，将对地区以及世界的和平稳定构成威",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml",
+          "published": "Sat, 19 Dec 2026 11:05:53 GMT"
+        },
+        {
+          "title": "持续筑牢发展基础，推动农业农村现代化（社论）",
+          "summary": "重农强农，夯基固本。 12月17日至18日在北京召开的中央农村工作会议，深入分析当前“三农”工作面临的形势，全面部署2027年“三农”工作。习近平总书记从党和国家事业发展全局的战略高度出发，对做好“三农”工作作出重要指示，对于我们做好明年“三农”工作、不断推动农业农村现代化迈出坚实步伐具有重大指导意义。 “三农”向好，全局主动。这一年很不平凡，外部冲击挑战接踵而至，国际地缘政治冲突对全球能源供应和",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIoSiRzYtdWaE7NwVLJn4V261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:57:08 GMT"
+        },
+        {
+          "title": "视线｜铁路、唐人街与天使岛：排华法案下的在美华人抗争史",
+          "summary": "中央太平洋铁路与联合太平洋铁路举行合龙仪式的标志性照片之一，定格了东西两向对开的火车头相遇的历史性一幕。在中景偏左、紧挨着那位伸出帽子遮挡住身后人脸的人物一侧及后方，斯坦福大学的研究人员发现了两名中国铁路建筑工人的身影，这是为数不多参与了合影的12000名华工成员之二。图：Stanford Historical Photograph collection 【财新网】 美国华裔作家、曾在加州大学伯克",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://photos.caixin.com/2026-12-19/102517258.html",
+          "published": "Sat, 19 Dec 2026 12:52:51 GMT"
+        }
+      ]
+    },
     {
       "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-          "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domai",
+          "title": "Google releases an open-source tool that reduces coding agent token usage",
+          "summary": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 25 # Comme",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://news.ycombinator.com/item?id=50962809",
-          "published": "Sat, 19 Dec 2026 08:04:59 +0000"
+          "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "published": "Sat, 19 Dec 2026 16:58:16 +0000"
         },
         {
-          "title": "Show HN: ML News – Hacker News for machine learning related content",
-          "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 246 # Comments: 150",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://mlnews.fyi/",
-          "published": "Sat, 19 Dec 2026 07:25:36 +0000"
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "published": "Sat, 19 Dec 2026 13:39:22 +0000"
+        },
+        {
+          "title": "The Wastefulness of Tech",
+          "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 320 # Comments: 211",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+          "published": "Sat, 19 Dec 2026 13:30:02 +0000"
+        },
+        {
+          "title": "The year AI got better, and the backlash got worse",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "published": "2026-12-19T10:00:00-05:00"
+        },
+        {
+          "title": "Of course AI can’t make GTA VI",
+          "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in th",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "published": "2026-12-19T09:00:00-05:00"
         },
         {
           "title": "Our favorite Installer things of 2026",
@@ -57,38 +207,6 @@
           "source": "央视新闻",
           "link": "https://news.cctv.com/2026/12/19/ARTI0P9jYIfjSbATaqrkMn7n261219.shtml",
           "published": "Sat, 19 Dec 2026 10:22:32 GMT"
-        },
-        {
-          "title": "我国生物制造产业规模超万亿元 未来产业发展“解码”新引擎",
-          "summary": "[!--begin:htmlVideoCode--]0cd74a99cc1a493fb8be48d5e38223ca,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 近日，工业和信息化部首次面向社会官方解读《生物制造产业发展“十五五”规划》，提出到2030年，生物制造要成为重要生产方式，并且产业体系完整性、先进性要进一步提升。 记者了解到，生物制",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTI6pl3hnPNJGPsla9FlVcG261219.shtml",
-          "published": "Sat, 19 Dec 2026 08:39:06 GMT"
-        },
-        {
-          "title": "AI实景推演戳破骗局 北京警方成功拦截线下涉诈资金",
-          "summary": "近期，虚假网络投资理财类电信网络诈骗手段持续升级，不法分子诱导受害人下载涉诈软件、清除聊天及操作痕迹，还安排线下现金交易，骗局隐蔽性强、增大警方劝阻难度。日前，北京市公安局海淀分局曙光派出所创新运用AI实景推演开展劝阻工作，成功拦截一笔即将线下交付的5万元被骗资金。 12月16日，海淀分局反诈中心接到预警线索，辖区居民王女士疑似遭遇电信网络诈骗。反诈工作人员第一时间致电劝阻，但深陷骗局的王女士始终",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIpj7BOkijVRAOV7W5YzRs261219.shtml",
-          "published": "Sat, 19 Dec 2026 05:58:43 GMT"
-        },
-        {
-          "title": "《科学》评出年度十大突破和三大失范 中国科研均上榜",
-          "summary": "AI给数学研究带来的变革被评为年度头号科学突破，中国科学家在寻找胶球和研制核钟方面取得的进展亦入选。中国三起基因编辑临床试验受试者死亡事件，成为年度三大科研失范之一 【财新网】 当地时间12月17日，《科学》期刊新闻部发布2026年度十大科学突破（Breakthrough of the Year），将AI给数学研究带来的变革评为年度头号科学突破。其余九项突破来自癌症治疗、脑机接口、粒子物理、气候变",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://science.caixin.com/2026-12-19/102517235.html",
-          "published": "Sat, 19 Dec 2026 09:06:16 GMT"
-        },
-        {
-          "title": "诺奖得主就论文数据异常致歉 自查又发现三篇论文存疑",
-          "summary": "2024年诺贝尔化学奖得主大卫·贝克（David Baker）在《自然》发表的论文被外部机构指出存在数据异常。其团队借助AI自查，又在其他三篇论文中发现潜在问题 【财新网】 由于一篇在《自然》发表的论文被外部机构指出存在数据异常，12月17日，2024年诺贝尔化学奖得主大卫·贝克（David Baker）公布，他的团队借助人工智能自查了超过200篇已发表论文，又在三篇论文中发现潜在问题。贝克表示，",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://science.caixin.com/2026-12-19/102517232.html",
-          "published": "Sat, 19 Dec 2026 08:56:07 GMT"
         }
       ]
     },
@@ -96,6 +214,30 @@
       "name": "教育 / 升学",
       "summary": "",
       "items": [
+        {
+          "title": "雨雪冰冻天气来袭 各地积极应对",
+          "summary": "[!--begin:htmlVideoCode--]b78b4ac220c84691ac96fa83b2f20b22,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 ：继续关注正在影响南方多地的低温雨雪冰冻天气。12月19日，强降雪范围略有东移，安徽、湖北、湖南、江西、浙江等地的部分地区有大到暴雪。中央气象台 12月19日 继续发布暴雪、低温、冰冻",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/20/ARTIK2bZgOM6RKAg3DEQo1jm261219.shtml",
+          "published": "Sat, 19 Dec 2026 16:49:58 GMT"
+        },
+        {
+          "title": "考研遇上南方雨雪天 考前出行这几件事要注意",
+          "summary": "新华社长沙12月19日电（记者余春生、胡蓉）19日，2027年全国硕士研究生招生考试正式开考。南方多地迎来雨雪天气，不少考生冒雪奔赴考场。考试期间天气走势如何？又有哪些出行、防寒相关的注意事项？记者采访了相关专家。 记者从气象部门了解到，考研期间南方多地将经历降雪转晴的天气过程——19日雨雪天气仍将持续，20日各地陆续转晴，但气温仍将维持低位、体感寒冷。 12月15日，在铜陵市铜官区，工作人员清理",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTItyt6LOiyj0I7AcwHCsYd261219.shtml",
+          "published": "Sat, 19 Dec 2026 15:30:41 GMT"
+        },
+        {
+          "title": "南方多地有强降雪或冻雨 浙江多个高速路段受影响",
+          "summary": "19日，中国气象局与交通运输部联合发布全国主要公路气象预报，12月19日20时至20日20时，安徽东南部、浙江中北部等地部分地区有大雪，局地暴雪；湖南南部、福建中部、浙江南部等地局地有冻雨或冰粒。上海、浙江南部、福建、江西南部、广东、广西东部、海南岛等地部分地区有小到中雨。 受大到暴雪影响的主要路段有：沈海高速浙江上虞境内路段；甬金高速浙江段；常台高速浙江段；杭瑞高速杭州境内路段；沪昆高速杭州—金",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIsCJKgD96XBrS8PCv6WyJ261219.shtml",
+          "published": "Sat, 19 Dec 2026 14:10:30 GMT"
+        },
         {
           "title": "美味鱼生暗藏隐患 警惕肝吸虫感染风险",
           "summary": "鱼生，是我国一些地区对生吃淡水鱼片的叫法。前几天，一位演员在社交媒体上分享了自己食用鱼生后感染肝吸虫的经历，冲上微博热搜。吃了鱼生就会感染肝吸虫吗？ [!--begin:htmlVideoCode--]ac62d16c1a7849e09d37c1127d5115f0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 只吃一次鱼生 为何也会感染肝吸虫？ 下午1时，",
@@ -145,98 +287,12 @@
           "published": "Sat, 19 Dec 2026 10:45:53 GMT"
         },
         {
-          "title": "在震后一线忙碌着一群“50后” 他们用行动诠释了邻里互助的温情",
-          "summary": "[!--begin:htmlVideoCode--]d8896859d6b0442d8fb30b7205e076ff,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 连日来，甘肃省白银市会宁县地震灾区的板房运输、搭建工作持续进行。在平头川镇青龙村，30多名村民自发组成志愿服务队，投入搬运、分发救灾物资的工作中。这支平均年龄超过50岁的志愿者队伍，",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIP4XqxMHP2xsYBeQUfaEM261219.shtml",
-          "published": "Sat, 19 Dec 2026 09:26:50 GMT"
-        },
-        {
-          "title": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
-          "summary": "中央农村工作会议12月17日至18日在北京召开。习近平总书记对做好“三农”工作作出重要指示，要求持续筑牢农业农村发展基础，扎实推进乡村全面振兴。会议就学习贯彻习近平总书记重要指示，抓好明年“三农”工作作出部署。 当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。 着",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIcfKl7iK3K0e11APufcah261219.shtml",
-          "published": "Sat, 19 Dec 2026 08:24:04 GMT"
-        },
-        {
-          "title": "全国首个气象灾害防御跨省四市协同立法 2027年起施行",
-          "summary": "近日，浙江衢州、安徽黄山、福建南平、江西上饶四市，在衢州同步发布四市气象灾害预警与响应条例。四部条例将于2027年1月1日同步施行，这是全国首个气象灾害防御跨省四市协同立法的实践。 [!--begin:htmlVideoCode--]e13e035af9954f57a2fecfcd584a2385,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 衢州、黄山、南",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIHudwOXTNc238QVZGatJA261219.shtml",
-          "published": "Sat, 19 Dec 2026 08:13:27 GMT"
-        },
-        {
-          "title": "两部门持续会商调度重点地区 督促做好低温雨雪冰冻灾害防范应对工作",
-          "summary": "12月19日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及安徽、湖北、湖南等省份专题会商，研究部署重点地区低温雨雪冰冻灾害防范应对工作。 会商指出，本轮雨雪冰冻天气雨雪相态复杂、落区与前期高度重叠，部分地区公路交通受阻、线路覆冰断电，积雪未消、冰冻未解，持续雨雪可能加重灾情，道路交通保畅、电力燃气保供压力较大，高海拔山区冻雨风险较高。 会商强调，",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIp12AQDkUncGMjKXlCceI261219.shtml",
-          "published": "Sat, 19 Dec 2026 07:57:01 GMT"
-        },
-        {
-          "title": "部分地区暴雪冰冻 交通运输部持续调度全力防范",
-          "summary": "央视网消息： 据交通运输部消息，中央气象台12月19日10时发布暴雪黄色预警、继续发布冰冻黄色预警。 预计12月19日14时至20日14时，安徽南部、湖南中南部、江西中北部、浙江中西部等地部分地区有大雪，其中，安徽南部、湖南南部、江西中部、浙江西部等地部分地区有暴雪（10～18毫米）。上述部分地区新增积雪深度4～8厘米，局地可达12厘米以上。 预计12月19日14时至20日14时，湖南南部、江西中",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIaf0Mh15JKnZ8iU6GaeyI261219.shtml",
-          "published": "Sat, 19 Dec 2026 06:45:33 GMT"
-        },
-        {
           "title": "视线｜铁路、唐人街与天使岛：排华法案下的在美华人抗争史",
           "summary": "中央太平洋铁路与联合太平洋铁路举行合龙仪式的标志性照片之一，定格了东西两向对开的火车头相遇的历史性一幕。在中景偏左、紧挨着那位伸出帽子遮挡住身后人脸的人物一侧及后方，斯坦福大学的研究人员发现了两名中国铁路建筑工人的身影，这是为数不多参与了合影的12000名华工成员之二。图：Stanford Historical Photograph collection 【财新网】 美国华裔作家、曾在加州大学伯克",
           "importance": "medium",
           "source": "财新网",
           "link": "https://photos.caixin.com/2026-12-19/102517258.html",
           "published": "Sat, 19 Dec 2026 12:52:51 GMT"
-        },
-        {
-          "title": "诺奖得主就论文数据异常致歉 自查又发现三篇论文存疑",
-          "summary": "2024年诺贝尔化学奖得主大卫·贝克（David Baker）在《自然》发表的论文被外部机构指出存在数据异常。其团队借助AI自查，又在其他三篇论文中发现潜在问题 【财新网】 由于一篇在《自然》发表的论文被外部机构指出存在数据异常，12月17日，2024年诺贝尔化学奖得主大卫·贝克（David Baker）公布，他的团队借助人工智能自查了超过200篇已发表论文，又在三篇论文中发现潜在问题。贝克表示，",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://science.caixin.com/2026-12-19/102517232.html",
-          "published": "Sat, 19 Dec 2026 08:56:07 GMT"
-        },
-        {
-          "title": "三成存量住宅房龄超25年 物业不能缺位但养护资金是难关",
-          "summary": "朱保全提到，老旧小区普遍面临物业费标准低、收缴难等挑战。解决小区老龄化问题绕不开两个核心难关，即资金从何而来，业主能否形成共识 【财新网】 房地产步入存量时代，住宅小区加速老化，管护压力日益凸显。如何为老旧小区找到可持续的治理路径与养护资金，考验着每家切入存量赛道的物业公司。 在近日举行的年度大会上，万物云空间科技服务股份有限公司（02602.HK，下称“万物云”）朱保全称，物业公司要做好房屋建筑",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-19/102517217.html",
-          "published": "Sat, 19 Dec 2026 07:56:42 GMT"
-        },
-        {
-          "title": "视线｜2027年考研347万人报名 结束三连降",
-          "summary": "2026年12月19日，北京师范大学，考生排队进考场。当日，2027年全国硕士研究生招生考试初试开考。图：李丛汛（特约） 【财新网】 12月19日上午8时30分，2027年全国硕士研究生招生考试初试开考，考试持续至20日。 教育部11月13日公布的数据显示，全国报名人数347万，比2026年增加4万，增幅1.16%。这是2024年以来报名人数连续三年下降后的首次回升。 2017年全国报名201万，",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://photos.caixin.com/2026-12-19/102517168.html",
-          "published": "Sat, 19 Dec 2026 06:30:35 GMT"
-        }
-      ]
-    },
-    {
-      "name": "心理学",
-      "summary": "",
-      "items": [
-        {
-          "title": "粉丝圈网暴背后 警方揭开一条“网络开盒”黑产链条",
-          "summary": "“他们把家人的照片 修图成一个遗像 放到网上去传播 然后大家去取笑 去开一些很没有下限的玩笑” 粉丝站队引发开盒 小雨（化名）是一名演员，演绎某虚拟偶像团体中的一员，该团体全平台粉丝超过100万。从2023年开始，粉丝之间的攻击和谩骂让小雨成了被开盒的对象。 小雨的身份证、电话、家庭住址、常用App注册账号等个人信息被公开，也就是被“开盒”。后来，连小雨去医院的就诊信息、所开药物等也被披露。无奈之",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIGmtxqCijCPaj2MfcfPzi261219.shtml",
-          "published": "Sat, 19 Dec 2026 13:34:26 GMT"
-        },
-        {
-          "title": "心相近｜跨越大洋，感受中美青春之约的暖流",
-          "summary": "“中美关系希望在人民、未来在青年。” 在中美关系历史性、标志性的一年，习近平主席多次复信美国青少年，并在9月访美时宣布“未来5年，中方将邀请10万名美国青少年来华交流学习”，亲力亲为推动中美人文交流。 “5年10万”倡议宣布不到三个月，已得到广泛响应。近千名美国青少年走进中华大地、感知中国文化、结交中国朋友。 从迈阿密到纽约、洛杉矶等地，首批参与这一倡议的美国青少年、教育工作者以及友好人士向记者讲",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTImWIPtK4xHbtSpxOiQGOX261219.shtml",
-          "published": "Sat, 19 Dec 2026 10:46:06 GMT"
         }
       ]
     },
@@ -244,6 +300,30 @@
       "name": "金融 / 投资",
       "summary": "",
       "items": [
+        {
+          "title": "东观军情 | 一边喊缺钱 一边扩舰队：日本打的什么算盘？",
+          "summary": "刚刚暴涨军费的日本怎么突然说缺钱了？有媒体报道，由于面临预算压力，日本政府不得不重新考虑军费支出的优先次序。有消息人士透露，日本正打算将替换四艘老旧“宙斯盾”防空导弹驱逐舰的时间推迟数年。 老旧的“金刚”级“宙斯盾”驱逐舰延期服役，究竟藏着什么谋算？ 总台环球资讯《东观军情》 为您解读。 [!--begin:htmlVideoCode--]5ad6d1c58e81410f9ba80736ffc9d",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/20/ARTIX8BXE1uhaF1sEFMoFbwv261220.shtml",
+          "published": "Sat, 19 Dec 2026 16:13:21 GMT"
+        },
+        {
+          "title": "中澳联合侦破一起特大跨国烟草走私案 详情披露",
+          "summary": "烟草制品在许多国家都受到严格管控。在我国，对烟草实行专卖管理，烟草走私会造成国家税收流失，扰乱市场秩序。 日前，公安部公布中国和澳大利亚执法部门第二轮联合打击烟草走私犯罪行动成果，两国联合侦破特大跨国烟草走私案，共抓获犯罪嫌疑人60名，合计查获走私卷烟9000余万支，这是近年来双方联合打击烟草走私成果最为突出的一起案件。 [!--begin:htmlVideoCode--]6b630df4f7ab",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIahxMhRv6zdtkhusjtskH261219.shtml",
+          "published": "Sat, 19 Dec 2026 14:16:57 GMT"
+        },
+        {
+          "title": "澳门开通首条国产大飞机C919定期商业航线",
+          "summary": "新华社澳门12月19日电（记者何宇喆、宋晨）在澳门回归祖国27周年前夕，由国产大飞机C919执飞的中国东方航空MU2007航班19日从上海飞抵澳门，标志着澳门首条C919定期商业航线正式开通。 当日下午，C919客机平稳降落在澳门国际机场，缓缓滑行通过象征民航界最高礼遇的“水门”。 12月19日，C919客机在澳门国际机场缓缓滑行通过“水门”。新华社发（张金加摄） “今天能够驾驶咱们的国产大飞机C",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTI9rPgQM01RXm6YQj2BQmg261219.shtml",
+          "published": "Sat, 19 Dec 2026 14:07:28 GMT"
+        },
         {
           "title": "国家级物流大数据平台“物流有数”发布",
           "summary": "12月19日，在以“数联物流网、智汇产业链”为主题的中国数联第二届科技创新暨生态伙伴大会上，国家级物流大数据平台“物流有数”正式发布。 作为物流供应链行业国家数据公共基础设施，平台承担国家物流一张网的数据联接中枢和标准规范接口职能，推动公共数据资源开发利用。平台打通区域、行业和物流枢纽间的信息共享堵点，支持各类经营主体数据互联对接，提供灵活便捷的入口、交互和联接方式，提供基础、通用和垂类公共服务。",
@@ -301,68 +381,34 @@
           "published": "Sat, 19 Dec 2026 10:56:56 GMT"
         },
         {
-          "title": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
-          "summary": "中央农村工作会议12月17日至18日在北京召开。习近平总书记对做好“三农”工作作出重要指示，要求持续筑牢农业农村发展基础，扎实推进乡村全面振兴。会议就学习贯彻习近平总书记重要指示，抓好明年“三农”工作作出部署。 当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。 着",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIcfKl7iK3K0e11APufcah261219.shtml",
-          "published": "Sat, 19 Dec 2026 08:24:04 GMT"
-        },
-        {
-          "title": "中核三门核电3号机组开始首次装料",
-          "summary": "记者从中核集团了解到，12月18日15时10分，中核集团旗下中国核电投资控股的三门核电3号机组首次核燃料装载工作正式开始，三门核电二期工程向建成投产发电的目标迈出关键一步。 首次装料是核电工程建设的关键里程碑。现场将严格执行装料程序，确保157组燃料组件全部安全、精准装入反应堆堆芯预定位置。装料完成后，机组将依序开展临界前试验、首次临界、首次并网、功率提升试验及各功率平台试验，为投入商业运行奠定坚",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIWUwEIxQgR4IUrKu4a5E2261219.shtml",
-          "published": "Sat, 19 Dec 2026 07:57:25 GMT"
-        },
-        {
-          "title": "海南自贸港成为开放热土 外资企业用真金白银投下“信心票”",
-          "summary": "[!--begin:htmlVideoCode--]ef2adc0f9ae64adc8fb51b126d2fd81e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 海南自贸港全岛封关后，不只是“含绿量”更高，这一年来，海南新设外资企业数量也大幅增长。外资企业用真金白银为海南自贸港投下“信心票”。 在洋浦，这家外资能源企业正在加紧建设燃机总装基地",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIaEuh2hlcCv2mFfcJOx48261219.shtml",
-          "published": "Sat, 19 Dec 2026 06:48:35 GMT"
-        },
-        {
-          "title": "稳货源、增储备，各地在行动！风雪中的“菜篮子”藏着民生底气",
-          "summary": "[!--begin:htmlVideoCode--]5d4984249c58484fac4ee984c27edd88,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 面对雨雪降温天气，湖北多地提前行动起来，稳住货源、增加储备。从大型农产品批发市场到城里大大小小的超市，米面油、蔬菜都在补货源，保障老百姓日常供应不断档。 一大早，湖北武汉白沙洲农副产",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIdg9aX9KU3KFdca3BBdyy261219.shtml",
-          "published": "Sat, 19 Dec 2026 06:11:18 GMT"
-        },
-        {
-          "title": "AI实景推演戳破骗局 北京警方成功拦截线下涉诈资金",
-          "summary": "近期，虚假网络投资理财类电信网络诈骗手段持续升级，不法分子诱导受害人下载涉诈软件、清除聊天及操作痕迹，还安排线下现金交易，骗局隐蔽性强、增大警方劝阻难度。日前，北京市公安局海淀分局曙光派出所创新运用AI实景推演开展劝阻工作，成功拦截一笔即将线下交付的5万元被骗资金。 12月16日，海淀分局反诈中心接到预警线索，辖区居民王女士疑似遭遇电信网络诈骗。反诈工作人员第一时间致电劝阻，但深陷骗局的王女士始终",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIpj7BOkijVRAOV7W5YzRs261219.shtml",
-          "published": "Sat, 19 Dec 2026 05:58:43 GMT"
-        },
-        {
-          "title": "欧盟法案突出本地化保护倾向 汽车产业全球化面临挑战",
-          "summary": "欧洲汽车工业协会称，欧盟电池产能需求和供应存在错配，磷酸铁锂电池供应存在较大缺口 【财新网】 欧盟《工业加速器法案》出现关键进展。当地时间12月16日，欧洲议会投票通过法案谈判授权。待欧盟理事会完成同样程序后，双方代表将与欧盟委员会的代表开展三方磋商。 这类磋商是欧盟普通立法程序的重要环节。欧洲议会和欧盟理事会要达成一致意见，立法才能推进。若进展顺利，该法案最快有望在2027年年中正式落地。 欧盟",
+          "title": "吉利与沃尔沃汽车组建合资公司将获其比利时工厂75%股权",
+          "summary": "沃尔沃汽车计划将比利时工厂股权交易所得资金，用于和吉利汽车联合开发一款走量车型 【财新网】 吉利再获一个欧洲生产基地。12月18日，吉利控股集团、吉利汽车（00175.HK）宣布计划与沃尔沃汽车成立合资公司，共同运营沃尔沃汽车位于比利时根特（Ghent）的工厂。 吉利汽车发布的公告显示，交易完成后，吉利控股集团和吉利汽车将分别持有工厂40%和35%的股份，沃尔沃汽车保留25%的股份。吉利系收购的7",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-19/102517243.html",
-          "published": "Sat, 19 Dec 2026 09:45:42 GMT"
+          "link": "https://www.caixin.com/2026-12-19/102517307.html",
+          "published": "Sat, 19 Dec 2026 14:46:31 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "粉丝圈网暴背后 警方揭开一条“网络开盒”黑产链条",
+          "summary": "“他们把家人的照片 修图成一个遗像 放到网上去传播 然后大家去取笑 去开一些很没有下限的玩笑” 粉丝站队引发开盒 小雨（化名）是一名演员，演绎某虚拟偶像团体中的一员，该团体全平台粉丝超过100万。从2023年开始，粉丝之间的攻击和谩骂让小雨成了被开盒的对象。 小雨的身份证、电话、家庭住址、常用App注册账号等个人信息被公开，也就是被“开盒”。后来，连小雨去医院的就诊信息、所开药物等也被披露。无奈之",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIGmtxqCijCPaj2MfcfPzi261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:34:26 GMT"
         },
         {
-          "title": "《科学》评出年度十大突破和三大失范 中国科研均上榜",
-          "summary": "AI给数学研究带来的变革被评为年度头号科学突破，中国科学家在寻找胶球和研制核钟方面取得的进展亦入选。中国三起基因编辑临床试验受试者死亡事件，成为年度三大科研失范之一 【财新网】 当地时间12月17日，《科学》期刊新闻部发布2026年度十大科学突破（Breakthrough of the Year），将AI给数学研究带来的变革评为年度头号科学突破。其余九项突破来自癌症治疗、脑机接口、粒子物理、气候变",
+          "title": "心相近｜跨越大洋，感受中美青春之约的暖流",
+          "summary": "“中美关系希望在人民、未来在青年。” 在中美关系历史性、标志性的一年，习近平主席多次复信美国青少年，并在9月访美时宣布“未来5年，中方将邀请10万名美国青少年来华交流学习”，亲力亲为推动中美人文交流。 “5年10万”倡议宣布不到三个月，已得到广泛响应。近千名美国青少年走进中华大地、感知中国文化、结交中国朋友。 从迈阿密到纽约、洛杉矶等地，首批参与这一倡议的美国青少年、教育工作者以及友好人士向记者讲",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://science.caixin.com/2026-12-19/102517235.html",
-          "published": "Sat, 19 Dec 2026 09:06:16 GMT"
-        },
-        {
-          "title": "大西洋观察｜英德意在达沃斯首设国家馆的信号",
-          "summary": "2027年的达沃斯，无疑将成为讨论欧洲何去从的重要场合。欧洲大国国家馆的设立，恰恰体现欧洲进行自我审视、努力保持相关性的尝试 【财新网】 随着每年年末的到来，次年1月中下旬的瑞士冬季达沃斯又进入大家的视线。而在2026年美国首次在达沃斯小镇以国家名义设立美国馆并出尽风头后，2027年达沃斯小镇上也将首次迎来包括德国、英国和意大利在内的一些欧洲大国的国家馆。 虽然达沃斯世界经济论坛的前身为创立于19",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://international.caixin.com/2026-12-19/102517205.html",
-          "published": "Sat, 19 Dec 2026 06:44:44 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTImWIPtK4xHbtSpxOiQGOX261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:46:06 GMT"
         }
       ]
     },
@@ -397,39 +443,23 @@
       ]
     },
     {
-      "name": "国际军事",
+      "name": "哲学",
       "summary": "",
       "items": [
         {
-          "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
-          "summary": "新华社东京12月18日电（记者陈泽安 梁晨 李子越）日本政府18日召开内阁会议正式通过新版“安保三文件”，谋求进一步强化远程攻击、持续作战等军事能力，鼓吹通过发展军工产业刺激经济增长，并在涉核问题上搞小动作。 分析人士认为，新版“安保三文件”是日本在再军事化道路上迈出的又一步，折射出日本政府推动构建“总体战体制”的意图，标志着和平宪法的“专守防卫”原则被进一步掏空，将对地区以及世界的和平稳定构成威",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml",
-          "published": "Sat, 19 Dec 2026 11:05:53 GMT"
-        },
-        {
-          "title": "持续筑牢发展基础，推动农业农村现代化（社论）",
-          "summary": "重农强农，夯基固本。 12月17日至18日在北京召开的中央农村工作会议，深入分析当前“三农”工作面临的形势，全面部署2027年“三农”工作。习近平总书记从党和国家事业发展全局的战略高度出发，对做好“三农”工作作出重要指示，对于我们做好明年“三农”工作、不断推动农业农村现代化迈出坚实步伐具有重大指导意义。 “三农”向好，全局主动。这一年很不平凡，外部冲击挑战接踵而至，国际地缘政治冲突对全球能源供应和",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIoSiRzYtdWaE7NwVLJn4V261219.shtml",
-          "published": "Sat, 19 Dec 2026 10:57:08 GMT"
-        },
-        {
-          "title": "视线｜铁路、唐人街与天使岛：排华法案下的在美华人抗争史",
-          "summary": "中央太平洋铁路与联合太平洋铁路举行合龙仪式的标志性照片之一，定格了东西两向对开的火车头相遇的历史性一幕。在中景偏左、紧挨着那位伸出帽子遮挡住身后人脸的人物一侧及后方，斯坦福大学的研究人员发现了两名中国铁路建筑工人的身影，这是为数不多参与了合影的12000名华工成员之二。图：Stanford Historical Photograph collection 【财新网】 美国华裔作家、曾在加州大学伯克",
+          "title": "吉利与沃尔沃汽车组建合资公司将获其比利时工厂75%股权",
+          "summary": "沃尔沃汽车计划将比利时工厂股权交易所得资金，用于和吉利汽车联合开发一款走量车型 【财新网】 吉利再获一个欧洲生产基地。12月18日，吉利控股集团、吉利汽车（00175.HK）宣布计划与沃尔沃汽车成立合资公司，共同运营沃尔沃汽车位于比利时根特（Ghent）的工厂。 吉利汽车发布的公告显示，交易完成后，吉利控股集团和吉利汽车将分别持有工厂40%和35%的股份，沃尔沃汽车保留25%的股份。吉利系收购的7",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://photos.caixin.com/2026-12-19/102517258.html",
-          "published": "Sat, 19 Dec 2026 12:52:51 GMT"
+          "link": "https://www.caixin.com/2026-12-19/102517307.html",
+          "published": "Sat, 19 Dec 2026 14:46:31 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 48,
-    "total_collected": 34,
+    "total_items": 51,
+    "total_collected": 36,
     "sources": 4,
     "source_list": [
       "Hacker News",
@@ -437,6 +467,6 @@
       "央视新闻",
       "财新网"
     ],
-    "domains": 6
+    "domains": 7
   }
 }
