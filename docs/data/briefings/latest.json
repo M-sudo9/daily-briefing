@@ -1,458 +1,94 @@
 {
-  "id": "2026-12-19-04",
-  "datetime": "2026-12-19 04:17:27",
+  "id": "2026-12-19-13",
+  "datetime": "2026-12-19 13:55:20",
   "date": "2026-12-19",
-  "time": "04:17",
-  "period": "凌晨",
-  "summary": "本期采集 60 篇文章，来自 6 个信息源，覆盖 7 个领域，精选 77 条摘要",
+  "time": "13:55",
+  "period": "下午",
+  "summary": "本期采集 34 篇文章，来自 4 个信息源，覆盖 6 个领域，精选 48 条摘要",
   "domains": [
     {
       "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "Ask HN: How can one help improve open models?",
-          "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 36 # Comments: ",
+          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domai",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://news.ycombinator.com/item?id=50960937",
-          "published": "Sat, 19 Dec 2026 03:07:18 +0000"
+          "link": "https://news.ycombinator.com/item?id=50962809",
+          "published": "Sat, 19 Dec 2026 08:04:59 +0000"
         },
         {
-          "title": "Muse Video 2",
-          "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 66 # Comments: 42",
+          "title": "Show HN: ML News – Hacker News for machine learning related content",
+          "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://dev.meta.ai/models/muse-video",
-          "published": "Sat, 19 Dec 2026 01:23:13 +0000"
+          "link": "https://mlnews.fyi/",
+          "published": "Sat, 19 Dec 2026 07:25:36 +0000"
         },
         {
-          "title": "Cybersecurity leaders are not alright",
-          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to ",
-          "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-          "published": "Sat, 19 Dec 2026 02:45:00 +0000"
-        },
-        {
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-          "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-          "published": "Fri, 18 Dec 2026 23:43:27 +0000"
-        },
-        {
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-          "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-          "published": "Fri, 18 Dec 2026 22:19:44 +0000"
-        },
-        {
-          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
-          "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-          "published": "Fri, 18 Dec 2026 20:48:26 +0000"
-        },
-        {
-          "title": "ChatGPT’s Skydive voice control is now on Windows",
-          "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is als",
+          "title": "Our favorite Installer things of 2026",
+          "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Install",
           "importance": "medium",
           "source": "The Verge",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-          "published": "2026-12-18T18:04:08-05:00"
+          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "published": "2026-12-19T08:00:00-05:00"
         },
         {
-          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-          "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC",
+          "title": "世界人工智能合作组织进入实体化运行新阶段",
+          "summary": "12月19日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕2027年合作组织重点工作进行深入交流，形成广泛共识，标志着世界人工智能合作组织进入实体化运行的新阶段。",
           "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-          "published": "2026-12-18T17:37:33-05:00"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIXs4z6wHKcIOHmeAgeQo3261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:19:43 GMT"
         },
         {
-          "title": "特朗普：我们不生产，芯片是在中国台湾生产的",
-          "summary": "null",
+          "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+          "summary": "新华社东京12月18日电（记者陈泽安 梁晨 李子越）日本政府18日召开内阁会议正式通过新版“安保三文件”，谋求进一步强化远程攻击、持续作战等军事能力，鼓吹通过发展军工产业刺激经济增长，并在涉核问题上搞小动作。 分析人士认为，新版“安保三文件”是日本在再军事化道路上迈出的又一步，折射出日本政府推动构建“总体战体制”的意图，标志着和平宪法的“专守防卫”原则被进一步掏空，将对地区以及世界的和平稳定构成威",
           "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_19_913125_s.shtml",
-          "published": "Sat, 19 Dec 2026 03:52:00 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml",
+          "published": "Sat, 19 Dec 2026 11:05:53 GMT"
         },
         {
-          "title": "【周刊提前读】国产大模型急缺算力 芯片技术进展如何？何时突破？",
-          "summary": "【本文系数据通用户提前专享】三条关键技术线路何时取得突破并交汇？",
+          "title": "海南自贸港封关一年：封关展新程 开放向未来",
+          "summary": "2025年12月18日，一艘装载着17.9万吨石化原辅料的船舶泊入国投洋浦油储码头30万吨级原油泊位（无人机照片）。自2025年12月18日起，海南自由贸易港正式启动全岛封关。新华社记者 郭程 摄 2026年12月18日 海南自由贸易港 迎来全岛封关运作一周年 一年来 海南自贸港运行平稳有序 枢纽功能有力跃升 这是2026年10月1日在海口新海港拍摄的升国旗仪式。新华社记者 杨冠宇 摄 2026年",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTI0P9jYIfjSbATaqrkMn7n261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:22:32 GMT"
+        },
+        {
+          "title": "我国生物制造产业规模超万亿元 未来产业发展“解码”新引擎",
+          "summary": "[!--begin:htmlVideoCode--]0cd74a99cc1a493fb8be48d5e38223ca,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 近日，工业和信息化部首次面向社会官方解读《生物制造产业发展“十五五”规划》，提出到2030年，生物制造要成为重要生产方式，并且产业体系完整性、先进性要进一步提升。 记者了解到，生物制",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTI6pl3hnPNJGPsla9FlVcG261219.shtml",
+          "published": "Sat, 19 Dec 2026 08:39:06 GMT"
+        },
+        {
+          "title": "AI实景推演戳破骗局 北京警方成功拦截线下涉诈资金",
+          "summary": "近期，虚假网络投资理财类电信网络诈骗手段持续升级，不法分子诱导受害人下载涉诈软件、清除聊天及操作痕迹，还安排线下现金交易，骗局隐蔽性强、增大警方劝阻难度。日前，北京市公安局海淀分局曙光派出所创新运用AI实景推演开展劝阻工作，成功拦截一笔即将线下交付的5万元被骗资金。 12月16日，海淀分局反诈中心接到预警线索，辖区居民王女士疑似遭遇电信网络诈骗。反诈工作人员第一时间致电劝阻，但深陷骗局的王女士始终",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIpj7BOkijVRAOV7W5YzRs261219.shtml",
+          "published": "Sat, 19 Dec 2026 05:58:43 GMT"
+        },
+        {
+          "title": "《科学》评出年度十大突破和三大失范 中国科研均上榜",
+          "summary": "AI给数学研究带来的变革被评为年度头号科学突破，中国科学家在寻找胶球和研制核钟方面取得的进展亦入选。中国三起基因编辑临床试验受试者死亡事件，成为年度三大科研失范之一 【财新网】 当地时间12月17日，《科学》期刊新闻部发布2026年度十大科学突破（Breakthrough of the Year），将AI给数学研究带来的变革评为年度头号科学突破。其余九项突破来自癌症治疗、脑机接口、粒子物理、气候变",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-19/102516955.html",
-          "published": "Sat, 19 Dec 2026 01:19:09 GMT"
+          "link": "https://science.caixin.com/2026-12-19/102517235.html",
+          "published": "Sat, 19 Dec 2026 09:06:16 GMT"
         },
         {
-          "title": "智驾夸大宣传乱象仍然存在 地平线呼吁行业停止算力注水",
-          "summary": "当前车载算力芯片存在“稠密算力”“稀疏算力”“等效算力”“有效算力”等多种口径与定义，参数失真可能透支产业公信力 【财新网】 行业中针对智能辅助驾驶技术的过度宣传仍然存在，这会蚕食用户的信任，影响潜在用户的尝试意愿，阻碍行业健康发展。12月18日，地平线创始人余凯在该公司举办的技术生态大会上指出上述问题。 余凯公布了地平线与咨询机构凯度（Kantar）联合完成的一项调研结果，约35%的用户遇到了智",
+          "title": "诺奖得主就论文数据异常致歉 自查又发现三篇论文存疑",
+          "summary": "2024年诺贝尔化学奖得主大卫·贝克（David Baker）在《自然》发表的论文被外部机构指出存在数据异常。其团队借助AI自查，又在其他三篇论文中发现潜在问题 【财新网】 由于一篇在《自然》发表的论文被外部机构指出存在数据异常，12月17日，2024年诺贝尔化学奖得主大卫·贝克（David Baker）公布，他的团队借助人工智能自查了超过200篇已发表论文，又在三篇论文中发现潜在问题。贝克表示，",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-19/102516943.html",
-          "published": "Sat, 19 Dec 2026 00:55:10 GMT"
-        },
-        {
-          "title": "空客：中国已占全球航空国际货运量30% 但中国航司承运量仍有提升空间",
-          "summary": "空客预测，未来20年全球货机交付量中，近四分之一将交付给中国市场。 【财新网】 中国航司承运的航空国际货运量份额仍有提升空间。12月17日，欧洲飞机制造商空客中国市场部总经理黎存梅在航空货运媒体交流会上指出，尽管从中国始发、抵达的航空货运量占全球国际航空货运量的30%，但超过一半的货物由外国航司承运。 空客数据显示，2000年至2025年，从中国始发、抵达的空运货运量占全球比例已从10%增长至超过",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://companies.caixin.com/2026-12-19/102516940.html",
-          "published": "Sat, 19 Dec 2026 00:50:22 GMT"
-        },
-        {
-          "title": "专访“人人学编程”推动者Linda Liukas：AI时代编程教育还重要吗（中）｜热点",
-          "summary": "我们需要社会科学家、认知科学家以及其他领域的研究人员共同合作，才能真正弄清楚，未来应该为AI制定怎样的伦理规范 （上接前文：《 专访“人人学编程”推动者Linda Liukas：AI时代编程教育还重要吗（上）｜热点 》） 如何看待AI和教育 财新： 从事这些看上去不同的项目，事实上都是在尝试不同的教育方式，这是非常大胆的，你也非常享受这个过程。最终，你怎么评价这些项目的影响？ Linda Liuk",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-19/102516934.html",
-          "published": "Sat, 19 Dec 2026 00:14:19 GMT"
-        },
-        {
-          "title": "斯坦福硕士实控芯片公司入主天普股份变16倍妖股 实则财务造假、信披违规、内幕交易被罚3.9亿元",
-          "summary": "杨龚轶凡是斯坦福电子工程硕士，履历横跨甲骨文、谷歌芯片研发，2018年创办中昊芯英，主攻大模型算力芯片与集群 【财新网】 在12月11日通报严肃查处晶华微财务造假案之后（参见财新网《 科创板再现欺诈发行、多家外资机构中招 晶华微造假案启动先行赔付 》），中国证监会于12月18日晚再度通报，对中昊芯英、天普股份（605255.SH）及相关主体重大违法案件严肃查处，拟罚没共计3.9亿元。 根据公告，相",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-19/102516929.html",
-          "published": "Sat, 19 Dec 2026 00:13:27 GMT"
-        }
-      ]
-    },
-    {
-      "name": "国际军事",
-      "summary": "",
-      "items": [
-        {
-          "title": "Ask HN: How can one help improve open models?",
-          "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 36 # Comments: ",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://news.ycombinator.com/item?id=50960937",
-          "published": "Sat, 19 Dec 2026 03:07:18 +0000"
-        },
-        {
-          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-          "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 85 # Comments: 51",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-          "published": "Sat, 19 Dec 2026 01:31:44 +0000"
-        },
-        {
-          "title": "Muse Video 2",
-          "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 66 # Comments: 42",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://dev.meta.ai/models/muse-video",
-          "published": "Sat, 19 Dec 2026 01:23:13 +0000"
-        },
-        {
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 348 # Comments: 83",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-          "published": "Fri, 18 Dec 2026 23:17:24 +0000"
-        },
-        {
-          "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-          "summary": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 22 # Comments: 3",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://arxiv.org/abs/2612.14168",
-          "published": "Fri, 18 Dec 2026 23:14:46 +0000"
-        },
-        {
-          "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-          "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 55 # Comments: 2",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://arxiv.org/abs/2612.28930",
-          "published": "Fri, 18 Dec 2026 22:32:29 +0000"
-        },
-        {
-          "title": "Immich v4.0",
-          "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 207 # Comments: 81",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://immich.app/blog/v4.0.0-release",
-          "published": "Fri, 18 Dec 2026 21:51:46 +0000"
-        },
-        {
-          "title": "GTA VI Now Playable at 30 FPS on Linux",
-          "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 285 # Comments: 259",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://portwatch-vi.xyz/",
-          "published": "Fri, 18 Dec 2026 21:47:17 +0000"
-        },
-        {
-          "title": "Muse Glimmer 1.5",
-          "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 391 # Comments: 119",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://dev.meta.ai/models/muse-glimmer",
-          "published": "Fri, 18 Dec 2026 21:24:54 +0000"
-        },
-        {
-          "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-          "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 211 # Comments: 81",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-          "published": "Fri, 18 Dec 2026 20:56:56 +0000"
-        },
-        {
-          "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-          "summary": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 47 # Comments: 3",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://subjective.work/blog/piskuit/en.html",
-          "published": "Fri, 18 Dec 2026 20:51:03 +0000"
-        },
-        {
-          "title": "New versions of CockroachDB are going to be closed source",
-          "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 263 # Comments: 172",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
-          "published": "Fri, 18 Dec 2026 20:50:26 +0000"
-        },
-        {
-          "title": "世卫组织呼吁刚果（金）冲突地区停火以遏制埃博拉",
-          "summary": "△世界卫生组织（资料图） 世界卫生组织总干事谭德塞日前抵达刚果（金）考察埃博拉疫情，谭德塞18日在社交媒体上再次呼吁在刚果（金）冲突地区实施人道主义停火，保障救援通道畅通与医务人员安全，以更好遏制疫情。 刚果（金）卫生部18日发布的最新疫情报告显示，截至17日，该国本轮埃博拉疫情累计报告确诊病例13493例，其中死亡病例6767例，疫情已波及该国8个省的69个卫生区。 世卫组织通报的数据显示，自刚",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIV29PgH8WAV0Qu5ckWOaR261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:43:57 GMT"
-        },
-        {
-          "title": "加拿大立法推动国防投资局转型为国有公司",
-          "summary": "△加拿大总理卡尼（资料图） 加拿大总理马克·卡尼18日对《加强加拿大国防部门法案》正式生效表示欢迎。该法案为加拿大国防投资局从政府机构转型为国有公司奠定了法律基础。 转型后的国防投资局将隶属国防部，在保留运营灵活性的同时，由独立董事会管理，负责采购的国防部副部长作为专门联系人对接国会。 根据新法案，加拿大还将通过简化采购流程，动用贷款、担保和投资等金融工具支持本国国防企业，扩大相关企业关键物资采购",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIfwzj7tFxtttpgWAfYCUA261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:34:56 GMT"
-        },
-        {
-          "title": "俄称日本军事化进程是显而易见的",
-          "summary": "据俄罗斯方面18日消息，俄罗斯总统新闻秘书佩斯科夫在谈及俄日关系时表示，俄日关系目前几乎不存在，双方没有任何接触。 佩斯科夫称，日本对俄罗斯奉行不友好政策，日本方面已经参与了针对俄罗斯的所有制裁，实际上持不友好立场。佩斯科夫还表示，日本的军事化进程是显而易见的。（总台记者 郝薇）",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIMOrSBPySZZx6ZD3fLAUj261219.shtml",
-          "published": "Sat, 19 Dec 2026 02:01:20 GMT"
-        },
-        {
-          "title": "在实践中总结经验把握规律",
-          "summary": "党的二十届五中全会审议通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》明确提出，推动干部在实践中总结经验、把握规律，增强工作的原则性、系统性、预见性、创造性。这一要求，着眼于锻造堪当民族复兴重任的高素质干部队伍，切中的是部分干部陷于事务主义、疏于理性升华的积弊。原则性关乎立场不偏，系统性关乎全局在胸，预见性关乎未雨绸缪，创造性关乎破局开路。四者环环相扣，皆以对实践的深刻总结和对规律",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIxf491iQYn7rUZgZ2j1Eg261219.shtml",
-          "published": "Sat, 19 Dec 2026 02:00:30 GMT"
-        },
-        {
-          "title": "以媒称艾森科特将给哈马斯四个月时间解除武装",
-          "summary": "新华社耶路撒冷12月18日电（记者庞昕熠 王卓伦）据以色列第12频道电视台18日报道，以总理艾森科特当天表示，以方计划给巴勒斯坦伊斯兰抵抗运动（哈马斯）四个月的时间解除武装，否则，以色列国防军将发起一场大规模军事行动，其中可能包括重新占领加沙城。 该媒体当天披露了一段据信是艾森科特与以地方政府官员谈话的录音，艾森科特在录音中说，以军拥有针对任何安全威胁采取行动的自由，“定点清除”和空袭将会继续。艾",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIUB28rfbz1MLm4hCbKpZG261219.shtml",
-          "published": "Fri, 18 Dec 2026 23:07:23 GMT"
-        },
-        {
-          "title": "美医保高管枪杀案一审宣判 28岁凶手曼吉奥内被判入狱35年",
-          "summary": "法官加内特在阐述量刑的依据时说：“文明社会不能容忍一个人因为工作或意识形态被陌生人枪杀，更不能对此表示庆祝” 【财新网】 当地时间12月18日，2024年末在美国纽约枪杀了一名美国医保公司高管、引发全美舆论激辩的路易吉·曼吉奥内（Luigi Mangione），在曼哈顿的纽约南区联邦地区法院被一审判处35年5个月监禁。现年28岁的曼吉奥内，预计至少会在狱中渡过30年时间。他尚未宣布是否在这起联邦诉",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://international.caixin.com/2026-12-19/102517042.html",
-          "published": "Sat, 19 Dec 2026 03:57:45 GMT"
-        }
-      ]
-    },
-    {
-      "name": "金融 / 投资",
-      "summary": "",
-      "items": [
-        {
-          "title": "前11个月全国铁路累计发送旅客45亿人次 从“人畅其行”迈向“人享其行”",
-          "summary": "[!--begin:htmlVideoCode--]e77dfd8f83cc4c9793269a2086e28d60,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 记者12月18日从国铁集团获悉，今年前11个月，全国铁路累计发送旅客45亿人次，同比增长5.1%，创历史同期新高。旅游专列、环线通票、雪具便民服务，让出行选择更丰富。 前11个月，随",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIhyBztO6BS597Z9AjpXPF261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:59:48 GMT"
-        },
-        {
-          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
-          "summary": "央视网消息： 据“市说新语”公众号消息，12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。 约谈要求，哈尔滨市人民政府要严格落实“四个最严”要求，切实扛起属地责任，深挖彻查事件来龙去脉，及时回应社会关切，严惩重处违法犯罪行为，依法依规依纪对所有涉及人员严肃追责问责。并举一反三，深挖问题根源，堵塞监管漏洞，切实保障肉品质",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIeTHQLxBxoXEXXnjRRcl1261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:55:51 GMT"
-        },
-        {
-          "title": "加拿大立法推动国防投资局转型为国有公司",
-          "summary": "△加拿大总理卡尼（资料图） 加拿大总理马克·卡尼18日对《加强加拿大国防部门法案》正式生效表示欢迎。该法案为加拿大国防投资局从政府机构转型为国有公司奠定了法律基础。 转型后的国防投资局将隶属国防部，在保留运营灵活性的同时，由独立董事会管理，负责采购的国防部副部长作为专门联系人对接国会。 根据新法案，加拿大还将通过简化采购流程，动用贷款、担保和投资等金融工具支持本国国防企业，扩大相关企业关键物资采购",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIfwzj7tFxtttpgWAfYCUA261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:34:56 GMT"
-        },
-        {
-          "title": "7550亿元、37.8亿吨，货畅其流！前11个月铁路发展交出亮眼成绩单",
-          "summary": "[!--begin:htmlVideoCode--]6645beed2d944042a25262b40e0c75d7,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 记者从国铁集团获悉，今年以来，铁路固定资产投资保持增长态势，1—11月完成投资额7550亿元。 进入11月以来，一批重点建设项目积极应对低温雨雪冰冻天气，统筹资源力量，加强冬季施工组",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTILnAOSW862ICKgWwxQgeR261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:20:18 GMT"
-        },
-        {
-          "title": "新规出台，您的金融投诉以后真的不一样了",
-          "summary": "[!--begin:htmlVideoCode--]781301633dcd412c83ff31af514e6bdb,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 买理财被误导、在保险公司理赔碰壁，投诉后石沉大海，左等右等没人理，可能您身边有人有过这些类似的经历。以后这种情况，可能要变了。国家金融监督管理总局12月18日正式出台了《银行保险机构",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIM6IWUhMTiDASt0sT8iw2261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:09:22 GMT"
-        },
-        {
-          "title": "境外接单境内寄 日发上万份涉诈快递 多名快递从业者获刑",
-          "summary": "一张看似正规的培训机构退费公告，背后却藏着一条跨境电诈引流通道。近期，上海市徐汇区人民检察院公布一起快递退费单涉诈案件：不法分子按照境外上家提供的收件人信息，大量寄递伪造的退费单，为电诈团伙输送潜在受害者。一个月内，16名被害人接连受骗，被骗总金额超过300万元。 [!--begin:htmlVideoCode--]4174fe9689c44ead96f085a0853b3a82,0,1,16:9",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIvhjvWfqzgWaIvxByyrGF261219.shtml",
-          "published": "Sat, 19 Dec 2026 02:59:12 GMT"
-        },
-        {
-          "title": "有不法分子冒充使馆人员实施电信诈骗 中国驻比利时使馆紧急提醒",
-          "summary": "央视网消息 ：据中国驻比利时使馆公众号消息，近日，中国驻比利时使馆接到多起在比中国公民来电称，有不法分子冒充使馆工作人员来电，谎称当事人近期在国内涉嫌违法犯罪活动、已被地方公安局立案调查，要求当事人前往使馆“签收文件”，企图借机实施电信诈骗。 临近岁末年初，不法分子冒充驻外使领馆和国内公检法机关实施电信网络诈骗案件高发频发。中国驻比利时使馆紧急提醒全体在比中国公民：使馆和国内公检法机关不会通过电话",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIeK8nGahtnl65V43xCQEs261219.shtml",
-          "published": "Sat, 19 Dec 2026 02:35:27 GMT"
-        },
-        {
-          "title": "您的金融投诉 以后不一样了 记者梳理新规重点→",
-          "summary": "买理财被误导，在保险公司理赔碰壁，投诉后石沉大海，左等右等没人理，可能您身边有人有过这些类似的经历。以后这种情况，可能要变了。 国家金融监督管理总局18日正式出台了《银行保险机构金融消费投诉处理管理办法》，好多新规都是奔着老百姓的痛点去的，来看记者带来的重点梳理。 [!--begin:htmlVideoCode--]781301633dcd412c83ff31af514e6bdb,0,1,16:9",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIu1uO2XxMkKT98MZq0SA9261219.shtml",
-          "published": "Sat, 19 Dec 2026 01:58:42 GMT"
-        },
-        {
-          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
-          "summary": "央视网消息： 据市场监管总局网站消息，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号S2026M0153I：自即日起，召回2025年4月21日至2026年9月27日生产的尊界S800汽车，共计21161辆；2026年7月3日至2026年10月7日生产的尊界V800汽车，共计3667辆；",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIXpofsCgFdcr4uiVQ6xTZ261219.shtml",
-          "published": "Sat, 19 Dec 2026 01:54:05 GMT"
-        },
-        {
-          "title": "透过多维度数据看中国经济“稳+进”活力足",
-          "summary": "[!--begin:htmlVideoCode--]2b6260315a03473c96fb996c0610a007,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 多部门发布最新数据，涉及能源、金融、物流等多个领域。下面通过一组数字感受经济发展活力。 今年我国能源生产总量达52亿吨标准煤 记者从国家能源局了解到，2026年我国能源自给率保持较高",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIW9xwPNgYfRPogxrJJEs5261219.shtml",
-          "published": "Sat, 19 Dec 2026 01:40:26 GMT"
-        },
-        {
-          "title": "“政策+口岸+市场”三方面变化感受海南自贸港的开放与活力",
-          "summary": "[!--begin:htmlVideoCode--]22ae136314884237a5382c1cae0f92c3,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月18日，海南自贸港迎来全岛封关运作一周年。一年来，海南自贸港人流、物流、资金流、数据流加速汇聚，基础设施支撑保障能力逐步提升。接下来，我们先透过三个方面的变化，感受海南自贸港的",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIZxl2U8GJXnDvjEFYiHxI261219.shtml",
-          "published": "Sat, 19 Dec 2026 01:34:16 GMT"
-        },
-        {
-          "title": "三部门联合调查组发布“尊界V800事件”调查结果",
-          "summary": "央视网消息： 据“工信微报”公众号消息，12月19日，工业和信息化部、中央网信办、市场监管总局联合调查组发布关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报，内容如下： 针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局（以下统称三部门）在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIzWsr8O1bE1fQAdCKgboM261219.shtml",
-          "published": "Sat, 19 Dec 2026 01:08:17 GMT"
-        },
-        {
-          "title": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
-          "summary": "拉开历史的景深，在中国与世界关系的深刻变迁中，2026年无疑是具有标志性意义的一年。 这一年，百年变局加速演进，“世界之变”下的“中国之稳”、“世界之乱”下的“中国之治”愈显宝贵。 这一年，大国外交砥砺前行，洞察时与势，统筹内与外，在山海奔赴中、在四季往来间写下一个个友谊与合作的故事。 12月13日至16日，应美国总统特朗普邀请，习近平主席赴迈阿密出席二十国集团（G20）领导人第二十一次峰会。迈阿",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIO9uR36nRGzpkKvyxBb8i261219.shtml",
-          "published": "Sat, 19 Dec 2026 00:50:46 GMT"
-        },
-        {
-          "title": "新闻1+1丨再罚“幽灵外卖” 重监管在释放什么？",
-          "summary": "12月17日，市场监管总局对外公布了一起查处“幽灵外卖”的典型案例，这也是时隔8个月，监管部门再次对“幽灵外卖”出手。 此次案例，违法违规方面展现出哪些特点？从严从重处罚，在释放怎样的监管信号？“幽灵外卖”，又如何得到根治？ 《新闻1+1》 连线北京大学法学院教授、北京大学电子商务法研究中心主任薛军，带来分析解读。 [!--begin:htmlVideoCode--]81b6a0bebd77462",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIfNt4FBPHyy1u3qryb4aZ261219.shtml",
-          "published": "Fri, 18 Dec 2026 23:24:46 GMT"
-        },
-        {
-          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
-          "summary": "本次召回范围内的车辆，由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患 【财新网】 据市场监管总局召回中心微信公众号消息，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号S2026M0153I：自即日起，召回2025年4月21日至2026年9月27日生产的尊界S",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-19/102516983.html",
-          "published": "Sat, 19 Dec 2026 02:02:46 GMT"
-        },
-        {
-          "title": "【周刊提前读】汽车业低谷徘徊 市场出清仍待时日",
-          "summary": "【本文系数据通用户提前专享】行业在低谷期能做什么？",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-19/102516978.html",
-          "published": "Sat, 19 Dec 2026 01:55:13 GMT"
-        },
-        {
-          "title": "【周刊提前读】银行信贷如何助力零碳园区？商业模式仍待打通",
-          "summary": "【本文系数据通用户提前专享】试点园区面临绿电供给适配不足、企业转型动力偏弱、碳管控精细化不足等问题，商业模式能否打通是市场化资金介入的关键 宁夏银川苏银产业园整体被纳入第一批国家级零碳园区建设名单。图：袁宏彦/视觉中国",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-19/102516967.html",
-          "published": "Sat, 19 Dec 2026 01:45:31 GMT"
-        },
-        {
-          "title": "“尊界V800”制动踏板支架断裂事件调查结果发布",
-          "summary": "支架断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题 【财新网】 12月19日，工业和信息化部、中央网信办、市场监管总局联合调查组通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。全文如下。 针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-19/102516963.html",
-          "published": "Sat, 19 Dec 2026 01:35:32 GMT"
-        },
-        {
-          "title": "【周刊提前读】展望2027中国经济：内需与就业并重",
-          "summary": "【本文系数据通用户提前专享】新的一年中国宏观政策重点何在？如何兼顾近期稳增长和中长期推动经济转型发展？ 2026年12月13日夜，宁波舟山港金塘港区甬舟集装箱码头。出口高增长，是2026年中国经济的一大亮点。根据海关总署的数据，2026年9月以来，出口额同比增速一直维持在30%以上的历史高位水平。",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-19/102516961.html",
-          "published": "Sat, 19 Dec 2026 01:29:00 GMT"
-        },
-        {
-          "title": "马来西亚无现金支付开始普及 蚂蚁国际能否抓住市场机会｜出海·消费",
-          "summary": "2026年以来，用户通过Alipay+合作钱包扫描DuitNow二维码在马来西亚消费的交易额同比增长近75%。 【财新网】 12月18日，万里汇（WorldFirst）在马来西亚正式推出面向企业的一站式全球账户服务，为当地中小企业开展跨境业务提供支付、汇率管理及资金管理等服务。 万里汇是蚂蚁国际旗下的数字支付和金融服务平台，主要服务于开展跨境业务的中小企业。在马来西亚，其服务对象正从进入当地市场的",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-19/102516947.html",
-          "published": "Sat, 19 Dec 2026 00:59:38 GMT"
-        },
-        {
-          "title": "空客：中国已占全球航空国际货运量30% 但中国航司承运量仍有提升空间",
-          "summary": "空客预测，未来20年全球货机交付量中，近四分之一将交付给中国市场。 【财新网】 中国航司承运的航空国际货运量份额仍有提升空间。12月17日，欧洲飞机制造商空客中国市场部总经理黎存梅在航空货运媒体交流会上指出，尽管从中国始发、抵达的航空货运量占全球国际航空货运量的30%，但超过一半的货物由外国航司承运。 空客数据显示，2000年至2025年，从中国始发、抵达的空运货运量占全球比例已从10%增长至超过",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://companies.caixin.com/2026-12-19/102516940.html",
-          "published": "Sat, 19 Dec 2026 00:50:22 GMT"
-        },
-        {
-          "title": "斯坦福硕士实控芯片公司入主天普股份变16倍妖股 实则财务造假、信披违规、内幕交易被罚3.9亿元",
-          "summary": "杨龚轶凡是斯坦福电子工程硕士，履历横跨甲骨文、谷歌芯片研发，2018年创办中昊芯英，主攻大模型算力芯片与集群 【财新网】 在12月11日通报严肃查处晶华微财务造假案之后（参见财新网《 科创板再现欺诈发行、多家外资机构中招 晶华微造假案启动先行赔付 》），中国证监会于12月18日晚再度通报，对中昊芯英、天普股份（605255.SH）及相关主体重大违法案件严肃查处，拟罚没共计3.9亿元。 根据公告，相",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-19/102516929.html",
-          "published": "Sat, 19 Dec 2026 00:13:27 GMT"
+          "link": "https://science.caixin.com/2026-12-19/102517232.html",
+          "published": "Sat, 19 Dec 2026 08:56:07 GMT"
         }
       ]
     },
@@ -461,176 +97,124 @@
       "summary": "",
       "items": [
         {
-          "title": "生活服务台 | 流感季来袭，请查收这份科学防护指南",
-          "summary": "[!--begin:htmlVideoCode--]f62ed4856d2f4313878800730e225e7d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 眼下正值流感季，学校、托育机构容易成为病毒传播的场所，不少家庭为防孩子中招，便开始囤积奥司他韦、玛巴洛沙韦。专家特别强调，两者都是处方药，不是普通感冒药，服用讲究多，家长不能自行买药",
+          "title": "美味鱼生暗藏隐患 警惕肝吸虫感染风险",
+          "summary": "鱼生，是我国一些地区对生吃淡水鱼片的叫法。前几天，一位演员在社交媒体上分享了自己食用鱼生后感染肝吸虫的经历，冲上微博热搜。吃了鱼生就会感染肝吸虫吗？ [!--begin:htmlVideoCode--]ac62d16c1a7849e09d37c1127d5115f0,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 只吃一次鱼生 为何也会感染肝吸虫？ 下午1时，",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTILWy0mZIFQrB5X7FCYjwT261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:54:19 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTIVJfBfmUvhDyFey2CjxI9261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:44:44 GMT"
         },
         {
-          "title": "孩子得了流感，抗病毒药什么时候吃、吃多久？有些家长做错了！",
-          "summary": "又到流感季，不少家长一遇到孩子发热，不仅担心孩子是不是感染了流感病毒，还纠结要不要给孩子吃抗流感病毒药、什么时候吃、吃多久。儿童如何正确使用抗流感病毒药？这几个关键点，家长一定要记清。 1确诊或疑似流感 尽量48小时内用药 流感是由甲型或乙型流感病毒引起的急性呼吸道传染病，也是少数有特效药的呼吸道病毒感染性疾病。 流感诊断需要结合流行病学史、临床表现、病原学检测结果。家长带孩子就诊时，可以主动告诉",
+          "title": "我国刷新超导温度纪录 逼近水的冰点",
+          "summary": "近日，国际学术期刊《自然》同期发表了我国吉林大学两个科研团队的研究成果。科研人员在超高压条件下，将此前保持了七年的超导转变温度纪录，从约零下23℃提高到零下3℃左右，逼近水的冰点。这一突破是如何实现的？对于人类探索常温常压超导又有怎样的意义呢？ [!--begin:htmlVideoCode--]a3ccc761559c4e98bea94dd9a90ba289,0,1,16:9,newPlayer",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIuBBXXAc13ox8uDUAGyr5261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:50:22 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTI6TstkCPVhqEA2hLXDFO7261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:43:03 GMT"
         },
         {
-          "title": "中央气象台黄色预警：安徽、湖南等地部分地区有暴雪",
-          "summary": "央视网消息： 中央气象台12月19日10时发布暴雪黄色预警：预计12月19日14时至20日14时，安徽南部、湖南中南部、江西中北部、浙江中西部等地部分地区有大雪，其中，安徽南部、湖南南部、江西中部、浙江西部等地部分地区有暴雪（10～18毫米）。上述部分地区新增积雪深度4～8厘米，局地可达12厘米以上。",
+          "title": "粉丝圈网暴背后 警方揭开一条“网络开盒”黑产链条",
+          "summary": "“他们把家人的照片 修图成一个遗像 放到网上去传播 然后大家去取笑 去开一些很没有下限的玩笑” 粉丝站队引发开盒 小雨（化名）是一名演员，演绎某虚拟偶像团体中的一员，该团体全平台粉丝超过100万。从2023年开始，粉丝之间的攻击和谩骂让小雨成了被开盒的对象。 小雨的身份证、电话、家庭住址、常用App注册账号等个人信息被公开，也就是被“开盒”。后来，连小雨去医院的就诊信息、所开药物等也被披露。无奈之",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIBGAV5mq38LbnFssvGQer261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:01:17 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTIGmtxqCijCPaj2MfcfPzi261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:34:26 GMT"
         },
         {
-          "title": "境外接单境内寄 日发上万份涉诈快递 多名快递从业者获刑",
-          "summary": "一张看似正规的培训机构退费公告，背后却藏着一条跨境电诈引流通道。近期，上海市徐汇区人民检察院公布一起快递退费单涉诈案件：不法分子按照境外上家提供的收件人信息，大量寄递伪造的退费单，为电诈团伙输送潜在受害者。一个月内，16名被害人接连受骗，被骗总金额超过300万元。 [!--begin:htmlVideoCode--]4174fe9689c44ead96f085a0853b3a82,0,1,16:9",
+          "title": "焦点访谈｜持续筑牢农业农村发展基础 扎实推进乡村全面振兴",
+          "summary": "[!--begin:htmlVideoCode--]55d21d680aef483fbfc639a6ed9e99df,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （焦点访谈）：12月17日至18日，中央农村工作会议在北京召开。习近平总书记对做好“三农”工作作出重要指示。会议落实中央经济工作会议精神，分析当前“三农”工作面临的形势，部署2027年",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIvhjvWfqzgWaIvxByyrGF261219.shtml",
-          "published": "Sat, 19 Dec 2026 02:59:12 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTIBtfndN2A91sNHBYfNAqg261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:14:04 GMT"
         },
         {
-          "title": "2027年硕士招生考试开考，这些新变化值得关注",
-          "summary": "[!--begin:htmlVideoCode--]4514db928fa34227ab96dddd94a8e2b7,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2027年全国硕士研究生招生考试12月19日开考，考试报名人数为347万，共设考点2400多个，考场12万个。 2027年全国硕士研究生招生考试分为初试和复试两个阶段。初试为期两天，",
+          "title": "心相近｜跨越大洋，感受中美青春之约的暖流",
+          "summary": "“中美关系希望在人民、未来在青年。” 在中美关系历史性、标志性的一年，习近平主席多次复信美国青少年，并在9月访美时宣布“未来5年，中方将邀请10万名美国青少年来华交流学习”，亲力亲为推动中美人文交流。 “5年10万”倡议宣布不到三个月，已得到广泛响应。近千名美国青少年走进中华大地、感知中国文化、结交中国朋友。 从迈阿密到纽约、洛杉矶等地，首批参与这一倡议的美国青少年、教育工作者以及友好人士向记者讲",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTImHu9RUFvHTUIQV1brEUt261219.shtml",
-          "published": "Sat, 19 Dec 2026 02:49:44 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTImWIPtK4xHbtSpxOiQGOX261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:46:06 GMT"
         },
         {
-          "title": "2027考研今日开考 紧盯新作弊手段守护考场公平",
-          "summary": "2027年全国硕士研究生招生考试今天开考。考试报名人数为347万，共设考点2400多个，考场12万个。初试分两天进行，成绩预计明年1月底前公布，考生可以提前了解相关安排，留出充足时间备战复试。 [!--begin:htmlVideoCode--]5fc6cd7068a145ffbcfe26cb0e77261d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 2",
+          "title": "雪假连秋假，错峰游带动消费热",
+          "summary": "在新疆乌鲁木齐市白云滑雪场初级雪道上，身着各色雪服的中小学生脚踩雪板穿梭滑行，雪板碾过积雪的声响在山间回荡。 今年秋冬，新疆、重庆等地立足地域资源禀赋，新推或优化中小学秋假、雪假安排；浙江持续完善中小学春秋假制度。错峰安排假期、配套公益托管、丰富研学供给……记者近日分赴三地，探访错峰放假的落地成效。 假期怎么放？ 错峰分批，陪假有着落 今年《政府工作报告》提出，“支持有条件的地方推广中小学春秋假”",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIwEbBx4p7WcGKdbzLNTrY261219.shtml",
-          "published": "Sat, 19 Dec 2026 02:01:08 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTIDuXc4SjoEb6vG2T30YYy261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:45:53 GMT"
         },
         {
-          "title": "三部门联合调查组发布“尊界V800事件”调查结果",
-          "summary": "央视网消息： 据“工信微报”公众号消息，12月19日，工业和信息化部、中央网信办、市场监管总局联合调查组发布关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报，内容如下： 针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局（以下统称三部门）在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结",
+          "title": "在震后一线忙碌着一群“50后” 他们用行动诠释了邻里互助的温情",
+          "summary": "[!--begin:htmlVideoCode--]d8896859d6b0442d8fb30b7205e076ff,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 连日来，甘肃省白银市会宁县地震灾区的板房运输、搭建工作持续进行。在平头川镇青龙村，30多名村民自发组成志愿服务队，投入搬运、分发救灾物资的工作中。这支平均年龄超过50岁的志愿者队伍，",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIzWsr8O1bE1fQAdCKgboM261219.shtml",
-          "published": "Sat, 19 Dec 2026 01:08:17 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTIP4XqxMHP2xsYBeQUfaEM261219.shtml",
+          "published": "Sat, 19 Dec 2026 09:26:50 GMT"
         },
         {
-          "title": "大风+冰冻+低温+暴雪 中央气象台四预警齐发",
-          "summary": "12月19日06时，中央气象台发布四预警。 大风蓝色预警 预计，12月19日08时至20日08时，新疆北部、西藏大部、青海南部、四川西部、内蒙古中东部、黑龙江东部等地部分地区将有4~6级风、阵风7~9级。东海大部海域、台湾海峡、南海北部和中部海域、北部湾将有7~8级、阵风9级的大风，其中东海西南部、台湾海峡、北部湾的部分海域风力可达9级、阵风10级。 预计，12月20日08时至21日08时，西藏大",
+          "title": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
+          "summary": "中央农村工作会议12月17日至18日在北京召开。习近平总书记对做好“三农”工作作出重要指示，要求持续筑牢农业农村发展基础，扎实推进乡村全面振兴。会议就学习贯彻习近平总书记重要指示，抓好明年“三农”工作作出部署。 当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。 着",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIJmggqk92bcMNtflxWKUJ261219.shtml",
-          "published": "Fri, 18 Dec 2026 23:30:12 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTIcfKl7iK3K0e11APufcah261219.shtml",
+          "published": "Sat, 19 Dec 2026 08:24:04 GMT"
         },
         {
-          "title": "新闻1+1丨再罚“幽灵外卖” 重监管在释放什么？",
-          "summary": "12月17日，市场监管总局对外公布了一起查处“幽灵外卖”的典型案例，这也是时隔8个月，监管部门再次对“幽灵外卖”出手。 此次案例，违法违规方面展现出哪些特点？从严从重处罚，在释放怎样的监管信号？“幽灵外卖”，又如何得到根治？ 《新闻1+1》 连线北京大学法学院教授、北京大学电子商务法研究中心主任薛军，带来分析解读。 [!--begin:htmlVideoCode--]81b6a0bebd77462",
+          "title": "全国首个气象灾害防御跨省四市协同立法 2027年起施行",
+          "summary": "近日，浙江衢州、安徽黄山、福建南平、江西上饶四市，在衢州同步发布四市气象灾害预警与响应条例。四部条例将于2027年1月1日同步施行，这是全国首个气象灾害防御跨省四市协同立法的实践。 [!--begin:htmlVideoCode--]e13e035af9954f57a2fecfcd584a2385,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 衢州、黄山、南",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIfNt4FBPHyy1u3qryb4aZ261219.shtml",
-          "published": "Fri, 18 Dec 2026 23:24:46 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTIHudwOXTNc238QVZGatJA261219.shtml",
+          "published": "Sat, 19 Dec 2026 08:13:27 GMT"
         },
         {
-          "title": "四川将从2028年起实施职教高考",
-          "summary": "新华社成都12月18日电（记者吴晓颖）记者12月18日从在成都召开的四川省职教高考改革媒体通气会上获悉，四川正式印发《四川省职教高考实施方案》和《关于调整四川省高等职业教育单独考试招生办法的意见》，决定自2028年起全面实施职教高考，不再组织普通高校对口招生考试和中职类高职单招考试。 根据《四川省职教高考实施方案》，四川职教高考招生学校为经批准的普通本科学校、本科层次职业学校、高职（专科）学校，招",
+          "title": "两部门持续会商调度重点地区 督促做好低温雨雪冰冻灾害防范应对工作",
+          "summary": "12月19日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及安徽、湖北、湖南等省份专题会商，研究部署重点地区低温雨雪冰冻灾害防范应对工作。 会商指出，本轮雨雪冰冻天气雨雪相态复杂、落区与前期高度重叠，部分地区公路交通受阻、线路覆冰断电，积雪未消、冰冻未解，持续雨雪可能加重灾情，道路交通保畅、电力燃气保供压力较大，高海拔山区冻雨风险较高。 会商强调，",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTImafnoHa1XwPsj5RUmUye261219.shtml",
-          "published": "Fri, 18 Dec 2026 23:16:46 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTIp12AQDkUncGMjKXlCceI261219.shtml",
+          "published": "Sat, 19 Dec 2026 07:57:01 GMT"
         },
         {
-          "title": "专访美国法律史学者帕克：在美国，有色人种为何会攻击有色人种？",
-          "summary": "帕克认为，这是“内化种族主义”的一种表现。有色人种被鼓励互相贬低，是白人至上主义最可怕的遗产之一 美国加州大学圣巴巴拉分校亚裔美国人研究系教授约翰·帕克（John S.W. Park）。图：受访者提供 【财新网】 当地时间12月18日，梁杰财的遗体告别仪式在纽约布鲁克林万寿殡仪馆举行。42岁中国厨师梁杰财在纽约地铁中遭到三名未成年人围殴致死一案，不仅掀起全美各地同步声援亚裔受害者的大规模游行游行，",
+          "title": "部分地区暴雪冰冻 交通运输部持续调度全力防范",
+          "summary": "央视网消息： 据交通运输部消息，中央气象台12月19日10时发布暴雪黄色预警、继续发布冰冻黄色预警。 预计12月19日14时至20日14时，安徽南部、湖南中南部、江西中北部、浙江中西部等地部分地区有大雪，其中，安徽南部、湖南南部、江西中部、浙江西部等地部分地区有暴雪（10～18毫米）。上述部分地区新增积雪深度4～8厘米，局地可达12厘米以上。 预计12月19日14时至20日14时，湖南南部、江西中",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIaf0Mh15JKnZ8iU6GaeyI261219.shtml",
+          "published": "Sat, 19 Dec 2026 06:45:33 GMT"
+        },
+        {
+          "title": "视线｜铁路、唐人街与天使岛：排华法案下的在美华人抗争史",
+          "summary": "中央太平洋铁路与联合太平洋铁路举行合龙仪式的标志性照片之一，定格了东西两向对开的火车头相遇的历史性一幕。在中景偏左、紧挨着那位伸出帽子遮挡住身后人脸的人物一侧及后方，斯坦福大学的研究人员发现了两名中国铁路建筑工人的身影，这是为数不多参与了合影的12000名华工成员之二。图：Stanford Historical Photograph collection 【财新网】 美国华裔作家、曾在加州大学伯克",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://international.caixin.com/2026-12-19/102516993.html",
-          "published": "Sat, 19 Dec 2026 02:11:55 GMT"
+          "link": "https://photos.caixin.com/2026-12-19/102517258.html",
+          "published": "Sat, 19 Dec 2026 12:52:51 GMT"
         },
         {
-          "title": "“尊界V800”制动踏板支架断裂事件调查结果发布",
-          "summary": "支架断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题 【财新网】 12月19日，工业和信息化部、中央网信办、市场监管总局联合调查组通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。全文如下。 针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息",
+          "title": "诺奖得主就论文数据异常致歉 自查又发现三篇论文存疑",
+          "summary": "2024年诺贝尔化学奖得主大卫·贝克（David Baker）在《自然》发表的论文被外部机构指出存在数据异常。其团队借助AI自查，又在其他三篇论文中发现潜在问题 【财新网】 由于一篇在《自然》发表的论文被外部机构指出存在数据异常，12月17日，2024年诺贝尔化学奖得主大卫·贝克（David Baker）公布，他的团队借助人工智能自查了超过200篇已发表论文，又在三篇论文中发现潜在问题。贝克表示，",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-19/102516963.html",
-          "published": "Sat, 19 Dec 2026 01:35:32 GMT"
+          "link": "https://science.caixin.com/2026-12-19/102517232.html",
+          "published": "Sat, 19 Dec 2026 08:56:07 GMT"
         },
         {
-          "title": "【周刊提前读】展望2027中国经济：内需与就业并重",
-          "summary": "【本文系数据通用户提前专享】新的一年中国宏观政策重点何在？如何兼顾近期稳增长和中长期推动经济转型发展？ 2026年12月13日夜，宁波舟山港金塘港区甬舟集装箱码头。出口高增长，是2026年中国经济的一大亮点。根据海关总署的数据，2026年9月以来，出口额同比增速一直维持在30%以上的历史高位水平。",
+          "title": "三成存量住宅房龄超25年 物业不能缺位但养护资金是难关",
+          "summary": "朱保全提到，老旧小区普遍面临物业费标准低、收缴难等挑战。解决小区老龄化问题绕不开两个核心难关，即资金从何而来，业主能否形成共识 【财新网】 房地产步入存量时代，住宅小区加速老化，管护压力日益凸显。如何为老旧小区找到可持续的治理路径与养护资金，考验着每家切入存量赛道的物业公司。 在近日举行的年度大会上，万物云空间科技服务股份有限公司（02602.HK，下称“万物云”）朱保全称，物业公司要做好房屋建筑",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-19/102516961.html",
-          "published": "Sat, 19 Dec 2026 01:29:00 GMT"
-        }
-      ]
-    },
-    {
-      "name": "国内军事",
-      "summary": "",
-      "items": [
-        {
-          "title": "加拿大立法推动国防投资局转型为国有公司",
-          "summary": "△加拿大总理卡尼（资料图） 加拿大总理马克·卡尼18日对《加强加拿大国防部门法案》正式生效表示欢迎。该法案为加拿大国防投资局从政府机构转型为国有公司奠定了法律基础。 转型后的国防投资局将隶属国防部，在保留运营灵活性的同时，由独立董事会管理，负责采购的国防部副部长作为专门联系人对接国会。 根据新法案，加拿大还将通过简化采购流程，动用贷款、担保和投资等金融工具支持本国国防企业，扩大相关企业关键物资采购",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIfwzj7tFxtttpgWAfYCUA261219.shtml",
-          "published": "Sat, 19 Dec 2026 03:34:56 GMT"
+          "link": "https://www.caixin.com/2026-12-19/102517217.html",
+          "published": "Sat, 19 Dec 2026 07:56:42 GMT"
         },
         {
-          "title": "大风+冰冻+低温+暴雪 中央气象台四预警齐发",
-          "summary": "12月19日06时，中央气象台发布四预警。 大风蓝色预警 预计，12月19日08时至20日08时，新疆北部、西藏大部、青海南部、四川西部、内蒙古中东部、黑龙江东部等地部分地区将有4~6级风、阵风7~9级。东海大部海域、台湾海峡、南海北部和中部海域、北部湾将有7~8级、阵风9级的大风，其中东海西南部、台湾海峡、北部湾的部分海域风力可达9级、阵风10级。 预计，12月20日08时至21日08时，西藏大",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIJmggqk92bcMNtflxWKUJ261219.shtml",
-          "published": "Fri, 18 Dec 2026 23:30:12 GMT"
-        }
-      ]
-    },
-    {
-      "name": "哲学",
-      "summary": "",
-      "items": [
-        {
-          "title": "“政策+口岸+市场”三方面变化感受海南自贸港的开放与活力",
-          "summary": "[!--begin:htmlVideoCode--]22ae136314884237a5382c1cae0f92c3,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月18日，海南自贸港迎来全岛封关运作一周年。一年来，海南自贸港人流、物流、资金流、数据流加速汇聚，基础设施支撑保障能力逐步提升。接下来，我们先透过三个方面的变化，感受海南自贸港的",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIZxl2U8GJXnDvjEFYiHxI261219.shtml",
-          "published": "Sat, 19 Dec 2026 01:34:16 GMT"
-        },
-        {
-          "title": "流水线炮制虚假人设牟利，如何追责主播背后的MCN机构？",
-          "summary": "“离异独自带娃”、生活困顿、情感失意……直播间里，不少主播靠悲情身世博取粉丝同情。粉丝打赏、私下转账之后才发现，这些坎坷经历全是剧本。 近日，湖南公安就公开了一起案件，揭开了MCN机构和主播卖惨诱导打赏的模式。衡阳一家MCN机构签约近300名主播，公司手把手教主播打造“单身离异带娃”等人设，牟取非法利益。公安机关对相关案件开展“一案双查”——不仅打击涉案主播，更追究背后MCN机构内容管理责任。 从",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIOB56r0x53P4ZKuDKPOTJ261219.shtml",
-          "published": "Fri, 18 Dec 2026 23:59:39 GMT"
-        },
-        {
-          "title": "补脾胃、壮筋骨、益气血！冬天吃它正合适",
-          "summary": "牛肉堪称“天然补气食材”，其优质蛋白质含量高，有助于提高免疫力，且铁、锌、硒、B族维生素含量丰富，能补脾胃、强壮筋骨、安中益气。牛肉不同部位脂肪含量差异大，怎么选、怎么吃才更适合自己？一文了解↓↓ 牛肉的三大核心优势 牛肉核心功效为补脾胃、益气血、强筋骨。古籍有载，牛肉能“安中益气，养脾胃”，既可补气血以充养全身，又能健脾胃以助运化。 冬季人体阳气内敛，易出现气血不足、畏寒怕冷等问题， 牛肉通过温",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTI2r74bQHSb19Nre1vkqeS261219.shtml",
-          "published": "Fri, 18 Dec 2026 23:34:31 GMT"
-        },
-        {
-          "title": "【周刊提前读】体验式旅游消费勃兴 金融服务适配新场景",
-          "summary": "【本文系数据通用户提前专享】创造更多体验型、融合型、带情绪价值的新场景，正被视为提振消费的有效路径，金融支持消费也开始跟着场景走",
+          "title": "视线｜2027年考研347万人报名 结束三连降",
+          "summary": "2026年12月19日，北京师范大学，考生排队进考场。当日，2027年全国硕士研究生招生考试初试开考。图：李丛汛（特约） 【财新网】 12月19日上午8时30分，2027年全国硕士研究生招生考试初试开考，考试持续至20日。 教育部11月13日公布的数据显示，全国报名人数347万，比2026年增加4万，增幅1.16%。这是2024年以来报名人数连续三年下降后的首次回升。 2017年全国报名201万，",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-19/102516970.html",
-          "published": "Sat, 19 Dec 2026 01:47:24 GMT"
-        },
-        {
-          "title": "专访“人人学编程”推动者Linda Liukas：AI时代编程教育还重要吗（中）｜热点",
-          "summary": "我们需要社会科学家、认知科学家以及其他领域的研究人员共同合作，才能真正弄清楚，未来应该为AI制定怎样的伦理规范 （上接前文：《 专访“人人学编程”推动者Linda Liukas：AI时代编程教育还重要吗（上）｜热点 》） 如何看待AI和教育 财新： 从事这些看上去不同的项目，事实上都是在尝试不同的教育方式，这是非常大胆的，你也非常享受这个过程。最终，你怎么评价这些项目的影响？ Linda Liuk",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-19/102516934.html",
-          "published": "Sat, 19 Dec 2026 00:14:19 GMT"
+          "link": "https://photos.caixin.com/2026-12-19/102517168.html",
+          "published": "Sat, 19 Dec 2026 06:30:35 GMT"
         }
       ]
     },
@@ -639,44 +223,220 @@
       "summary": "",
       "items": [
         {
-          "title": "流水线炮制虚假人设牟利，如何追责主播背后的MCN机构？",
-          "summary": "“离异独自带娃”、生活困顿、情感失意……直播间里，不少主播靠悲情身世博取粉丝同情。粉丝打赏、私下转账之后才发现，这些坎坷经历全是剧本。 近日，湖南公安就公开了一起案件，揭开了MCN机构和主播卖惨诱导打赏的模式。衡阳一家MCN机构签约近300名主播，公司手把手教主播打造“单身离异带娃”等人设，牟取非法利益。公安机关对相关案件开展“一案双查”——不仅打击涉案主播，更追究背后MCN机构内容管理责任。 从",
+          "title": "粉丝圈网暴背后 警方揭开一条“网络开盒”黑产链条",
+          "summary": "“他们把家人的照片 修图成一个遗像 放到网上去传播 然后大家去取笑 去开一些很没有下限的玩笑” 粉丝站队引发开盒 小雨（化名）是一名演员，演绎某虚拟偶像团体中的一员，该团体全平台粉丝超过100万。从2023年开始，粉丝之间的攻击和谩骂让小雨成了被开盒的对象。 小雨的身份证、电话、家庭住址、常用App注册账号等个人信息被公开，也就是被“开盒”。后来，连小雨去医院的就诊信息、所开药物等也被披露。无奈之",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/19/ARTIOB56r0x53P4ZKuDKPOTJ261219.shtml",
-          "published": "Fri, 18 Dec 2026 23:59:39 GMT"
+          "link": "https://news.cctv.com/2026/12/19/ARTIGmtxqCijCPaj2MfcfPzi261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:34:26 GMT"
         },
         {
-          "title": "【周刊提前读】体验式旅游消费勃兴 金融服务适配新场景",
-          "summary": "【本文系数据通用户提前专享】创造更多体验型、融合型、带情绪价值的新场景，正被视为提振消费的有效路径，金融支持消费也开始跟着场景走",
+          "title": "心相近｜跨越大洋，感受中美青春之约的暖流",
+          "summary": "“中美关系希望在人民、未来在青年。” 在中美关系历史性、标志性的一年，习近平主席多次复信美国青少年，并在9月访美时宣布“未来5年，中方将邀请10万名美国青少年来华交流学习”，亲力亲为推动中美人文交流。 “5年10万”倡议宣布不到三个月，已得到广泛响应。近千名美国青少年走进中华大地、感知中国文化、结交中国朋友。 从迈阿密到纽约、洛杉矶等地，首批参与这一倡议的美国青少年、教育工作者以及友好人士向记者讲",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-19/102516970.html",
-          "published": "Sat, 19 Dec 2026 01:47:24 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTImWIPtK4xHbtSpxOiQGOX261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:46:06 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "国家级物流大数据平台“物流有数”发布",
+          "summary": "12月19日，在以“数联物流网、智汇产业链”为主题的中国数联第二届科技创新暨生态伙伴大会上，国家级物流大数据平台“物流有数”正式发布。 作为物流供应链行业国家数据公共基础设施，平台承担国家物流一张网的数据联接中枢和标准规范接口职能，推动公共数据资源开发利用。平台打通区域、行业和物流枢纽间的信息共享堵点，支持各类经营主体数据互联对接，提供灵活便捷的入口、交互和联接方式，提供基础、通用和垂类公共服务。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://jingji.cctv.com/2026/12/19/ARTItC2oOr09ixCx8yM0T35E261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:33:50 GMT"
         },
         {
-          "title": "专访“人人学编程”推动者Linda Liukas：AI时代编程教育还重要吗（中）｜热点",
-          "summary": "我们需要社会科学家、认知科学家以及其他领域的研究人员共同合作，才能真正弄清楚，未来应该为AI制定怎样的伦理规范 （上接前文：《 专访“人人学编程”推动者Linda Liukas：AI时代编程教育还重要吗（上）｜热点 》） 如何看待AI和教育 财新： 从事这些看上去不同的项目，事实上都是在尝试不同的教育方式，这是非常大胆的，你也非常享受这个过程。最终，你怎么评价这些项目的影响？ Linda Liuk",
+          "title": "焦点访谈｜持续筑牢农业农村发展基础 扎实推进乡村全面振兴",
+          "summary": "[!--begin:htmlVideoCode--]55d21d680aef483fbfc639a6ed9e99df,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （焦点访谈）：12月17日至18日，中央农村工作会议在北京召开。习近平总书记对做好“三农”工作作出重要指示。会议落实中央经济工作会议精神，分析当前“三农”工作面临的形势，部署2027年",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIBtfndN2A91sNHBYfNAqg261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:14:04 GMT"
+        },
+        {
+          "title": "住房消费政策“组合拳”持续发力",
+          "summary": "[!--begin:htmlVideoCode--]29dec4f28d81496b98eafcd030be34df,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：今年以来，各地持续释放住房需求支持政策，从上调住房公积金贷款额度到落地住房贷款贴息，再到稳步推进现房销售制度，一系列举措加速落地，持续激活住房消费潜力。 眼下，在广西南宁",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIDd25N7N92sET3jcN6OZm261219.shtml",
+          "published": "Sat, 19 Dec 2026 11:57:29 GMT"
+        },
+        {
+          "title": "中央经济工作会议为何强调“统筹近中远期问题”",
+          "summary": "2026年中央经济工作会议在部署明年经济工作重点任务时，把“统筹近中远期问题”列为需要把握好的六个重大问题之一。近中远期问题各有侧重，会议将其作为一个整体来谋划，不仅仅是一项工作部署，还是党领导经济工作的方法论和推进中国式现代化的战略考量。 “统筹近中远期问题”体现了时间维度上的系统观念。系统观念是习近平新时代中国特色社会主义思想重要的世界观、方法论。我们多数情况下提到系统观念，主要指从大局把握不",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIvofuQB83XVrHcAFzsfIR261219.shtml",
+          "published": "Sat, 19 Dec 2026 11:06:51 GMT"
+        },
+        {
+          "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+          "summary": "新华社东京12月18日电（记者陈泽安 梁晨 李子越）日本政府18日召开内阁会议正式通过新版“安保三文件”，谋求进一步强化远程攻击、持续作战等军事能力，鼓吹通过发展军工产业刺激经济增长，并在涉核问题上搞小动作。 分析人士认为，新版“安保三文件”是日本在再军事化道路上迈出的又一步，折射出日本政府推动构建“总体战体制”的意图，标志着和平宪法的“专守防卫”原则被进一步掏空，将对地区以及世界的和平稳定构成威",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml",
+          "published": "Sat, 19 Dec 2026 11:05:53 GMT"
+        },
+        {
+          "title": "持续筑牢发展基础，推动农业农村现代化（社论）",
+          "summary": "重农强农，夯基固本。 12月17日至18日在北京召开的中央农村工作会议，深入分析当前“三农”工作面临的形势，全面部署2027年“三农”工作。习近平总书记从党和国家事业发展全局的战略高度出发，对做好“三农”工作作出重要指示，对于我们做好明年“三农”工作、不断推动农业农村现代化迈出坚实步伐具有重大指导意义。 “三农”向好，全局主动。这一年很不平凡，外部冲击挑战接踵而至，国际地缘政治冲突对全球能源供应和",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIoSiRzYtdWaE7NwVLJn4V261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:57:08 GMT"
+        },
+        {
+          "title": "海南自贸港封关运作一周年观察",
+          "summary": "南海之滨，海阔天高。2026年12月18日，海南自由贸易港迎来全岛封关运作一周年的节点。 习近平总书记强调，建设海南自由贸易港的战略目标，就是要把海南自由贸易港打造成为引领我国新时代对外开放的重要门户。 封关一年来，海南自贸港运行平稳有序，封关政策扩围增效，改革红利持续释放，产业“新势”加快形成，枢纽功能大幅跃升，迈入改革开放发展新阶段。 当前，世界百年变局加速演进，单边主义、保护主义甚嚣尘上。海",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTITcMRBCtK58PZV72fCfTF261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:56:56 GMT"
+        },
+        {
+          "title": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
+          "summary": "中央农村工作会议12月17日至18日在北京召开。习近平总书记对做好“三农”工作作出重要指示，要求持续筑牢农业农村发展基础，扎实推进乡村全面振兴。会议就学习贯彻习近平总书记重要指示，抓好明年“三农”工作作出部署。 当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。 着",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIcfKl7iK3K0e11APufcah261219.shtml",
+          "published": "Sat, 19 Dec 2026 08:24:04 GMT"
+        },
+        {
+          "title": "中核三门核电3号机组开始首次装料",
+          "summary": "记者从中核集团了解到，12月18日15时10分，中核集团旗下中国核电投资控股的三门核电3号机组首次核燃料装载工作正式开始，三门核电二期工程向建成投产发电的目标迈出关键一步。 首次装料是核电工程建设的关键里程碑。现场将严格执行装料程序，确保157组燃料组件全部安全、精准装入反应堆堆芯预定位置。装料完成后，机组将依序开展临界前试验、首次临界、首次并网、功率提升试验及各功率平台试验，为投入商业运行奠定坚",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIWUwEIxQgR4IUrKu4a5E2261219.shtml",
+          "published": "Sat, 19 Dec 2026 07:57:25 GMT"
+        },
+        {
+          "title": "海南自贸港成为开放热土 外资企业用真金白银投下“信心票”",
+          "summary": "[!--begin:htmlVideoCode--]ef2adc0f9ae64adc8fb51b126d2fd81e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 海南自贸港全岛封关后，不只是“含绿量”更高，这一年来，海南新设外资企业数量也大幅增长。外资企业用真金白银为海南自贸港投下“信心票”。 在洋浦，这家外资能源企业正在加紧建设燃机总装基地",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIaEuh2hlcCv2mFfcJOx48261219.shtml",
+          "published": "Sat, 19 Dec 2026 06:48:35 GMT"
+        },
+        {
+          "title": "稳货源、增储备，各地在行动！风雪中的“菜篮子”藏着民生底气",
+          "summary": "[!--begin:htmlVideoCode--]5d4984249c58484fac4ee984c27edd88,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 面对雨雪降温天气，湖北多地提前行动起来，稳住货源、增加储备。从大型农产品批发市场到城里大大小小的超市，米面油、蔬菜都在补货源，保障老百姓日常供应不断档。 一大早，湖北武汉白沙洲农副产",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIdg9aX9KU3KFdca3BBdyy261219.shtml",
+          "published": "Sat, 19 Dec 2026 06:11:18 GMT"
+        },
+        {
+          "title": "AI实景推演戳破骗局 北京警方成功拦截线下涉诈资金",
+          "summary": "近期，虚假网络投资理财类电信网络诈骗手段持续升级，不法分子诱导受害人下载涉诈软件、清除聊天及操作痕迹，还安排线下现金交易，骗局隐蔽性强、增大警方劝阻难度。日前，北京市公安局海淀分局曙光派出所创新运用AI实景推演开展劝阻工作，成功拦截一笔即将线下交付的5万元被骗资金。 12月16日，海淀分局反诈中心接到预警线索，辖区居民王女士疑似遭遇电信网络诈骗。反诈工作人员第一时间致电劝阻，但深陷骗局的王女士始终",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIpj7BOkijVRAOV7W5YzRs261219.shtml",
+          "published": "Sat, 19 Dec 2026 05:58:43 GMT"
+        },
+        {
+          "title": "欧盟法案突出本地化保护倾向 汽车产业全球化面临挑战",
+          "summary": "欧洲汽车工业协会称，欧盟电池产能需求和供应存在错配，磷酸铁锂电池供应存在较大缺口 【财新网】 欧盟《工业加速器法案》出现关键进展。当地时间12月16日，欧洲议会投票通过法案谈判授权。待欧盟理事会完成同样程序后，双方代表将与欧盟委员会的代表开展三方磋商。 这类磋商是欧盟普通立法程序的重要环节。欧洲议会和欧盟理事会要达成一致意见，立法才能推进。若进展顺利，该法案最快有望在2027年年中正式落地。 欧盟",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-19/102516934.html",
-          "published": "Sat, 19 Dec 2026 00:14:19 GMT"
+          "link": "https://www.caixin.com/2026-12-19/102517243.html",
+          "published": "Sat, 19 Dec 2026 09:45:42 GMT"
+        },
+        {
+          "title": "《科学》评出年度十大突破和三大失范 中国科研均上榜",
+          "summary": "AI给数学研究带来的变革被评为年度头号科学突破，中国科学家在寻找胶球和研制核钟方面取得的进展亦入选。中国三起基因编辑临床试验受试者死亡事件，成为年度三大科研失范之一 【财新网】 当地时间12月17日，《科学》期刊新闻部发布2026年度十大科学突破（Breakthrough of the Year），将AI给数学研究带来的变革评为年度头号科学突破。其余九项突破来自癌症治疗、脑机接口、粒子物理、气候变",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://science.caixin.com/2026-12-19/102517235.html",
+          "published": "Sat, 19 Dec 2026 09:06:16 GMT"
+        },
+        {
+          "title": "大西洋观察｜英德意在达沃斯首设国家馆的信号",
+          "summary": "2027年的达沃斯，无疑将成为讨论欧洲何去从的重要场合。欧洲大国国家馆的设立，恰恰体现欧洲进行自我审视、努力保持相关性的尝试 【财新网】 随着每年年末的到来，次年1月中下旬的瑞士冬季达沃斯又进入大家的视线。而在2026年美国首次在达沃斯小镇以国家名义设立美国馆并出尽风头后，2027年达沃斯小镇上也将首次迎来包括德国、英国和意大利在内的一些欧洲大国的国家馆。 虽然达沃斯世界经济论坛的前身为创立于19",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-19/102517205.html",
+          "published": "Sat, 19 Dec 2026 06:44:44 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "焦点访谈｜持续筑牢农业农村发展基础 扎实推进乡村全面振兴",
+          "summary": "[!--begin:htmlVideoCode--]55d21d680aef483fbfc639a6ed9e99df,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （焦点访谈）：12月17日至18日，中央农村工作会议在北京召开。习近平总书记对做好“三农”工作作出重要指示。会议落实中央经济工作会议精神，分析当前“三农”工作面临的形势，部署2027年",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIBtfndN2A91sNHBYfNAqg261219.shtml",
+          "published": "Sat, 19 Dec 2026 13:14:04 GMT"
+        },
+        {
+          "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+          "summary": "新华社东京12月18日电（记者陈泽安 梁晨 李子越）日本政府18日召开内阁会议正式通过新版“安保三文件”，谋求进一步强化远程攻击、持续作战等军事能力，鼓吹通过发展军工产业刺激经济增长，并在涉核问题上搞小动作。 分析人士认为，新版“安保三文件”是日本在再军事化道路上迈出的又一步，折射出日本政府推动构建“总体战体制”的意图，标志着和平宪法的“专守防卫”原则被进一步掏空，将对地区以及世界的和平稳定构成威",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml",
+          "published": "Sat, 19 Dec 2026 11:05:53 GMT"
+        },
+        {
+          "title": "海南自贸港封关运作一周年观察",
+          "summary": "南海之滨，海阔天高。2026年12月18日，海南自由贸易港迎来全岛封关运作一周年的节点。 习近平总书记强调，建设海南自由贸易港的战略目标，就是要把海南自由贸易港打造成为引领我国新时代对外开放的重要门户。 封关一年来，海南自贸港运行平稳有序，封关政策扩围增效，改革红利持续释放，产业“新势”加快形成，枢纽功能大幅跃升，迈入改革开放发展新阶段。 当前，世界百年变局加速演进，单边主义、保护主义甚嚣尘上。海",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTITcMRBCtK58PZV72fCfTF261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:56:56 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国际军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+          "summary": "新华社东京12月18日电（记者陈泽安 梁晨 李子越）日本政府18日召开内阁会议正式通过新版“安保三文件”，谋求进一步强化远程攻击、持续作战等军事能力，鼓吹通过发展军工产业刺激经济增长，并在涉核问题上搞小动作。 分析人士认为，新版“安保三文件”是日本在再军事化道路上迈出的又一步，折射出日本政府推动构建“总体战体制”的意图，标志着和平宪法的“专守防卫”原则被进一步掏空，将对地区以及世界的和平稳定构成威",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml",
+          "published": "Sat, 19 Dec 2026 11:05:53 GMT"
+        },
+        {
+          "title": "持续筑牢发展基础，推动农业农村现代化（社论）",
+          "summary": "重农强农，夯基固本。 12月17日至18日在北京召开的中央农村工作会议，深入分析当前“三农”工作面临的形势，全面部署2027年“三农”工作。习近平总书记从党和国家事业发展全局的战略高度出发，对做好“三农”工作作出重要指示，对于我们做好明年“三农”工作、不断推动农业农村现代化迈出坚实步伐具有重大指导意义。 “三农”向好，全局主动。这一年很不平凡，外部冲击挑战接踵而至，国际地缘政治冲突对全球能源供应和",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/19/ARTIoSiRzYtdWaE7NwVLJn4V261219.shtml",
+          "published": "Sat, 19 Dec 2026 10:57:08 GMT"
+        },
+        {
+          "title": "视线｜铁路、唐人街与天使岛：排华法案下的在美华人抗争史",
+          "summary": "中央太平洋铁路与联合太平洋铁路举行合龙仪式的标志性照片之一，定格了东西两向对开的火车头相遇的历史性一幕。在中景偏左、紧挨着那位伸出帽子遮挡住身后人脸的人物一侧及后方，斯坦福大学的研究人员发现了两名中国铁路建筑工人的身影，这是为数不多参与了合影的12000名华工成员之二。图：Stanford Historical Photograph collection 【财新网】 美国华裔作家、曾在加州大学伯克",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://photos.caixin.com/2026-12-19/102517258.html",
+          "published": "Sat, 19 Dec 2026 12:52:51 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 77,
-    "total_collected": 60,
-    "sources": 6,
+    "total_items": 48,
+    "total_collected": 34,
+    "sources": 4,
     "source_list": [
       "Hacker News",
-      "TechCrunch",
       "The Verge",
       "央视新闻",
-      "观察者网",
       "财新网"
     ],
-    "domains": 7
+    "domains": 6
   }
 }
