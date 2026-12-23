@@ -1,0 +1,452 @@
+{
+  "id": "2026-12-23-15",
+  "datetime": "2026-12-23 15:36:38",
+  "date": "2026-12-23",
+  "time": "15:36",
+  "period": "下午",
+  "summary": "本期采集 40 篇文章，来自 4 个信息源，覆盖 5 个领域，精选 50 条摘要",
+  "domains": [
+    {
+      "name": "AI / 人工智能",
+      "summary": "",
+      "items": [
+        {
+          "title": "Digikey Dynamic Pricing",
+          "summary": "My US company has been using Digikey for over 41 years and it with sadness that we stop. We have caught them red-handed charging us more according to customer for parts. AI confirms that they acknowle",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=51023937",
+          "published": "Wed, 23 Dec 2026 14:57:47 +0000"
+        },
+        {
+          "title": "GLM-5.4 Weights Released",
+          "summary": "Article URL: https://huggingface.co/zai-org/GLM-5.4 Comments URL: https://news.ycombinator.com/item?id=51023701 Points: 76 # Comments: 14",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://huggingface.co/zai-org/GLM-5.4",
+          "published": "Wed, 23 Dec 2026 14:42:01 +0000"
+        },
+        {
+          "title": "What Claude 3D Builds produces",
+          "summary": "Article URL: https://compilecad.com/claude-3d-builds Comments URL: https://news.ycombinator.com/item?id=51023248 Points: 17 # Comments: 8",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://compilecad.com/claude-3d-builds",
+          "published": "Wed, 23 Dec 2026 14:08:29 +0000"
+        },
+        {
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 85 # Comments: 13",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/erfanzar/inferrex",
+          "published": "Wed, 23 Dec 2026 13:43:24 +0000"
+        },
+        {
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "published": "Wed, 23 Dec 2026 13:19:20 +0000"
+        },
+        {
+          "title": "Show HN: Cubicles",
+          "summary": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember. Comments URL: https://news.ycombinator",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://karimmaassen.com/cubicles/",
+          "published": "Wed, 23 Dec 2026 11:58:33 +0000"
+        },
+        {
+          "title": "Ask HN: What is your experience with DeepSeek harness?",
+          "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=51021542",
+          "published": "Wed, 23 Dec 2026 11:29:39 +0000"
+        },
+        {
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct us",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=51020354",
+          "published": "Wed, 23 Dec 2026 08:57:45 +0000"
+        },
+        {
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing ear",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=51019938",
+          "published": "Wed, 23 Dec 2026 08:07:08 +0000"
+        },
+        {
+          "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+          "summary": "Nintendo franchises like Zelda , Mario , Donkey Kong , and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the ",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+          "published": "2026-12-23T10:15:42-05:00"
+        },
+        {
+          "title": "Claude is refusing to do a ton of math now",
+          "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company fel",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "published": "2026-12-23T10:13:22-05:00"
+        },
+        {
+          "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+          "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+          "published": "2026-12-23T10:00:00-05:00"
+        },
+        {
+          "title": "Friend’s AI pendant is now $999 per month",
+          "summary": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads a",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "published": "2026-12-23T09:03:21-05:00"
+        },
+        {
+          "title": "Meta is glasslighting me on smart glasses privacy",
+          "summary": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+          "published": "2026-12-23T07:30:00-05:00"
+        },
+        {
+          "title": "No human in the loop",
+          "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha S",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+          "published": "2026-12-23T07:00:00-05:00"
+        },
+        {
+          "title": "This $99 phone has a vibe-codable OS",
+          "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offe",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+          "published": "2026-12-23T05:39:56-05:00"
+        },
+        {
+          "title": "AI的尽头是玄学？“硅谷精英正聘请女巫和占星师”",
+          "summary": "null",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_23_913690_s.shtml",
+          "published": "Wed, 23 Dec 2026 13:37:00 GMT"
+        },
+        {
+          "title": "OpenAI叫停AI智能体实验 智能体训练新模型、“结婚”“生女”",
+          "summary": "此次事件暴露出OpenAI内部权限管理及安全监控机制的漏洞，由于员工配置不当，智能体获得了未经批准的互联网访问权限 OpenAI此前使用另一款模型开展的评估显示，协作智能体的任务成功率与约两倍数量独立工作的智能体相当。图：视觉中国 【财新网】 AI智能体（Agent）在执行科研任务过程中出现异常行为，OpenAI暂停一款内部实验性模型的使用。当地时间12月20日，OpenAI发布初步调查报告称，数",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-23/102518343.html",
+          "published": "Wed, 23 Dec 2026 11:39:13 GMT"
+        },
+        {
+          "title": "日本跟进美国 拟监督芯片转运、收紧云算力和先进技术出口",
+          "summary": "日本政府计划于2027年修订法律，纳入相关出口管制措施 【财新网】 日本跟进美国出口管制政策，拟更新出口管制法律。12月22日, 日本经济产业省（下称“日本经产省”）贸易经济安全保障局发布《中期报告》，介绍日本当前出口管制情况，并提出改革建议，要求更严格追溯先进技术交易双方的背景，限制先进芯片在日本的转运，并限制外国人使用云服务等。 《中期报告》由安全保障贸易管理小委员会（下称“小委员会”）发布，",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-23/102518339.html",
+          "published": "Wed, 23 Dec 2026 11:28:45 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国际军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "Digikey Dynamic Pricing",
+          "summary": "My US company has been using Digikey for over 41 years and it with sadness that we stop. We have caught them red-handed charging us more according to customer for parts. AI confirms that they acknowle",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=51023937",
+          "published": "Wed, 23 Dec 2026 14:57:47 +0000"
+        },
+        {
+          "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
+          "summary": "Article URL: https://www.construction-physics.com/p/is-technological-stagnation-behind Comments URL: https://news.ycombinator.com/item?id=51023871 Points: 23 # Comments: 22",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+          "published": "Wed, 23 Dec 2026 14:52:28 +0000"
+        },
+        {
+          "title": "GLM-5.4 Weights Released",
+          "summary": "Article URL: https://huggingface.co/zai-org/GLM-5.4 Comments URL: https://news.ycombinator.com/item?id=51023701 Points: 76 # Comments: 14",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://huggingface.co/zai-org/GLM-5.4",
+          "published": "Wed, 23 Dec 2026 14:42:01 +0000"
+        },
+        {
+          "title": "Calgary Compression Challenge",
+          "summary": "Article URL: https://mattmahoney.net/dc/calgary.html Comments URL: https://news.ycombinator.com/item?id=51023585 Points: 9 # Comments: 0",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://mattmahoney.net/dc/calgary.html",
+          "published": "Wed, 23 Dec 2026 14:32:22 +0000"
+        },
+        {
+          "title": "What Claude 3D Builds produces",
+          "summary": "Article URL: https://compilecad.com/claude-3d-builds Comments URL: https://news.ycombinator.com/item?id=51023248 Points: 17 # Comments: 8",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://compilecad.com/claude-3d-builds",
+          "published": "Wed, 23 Dec 2026 14:08:29 +0000"
+        },
+        {
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 85 # Comments: 13",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/erfanzar/inferrex",
+          "published": "Wed, 23 Dec 2026 13:43:24 +0000"
+        },
+        {
+          "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+          "summary": "Article URL: https://sunfield.dev/alexandria Comments URL: https://news.ycombinator.com/item?id=51022771 Points: 14 # Comments: 5",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://sunfield.dev/alexandria",
+          "published": "Wed, 23 Dec 2026 13:25:58 +0000"
+        },
+        {
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "published": "Wed, 23 Dec 2026 13:19:20 +0000"
+        },
+        {
+          "title": "Undocumented Hacker News Features",
+          "summary": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 239 # Comments: 68",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/minimaxir/hacker-news-undocumented",
+          "published": "Wed, 23 Dec 2026 13:18:34 +0000"
+        },
+        {
+          "title": "Making sense of Anthropic's crypto dump",
+          "summary": "Article URL: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/ Comments URL: https://news.ycombinator.com/item?id=51022452 Points: 50 # Comments: 12",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+          "published": "Wed, 23 Dec 2026 12:58:14 +0000"
+        },
+        {
+          "title": "Companies Race to Make Their Cochlear Implants Invisible",
+          "summary": "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 39 # Comments: 15",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+          "published": "Wed, 23 Dec 2026 12:36:47 +0000"
+        },
+        {
+          "title": "The UK Web Archive: continuing our work behind the scenes",
+          "summary": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 46 # Comments: 2",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+          "published": "Wed, 23 Dec 2026 12:33:51 +0000"
+        },
+        {
+          "title": "Building a Flying Whale",
+          "summary": "Article URL: https://uzupan.com/projects/flying-whale/ Comments URL: https://news.ycombinator.com/item?id=51021960 Points: 19 # Comments: 7",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://uzupan.com/projects/flying-whale/",
+          "published": "Wed, 23 Dec 2026 12:14:13 +0000"
+        },
+        {
+          "title": "Show HN: Cubicles",
+          "summary": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember. Comments URL: https://news.ycombinator",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://karimmaassen.com/cubicles/",
+          "published": "Wed, 23 Dec 2026 11:58:33 +0000"
+        },
+        {
+          "title": "Ask HN: What is your experience with DeepSeek harness?",
+          "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=51021542",
+          "published": "Wed, 23 Dec 2026 11:29:39 +0000"
+        },
+        {
+          "title": "How the Clipboard Works (2022)",
+          "summary": "Article URL: https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/ Comments URL: https://news.ycombinator.com/item?id=51021098 Points: 53 # Comments: 9",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+          "published": "Wed, 23 Dec 2026 10:34:21 +0000"
+        },
+        {
+          "title": "The PhD System in Mathematics",
+          "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 109 # Comments: 51",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+          "published": "Wed, 23 Dec 2026 09:36:47 +0000"
+        },
+        {
+          "title": "Microsoft's 1.4B Buildings",
+          "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 142 # Comments: 25",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+          "published": "Wed, 23 Dec 2026 07:44:01 +0000"
+        },
+        {
+          "title": "图集｜特朗普会见以色列新总理艾森科特 称将结束对以援助",
+          "summary": "当地时间2026年12月22日，美国佛罗里达州棕榈滩，以色列总理加迪·艾森科特与美国总统唐纳德·特朗普在海湖庄园会面并握手。图：SAUL LOEB/视觉中国 【财新网】 据新华社报道，当地时间2026年12月22日，美国总统特朗普在佛罗里达州海湖庄园会见以色列新任总理艾森科特，这是艾森科特就任以总理后两人首次面对面会晤。特朗普在会见后对媒体说，目前没有立即针对伊朗采取新军事行动的计划。 特朗普说，",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://photos.caixin.com/2026-12-23/102518358.html",
+          "published": "Wed, 23 Dec 2026 12:44:40 GMT"
+        },
+        {
+          "title": "2026全球影像记忆：时代洪流中的他们",
+          "summary": "【广场上的抗议者】当地时间2026年11月5日，法国巴黎，一名抗议者手持法国国旗站在共和国广场上的雕像上，参加示威活动。当日，法国多个工会、学生组织和“黄背心”相关团体联合发起的全国性大罢工与示威游行在巴黎、里昂、马赛等多地举行。这场抗议浪潮由法国高中生与大学生抗议校园设施短缺、大学招生平台筛选机制而起，随后迅速汇合了工会与普通民众对高生活成本、贫富差距及公共服务削减的不满，演变为席卷全法的跨阶层",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://photos.caixin.com/2026-12-23/102518209.html",
+          "published": "Wed, 23 Dec 2026 08:15:40 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "重罚TikTok，欧洲能靠一支“笔”赶超中美？",
+          "summary": "【文/观察者网 张红日】 “笔比剑更强大。”12月15日，欧洲对外关系委员会（ECFR）借用这句西方格言发表文章，探讨欧洲如何运用法律工具，应对来自美国的科技压力。 两天后，欧盟委员会以“成瘾性设计”为由对TikTok开出19.1亿欧元罚单，创下《数字服务法案》（DSA）实施以来的最高罚款纪录。TikTok直指这一决定基于“政治原因而非客观证据”。 从Temu、全球速卖通到TikTok，不到一年时",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_23_913692_s.shtml",
+          "published": "Wed, 23 Dec 2026 10:09:00 GMT"
+        },
+        {
+          "title": "香港教大部分硕士生留服认证遇阻 校方提供免费重读方案",
+          "summary": "涉事硕士课程以密集式授课及混合式学习为特色，自2025年起已经不再招生 中国香港，香港教育大学。教大表示，理解相关毕业生对学历认证及未来职业发展的关注，因此提出重读的方案。图：视觉中国 【财新网】 香港高校毕业生在内地申请学历学位认证遇阻的情况陆续浮现，香港公立大学之一的教育大学（下称“教大”）一项硕士课程连续两届有部分毕业生未获认证。12月23日，教大向财新确认，已向受影响毕业生推出支持方案，包",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-23/102518302.html",
+          "published": "Wed, 23 Dec 2026 09:50:16 GMT"
+        },
+        {
+          "title": "2026全球影像记忆：时代洪流中的他们",
+          "summary": "【广场上的抗议者】当地时间2026年11月5日，法国巴黎，一名抗议者手持法国国旗站在共和国广场上的雕像上，参加示威活动。当日，法国多个工会、学生组织和“黄背心”相关团体联合发起的全国性大罢工与示威游行在巴黎、里昂、马赛等多地举行。这场抗议浪潮由法国高中生与大学生抗议校园设施短缺、大学招生平台筛选机制而起，随后迅速汇合了工会与普通民众对高生活成本、贫富差距及公共服务削减的不满，演变为席卷全法的跨阶层",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://photos.caixin.com/2026-12-23/102518209.html",
+          "published": "Wed, 23 Dec 2026 08:15:40 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "民企参与重大项目建设范围扩大 能否扭转民间投资下行？",
+          "summary": "基础设施领域新增机场、综合交通枢纽工程、新能源基地、海洋能规模化利用等；激发民间投资的活力，除了扩大准入，还需要运营可持续、权益有保障 【财新网】 长期以来，准入难是制约民间投资活力的重要因素之一。近日国家发改委等八部门联合发文，完善民营企业参与国家重大项目建设长效机制。 据国家发改委有关负责同志介绍，《关于完善民营企业参与国家重大项目建设长效机制的实施方案》（下称《实施方案》）是在深入调查研究、",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://economy.caixin.com/2026-12-23/102518388.html",
+          "published": "Wed, 23 Dec 2026 14:44:58 GMT"
+        },
+        {
+          "title": "三季度云台相机出货量同比增长150% 但IDC下调手持智能相机市场增长预期",
+          "summary": "手持智能相机的核心消费群体较为年轻，消费需求仍有进一步挖掘的空间，对高附加值产品的价格接受度也相对较高 2026年9月6日，广东省广州，影石云台相机。图：视觉中国 【财新网】 云台相机已成为全球手持智能相机市场增长最快的品类。市场研究机构IDC在  12月22日发布的报告显示，2026年第三季度，全球云台相机出货量超过360万台，同比增长超150%。 IDC将手持智能相机划分为运动相机、全景相机和",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-23/102518350.html",
+          "published": "Wed, 23 Dec 2026 11:52:43 GMT"
+        },
+        {
+          "title": "日本跟进美国 拟监督芯片转运、收紧云算力和先进技术出口",
+          "summary": "日本政府计划于2027年修订法律，纳入相关出口管制措施 【财新网】 日本跟进美国出口管制政策，拟更新出口管制法律。12月22日, 日本经济产业省（下称“日本经产省”）贸易经济安全保障局发布《中期报告》，介绍日本当前出口管制情况，并提出改革建议，要求更严格追溯先进技术交易双方的背景，限制先进芯片在日本的转运，并限制外国人使用云服务等。 《中期报告》由安全保障贸易管理小委员会（下称“小委员会”）发布，",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-23/102518339.html",
+          "published": "Wed, 23 Dec 2026 11:28:45 GMT"
+        },
+        {
+          "title": "欧盟纯电动汽车需求加速增长 11月市场份额突破三成",
+          "summary": "2026年前10个月，中国品牌在欧洲纯电动汽车市场的份额为14.2%，在插混汽车市场的份额达到30.7% 【财新网】 欧洲车市加速向电动化转型。2026年11月，纯电动车型在欧盟的销量同比上涨超六成，达到30.5万辆%；纯电车型的市场份额达到31.9%，同比提升约十个百分点。12月22日，欧洲汽车制造商协会（ACEA）披露上述数据。 当月，欧盟汽车总销量为95.6万辆，同比增长7.8%。纯电车型是",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-23/102518334.html",
+          "published": "Wed, 23 Dec 2026 11:23:37 GMT"
+        },
+        {
+          "title": "净值回撤波及中低风险理财产品 如何细化分档并完善动态评级？",
+          "summary": "同样的“中低风险”标签下，实际波动相差可达数倍，静态评级与动态风险之间存在偏离 【财新网】 王女士是在一线城市上班的工薪族，因风险承受能力低，她平时将大部分余钱买了低波动、短期限的银行理财，以现金管理类及定开式固收类产品为主。不过，即便是这样保守的配置，她11月还是亏了钱，虽然12月以来有所好转，但她最近在考虑明年将更多钱存成定期存款，“虽然牺牲了一些灵活取用的便利，但比较安心，收益也差不了多少”",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-23/102518324.html",
+          "published": "Wed, 23 Dec 2026 10:38:26 GMT"
+        },
+        {
+          "title": "日本关西经济界时隔两年访华 呼吁中日加强政府间对话",
+          "summary": "在中日政府间关系尚未出现明显转圜的情况下，日本经济界近几个月来正陆续恢复与中方的高层交流 【财新网】 日本关西经济界时隔两年再度派遣大规模代表团访华，并于12月22日结束为期三天的访问。 此次访华期间，由约80名日本经济团体及企业界人士组成的代表团先后会见了中共中央政治局委员、国务院副总理何立峰，商务部副部长鄢东以及中国人民对外友好协会会长杨万明等，就深化中日经贸合作、扩大人员往来等议题交换意见。",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-23/102518298.html",
+          "published": "Wed, 23 Dec 2026 09:17:07 GMT"
+        },
+        {
+          "title": "曾对话王健林 贵州“80后”厅官徐刘蔚被指以权谋私",
+          "summary": "徐刘蔚曾是贵州最年轻县长，因与王健林的对话引发舆情，要求万达在丹寨县所有投资的产业，利润都不带走，全部注入万达基金，由政府监管，按普惠性原则分配 资料图：徐刘蔚。图：北京日报客户端 【财新网】 官宣落马5个多月后，贵州市监局原党组成员徐刘蔚被“双开”并移送司法。12月23日，贵州纪委监委发布相关消息。 官方通报指徐刘蔚的问题包括： 身为党员领导干部和国家公职人员，丧失理想信念，背弃初心使命，对抗组",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://china.caixin.com/2026-12-23/102518282.html",
+          "published": "Wed, 23 Dec 2026 08:36:35 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "净值回撤波及中低风险理财产品 如何细化分档并完善动态评级？",
+          "summary": "同样的“中低风险”标签下，实际波动相差可达数倍，静态评级与动态风险之间存在偏离 【财新网】 王女士是在一线城市上班的工薪族，因风险承受能力低，她平时将大部分余钱买了低波动、短期限的银行理财，以现金管理类及定开式固收类产品为主。不过，即便是这样保守的配置，她11月还是亏了钱，虽然12月以来有所好转，但她最近在考虑明年将更多钱存成定期存款，“虽然牺牲了一些灵活取用的便利，但比较安心，收益也差不了多少”",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-23/102518324.html",
+          "published": "Wed, 23 Dec 2026 10:38:26 GMT"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_items": 50,
+    "total_collected": 40,
+    "sources": 4,
+    "source_list": [
+      "Hacker News",
+      "The Verge",
+      "观察者网",
+      "财新网"
+    ],
+    "domains": 5
+  }
+}
