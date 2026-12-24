@@ -1,0 +1,572 @@
+{
+  "id": "2026-12-24-05",
+  "datetime": "2026-12-24 05:14:59",
+  "date": "2026-12-24",
+  "time": "05:14",
+  "period": "凌晨",
+  "summary": "本期采集 47 篇文章，来自 8 个信息源，覆盖 7 个领域，精选 63 条摘要",
+  "domains": [
+    {
+      "name": "AI / 人工智能",
+      "summary": "",
+      "items": [
+        {
+          "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+          "summary": "祝你能找到内心当中的平和与安宁。 查看全文",
+          "importance": "medium",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121024",
+          "published": "Thu, 24 Dec 2026 11:08:02 +0800"
+        },
+        {
+          "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+          "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
+          "importance": "medium",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121384",
+          "published": "Thu, 24 Dec 2026 08:33:12 +0800"
+        },
+        {
+          "title": "A sonnet for another machine",
+          "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 214 # Comments: 191",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "published": "Thu, 24 Dec 2026 02:13:48 +0000"
+        },
+        {
+          "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+          "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. Th",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=51031812",
+          "published": "Thu, 24 Dec 2026 01:38:28 +0000"
+        },
+        {
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 186 # Comments: 58",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://devin.ai/blog/neon-vs-opus",
+          "published": "Wed, 23 Dec 2026 23:51:07 +0000"
+        },
+        {
+          "title": "Ono-Sendai Model 7",
+          "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 46 # Comments: 18",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://runbeyondreality.com/",
+          "published": "Wed, 23 Dec 2026 23:06:06 +0000"
+        },
+        {
+          "title": "Ironies of Automation [pdf] (1983)",
+          "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 64 # Comments: 6",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+          "published": "Wed, 23 Dec 2026 21:53:41 +0000"
+        },
+        {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "published": "Wed, 23 Dec 2026 22:19:38 +0000"
+        },
+        {
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "summary": "Without providing answers about whether it was Elon Musk , who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "published": "2026-12-23T16:40:44-05:00"
+        },
+        {
+          "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
+          "summary": "專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。",
+          "importance": "medium",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 00:19:24 GMT"
+        },
+        {
+          "title": "德国没有中美这样的AI成就，教育失败了？",
+          "summary": "【对话/观察者网 冯雪】 曾经国内的“问题学生”，阴差阳错，跑到德国农业小镇文理中学给“问题学生”上课。 来自四川的李茜，在这所学校里一次次“踩坑”，一次次爬出来。《翻土的人》这本书可谓她的“教学踩坑记”。 异国他乡，面对不同的教育制度和理念，喝中国墨水长大的李茜，常常被自己身上的“惯性”所震惊，也由此打开了反思的契机：为何她所在的学校，愿意采用农人看待种子的视角来培养学生？ “虽然写的是德国学校",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/liqiandeguo/2026_12_24_913105_s.shtml",
+          "published": "Thu, 24 Dec 2026 04:03:00 GMT"
+        },
+        {
+          "title": "我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费",
+          "summary": "[!--begin:htmlVideoCode--]053843839d0a4409bba0659a71a2c096,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月23日下午，第58次《中国互联网络发展状况统计报告》（以下简称《报告》）在北京发布。《报告》显示，截至2026年9月，我国网民规模达11.34亿人，互联网普及率达80.7%；生",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIKkK7t8A58aXLIQwV093p261224.shtml",
+          "published": "Thu, 24 Dec 2026 03:19:51 GMT"
+        },
+        {
+          "title": "数字家庭建设提速 便民场景落地激活万亿消费蓝海",
+          "summary": "[!--begin:htmlVideoCode--]c61bd02c6d47442094a0c21856de48f7,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 ：今年10月，住建部等部门确定深圳、青岛、宁波、合肥、东莞、金华等6个城市作为首批数字家庭场景应用试点城市。数字家庭核心是让房子更聪明、更安全舒适。“数字家庭”建设将给我们的日常生活带",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTI0WoEarTX4qzS122Uaqzc261224.shtml",
+          "published": "Thu, 24 Dec 2026 03:07:46 GMT"
+        },
+        {
+          "title": "乌拉圭宣布明年1月1日起对中国公民实施免签政策",
+          "summary": "△乌拉圭（资料图） 当地时间12月22日，乌拉圭政府发布行政决定，宣布自2027年1月1日起，对持有带电子芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。 根据声明，从乌拉圭的卡拉斯科国际机场、拉古纳-德尔绍斯国际机场、蒙得维的亚港、科洛尼亚-德尔萨克拉门托港和卡梅洛港入境、持有带电子芯片普通护照的中国公民，可免签入境停留最长90天，并可申请延长停留90天。 声明还说，该机制不适",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIO3j8F1lJJEPHKAi2LeHn261224.shtml",
+          "published": "Wed, 23 Dec 2026 22:21:27 GMT"
+        },
+        {
+          "title": "在冷亲密时代，一起重新思考爱情｜带着问题去读书",
+          "summary": "培养对世界的敏感，练习与世界深刻交往的能力，感受一种生机勃勃的生命状态，爱情绝不是唯一的方式，却是重要的方式之一 【 前记 ：在一个习惯衡量条件、计算得失的时代，我们为什么仍然需要爱情？当婚姻不再是必选项，独自生活越来越便利，AI也能提供温柔的陪伴，爱情还有什么不可替代的价值？《爱以成人》是刘擎写在冷亲密时代的爱情哲学。全书从亲密关系中的真实困惑出发，结合哲学思考、社会分析与心理学研究，重新审视我",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-24/102518479.html",
+          "published": "Thu, 24 Dec 2026 03:12:51 GMT"
+        },
+        {
+          "title": "风口散去方见真章：为什么现在值得重看合成石英砂",
+          "summary": "三年多的时间里，光伏抢砂潮下的坩埚厂、飓风过后的美国小镇、AI数据中心里的高速基板，从三个方向把同一粒砂推上了舞台 2023年春夏之交，光伏单晶坩埚的内层用砂，从上一轮周期的每吨几万元，猛涨到每吨34万至37万元。 那段时间，我去过几家单晶厂和坩埚厂进行交流。可反常的是，企业家们在饭桌上几乎不谈销售订单，最关心的是下个月还能不能买到砂。 2024年秋，受飓风“海伦妮”的影响，北卡罗来纳州斯普鲁斯派",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-24/102518478.html",
+          "published": "Thu, 24 Dec 2026 03:08:18 GMT"
+        },
+        {
+          "title": "【华尔街原声】白宫前经济顾问：美联储2027年或加息三次",
+          "summary": "AI资本支出正成为推高美国通胀的需求侧因素，AI投资对利率变化可能不太敏感",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-24/102518472.html",
+          "published": "Thu, 24 Dec 2026 02:40:30 GMT"
+        },
+        {
+          "title": "【华尔街原声】SpaceX据报明年将采购2500亿美元英伟达芯片",
+          "summary": "SpaceX已成为英伟达最大客户，预计采购金额约占英伟达明年预期销售额的三分之一",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-24/102518462.html",
+          "published": "Thu, 24 Dec 2026 02:11:59 GMT"
+        },
+        {
+          "title": "美国火线收紧AI产业链出口管制的含义",
+          "summary": "短期看，出口管制可能加大全球AI产业链的价格下行压力，并削弱AI投资对美国经济增长的拉动。中国企业获取算力的成本可能上升，但海外市场却可能出现相反的变化 美东时间12月20日凌晨，美国参议院推进2027财年《国防授权法案》的程序性表决受挫。然而不到一小时后，参议院便将其中有关AI出口管制的条款单独打包，以“一致同意”的方式通过了《2026年出口管制现代化法案》。次日下午，众议院也赶在年末休会前，以",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-24/102518440.html",
+          "published": "Thu, 24 Dec 2026 01:38:13 GMT"
+        },
+        {
+          "title": "今日开盘：沪指报3578.35点 跌幅0.01%",
+          "summary": "沪指开盘报3578.35点；深成指报10480.32点 财新网12月24日电: 沪指开盘报3578.35点，跌幅0.01%。 深成指报10480.32点，涨幅0.41%；创业板指报2238.53点，涨幅0.50%；中小板指报6670.32点，涨幅0.47%。 盘面上，计算机领涨，传媒、轻工制造、基础化工、电子、综合等板块涨幅居前，石油石化领跌，食品饮料、银行、社会服务、钢铁、房地产等走弱。 消息面",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-24/102518435.html",
+          "published": "Thu, 24 Dec 2026 01:29:53 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国际军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "A sonnet for another machine",
+          "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 214 # Comments: 191",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "published": "Thu, 24 Dec 2026 02:13:48 +0000"
+        },
+        {
+          "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+          "summary": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 16 # Comments: 6",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://nissestyrelsen.dk/en/index.html",
+          "published": "Thu, 24 Dec 2026 00:50:46 +0000"
+        },
+        {
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 335 # Comments: 183",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+          "published": "Wed, 23 Dec 2026 23:53:32 +0000"
+        },
+        {
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 186 # Comments: 58",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://devin.ai/blog/neon-vs-opus",
+          "published": "Wed, 23 Dec 2026 23:51:07 +0000"
+        },
+        {
+          "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+          "summary": "Article URL: https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/ Comments URL: https://news.ycombinator.com/item?id=51030561 Points: 23 # Comments: 0",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+          "published": "Wed, 23 Dec 2026 23:22:17 +0000"
+        },
+        {
+          "title": "I Stand with ASML",
+          "summary": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 156 # Comments: 111",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://lithowar.com/stand-with-asml/",
+          "published": "Wed, 23 Dec 2026 23:10:10 +0000"
+        },
+        {
+          "title": "Ono-Sendai Model 7",
+          "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 46 # Comments: 18",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://runbeyondreality.com/",
+          "published": "Wed, 23 Dec 2026 23:06:06 +0000"
+        },
+        {
+          "title": "The Tragedy of WebRTC",
+          "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 85 # Comments: 30",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+          "published": "Wed, 23 Dec 2026 22:12:22 +0000"
+        },
+        {
+          "title": "Ironies of Automation [pdf] (1983)",
+          "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 64 # Comments: 6",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+          "published": "Wed, 23 Dec 2026 21:53:41 +0000"
+        },
+        {
+          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+          "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 161 # Com",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+          "published": "Wed, 23 Dec 2026 21:18:15 +0000"
+        },
+        {
+          "title": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
+          "summary": "央视网消息： 12月24日，中国商务部发布《2026年美国履行世贸组织规则义务情况报告》。商务部世贸司负责人介绍了有关情况。 2023年以来，中方基于美国履行世贸组织规则义务的客观情况，连续发布美国履行世贸组织规则义务情况年度报告，表达对美国破坏多边贸易体制、实施贸易霸凌、操纵产业政策双重标准、扰乱全球产业链供应链等政策措施的关切。2025年报告发布以来，美国继续罔顾成员期待，与世贸组织规则义务背",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIPueFTHLeVkc9UmafOZfd261224.shtml",
+          "published": "Thu, 24 Dec 2026 01:31:46 GMT"
+        },
+        {
+          "title": "俄国防部宣布24日至26日特别军事行动全线临时停火",
+          "summary": "△俄罗斯国防部（资料图） 俄罗斯国防部当地时间24日凌晨通报称，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。 相关阅读 本月14日，俄罗斯国防部发布消息称，俄军联合部队集群司令部已下达指令，要求俄军在以下三个时段停止在整条交战接触线上的军事行动，并停止对乌克兰纵深地区实施打击： · 莫斯科时间2026年12月24日0时01分至26日0时01分； · 莫斯科时间",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIEeFAVkjw1oirVpjfsoWG261224.shtml",
+          "published": "Wed, 23 Dec 2026 22:21:50 GMT"
+        },
+        {
+          "title": "南非发生一起枪击事件 至少9人死亡",
+          "summary": "总台记者 获悉，当地时间12月23日，南非豪滕省兰德方丹市发生一起枪击事件，目前已造成至少9人死亡，死者身份疑为非法采矿人员。 据当地居民反映，此次枪击事件疑与当地不同非法采矿团伙争夺采矿地盘有关。目前，警方尚未正式确认遇难者身份及事件具体起因。 南非警方和国防军已在事发区域展开行动，相关调查仍在进行中。 近年来，南非豪滕省西兰德地区非法采矿活动频发，非法采矿团伙之间的暴力冲突对当地公共安全构成严",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTI2Rh4AcuJD9Cg316P8320261224.shtml",
+          "published": "Wed, 23 Dec 2026 22:06:13 GMT"
+        },
+        {
+          "title": "泽连斯基：俄军对乌克兰发动大规模袭击",
+          "summary": "△泽连斯基（资料图） 乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。 泽连斯基说，截至23日，俄军自前一天以来已发射近30枚导弹，目前又发射了新一批巡航导弹。此外，俄军还使用了140多架不同类型的无人机。 泽连斯基表示，俄军袭击目标包括能源设施",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTI5avqnZhZhiBNruhGOx8g261224.shtml",
+          "published": "Wed, 23 Dec 2026 22:03:41 GMT"
+        },
+        {
+          "title": "【市场动态】俄乌开启节日停火 持久和平仍难实现",
+          "summary": "双方还计划在新年和东正教圣诞节期间各实施一次为期48小时的停火 【彭博12月24日电】 俄罗斯和乌克兰开始为期两天的节日停火。在美国总统唐纳德·特朗普斡旋结束战争的努力未能奏效后，外界正密切关注这场短暂的停火能否得到遵守。 此次停火是截至明年1月7日计划实施的三次停火之一。此前，俄罗斯和乌克兰在美国斡旋下举行了多轮谈判，乌克兰的欧洲盟友也越来越多地参与其中。然而，尽管战事有望暂时平息，旨在达成和平",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-24/102518444.html",
+          "published": "Thu, 24 Dec 2026 01:48:06 GMT"
+        },
+        {
+          "title": "美国火线收紧AI产业链出口管制的含义",
+          "summary": "短期看，出口管制可能加大全球AI产业链的价格下行压力，并削弱AI投资对美国经济增长的拉动。中国企业获取算力的成本可能上升，但海外市场却可能出现相反的变化 美东时间12月20日凌晨，美国参议院推进2027财年《国防授权法案》的程序性表决受挫。然而不到一小时后，参议院便将其中有关AI出口管制的条款单独打包，以“一致同意”的方式通过了《2026年出口管制现代化法案》。次日下午，众议院也赶在年末休会前，以",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-24/102518440.html",
+          "published": "Thu, 24 Dec 2026 01:38:13 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "德国没有中美这样的AI成就，教育失败了？",
+          "summary": "【对话/观察者网 冯雪】 曾经国内的“问题学生”，阴差阳错，跑到德国农业小镇文理中学给“问题学生”上课。 来自四川的李茜，在这所学校里一次次“踩坑”，一次次爬出来。《翻土的人》这本书可谓她的“教学踩坑记”。 异国他乡，面对不同的教育制度和理念，喝中国墨水长大的李茜，常常被自己身上的“惯性”所震惊，也由此打开了反思的契机：为何她所在的学校，愿意采用农人看待种子的视角来培养学生？ “虽然写的是德国学校",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/liqiandeguo/2026_12_24_913105_s.shtml",
+          "published": "Thu, 24 Dec 2026 04:03:00 GMT"
+        },
+        {
+          "title": "数字家庭建设提速 便民场景落地激活万亿消费蓝海",
+          "summary": "[!--begin:htmlVideoCode--]c61bd02c6d47442094a0c21856de48f7,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 ：今年10月，住建部等部门确定深圳、青岛、宁波、合肥、东莞、金华等6个城市作为首批数字家庭场景应用试点城市。数字家庭核心是让房子更聪明、更安全舒适。“数字家庭”建设将给我们的日常生活带",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTI0WoEarTX4qzS122Uaqzc261224.shtml",
+          "published": "Thu, 24 Dec 2026 03:07:46 GMT"
+        },
+        {
+          "title": "江西万安林业服务队扎根青山实现富民兴林",
+          "summary": "在江西省万安县广袤山林间， 4支林业服务队巡山护林、上门服务、助农兴业，成为扎根基层一线、守护绿水青山、带动林农增收的一线力量。 近年来，万安县聚焦基层林业治理薄弱、服务缺位、产业滞后等痛点，通过组建片区专业化林业服务队、重构基层服务体系、下沉一线履职服务，打通林草管护、政务服务、技术帮扶、普法宣传、产业发展“最后一公里”，推动基层林草工作向主动服务、精细赋能全面转变。 万安林地面积216万亩、森",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTI9uumzIRTfgIBY9RUNgUq261224.shtml",
+          "published": "Thu, 24 Dec 2026 01:09:50 GMT"
+        },
+        {
+          "title": "新闻1+1丨CAR-T医疗服务费用纳入医保，意味着什么？",
+          "summary": "继一款CAR-T细胞治疗药品纳入医保后，12月22日国家医保局发布通知，对相关医疗服务提出收费规范，相关价格项目同步纳入医保支付范围。CAR-T细胞治疗不仅是一款药，更是一整套医疗服务，包括前期评估、患者免疫细胞采集、自体细胞回输等环节。 如今医疗服务也进医保，患者将如何获益？从创新高价药到配套医疗服务，医保改革在如何进一步推进？ 《新闻1+1》带来分析解读。 [!--begin:htmlVide",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTILGm5fWJhbU7Ah2eak3UE261224.shtml",
+          "published": "Wed, 23 Dec 2026 23:02:25 GMT"
+        },
+        {
+          "title": "面对面｜白重恩：财政货币协同化债，如何把握二级市场购债的边界",
+          "summary": "扩大债务发行化解地方风险需要政策紧密配合，清华大学经济管理学院院长白重恩接受《财新时间》专访时指出，央行应在二级市场实施购债操作，严控力度防范金融市场剧烈波动。推动 CPI 回升至 2%-3% 的合理区间改善企业与地产环境，同时依托社会保障等社会政策托底低收入群体，对冲物价修复过程中的分配影响，走出通缩困境实现多方共赢 【财新网】 以发债方式缓释地方债务，必然涉及财政与货币政策的配合。央行不能直接",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://economy.caixin.com/2026-12-24/102517800.html",
+          "published": "Thu, 24 Dec 2026 02:00:00 GMT"
+        },
+        {
+          "title": "人事观察｜西安书记一年两换57岁李九红接棒58岁蒿慧杰",
+          "summary": "西安市委即将换届，新任书记李九红曾在西安理工大学学习、工作多年，入仕后长期在陕西工作 【财新网】 西安市委书记在2026年两度调整。据陕西新闻联播消息，日前，中央批准：李九红任西安市委书记，免去蒿慧杰的西安市委书记职务。陕西省委决定：李九红任西安市委委员、常委，免去蒿慧杰西安市委常委、委员职务。 李九红此前担任陕西省委常委、政法委书记，这是他三个月内的第二次职务调整。蒿慧杰已年逾58岁，超过换届提",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://china.caixin.com/2026-12-24/102518437.html",
+          "published": "Thu, 24 Dec 2026 01:34:34 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
+          "summary": "央视网消息： 据商务部网站消息，2026年是中美关系历史性、标志性的一年。习近平主席和特朗普总统4次会晤，确立了基于尊重、公平、对等的建设性战略稳定关系新定位，为双边经贸关系发展指明方向。 在两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。 ",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIaTbvhN2otYbKYC6vnqnA261224.shtml",
+          "published": "Thu, 24 Dec 2026 05:08:38 GMT"
+        },
+        {
+          "title": "今年消费品以旧换新政策惠及超3亿人次 惠民生促转型激活市场",
+          "summary": "[!--begin:htmlVideoCode--]bfe2572f96924e27a6cc5bf645fed70f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 ：商务部消息，今年以来，消费品以旧换新政策质效大幅提升，惠及超3亿人次，持续发挥扩消费、促转型、惠民生等多重效能。 商务部数据显示，截至12月22日，2026年消费品以旧换新累计带动相",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIeEmKrQ2x5JehwiZjQmAG261224.shtml",
+          "published": "Thu, 24 Dec 2026 03:14:10 GMT"
+        },
+        {
+          "title": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
+          "summary": "央视网消息： 12月24日，中国商务部发布《2026年美国履行世贸组织规则义务情况报告》。商务部世贸司负责人介绍了有关情况。 2023年以来，中方基于美国履行世贸组织规则义务的客观情况，连续发布美国履行世贸组织规则义务情况年度报告，表达对美国破坏多边贸易体制、实施贸易霸凌、操纵产业政策双重标准、扰乱全球产业链供应链等政策措施的关切。2025年报告发布以来，美国继续罔顾成员期待，与世贸组织规则义务背",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIPueFTHLeVkc9UmafOZfd261224.shtml",
+          "published": "Thu, 24 Dec 2026 01:31:46 GMT"
+        },
+        {
+          "title": "山西新绛一化工厂爆炸造成5名工人失联、1名工人轻伤",
+          "summary": "新华社太原12月24日电 新绛县应急管理局24日通报称，12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。目前现场救援、医疗救治正在进行，事故原因正在进一步调查中。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIFSqLDBoMc4oEBDukvMPr261224.shtml",
+          "published": "Wed, 23 Dec 2026 23:23:10 GMT"
+        },
+        {
+          "title": "涉水利、交通等多领域 一系列重大工程项目迎关键节点",
+          "summary": "近日，一系列重大工程项目迎来关键节点，涉及水利、交通等多个领域。 [!--begin:htmlVideoCode--]8ae332d5a7b34955a51476fe06769acb,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 全国老旧水库改造提升建设首批项目，广东信宜市六回、六堪、梅子化三宗老旧水库改造提升工程昨天开工。这三宗老旧水库均建于上世纪五六十年",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIpMZhBdSZLBrXjqJHCLUB261224.shtml",
+          "published": "Wed, 23 Dec 2026 23:10:59 GMT"
+        },
+        {
+          "title": "山西新绛一化工厂爆炸目前至少造成2人死亡",
+          "summary": "新华社太原12月24日电 记者从山西省运城市相关部门获悉，12月23日22时10分左右，山西省运城市新绛县经济技术开发区德鑫化工有限公司发生爆炸，目前至少造成2人死亡。 这是12月24日拍摄的新绛德鑫化工有限公司爆炸救援现场。新华社记者 杨晨光 摄 这是12月24日拍摄的新绛德鑫化工有限公司爆炸救援现场。新华社记者 杨晨光 摄 这是12月24日拍摄的新绛德鑫化工有限公司爆炸救援现场。新华社发（兰立",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTINJ5I784MtJ3bwagzve94261224.shtml",
+          "published": "Wed, 23 Dec 2026 22:21:16 GMT"
+        },
+        {
+          "title": "记者手记｜中国制造和土耳其商人的生意经",
+          "summary": "数百年的贸易传统仍在延续，中国商人与土耳其商人在市场交汇中寻找新的机会。 【财新网】 在土耳其经商二十多年的陈挺从事过许多行业，从大理石到辅料、纺织都有，既开过工厂，也做过贸易。回顾这些年的经历，他发现，在土耳其做生意的中国人流动性比较大。这与当地人学习能力强、进入市场快不无关系：“土人聪明、灵活，学习能力特别强，两句话说完，就去中国进货了。” 土耳其中国华人华侨友好协商会常务副会长赵斌也有类似的",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-24/102518494.html",
+          "published": "Thu, 24 Dec 2026 04:03:23 GMT"
+        },
+        {
+          "title": "风口散去方见真章：为什么现在值得重看合成石英砂",
+          "summary": "三年多的时间里，光伏抢砂潮下的坩埚厂、飓风过后的美国小镇、AI数据中心里的高速基板，从三个方向把同一粒砂推上了舞台 2023年春夏之交，光伏单晶坩埚的内层用砂，从上一轮周期的每吨几万元，猛涨到每吨34万至37万元。 那段时间，我去过几家单晶厂和坩埚厂进行交流。可反常的是，企业家们在饭桌上几乎不谈销售订单，最关心的是下个月还能不能买到砂。 2024年秋，受飓风“海伦妮”的影响，北卡罗来纳州斯普鲁斯派",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-24/102518478.html",
+          "published": "Thu, 24 Dec 2026 03:08:18 GMT"
+        },
+        {
+          "title": "【华尔街原声】白宫前经济顾问：美联储2027年或加息三次",
+          "summary": "AI资本支出正成为推高美国通胀的需求侧因素，AI投资对利率变化可能不太敏感",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-24/102518472.html",
+          "published": "Thu, 24 Dec 2026 02:40:30 GMT"
+        },
+        {
+          "title": "从利率分歧看全球资金流向",
+          "summary": "影响国际资金流向的，不仅是央行当下加息或降息的决策，更是这些决策如何改变投资人对未来利率、汇率及金融资产报酬的预期 继美联储12月9日加息25个基点后，上周全球金融市场迎来今年最后一个“超级央行周”。欧洲央行加息25个基点，将存款利率调升至2.75%；日本央行也加息25个基点，利率达1.5%，创31年来新高；英国央行则出乎市场预期，维持4%的利率不变。尽管美、欧、日央行均再度加息，但对未来加息的态",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-24/102518461.html",
+          "published": "Thu, 24 Dec 2026 02:09:52 GMT"
+        },
+        {
+          "title": "面对面｜白重恩：财政货币协同化债，如何把握二级市场购债的边界",
+          "summary": "扩大债务发行化解地方风险需要政策紧密配合，清华大学经济管理学院院长白重恩接受《财新时间》专访时指出，央行应在二级市场实施购债操作，严控力度防范金融市场剧烈波动。推动 CPI 回升至 2%-3% 的合理区间改善企业与地产环境，同时依托社会保障等社会政策托底低收入群体，对冲物价修复过程中的分配影响，走出通缩困境实现多方共赢 【财新网】 以发债方式缓释地方债务，必然涉及财政与货币政策的配合。央行不能直接",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://economy.caixin.com/2026-12-24/102517800.html",
+          "published": "Thu, 24 Dec 2026 02:00:00 GMT"
+        },
+        {
+          "title": "【商圈】欧央行新行长德科斯：曾经叛逆的“猫头鹰派”央行人",
+          "summary": "德科斯被问及他的货币政策倾向偏“鸽”还是偏“鹰”，便答道：“拉加德曾说她两者都不是，我们都是猫头鹰。” 【财新数据专稿】 12月16日，西班牙经济学家巴勃罗·德·科斯（Pablo Luis Hernández de Cos）的欧洲中央银行行长任命正式通过。这意味着他将于2027年2月接替现任行长克里斯蒂娜·拉加德，成为欧央行成立近29年来的第五任“掌门人”。 德科斯现年55岁，是历任欧央行行长中领",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-24/102518451.html",
+          "published": "Thu, 24 Dec 2026 01:54:20 GMT"
+        },
+        {
+          "title": "香港又现跨境投资者集体维权 家办涉“假存单”陷兑付危机",
+          "summary": "产品包装成“大额存单”，享受高息稳定回报 【财新网】 “我有个问题！”一场讨论“港湾尊享”兑付的线上会议开到第8分38秒，一名参会者插话，质疑资金去向：原先说（用于兑付的）钱是拿去做抵押贷款（还贷款），照刚才的解释，钱岂不是被挪用了？主讲人随即答道：“我们不在会议上做任何公开的问答。”他请有疑问的人私信他。 据财新近日取得的一份投资者维权材料（下称《报案指引》），香港“港湾家族办公室”被认为涉嫌庞",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-24/102518447.html",
+          "published": "Thu, 24 Dec 2026 01:52:46 GMT"
+        },
+        {
+          "title": "【市场动态】策略师对日元2027年反弹前景尚无共识 美国利率走向等因素是潜在阻力",
+          "summary": "尽管日本央行三次加息，但日元兑美元在2026年仍将下跌约3%，这将是日元六年来的第五次年度下跌",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-24/102518445.html",
+          "published": "Thu, 24 Dec 2026 01:48:57 GMT"
+        },
+        {
+          "title": "【市场动态】俄乌开启节日停火 持久和平仍难实现",
+          "summary": "双方还计划在新年和东正教圣诞节期间各实施一次为期48小时的停火 【彭博12月24日电】 俄罗斯和乌克兰开始为期两天的节日停火。在美国总统唐纳德·特朗普斡旋结束战争的努力未能奏效后，外界正密切关注这场短暂的停火能否得到遵守。 此次停火是截至明年1月7日计划实施的三次停火之一。此前，俄罗斯和乌克兰在美国斡旋下举行了多轮谈判，乌克兰的欧洲盟友也越来越多地参与其中。然而，尽管战事有望暂时平息，旨在达成和平",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-24/102518444.html",
+          "published": "Thu, 24 Dec 2026 01:48:06 GMT"
+        },
+        {
+          "title": "【市场动态】美债窄幅波动 PCE通胀数据强化美联储进一步加息预期",
+          "summary": "此前公布的数据显示，剔除食品和能源的个人消费支出(PCE)价格指数同比上涨3.4%，创2023年底以来最大涨幅，高于彭博调查所得3.3%的平均预期",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-24/102518443.html",
+          "published": "Thu, 24 Dec 2026 01:47:48 GMT"
+        },
+        {
+          "title": "美国火线收紧AI产业链出口管制的含义",
+          "summary": "短期看，出口管制可能加大全球AI产业链的价格下行压力，并削弱AI投资对美国经济增长的拉动。中国企业获取算力的成本可能上升，但海外市场却可能出现相反的变化 美东时间12月20日凌晨，美国参议院推进2027财年《国防授权法案》的程序性表决受挫。然而不到一小时后，参议院便将其中有关AI出口管制的条款单独打包，以“一致同意”的方式通过了《2026年出口管制现代化法案》。次日下午，众议院也赶在年末休会前，以",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-24/102518440.html",
+          "published": "Thu, 24 Dec 2026 01:38:13 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "俄国防部宣布24日至26日特别军事行动全线临时停火",
+          "summary": "△俄罗斯国防部（资料图） 俄罗斯国防部当地时间24日凌晨通报称，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。 相关阅读 本月14日，俄罗斯国防部发布消息称，俄军联合部队集群司令部已下达指令，要求俄军在以下三个时段停止在整条交战接触线上的军事行动，并停止对乌克兰纵深地区实施打击： · 莫斯科时间2026年12月24日0时01分至26日0时01分； · 莫斯科时间",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/24/ARTIEeFAVkjw1oirVpjfsoWG261224.shtml",
+          "published": "Wed, 23 Dec 2026 22:21:50 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "在冷亲密时代，一起重新思考爱情｜带着问题去读书",
+          "summary": "培养对世界的敏感，练习与世界深刻交往的能力，感受一种生机勃勃的生命状态，爱情绝不是唯一的方式，却是重要的方式之一 【 前记 ：在一个习惯衡量条件、计算得失的时代，我们为什么仍然需要爱情？当婚姻不再是必选项，独自生活越来越便利，AI也能提供温柔的陪伴，爱情还有什么不可替代的价值？《爱以成人》是刘擎写在冷亲密时代的爱情哲学。全书从亲密关系中的真实困惑出发，结合哲学思考、社会分析与心理学研究，重新审视我",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-24/102518479.html",
+          "published": "Thu, 24 Dec 2026 03:12:51 GMT"
+        },
+        {
+          "title": "圣诞节的《胡桃夹子》：儿童想象力VS大人理性",
+          "summary": "小说是对儿童心理发展特征的绝妙写照。一味用常识和训诫修剪孩子的幻想，只会把未来修剪得干瘪乏味 美国的圣诞节是想象力的大比拼。缺乏想象力的 “土财主”在前院堆满华丽贵重、辉煌耀眼的灯饰品；有情趣的房主则大肆发挥想象力，把灯饰搞得别具匠心，散发着艺术魅力，让路人看了浮想联翩。 圣诞节期间大小舞台纷纷上演富于想象力的奇幻芭蕾舞《胡桃夹子》。这个传统的形成并不是从 1892 年俄国首演就开始，而是在 20",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-24/102518470.html",
+          "published": "Thu, 24 Dec 2026 02:29:30 GMT"
+        }
+      ]
+    },
+    {
+      "name": "哲学",
+      "summary": "",
+      "items": [
+        {
+          "title": "在冷亲密时代，一起重新思考爱情｜带着问题去读书",
+          "summary": "培养对世界的敏感，练习与世界深刻交往的能力，感受一种生机勃勃的生命状态，爱情绝不是唯一的方式，却是重要的方式之一 【 前记 ：在一个习惯衡量条件、计算得失的时代，我们为什么仍然需要爱情？当婚姻不再是必选项，独自生活越来越便利，AI也能提供温柔的陪伴，爱情还有什么不可替代的价值？《爱以成人》是刘擎写在冷亲密时代的爱情哲学。全书从亲密关系中的真实困惑出发，结合哲学思考、社会分析与心理学研究，重新审视我",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-24/102518479.html",
+          "published": "Thu, 24 Dec 2026 03:12:51 GMT"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_items": 63,
+    "total_collected": 47,
+    "sources": 8,
+    "source_list": [
+      "BBC中文",
+      "Hacker News",
+      "TechCrunch",
+      "The Verge",
+      "央视新闻",
+      "少数派",
+      "观察者网",
+      "财新网"
+    ],
+    "domains": 7
+  }
+}
