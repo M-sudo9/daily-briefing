@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-25-15",
+  "datetime": "2026-12-25 15:33:24",
+  "date": "2026-12-25",
+  "time": "15:33",
+  "period": "下午",
+  "summary": "本期采集 1 篇文章，来自 1 个信息源，覆盖 1 个领域，精选 1 条摘要",
+  "domains": [
+    {
+      "name": "AI / 人工智能",
+      "summary": "",
+      "items": [
+        {
+          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+          "summary": "A different kind of Negroni. I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "published": "2026-12-25T08:00:00-05:00"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_items": 1,
+    "total_collected": 1,
+    "sources": 1,
+    "source_list": [
+      "The Verge"
+    ],
+    "domains": 1
+  }
+}
