@@ -1,33 +1,483 @@
 {
-  "id": "2026-12-25-15",
-  "datetime": "2026-12-25 15:33:24",
-  "date": "2026-12-25",
-  "time": "15:33",
-  "period": "下午",
-  "summary": "本期采集 1 篇文章，来自 1 个信息源，覆盖 1 个领域，精选 1 条摘要",
+  "id": "2026-12-26-04",
+  "datetime": "2026-12-26 04:57:09",
+  "date": "2026-12-26",
+  "time": "04:57",
+  "period": "凌晨",
+  "summary": "本期采集 37 篇文章，来自 5 个信息源，覆盖 6 个领域，精选 53 条摘要",
   "domains": [
     {
       "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-          "summary": "A different kind of Negroni. I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the",
+          "title": "Ten years of indie hacking, killed by AI",
+          "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 5 # Comments: 0",
           "importance": "medium",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-          "published": "2026-12-25T08:00:00-05:00"
+          "source": "Hacker News",
+          "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+          "published": "Sat, 26 Dec 2026 04:40:48 +0000"
+        },
+        {
+          "title": "Hardening Neural Networks for Space",
+          "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 27 # Comments: 2",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+          "published": "Sat, 26 Dec 2026 00:19:57 +0000"
+        },
+        {
+          "title": "Evil Attractor States in LLMs",
+          "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 143 # Comments: 93",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "published": "Fri, 25 Dec 2026 23:17:07 +0000"
+        },
+        {
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "published": "Fri, 25 Dec 2026 23:25:29 +0000"
+        },
+        {
+          "title": "普京说确保经济稳定是俄政府今年最主要成绩",
+          "summary": "△普京（资料图） 俄罗斯总统普京25日在会见俄联邦政府各部门负责人时表示，今年以来，俄联邦和地方政府经受住了诸多挑战和考验，取得的最主要成绩是确保了俄经济稳定。未来俄经济增长的根基是发展国内市场、扩大国内需求。 据俄罗斯总统网站25日发布的消息，普京在会见中指出，2026年俄货币信贷政策和财政状况保持稳定，截至年底，俄联邦预算赤字预计为俄国内生产总值的2.7%，低于此前预期目标。 普京说，在各级预",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIFXAd2H5KCQG0uOLtTJa4261226.shtml",
+          "published": "Sat, 26 Dec 2026 03:28:11 GMT"
+        },
+        {
+          "title": "国家数据局：2027年将深化全国一体化数据市场建设",
+          "summary": "记者从25日举行的全国数据工作会议上了解到，2027年我国将深化全国一体化数据市场建设。 国家数据局负责人介绍： · 面向重点行业，聚焦制约数据流通利用的堵点卡点，研究形成涵盖数据产权、收益分配、安全治理等方面的细化指引； · 加快出台关于完善数据规则赋能人工智能创新发展的政策，支持合法获取的数据用于人工智能训练和推理； · 推动建立公共数据资源开发利用责任制，着力破解公共数据供不出的难题； · ",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIav3TbmQEgOYx6R3W4m3N261226.shtml",
+          "published": "Sat, 26 Dec 2026 02:52:10 GMT"
+        },
+        {
+          "title": "习声回响丨开局答卷 阔步向新 硬核智造擦亮大国名片",
+          "summary": "[!--begin:htmlVideoCode--]a5bc221c6d0f463987b4f3686445d179,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 具身智能在多领域大显身手，重型燃气轮机首次成套出口，“天宫”迎来首位外籍航天员，全球最快高铁CR450动车组完成设计定型，国产大飞机加快商用进程……“十五五”开局之年，从人工智能、量子科技等前沿领",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIVuEDntGpr7KEgpaWakMX261226.shtml",
+          "published": "Sat, 26 Dec 2026 02:42:55 GMT"
+        },
+        {
+          "title": "【周刊提前读】AI作弊动摇韩国“考试信仰”信任如何重建？",
+          "summary": "【本文系数据通用户提前专享】在一个全民信仰考试的国家，当技术发展已经危及到考试的公平性，信任如何恢复？选拔体系如何改革？ 2026年12月7日，韩国大邱，庆北女子高中一年级教室内，教师在期末考试开始前，监考老师使用金属探测器检查作弊物品。",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-26/102519150.html",
+          "published": "Sat, 26 Dec 2026 01:48:29 GMT"
+        },
+        {
+          "title": "【周刊提前读】中国科技公司调整内部架构 AI成核心驱动力",
+          "summary": "【本文系数据通用户提前专享】拆除部门墙、一把手上阵，中国科技公司年底大调组织架构 2026年11月12日，北京，百度联合创始人李彦宏在百度世界大会上发表讲话，谈人工智能对企业的深远影响。图：Andy Wong/视觉中国",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-26/102519148.html",
+          "published": "Sat, 26 Dec 2026 01:43:09 GMT"
+        },
+        {
+          "title": "【周刊提前读】科研领域AI攻城略地 人类系统科研训练如何适应？",
+          "summary": "【本文系数据通用户提前专享】数学以后，还有哪些科学研究领域会被AI“攻占”？系统的科研训练和能力是否还需要？",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-26/102519145.html",
+          "published": "Sat, 26 Dec 2026 01:37:50 GMT"
+        },
+        {
+          "title": "【周刊提前读】深度：AI威胁数学家地位，却给数学带来飞跃机遇",
+          "summary": "【本文系数据通用户提前专享】想象未来的数学和数学家",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-26/102519143.html",
+          "published": "Sat, 26 Dec 2026 01:34:55 GMT"
+        },
+        {
+          "title": "火线评论｜[回眸与展望]灵活就业内涵广 AI冲击应对难",
+          "summary": "竞争更加白热化，不确定性增加，未来如何“稳就业”？ 2026年10月21日，安徽亳州，人们在“就业夜市”专场招聘会上找寻合适岗位。当日，亳州市人力资源和社会保障局设立“就业夜市”专场招聘会，为用工企业和灵活就业人员搭建高效对接平台。图：视觉中国",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-26/102519138.html",
+          "published": "Sat, 26 Dec 2026 01:22:06 GMT"
+        },
+        {
+          "title": "三星电子、SK海力士2027年绩效奖金预计超3000亿元 人均超250万元",
+          "summary": "两家企业预计发放的绩效奖金总额较2026年增长近7.5倍 【财新网】 存储芯片厂商盈利大幅增长，员工绩效奖金水涨船高。三星电子、SK海力士预计于2027年初发放的巨额绩效奖金已引起韩国外汇市场关注。韩国央行测算，两家企业2027年发放的税前绩效奖金合计将达到62万亿韩元（约合人民币3100亿元），为今年发放金额的8.5倍。 具体来看，韩国央行预计，三星电子（KRX：005930）半导体部门2027",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-26/102519122.html",
+          "published": "Sat, 26 Dec 2026 00:23:15 GMT"
+        },
+        {
+          "title": "中国移动成立智算公司 注册资本530亿元",
+          "summary": "中国移动年内已调整算力业务组织架构，设立区域性智算专业公司。 【财新网】 在连续开展百亿元级智算设备集采的同时，中国移动成立独立智算公司。工商信息显示，2026年12月，中移智算科技（北京）有限公司成立，注册资本达530亿元，由中国移动通信集团有限公司全资持股。 中移智算的经营范围涉及人工智能基础资源与技术平台、人工智能行业应用系统集成服务、人工智能公共数据平台及相关技术咨询服务等，涵盖人工智能基",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-26/102519118.html",
+          "published": "Sat, 26 Dec 2026 00:17:11 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国际军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "Ten years of indie hacking, killed by AI",
+          "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 5 # Comments: 0",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+          "published": "Sat, 26 Dec 2026 04:40:48 +0000"
+        },
+        {
+          "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+          "summary": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 13 # Comments: 0",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://mindstalk.net/vinge/vinge-sing.html",
+          "published": "Sat, 26 Dec 2026 02:23:44 +0000"
+        },
+        {
+          "title": "In-browser STM32 bare metal Arduino-like IDE",
+          "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 21 # Comments: 1",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+          "published": "Sat, 26 Dec 2026 01:53:14 +0000"
+        },
+        {
+          "title": "Thin NbP wires outperform copper in computer chips",
+          "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 31 # Comments: 24",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+          "published": "Sat, 26 Dec 2026 00:39:14 +0000"
+        },
+        {
+          "title": "Dolphin Progress Release 2612",
+          "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 86 # Comments: 16",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+          "published": "Sat, 26 Dec 2026 00:37:41 +0000"
+        },
+        {
+          "title": "Hardening Neural Networks for Space",
+          "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 27 # Comments: 2",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+          "published": "Sat, 26 Dec 2026 00:19:57 +0000"
+        },
+        {
+          "title": "Evil Attractor States in LLMs",
+          "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 143 # Comments: 93",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "published": "Fri, 25 Dec 2026 23:17:07 +0000"
+        },
+        {
+          "title": "150 Years of the Telephone",
+          "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 73 # Comments: 22",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+          "published": "Fri, 25 Dec 2026 22:34:07 +0000"
+        },
+        {
+          "title": "日本野心只是扩军？防卫省这份72页文件揭示更大图谋",
+          "summary": "（文/观察者网 郭光昊） 12月18日，日本政府公布新版“安保三文件”，巨额防卫开支、远程打击能力以及一系列新式武器装备的采购计划，再度引发外界对日本扩军动向的关注。 然而，就在外界将目光聚焦于日本未来要花多少钱、购买多少武器的时候，日本防卫省与经济产业省首次联合公布的另一份文件——长达72页的《防卫产业基础战略》，却揭示了日本政府一个更为深远、也更值得警惕的图谋。 仔细阅读这份文件后，我们发现，",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/Guoguanghao/2026_12_26_914030_s.shtml",
+          "published": "Fri, 25 Dec 2026 23:30:00 GMT"
+        },
+        {
+          "title": "巴拉圭已有至少28人死于暴雨和洪水",
+          "summary": "新华社里约热内卢12月25日电（记者周永穗　赵焱）亚松森消息：受厄尔尼诺带来的持续强降雨影响，巴拉圭已有至少28人在暴雨和洪水中死亡。巴拉圭政府25日建议南部边境城市阿尔韦迪具备条件的家庭提前撤离，以应对可能进一步加剧的洪灾。 据当地紧急行动部门官员25日公布的数字，巴拉圭已有28人因极端天气导致的自然灾害而死亡。 据巴拉圭媒体25日报道，巴拉圭国家航运与港口管理局的最新监测数据显示，当天下午，巴",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTI761iQ78gNRlDvTW9Xlnu261226.shtml",
+          "published": "Sat, 26 Dec 2026 03:34:36 GMT"
+        },
+        {
+          "title": "少年志｜追“星”少年",
+          "summary": "[!--begin:htmlVideoCode--]32a077a7230d449fad0da10bac77067f,0,1,16:9,news[!--end:htmlVideoCode--] 一颗卫星点亮少年梦想，一封回信照亮少年追“星”之路。2016年，北京市八一学校的同学们观看了自己研制的中国首颗中学生科普卫星被送上太空，也把习近平总书记“保持对知识的渴望，保持对探索的兴趣”的嘱托落实在行动",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTI30eEIaGpfLonHLt2LHJ3261226.shtml",
+          "published": "Sat, 26 Dec 2026 00:00:04 GMT"
+        },
+        {
+          "title": "美军售欧洲买单 欧内部对军援乌克兰存分歧",
+          "summary": "美国总统特朗普24日称，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约欧洲盟友承担。 [!--begin:htmlVideoCode--]8847d468e05b4b38b12506c24fb3c913,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 美国总统特朗普在回答记者提问时说，“我们正把‘爱国者’拦截弹运往欧洲，交给北约。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIeeLNwOHZJCaKKHiVF7tQ261226.shtml",
+          "published": "Fri, 25 Dec 2026 23:18:09 GMT"
+        },
+        {
+          "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
+          "summary": "当地时间25日， 总台记者 获悉，以色列国防部长利伯曼已致函总检察长加莉·巴哈拉夫-米亚拉，要求调查反对党领袖内塔尼亚胡是否在卸任总理前违法下达打击伊朗的命令。 内塔尼亚胡（资料图） 利伯曼在信中称，内塔尼亚胡于12月9日，即其担任总理的最后一个完整工作日，命令以军在三天内打击伊朗，即使没有美国支持也要行动。他认为，下令时机令人严重怀疑该决定涉及政治及其他无关因素，可能意在阻挠新政府成立或迫使新政",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIDbhQVP2vWcui08Qmw8w7261226.shtml",
+          "published": "Fri, 25 Dec 2026 23:08:31 GMT"
+        },
+        {
+          "title": "伊拉克军方查获74枚“伊斯兰国”遗留火箭弹",
+          "summary": "资料图 伊拉克国防部发言人叶海亚·拉苏尔25日发表声明说，伊军方在北部萨拉赫丁省查获一处极端组织“伊斯兰国”遗留的武器弹药库，共收缴74枚火箭弹。 声明说，伊军方根据军事情报部门提供的精确情报发现该弹药库，收缴的火箭弹每枚长3米。拉苏尔表示，伊拉克部队正继续开展搜查行动，以清除各类弹药库和战争遗留物，保护民众安全，防止其被用于恐怖袭击。 伊拉克政府2017年12月宣布打击“伊斯兰国”的行动取得胜利",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIwSvIEWd5MVeQNWBrHyQE261226.shtml",
+          "published": "Fri, 25 Dec 2026 22:08:04 GMT"
+        },
+        {
+          "title": "ICRC：缅甸战火仍在广泛蔓延 人道主义代价令人忧虑",
+          "summary": "穆勒说，“从我们的视角来看，暴力冲突以及平民难以获得医疗服务、基本生活服务、清洁用水、合适住所的状况仍然持续存在” 【财新网】 “自2021年2月以来，我们观察到敌对行动在缅甸境内迅速蔓延，波及了全国各地的多个群体，且冲突强度也在不断升级。”红十字国际委员会（ICRC）缅甸代表处副主任米丽娅姆·穆勒（Mirjam Lea Mueller）近日在北京接受财新采访时表示，“从我们的角度看，由此带来的人",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-26/102519238.html",
+          "published": "Sat, 26 Dec 2026 04:10:49 GMT"
+        },
+        {
+          "title": "【周刊提前读】土耳其地缘变幻 中企投资寻求“中间通道”",
+          "summary": "【本文系数据通用户提前专享】地处东西方要道的土耳其在欧盟之外寻求多面结盟，但经济和地缘政治课题难解 12月5日至6日，第二届帕兰多肯经济论坛在土耳其东部滑雪胜地埃尔祖鲁姆举行，来自60多个国家的近2000名政商界人士、国际机构代表及学者等参会。土耳其总统埃尔多安以视频形式致辞。图：论坛主办方提供",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-26/102519155.html",
+          "published": "Sat, 26 Dec 2026 01:57:19 GMT"
+        },
+        {
+          "title": "财新闻｜足协公示“青少年励志计划”拟补贴球员30人名单：徐彬、王博豪、万项在列",
+          "summary": "以军称在加沙地带中部打死3名哈马斯成员；2026年1—11月全国吸收外资6616.3亿元人民币；会所老板涉7亿刑案潜逃国外，此前生活奢靡买两套千万豪宅，配私人医院、3个司机、2个阿姨；涉案财务主管4套房和千万劳斯莱斯被查封 以军称在加沙地带中部打死3名哈马斯成员 以色列国防军与国家安全总局（辛贝特）25日发表联合声明称，过去几天，以军在加沙地带中部实施多次空袭，打死3名巴勒斯坦伊斯兰抵抗运动（哈马",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-26/102519129.html",
+          "published": "Sat, 26 Dec 2026 00:30:50 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "日本野心只是扩军？防卫省这份72页文件揭示更大图谋",
+          "summary": "（文/观察者网 郭光昊） 12月18日，日本政府公布新版“安保三文件”，巨额防卫开支、远程打击能力以及一系列新式武器装备的采购计划，再度引发外界对日本扩军动向的关注。 然而，就在外界将目光聚焦于日本未来要花多少钱、购买多少武器的时候，日本防卫省与经济产业省首次联合公布的另一份文件——长达72页的《防卫产业基础战略》，却揭示了日本政府一个更为深远、也更值得警惕的图谋。 仔细阅读这份文件后，我们发现，",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/Guoguanghao/2026_12_26_914030_s.shtml",
+          "published": "Fri, 25 Dec 2026 23:30:00 GMT"
+        },
+        {
+          "title": "护航群众“供暖季+元旦+春节”温暖过冬 相关部门部署供暖锅炉安全保障工作",
+          "summary": "[!--begin:htmlVideoCode--]d4107240065f47259ebf9058f4133757,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 记者25日了解到，市场监管总局部署供暖季以及元旦、春节前供暖锅炉安全保障和保供工作。 市场监管总局要求各地聚焦酒店、集中供暖单位、小区换热站、商业综合体等人员密集场所、经营性场所和公",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIv4ghRUIXwKlvTv4BKGBo261226.shtml",
+          "published": "Sat, 26 Dec 2026 03:57:22 GMT"
+        },
+        {
+          "title": "江苏南通：生肖羊“上新”迎新年",
+          "summary": "江苏南通：生肖羊“上新”迎新年 随着农历羊年将至，年货市场年味渐浓。江苏南通如皋市多家商场超市在显眼位置摆满生肖羊毛绒玩偶、挂件、玩具等产品，吸引不少市民驻足观赏、选购，喜迎新年的到来。 视觉中国 江苏南通：生肖羊“上新”迎新年 随着农历羊年将至，年货市场年味渐浓。江苏南通如皋市多家商场超市在显眼位置摆满生肖羊毛绒玩偶、挂件、玩具等产品，吸引不少市民驻足观赏、选购，喜迎新年的到来。 视觉中国 江苏",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://photo.cctv.com/2026/12/26/PHOAquKY4XhSGDpImCsqxVkZ261226.shtml",
+          "published": "Sat, 26 Dec 2026 03:51:03 GMT"
+        },
+        {
+          "title": "普京说确保经济稳定是俄政府今年最主要成绩",
+          "summary": "△普京（资料图） 俄罗斯总统普京25日在会见俄联邦政府各部门负责人时表示，今年以来，俄联邦和地方政府经受住了诸多挑战和考验，取得的最主要成绩是确保了俄经济稳定。未来俄经济增长的根基是发展国内市场、扩大国内需求。 据俄罗斯总统网站25日发布的消息，普京在会见中指出，2026年俄货币信贷政策和财政状况保持稳定，截至年底，俄联邦预算赤字预计为俄国内生产总值的2.7%，低于此前预期目标。 普京说，在各级预",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIFXAd2H5KCQG0uOLtTJa4261226.shtml",
+          "published": "Sat, 26 Dec 2026 03:28:11 GMT"
+        },
+        {
+          "title": "南珠高铁玉林北至岑溪东段开通运营",
+          "summary": "记者获悉，12月26日，南珠高铁玉林北至岑溪东段开通运营，容县南站、岑溪东站同步启用，广西南宁至玉林容县、梧州岑溪实现高铁直达。从南宁东站出发，到容县南站最快63分钟，到岑溪东站最快90分钟，有效促进沿线地区的人文交流与融合加速。 南珠高铁玉林北至岑溪东段是已开通南珠高铁南玉段的延伸，设计时速350公里，线路西起于广西玉林市玉林北站，向东经北流市、容县，至岑溪市岑溪东站，正线全长85.003公里，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIOA3Is4VhOwpmuaYqCFiq261226.shtml",
+          "published": "Sat, 26 Dec 2026 03:24:50 GMT"
+        },
+        {
+          "title": "财政金融“组合拳”有力有效支持经济向新向优发展 让每一分钱都花在“刀刃”上",
+          "summary": "[!--begin:htmlVideoCode--]61563c5407344b65b215c6cc21df9657,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月24日至25日，全国财政工作会议在北京召开。记者从会上了解到，2026年，我国实施更加积极的财政政策，创设并优化实施财政金融协同促内需政策，财政金融“组合拳”有力有效支持经济向",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIjym2djtx0fixSRbfCON3261226.shtml",
+          "published": "Sat, 26 Dec 2026 03:03:06 GMT"
+        },
+        {
+          "title": "国家数据局：2027年将深化全国一体化数据市场建设",
+          "summary": "记者从25日举行的全国数据工作会议上了解到，2027年我国将深化全国一体化数据市场建设。 国家数据局负责人介绍： · 面向重点行业，聚焦制约数据流通利用的堵点卡点，研究形成涵盖数据产权、收益分配、安全治理等方面的细化指引； · 加快出台关于完善数据规则赋能人工智能创新发展的政策，支持合法获取的数据用于人工智能训练和推理； · 推动建立公共数据资源开发利用责任制，着力破解公共数据供不出的难题； · ",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIav3TbmQEgOYx6R3W4m3N261226.shtml",
+          "published": "Sat, 26 Dec 2026 02:52:10 GMT"
+        },
+        {
+          "title": "美军售欧洲买单 欧内部对军援乌克兰存分歧",
+          "summary": "美国总统特朗普24日称，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约欧洲盟友承担。 [!--begin:htmlVideoCode--]8847d468e05b4b38b12506c24fb3c913,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 美国总统特朗普在回答记者提问时说，“我们正把‘爱国者’拦截弹运往欧洲，交给北约。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIeeLNwOHZJCaKKHiVF7tQ261226.shtml",
+          "published": "Fri, 25 Dec 2026 23:18:09 GMT"
+        },
+        {
+          "title": "英国新禁烟法新年生效 违者最低罚200英镑",
+          "summary": "英国新出台的禁烟法将于明年元旦生效，商家将不得向该国2009年1月1日及以后出生的人群出售烟草制品，该禁令对该群体终身适用。据英国方面24日消息，英国希望借此新法培养“无烟一代”，违者最低罚款200英镑（1英镑约合8.56元人民币），最高可罚5000英镑。 △资料图 英国议会两院今年4月审议通过《烟草与电子烟法案》，该法律将于2027年1月1日起实施，将 禁止实体或网络商家向2009年1月1日及以",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTI4N9Q2hT2xI8Cm3G7KP4n261226.shtml",
+          "published": "Fri, 25 Dec 2026 23:03:45 GMT"
+        },
+        {
+          "title": "央行出台多用途预付卡发行与受理新规 核心变化是什么？",
+          "summary": "保留很多核心规则，比如，预付卡仍分为记名和不记名两类；单张记名预付卡资金限额不超过5000元，单张不记名预付卡资金限额不超过1000元；预付卡不得具备透支功能 【财新网】 资和信商通卡、部分城市一卡通这类预付卡可以跨商户、跨行业使用，被称为多用途预付卡。这类预付卡的发行和受理一直沿用2012年的旧规则，至今已近14年。如今，新规正式出台。 2026年12月25日，央行发布《储值账户运营Ⅱ类（预付卡",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://finance.caixin.com/2026-12-26/102519244.html",
+          "published": "Sat, 26 Dec 2026 04:14:54 GMT"
+        },
+        {
+          "title": "大西洋观察｜西方政党政治左翼整合的结构性难题",
+          "summary": "右翼自身更强的整合能力以及兼容度，更容易在撕裂分化的政治格局下保持其多数性；而左翼碍于纯洁性与利益诉求的更多样性，内部妥协的难度大为增加，更容易出现分裂而被各个击破 【财新网】/火线评论 临近岁末，两则来自西方政治圈的新闻引起笔者关注。其中一则来自大西洋彼岸的美国民主党方面。 民主党全国委员会宣布在2028的大选季前将举行12场辩论，其中2027年安排5场，2028年安排7场。 前两场定于2027",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2026-12-26/102519157.html",
+          "published": "Sat, 26 Dec 2026 02:01:35 GMT"
+        },
+        {
+          "title": "【周刊提前读】土耳其地缘变幻 中企投资寻求“中间通道”",
+          "summary": "【本文系数据通用户提前专享】地处东西方要道的土耳其在欧盟之外寻求多面结盟，但经济和地缘政治课题难解 12月5日至6日，第二届帕兰多肯经济论坛在土耳其东部滑雪胜地埃尔祖鲁姆举行，来自60多个国家的近2000名政商界人士、国际机构代表及学者等参会。土耳其总统埃尔多安以视频形式致辞。图：论坛主办方提供",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-26/102519155.html",
+          "published": "Sat, 26 Dec 2026 01:57:19 GMT"
+        },
+        {
+          "title": "【周刊提前读】险企下调分红险收益率 长久期资金面临配置挑战",
+          "summary": "【本文系数据通用户提前专享】八大险企主动下调分红险收益率，长久期保险资金如何在利率频繁变化的情况下保证资产收益与安全 2026年2月4日，上海，市民关注银行摆放的保险产品。近期，在监管部门指导下，八家大型寿险公司将率先以行业自律的方式调整银保渠道业务，重点加强费用管控和产品收益率管理。",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2026-12-26/102519134.html",
+          "published": "Sat, 26 Dec 2026 00:57:31 GMT"
+        },
+        {
+          "title": "财新闻｜足协公示“青少年励志计划”拟补贴球员30人名单：徐彬、王博豪、万项在列",
+          "summary": "以军称在加沙地带中部打死3名哈马斯成员；2026年1—11月全国吸收外资6616.3亿元人民币；会所老板涉7亿刑案潜逃国外，此前生活奢靡买两套千万豪宅，配私人医院、3个司机、2个阿姨；涉案财务主管4套房和千万劳斯莱斯被查封 以军称在加沙地带中部打死3名哈马斯成员 以色列国防军与国家安全总局（辛贝特）25日发表联合声明称，过去几天，以军在加沙地带中部实施多次空袭，打死3名巴勒斯坦伊斯兰抵抗运动（哈马",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://mini.caixin.com/2026-12-26/102519129.html",
+          "published": "Sat, 26 Dec 2026 00:30:50 GMT"
+        },
+        {
+          "title": "三星电子、SK海力士2027年绩效奖金预计超3000亿元 人均超250万元",
+          "summary": "两家企业预计发放的绩效奖金总额较2026年增长近7.5倍 【财新网】 存储芯片厂商盈利大幅增长，员工绩效奖金水涨船高。三星电子、SK海力士预计于2027年初发放的巨额绩效奖金已引起韩国外汇市场关注。韩国央行测算，两家企业2027年发放的税前绩效奖金合计将达到62万亿韩元（约合人民币3100亿元），为今年发放金额的8.5倍。 具体来看，韩国央行预计，三星电子（KRX：005930）半导体部门2027",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-26/102519122.html",
+          "published": "Sat, 26 Dec 2026 00:23:15 GMT"
+        },
+        {
+          "title": "中国移动成立智算公司 注册资本530亿元",
+          "summary": "中国移动年内已调整算力业务组织架构，设立区域性智算专业公司。 【财新网】 在连续开展百亿元级智算设备集采的同时，中国移动成立独立智算公司。工商信息显示，2026年12月，中移智算科技（北京）有限公司成立，注册资本达530亿元，由中国移动通信集团有限公司全资持股。 中移智算的经营范围涉及人工智能基础资源与技术平台、人工智能行业应用系统集成服务、人工智能公共数据平台及相关技术咨询服务等，涵盖人工智能基",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-26/102519118.html",
+          "published": "Sat, 26 Dec 2026 00:17:11 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "日本野心只是扩军？防卫省这份72页文件揭示更大图谋",
+          "summary": "（文/观察者网 郭光昊） 12月18日，日本政府公布新版“安保三文件”，巨额防卫开支、远程打击能力以及一系列新式武器装备的采购计划，再度引发外界对日本扩军动向的关注。 然而，就在外界将目光聚焦于日本未来要花多少钱、购买多少武器的时候，日本防卫省与经济产业省首次联合公布的另一份文件——长达72页的《防卫产业基础战略》，却揭示了日本政府一个更为深远、也更值得警惕的图谋。 仔细阅读这份文件后，我们发现，",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/Guoguanghao/2026_12_26_914030_s.shtml",
+          "published": "Fri, 25 Dec 2026 23:30:00 GMT"
+        },
+        {
+          "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
+          "summary": "当地时间25日， 总台记者 获悉，以色列国防部长利伯曼已致函总检察长加莉·巴哈拉夫-米亚拉，要求调查反对党领袖内塔尼亚胡是否在卸任总理前违法下达打击伊朗的命令。 内塔尼亚胡（资料图） 利伯曼在信中称，内塔尼亚胡于12月9日，即其担任总理的最后一个完整工作日，命令以军在三天内打击伊朗，即使没有美国支持也要行动。他认为，下令时机令人严重怀疑该决定涉及政治及其他无关因素，可能意在阻挠新政府成立或迫使新政",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIDbhQVP2vWcui08Qmw8w7261226.shtml",
+          "published": "Fri, 25 Dec 2026 23:08:31 GMT"
+        },
+        {
+          "title": "伊拉克军方查获74枚“伊斯兰国”遗留火箭弹",
+          "summary": "资料图 伊拉克国防部发言人叶海亚·拉苏尔25日发表声明说，伊军方在北部萨拉赫丁省查获一处极端组织“伊斯兰国”遗留的武器弹药库，共收缴74枚火箭弹。 声明说，伊军方根据军事情报部门提供的精确情报发现该弹药库，收缴的火箭弹每枚长3米。拉苏尔表示，伊拉克部队正继续开展搜查行动，以清除各类弹药库和战争遗留物，保护民众安全，防止其被用于恐怖袭击。 伊拉克政府2017年12月宣布打击“伊斯兰国”的行动取得胜利",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIwSvIEWd5MVeQNWBrHyQE261226.shtml",
+          "published": "Fri, 25 Dec 2026 22:08:04 GMT"
+        }
+      ]
+    },
+    {
+      "name": "哲学",
+      "summary": "",
+      "items": [
+        {
+          "title": "流失80载 国宝终合璧 子弹库帛书《四时令》回归祖国",
+          "summary": "国家文物局今天（26日）在北京举行新闻发布会。发布会上介绍，流失美国80年的子弹库战国帛书第一卷《四时令》已于2026年11月11日安全运抵北京。至此，子弹库帛书三卷全部回归，国宝终得合璧。 “子弹库帛书”分三卷，字数超过900字，是 我国发现的首个典籍意义上的古书 ，对于中国古文字、古文献研究以及中国学术史、思想史研究都是不可忽视的源头，价值巨大、无可替代。 △子弹库帛书第一卷。 1942年，帛",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTIgcQr4AdTRo9Dlylkrsc6261226.shtml",
+          "published": "Sat, 26 Dec 2026 02:57:06 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "少年志｜追“星”少年",
+          "summary": "[!--begin:htmlVideoCode--]32a077a7230d449fad0da10bac77067f,0,1,16:9,news[!--end:htmlVideoCode--] 一颗卫星点亮少年梦想，一封回信照亮少年追“星”之路。2016年，北京市八一学校的同学们观看了自己研制的中国首颗中学生科普卫星被送上太空，也把习近平总书记“保持对知识的渴望，保持对探索的兴趣”的嘱托落实在行动",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/26/ARTI30eEIaGpfLonHLt2LHJ3261226.shtml",
+          "published": "Sat, 26 Dec 2026 00:00:04 GMT"
+        },
+        {
+          "title": "中国移动成立智算公司 注册资本530亿元",
+          "summary": "中国移动年内已调整算力业务组织架构，设立区域性智算专业公司。 【财新网】 在连续开展百亿元级智算设备集采的同时，中国移动成立独立智算公司。工商信息显示，2026年12月，中移智算科技（北京）有限公司成立，注册资本达530亿元，由中国移动通信集团有限公司全资持股。 中移智算的经营范围涉及人工智能基础资源与技术平台、人工智能行业应用系统集成服务、人工智能公共数据平台及相关技术咨询服务等，涵盖人工智能基",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://www.caixin.com/2026-12-26/102519118.html",
+          "published": "Sat, 26 Dec 2026 00:17:11 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 1,
-    "total_collected": 1,
-    "sources": 1,
+    "total_items": 53,
+    "total_collected": 37,
+    "sources": 5,
     "source_list": [
-      "The Verge"
+      "Hacker News",
+      "TechCrunch",
+      "央视新闻",
+      "观察者网",
+      "财新网"
     ],
-    "domains": 1
+    "domains": 6
   }
 }
