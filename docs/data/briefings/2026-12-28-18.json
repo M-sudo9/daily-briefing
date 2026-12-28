@@ -1,0 +1,605 @@
+{
+  "id": "2026-12-28-18",
+  "datetime": "2026-12-28 18:42:04",
+  "date": "2026-12-28",
+  "time": "18:42",
+  "period": "晚间",
+  "summary": "本期采集 54 篇文章，来自 7 个信息源，覆盖 6 个领域，精选 68 条摘要",
+  "domains": [
+    {
+      "name": "AI / 人工智能",
+      "summary": "",
+      "items": [
+        {
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 12 # C",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "published": "Mon, 28 Dec 2026 18:06:20 +0000"
+        },
+        {
+          "title": "Geoffrey Hinton wants open weights banned",
+          "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 48 # Comments: 77",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "published": "Mon, 28 Dec 2026 16:47:41 +0000"
+        },
+        {
+          "title": "SomebodyGPT – Humans Replace AI",
+          "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 337 # Comments: 155",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://somebodygpt.com/",
+          "published": "Mon, 28 Dec 2026 12:39:41 +0000"
+        },
+        {
+          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+          "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 310 # Comments: 90",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+          "published": "Mon, 28 Dec 2026 11:09:37 +0000"
+        },
+        {
+          "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, alon",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+          "published": "Mon, 28 Dec 2026 16:00:00 +0000"
+        },
+        {
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+          "summary": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for cons",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "published": "2026-12-28T12:16:06-05:00"
+        },
+        {
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "summary": "Nature , BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer N",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "published": "2026-12-28T10:46:39-05:00"
+        },
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on ",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "published": "2026-12-28T10:13:10-05:00"
+        },
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come ",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "published": "2026-12-28T08:00:00-05:00"
+        },
+        {
+          "title": "The year AI broke our faith in the written world",
+          "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whos",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "published": "2026-12-28T07:30:00-05:00"
+        },
+        {
+          "title": "The Pixel Tag is almost the best Android tracker around",
+          "summary": "The Pixel Tag is pretty, sleek, and only available in gray. Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub , until April 2024 - three years a",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "published": "2026-12-28T07:00:00-05:00"
+        },
+        {
+          "title": "The AI race to where?",
+          "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending ex",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "published": "2026-12-28T07:00:00-05:00"
+        },
+        {
+          "title": "焦点访谈｜从实验室到生产线 中国科技创新跑出加速度",
+          "summary": "[!--begin:htmlVideoCode--]54a464344910410c8aeb2764d6a1a74c,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （焦点访谈）：今年是“十五五”开局的第一年。从12月28日起，《焦点访谈》将推出年终系列节目《势起 2026》。开局谋新，科技争先。大幕拉开，中国科技创新踏上新的攻坚征程。从基础研究厚",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIfqcgvCEZhkH5l1EGUCiQ261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:14:27 GMT"
+        },
+        {
+          "title": "安徽创新发展四记",
+          "summary": "43天！ 设备进厂到试产，安徽斯拜科生物科技有限公司创纪录。 投产审批少则数月，多则大半年。这么快，凭什么？ 答案，藏在一枚“二号章”里。 这枚章属于位于安徽滁州的中新苏滁高新技术产业开发区。安徽省赋予开发区管委会省辖市经济管理权限，不出园区，就能办结项目审批、建设等事项。 小小印章，承载改革分量，传承创新精神。 就在滁州，当年凤阳县小岗村18位农民鲜红的指印，催开了中国农村改革的大幕。 新时代，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIofclU9H0RQMYGwFi5HwJ261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:12:07 GMT"
+        },
+        {
+          "title": "相向而行，读懂世界眼中的中国（望海楼）",
+          "summary": "行李箱是不少旅客的随身伙伴。岁末回望2026年，中国持续推进高水平对外开放，不断深化国际合作，中外人员往来日益密切。人潮涌动中，一只只行李箱随着旅客来往穿梭。箱中装着什么，能照见一段行程，也勾勒出世界对中国发展的关注。从三只行李箱出发，我们可以观察世界眼中的中国。 第一只行李箱，装着世界对中国发展机遇的期待。 过去，中国企业家走出国门，满世界谈生意。如今，越来越多的海外客商拖着行李箱来到中国，寻找",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIfhlxr2yTrUo043zWJmex261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:08:20 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国际军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 12 # C",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "published": "Mon, 28 Dec 2026 18:06:20 +0000"
+        },
+        {
+          "title": "File descriptors with strings attached",
+          "summary": "Article URL: https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/ Comments URL: https://news.ycombinator.com/item?id=51090522 Points: 6 # Comments: 0",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+          "published": "Mon, 28 Dec 2026 17:03:47 +0000"
+        },
+        {
+          "title": "Major breach of Ansible's official registry",
+          "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 86 # Comments: 19",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://lava.security/blog/ansible-galaxy-compromise",
+          "published": "Mon, 28 Dec 2026 17:00:54 +0000"
+        },
+        {
+          "title": "Claymation with Three.js",
+          "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 221 # Comments: 51",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/fournarin/claymation",
+          "published": "Mon, 28 Dec 2026 16:52:49 +0000"
+        },
+        {
+          "title": "Geoffrey Hinton wants open weights banned",
+          "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 48 # Comments: 77",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "published": "Mon, 28 Dec 2026 16:47:41 +0000"
+        },
+        {
+          "title": "QBasically",
+          "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 97 # Comments: 35",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.qbasically.com/",
+          "published": "Mon, 28 Dec 2026 15:40:59 +0000"
+        },
+        {
+          "title": "OpenSSH 10.7",
+          "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 373 # Comments: 89",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.openssh.org/releasenotes.html",
+          "published": "Mon, 28 Dec 2026 13:41:43 +0000"
+        },
+        {
+          "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+          "summary": "Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g Comments URL: https://news.ycombinator.com/item?id=51087392 Points: 22 # Comments: 1",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+          "published": "Mon, 28 Dec 2026 13:38:58 +0000"
+        },
+        {
+          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+          "summary": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 188 # Comments: 24",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+          "published": "Mon, 28 Dec 2026 13:07:00 +0000"
+        },
+        {
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 128 # Comments: 34",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "published": "Mon, 28 Dec 2026 12:43:26 +0000"
+        },
+        {
+          "title": "SomebodyGPT – Humans Replace AI",
+          "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 337 # Comments: 155",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://somebodygpt.com/",
+          "published": "Mon, 28 Dec 2026 12:39:41 +0000"
+        },
+        {
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1183 # Comments: 389",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "published": "Mon, 28 Dec 2026 12:36:17 +0000"
+        },
+        {
+          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+          "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 310 # Comments: 90",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+          "published": "Mon, 28 Dec 2026 11:09:37 +0000"
+        },
+        {
+          "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
+          "summary": "特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。",
+          "importance": "medium",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 14:43:16 GMT"
+        },
+        {
+          "title": "象征性赢学？美国“精准打击”古巴背后的政治算计",
+          "summary": "当地时间12月28日，美国总统特朗普宣布，美军对古巴首都哈瓦那的军事设施和港口船厂实施了“精确打击”，声称此举旨在摧毁古巴的无人机和导弹项目。 这是美国对古巴持续升级施压后的重大军事升级。就在几天前，美国媒体还在密集披露特朗普政府针对古巴的军事计划。 中国国际问题研究院拉美和加勒比研究所助理研究员章婕妤对观察者网表示，特朗普政府此时对古巴动武，既有其重塑美国在西半球霸权的战略考量，也与其国内政治处",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_28_914305_s.shtml",
+          "published": "Mon, 28 Dec 2026 13:00:00 GMT"
+        },
+        {
+          "title": "也门胡塞武装称打死政府军“巨人旅”一高级指挥官",
+          "summary": "新华社科威特城12月28日电（记者尹炣）萨那消息：也门胡塞武装军事发言人叶海亚·萨雷亚28日通过该组织控制的马西拉电视台发表声明说，也门政府军“巨人旅”高级指挥官、第四军区司令哈姆迪·舒克里·苏拜希27日被该组织打死。 萨雷亚在声明中说，苏拜希此前指挥沙特阿拉伯支持的也门政府军，试图重新打通通往也门西南部城市塔伊兹的重要补给通道。萨雷亚还称苏拜希涉嫌参与虐待胡塞武装被俘人员。 也门政府尚未就胡塞武",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTI0WeuQ2SrFGazSn4wRnEZ261229.shtml",
+          "published": "Mon, 28 Dec 2026 18:36:43 GMT"
+        },
+        {
+          "title": "德国2026年获批出口武器装备总额创新高",
+          "summary": "新华社北京12月28日电　德国经济部发布的数据显示，截至本月3日德国政府2026年已批准总额207.1亿欧元的武器装备出口，远超2024年创下的全年134亿欧元的此前最高纪录。 德新社28日报道，继左翼党议员乌尔里希·托登发起联邦议院质询后，德国政府发布上述数据。德国2025年批准了总额133亿欧元的武器装备出口。 在2026年获批的武器装备出口国中，乌克兰以总额62.3亿欧元位居第一；美国次之，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTIvnyk1lr6ggui5qmjzv2i261229.shtml",
+          "published": "Mon, 28 Dec 2026 17:32:08 GMT"
+        },
+        {
+          "title": "联合国秘书长谴责美国对古巴发动军事打击",
+          "summary": "当地时间12月28日，联合国秘书长古特雷斯在纽约联合国总部谴责美国当天早些时候对古巴发动军事打击，明确指出这一袭击违反国际法，并呼吁各方避免局势进一步升级。 古特雷斯强调，《联合国宪章》禁止对任何国家的领土完整或政治独立进行武力威胁或使用武力。当前，避免局势进一步升级至关重要。 古特雷斯呼吁各方保持最大限度的克制，避免采取进一步军事行动，并立即采取措施缓解紧张局势，尤其是考虑到不断恶化的人道主义局",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTIzMRoRUxOlt8khc0T0odj261229.shtml",
+          "published": "Mon, 28 Dec 2026 16:36:13 GMT"
+        },
+        {
+          "title": "美军公布对古军事行动细节 称正在与古巴保持密切接触",
+          "summary": "当地时间12月28日，美军参谋长联席会议主席丹·凯恩在佛罗里达州海湖庄园举行的记者会上介绍对古巴军事打击情况。 凯恩称，美军行动旨在“摧毁”古巴的无人武器能力、保护关塔那摩海军基地，并为必要时撤离美国驻古巴大使馆人员做好准备。他称， 打击于美东时间凌晨1时57分实施，4架F-35A战斗机投下小直径炸弹，美军飞机和舰船未遭射击 。美军已向关塔那摩增派防御力量，A-10攻击机和F-15E战斗机仍在上空",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTInqW7oeLZInOfShTsklnf261229.shtml",
+          "published": "Mon, 28 Dec 2026 16:32:38 GMT"
+        },
+        {
+          "title": "特朗普称不认为有必要对古巴采取更多行动",
+          "summary": "美国总统特朗普28日称，对古巴军事行动的目标已达成，不认为有必要对古巴采取更多行动。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIGrCvvWM6dNOeqt2reCvn261228.shtml",
+          "published": "Mon, 28 Dec 2026 15:07:17 GMT"
+        },
+        {
+          "title": "特朗普称可能会对古巴发动更多军事打击",
+          "summary": "当地时间28日，美国总统特朗普称，美国“可能会对古巴发动更多军事打击”。 特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。古巴外交部官员当天在社交媒体上称古巴“终将胜利”。（总台记者 马天静）",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIYDldBr7SZHYJYQk5vGm3261228.shtml",
+          "published": "Mon, 28 Dec 2026 14:53:18 GMT"
+        },
+        {
+          "title": "古巴否认与美国进行任何谈判",
+          "summary": "当地时间12月28日，古巴外交部长罗德里格斯在记者会上否认古巴在美方对古军事行动之前、期间及之后与美国方面有过接触。此前，美国总统特朗普称古巴有意与美方展开谈判。（总台记者 肖贺佳）",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIQszyeQQxbP0kKhU1FsLf261228.shtml",
+          "published": "Mon, 28 Dec 2026 14:26:10 GMT"
+        },
+        {
+          "title": "美国航空取消24个往返古巴航班",
+          "summary": "当地时间12月28日，美国航空公司确认，受美国对古巴发动军事打击及古巴空域关闭影响，当天往返美国与古巴的24个航班全部取消。美国航空是美国与古巴之间航班数量最多的航空公司。 美国联邦航空管理局（FAA）在美国对古巴发动袭击后关闭古巴空域，导致美国商业航空运输受到影响。美国航空表示，正在密切关注相关情况，并调整航班安排。（央视记者 王逢治）",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIVHZAem39wsWggEUWKj5X261228.shtml",
+          "published": "Mon, 28 Dec 2026 14:00:15 GMT"
+        },
+        {
+          "title": "外交部提醒中国公民近期暂勿前往古巴",
+          "summary": "央视网消息： 据“领事直通车”微信公众号消息，12月28日，美国对古巴发动军事打击。 外交部和中国驻古巴使馆提醒中国公民近期暂勿前往古巴，已在当地人员和机构密切关注安全形势，加强安全防范，避免接近敏感设施，做好各项应急准备。 如遇紧急情况，请及时拨打当地应急电话并联系中国驻古巴使馆寻求协助。 联系方式 古巴应急救援电话：+53  107 古巴报警电话：+53  106 古巴火警电话：+53  10",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIcgU293konysrpyiBElJi261228.shtml",
+          "published": "Mon, 28 Dec 2026 11:39:57 GMT"
+        },
+        {
+          "title": "美国对古巴发动打击 外交部：强烈谴责",
+          "summary": "央视网消息： 据外交部网站消息，12月28日，外交部发言人就美国对古巴发动打击答记者问。 问：美国总统特朗普称，美军已对古巴发动精准打击，摧毁了古巴哈瓦那港的军事设施和海军造船厂，目标是消除古巴的进攻性无人机和导弹项目。中方对此有何评论？是否有中国公民伤亡？ 答：美国再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIdXfbT1yPpdZGNrFKarA7261228.shtml",
+          "published": "Mon, 28 Dec 2026 11:36:15 GMT"
+        },
+        {
+          "title": "图集｜特朗普宣布美军对古巴实施“精确打击” 古巴国家主席称已做好反侵略准备",
+          "summary": "当地时间2026年12月28日，古巴哈瓦那遭到袭击的初期画面。美国总统特朗普称美国对古巴发动打击，哈瓦那港遭到精确打击。图：Fotogramma/ROPI via ZUMA Press/IC Photo 【财新网】 当地时间2026年12月28日凌晨，美国总统唐纳德·特朗普在社交平台“真实社交”（Truth Social）上宣布，美军及美国南方司令部已对古巴首都哈瓦那港的一处军事设施及海军造船厂发",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://photos.caixin.com/2026-12-28/102519825.html",
+          "published": "Mon, 28 Dec 2026 12:57:31 GMT"
+        },
+        {
+          "title": "古巴主席表态将避免冲突升级 特朗普称古巴事先得到袭击警告",
+          "summary": "迪亚斯-卡内尔强调，这是一次规模有限、但完全没有正当理由的袭击。美国政府所使用的借口完全是诽谤和谎言 古巴国家主席迪亚斯-卡内尔。迪亚斯-卡内尔通报说，事发地区的民众已获悉有关情况，并保持警戒。图：视觉中国 【财新网】 古巴国家主席迪亚斯-卡内尔12月28日在社交平台X上发布帖文，称美国军机对古巴革命武装力量所属企业系统的一处设施发动袭击，造成基础设施受损、一人受伤。袭击引发的小规模火灾已被古巴消",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-28/102519820.html",
+          "published": "Mon, 28 Dec 2026 11:33:02 GMT"
+        },
+        {
+          "title": "中方强烈谴责美对古巴打击 敦促美方立即停止对古军事行动和封锁制裁",
+          "summary": "中方将同国际社会一道，坚定支持古巴维护国家主权和安全 据外交部消息，外交部发言人就美国对古巴发动打击答记者问。图：外交部网站 【财新网】 据外交部消息，外交部发言人就美国对古巴发动打击答记者问，全文如下。 问：美国总统特朗普称，美军已对古巴发动精准打击，摧毁了古巴哈瓦那港的军事设施和海军造船厂，目标是消除古巴的进攻性无人机和导弹项目。中方对此有何评论？是否有中国公民伤亡？ 答：美国再次对一个主权国",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-28/102519816.html",
+          "published": "Mon, 28 Dec 2026 11:10:40 GMT"
+        },
+        {
+          "title": "韩国最高法院院长遭弹劾 全国高校掀起抗议潮",
+          "summary": "“我们不希望韩国成为这样一个国家：每逢政权更迭，宪法价值便被赋予不同的解释；每当政治冲突发生，国家机关的存续与独立性便受到威胁。”学生宣言写道 当地时间2026年12月10日，韩国首尔，大法院院长曹喜大在首尔瑞草区大法院结束对国民谈话发表后退场。图：视觉中国 【财新网】 韩国宪政史上首次针对最高法院院长的弹劾审判即将展开。与此同时，反对这场弹劾的集体行动正在韩国大学校园内迅速蔓延。 12月29日，",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-28/102519807.html",
+          "published": "Mon, 28 Dec 2026 10:57:45 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "象征性赢学？美国“精准打击”古巴背后的政治算计",
+          "summary": "当地时间12月28日，美国总统特朗普宣布，美军对古巴首都哈瓦那的军事设施和港口船厂实施了“精确打击”，声称此举旨在摧毁古巴的无人机和导弹项目。 这是美国对古巴持续升级施压后的重大军事升级。就在几天前，美国媒体还在密集披露特朗普政府针对古巴的军事计划。 中国国际问题研究院拉美和加勒比研究所助理研究员章婕妤对观察者网表示，特朗普政府此时对古巴动武，既有其重塑美国在西半球霸权的战略考量，也与其国内政治处",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_28_914305_s.shtml",
+          "published": "Mon, 28 Dec 2026 13:00:00 GMT"
+        },
+        {
+          "title": "【光明论坛】要敢于在化解矛盾中担当作为",
+          "summary": "【光明论坛】 作者：刘艳（浙江工商大学中国化时代化马克思主义研究院研究员） 日常话语里，“烫手山芋”，指那些问题矛盾丛生、利益纠葛不息，处置起来非常棘手的难题堵点。当前各地县乡换届任务基本完成，新一届领导班子陆续走上岗位，事业发展到了履新起跑的关键一程。这些久拖未决的矛盾、悬而未解的难题，也摆在新班子面前。《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》（以下简称《决定》）明确要求深入整",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIHZDnvyGAjBqoYlE5Saeo261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:00:52 GMT"
+        },
+        {
+          "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
+          "summary": "[!--begin:htmlVideoCode--]4ad3ed0ec82846d49de9968ffaee21db,6,1,9:16,newPlayer[!--end:htmlVideoCode--] 民营经济是推进中国式现代化的生力军，是高质量发展的重要基础。 日前，习近平总书记出席中央经济工作会议并发表重要讲话。会议提出“支持民营企业参与国家重大项目”“开展民营经济发展环境优化行动”，将进一",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTI2oimLDq6lGAuDwiuXc75261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:54:14 GMT"
+        },
+        {
+          "title": "【学习贯彻党的二十届五中全会精神】丰富宣讲形式 推动全会精神落地生根",
+          "summary": "[!--begin:htmlVideoCode--]58c60025ce9d409ab2075b7fb0ee7f14,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：连日来，黑龙江、浙江、广东、中国社科院在基层宣讲中用身边事例、通俗话语阐释党的二十届五中全会精神，推动全会精神落地生根。 学习贯彻党的二十届五中全会精神，黑龙江组建各级党",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIekVqImW0QoMU9aLDhhdF261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:22:24 GMT"
+        },
+        {
+          "title": "法眼｜骑手屡发交通事故造成死伤 配送站负责人是否涉罪",
+          "summary": "此类案件通常由外卖骑手在交通事故中身亡而引发。涉事站点、网点负责人因未落实安全生产管理职责等原因，被认为涉嫌重大责任事故罪 北京华让律师事务所安全生产和消防安全专业委员会主任王康认为，从预防外卖送餐过程中发生交通事故、保护人民群众生命安全的角度来说，确有将配送站负责人甚至平台有关管理人员纳入重大责任事故罪规制范围的必要，但处理此类案件，必须遵循刑法谦抑性原则，能用其他手段规制的，不必一律上升到动用",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://china.caixin.com/2026-12-28/102519855.html",
+          "published": "Mon, 28 Dec 2026 12:59:20 GMT"
+        },
+        {
+          "title": "韩国最高法院院长遭弹劾 全国高校掀起抗议潮",
+          "summary": "“我们不希望韩国成为这样一个国家：每逢政权更迭，宪法价值便被赋予不同的解释；每当政治冲突发生，国家机关的存续与独立性便受到威胁。”学生宣言写道 当地时间2026年12月10日，韩国首尔，大法院院长曹喜大在首尔瑞草区大法院结束对国民谈话发表后退场。图：视觉中国 【财新网】 韩国宪政史上首次针对最高法院院长的弹劾审判即将展开。与此同时，反对这场弹劾的集体行动正在韩国大学校园内迅速蔓延。 12月29日，",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-28/102519807.html",
+          "published": "Mon, 28 Dec 2026 10:57:45 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "德国2026年获批出口武器装备总额创新高",
+          "summary": "新华社北京12月28日电　德国经济部发布的数据显示，截至本月3日德国政府2026年已批准总额207.1亿欧元的武器装备出口，远超2024年创下的全年134亿欧元的此前最高纪录。 德新社28日报道，继左翼党议员乌尔里希·托登发起联邦议院质询后，德国政府发布上述数据。德国2025年批准了总额133亿欧元的武器装备出口。 在2026年获批的武器装备出口国中，乌克兰以总额62.3亿欧元位居第一；美国次之，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTIvnyk1lr6ggui5qmjzv2i261229.shtml",
+          "published": "Mon, 28 Dec 2026 17:32:08 GMT"
+        },
+        {
+          "title": "日本自民党“进贡”丑闻发酵 涉事议员被要求辞职",
+          "summary": "新华社北京12月28日电　日本执政党自由民主党福冈县分支机构逼迫成员“进贡”大额资金的丑闻持续发酵。据日本媒体28日报道，揭发这起丑闻的福冈县前议长吉松源昭等人当天向县议会提交决议案，要求“进贡”资金收受方、前自民党福冈县议员团干部松本国宽和原口剑生辞去议员职务。该决议案预计将在明年2月召开的福冈县议会例会上接受审议。 吉松源昭今年7月向媒体揭发自民党这起丑闻。他自述2020年6月出任县议长前，其",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTIlbBDJvfJ6qvQATcf0qdI261229.shtml",
+          "published": "Mon, 28 Dec 2026 17:05:11 GMT"
+        },
+        {
+          "title": "这一年，外媒眼中的中国",
+          "summary": "岁末回望，2026年，国际舆论场中的中国，愈加清晰立体。从年初的“成为中国人（Becoming Chinese）”到“极致中国化（Chinamaxxing）”，中国人的生活日常成为各国网友争相模仿的对象；从“中国游（China Travel）”到“中国购（China Haul）”，境外游客行李箱内容的变化折射出中国经济动能向新、结构向优的发展态势；从“访华潮”“向东看”，到多边会议上世人共睹的“中",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIXcabig1iyVpwzpQaFTMK261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:15:50 GMT"
+        },
+        {
+          "title": "安徽创新发展四记",
+          "summary": "43天！ 设备进厂到试产，安徽斯拜科生物科技有限公司创纪录。 投产审批少则数月，多则大半年。这么快，凭什么？ 答案，藏在一枚“二号章”里。 这枚章属于位于安徽滁州的中新苏滁高新技术产业开发区。安徽省赋予开发区管委会省辖市经济管理权限，不出园区，就能办结项目审批、建设等事项。 小小印章，承载改革分量，传承创新精神。 就在滁州，当年凤阳县小岗村18位农民鲜红的指印，催开了中国农村改革的大幕。 新时代，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIofclU9H0RQMYGwFi5HwJ261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:12:07 GMT"
+        },
+        {
+          "title": "澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”",
+          "summary": "新华社南宁12月28日电 澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景” 一、我们，柬埔寨王国、中华人民共和国、老挝人民民主共和国、缅甸联邦共和国、泰王国、越南社会主义共和国六国政府首脑，于2026年12月27日至29日在中国广西桂林举行澜沧江－湄公河合作（简称“澜湄合作”）第五次领导人会议，会议主题为“共启金色新十年，共绘合作新图景”。 二、自成立以来，澜湄合作",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTI3oemhhunNgoJkZUsS2u7261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:10:03 GMT"
+        },
+        {
+          "title": "相向而行，读懂世界眼中的中国（望海楼）",
+          "summary": "行李箱是不少旅客的随身伙伴。岁末回望2026年，中国持续推进高水平对外开放，不断深化国际合作，中外人员往来日益密切。人潮涌动中，一只只行李箱随着旅客来往穿梭。箱中装着什么，能照见一段行程，也勾勒出世界对中国发展的关注。从三只行李箱出发，我们可以观察世界眼中的中国。 第一只行李箱，装着世界对中国发展机遇的期待。 过去，中国企业家走出国门，满世界谈生意。如今，越来越多的海外客商拖着行李箱来到中国，寻找",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIfhlxr2yTrUo043zWJmex261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:08:20 GMT"
+        },
+        {
+          "title": "2026，世界这样好评中国",
+          "summary": "2026年，来自全球的目光，持续聚焦中国。 “China Haul”（中国购物开箱）、“科技游”掀起入境消费热潮，“duanju”风靡、中餐申遗成功绽放文化光彩，APEC“中国年”、离境退税2.0政策传递开放信号……这一年，越来越多外籍人士为中国的经济、文化和高水平对外开放，按下“好评”键。 点赞中国经贸实力—— 好评，落在账单上 “多好看，这惊艳的青色，摄像头拍不出它的美丽。”互联网上，一名英国",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIwRdK1h2neExnfyZEsboY261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:07:10 GMT"
+        },
+        {
+          "title": "接住“China Haul”入境消费流量（览胜观潮）",
+          "summary": "近日，“China Haul”（中国购物开箱）在海外社交平台持续走红，TikTok平台上该标签的视频播放量已数以亿计，入境游客纷纷晒出购物清单、分享来华购物体验，“中国游”与“中国购”双向联动效应日益凸显。 笔者认为，“China Haul”开辟了入境旅游消费选择更加多元、购物体验与生活方式体验相融、线上社交传播与线下消费联动的入境消费新蓝海。把握这一契机，持续丰富入境旅游产品供给，拓展客源市场，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIJSnUlMwPZoXCvoOeY4wK261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:04:23 GMT"
+        },
+        {
+          "title": "提升民生政策精准性有效性",
+          "summary": "民政部、财政部日前启动向特困人员、孤儿等困难群众发放一次性生活补助。补助所需资金全部由中央和省级财政承担，其中中央财政承担95%。目前，发放工作已有序完成。这一暖心举措，是落实中央经济工作会议部署的民生实事，传递出国家财力更加注重投资于人，着力保障和改善民生的重要信号。 中国式现代化，民生为大。中央经济工作会议对保障和改善民生进行了重要部署，包括兜牢基层“三保”底线、加强民生保障和促进共同富裕等。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIvBQvUxN9NSo9YT4wvk1B261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:01:53 GMT"
+        },
+        {
+          "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
+          "summary": "[!--begin:htmlVideoCode--]4ad3ed0ec82846d49de9968ffaee21db,6,1,9:16,newPlayer[!--end:htmlVideoCode--] 民营经济是推进中国式现代化的生力军，是高质量发展的重要基础。 日前，习近平总书记出席中央经济工作会议并发表重要讲话。会议提出“支持民营企业参与国家重大项目”“开展民营经济发展环境优化行动”，将进一",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTI2oimLDq6lGAuDwiuXc75261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:54:14 GMT"
+        },
+        {
+          "title": "中央广播电视总台发布2026国内十大新闻 国际十大新闻",
+          "summary": "[!--begin:htmlVideoCode--]006219a7caff4ba59db311720f5e7973,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：12月28日，中央广播电视总台发布2026国内十大新闻、国际十大新闻。 2026国内十大新闻包括： 1.党的二十届五中全会审议通过《中共中央关于持之以恒推进全面从严治党若",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIW6S3H5FEEC42j8tiqOiX261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:22:48 GMT"
+        },
+        {
+          "title": "【学习贯彻党的二十届五中全会精神】丰富宣讲形式 推动全会精神落地生根",
+          "summary": "[!--begin:htmlVideoCode--]58c60025ce9d409ab2075b7fb0ee7f14,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：连日来，黑龙江、浙江、广东、中国社科院在基层宣讲中用身边事例、通俗话语阐释党的二十届五中全会精神，推动全会精神落地生根。 学习贯彻党的二十届五中全会精神，黑龙江组建各级党",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIekVqImW0QoMU9aLDhhdF261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:22:24 GMT"
+        },
+        {
+          "title": "【我们的2026】在新的长征路上奋力创造新的辉煌",
+          "summary": "[!--begin:htmlVideoCode--]ac7e7ca45e784475aa03e386c5a9c46d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：2026年，是充满考验和挑战的一年，百年变局加速演进，国内经济处在转型发展的关键时期，稳增长、调结构、防风险、惠民生需要克服不少困难。以习近平同志为核心的党中央团结带领全",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIRPo1ECAZqYDk8Re2BKGg261228.shtml",
+          "published": "Mon, 28 Dec 2026 11:52:28 GMT"
+        },
+        {
+          "title": "四川省巴中市人大常委会原党组副书记李本勇被“双开”",
+          "summary": "央视网消息： 中央纪委国家监委网站12月28日通报， 据四川省纪委监委消息：日前，经四川省委批准，四川省纪委监委对巴中市人大常委会原党组副书记、副主任李本勇严重违纪违法问题进行了立案审查调查。 经查，李本勇理想信念丧失，纪法意识淡薄，对党不忠诚不老实，对抗组织审查；无视中央八项规定精神，违规收受礼金；违反组织原则，在接受组织谈话时不如实说明问题，违规提拔干部；以权谋私，利用职权或者职务上的影响帮助",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTITA82sTFajkBolCjTI2Hj261228.shtml",
+          "published": "Mon, 28 Dec 2026 10:59:47 GMT"
+        },
+        {
+          "title": "明年起我国将调整部分商品关税税率税目",
+          "summary": "新华社北京12月28日电（记者申铖）国务院关税税则委员会12月28日对外发布公告，2027年1月1日起调整部分商品的进口关税税率和税目。 根据公告所附《2027年关税调整方案》，2027年我国将对936项商品实施低于最惠国税率的进口暂定税率。 其中，降低燃料电池用气体扩散层等关键零部件的进口关税，助力构建以先进制造业为骨干的现代化产业体系；降低天青石、含铌铁合金等矿产资源品的进口关税，推进经济社会",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIDoEG68Y0eamuUJIYovmd261228.shtml",
+          "published": "Mon, 28 Dec 2026 10:59:09 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "2026，世界这样好评中国",
+          "summary": "2026年，来自全球的目光，持续聚焦中国。 “China Haul”（中国购物开箱）、“科技游”掀起入境消费热潮，“duanju”风靡、中餐申遗成功绽放文化光彩，APEC“中国年”、离境退税2.0政策传递开放信号……这一年，越来越多外籍人士为中国的经济、文化和高水平对外开放，按下“好评”键。 点赞中国经贸实力—— 好评，落在账单上 “多好看，这惊艳的青色，摄像头拍不出它的美丽。”互联网上，一名英国",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIwRdK1h2neExnfyZEsboY261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:07:10 GMT"
+        }
+      ]
+    },
+    {
+      "name": "哲学",
+      "summary": "",
+      "items": [
+        {
+          "title": "【学习贯彻党的二十届五中全会精神】丰富宣讲形式 推动全会精神落地生根",
+          "summary": "[!--begin:htmlVideoCode--]58c60025ce9d409ab2075b7fb0ee7f14,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：连日来，黑龙江、浙江、广东、中国社科院在基层宣讲中用身边事例、通俗话语阐释党的二十届五中全会精神，推动全会精神落地生根。 学习贯彻党的二十届五中全会精神，黑龙江组建各级党",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIekVqImW0QoMU9aLDhhdF261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:22:24 GMT"
+        },
+        {
+          "title": "韩国最高法院院长遭弹劾 全国高校掀起抗议潮",
+          "summary": "“我们不希望韩国成为这样一个国家：每逢政权更迭，宪法价值便被赋予不同的解释；每当政治冲突发生，国家机关的存续与独立性便受到威胁。”学生宣言写道 当地时间2026年12月10日，韩国首尔，大法院院长曹喜大在首尔瑞草区大法院结束对国民谈话发表后退场。图：视觉中国 【财新网】 韩国宪政史上首次针对最高法院院长的弹劾审判即将展开。与此同时，反对这场弹劾的集体行动正在韩国大学校园内迅速蔓延。 12月29日，",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-28/102519807.html",
+          "published": "Mon, 28 Dec 2026 10:57:45 GMT"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_items": 68,
+    "total_collected": 54,
+    "sources": 7,
+    "source_list": [
+      "BBC中文",
+      "Hacker News",
+      "TechCrunch",
+      "The Verge",
+      "央视新闻",
+      "观察者网",
+      "财新网"
+    ],
+    "domains": 6
+  }
+}

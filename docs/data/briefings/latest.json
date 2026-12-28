@@ -1,484 +1,134 @@
 {
-  "id": "2026-12-28-05",
-  "datetime": "2026-12-28 05:11:41",
+  "id": "2026-12-28-18",
+  "datetime": "2026-12-28 18:42:04",
   "date": "2026-12-28",
-  "time": "05:11",
-  "period": "凌晨",
-  "summary": "本期采集 64 篇文章，来自 7 个信息源，覆盖 6 个领域，精选 89 条摘要",
+  "time": "18:42",
+  "period": "晚间",
+  "summary": "本期采集 54 篇文章，来自 7 个信息源，覆盖 6 个领域，精选 68 条摘要",
   "domains": [
     {
       "name": "AI / 人工智能",
       "summary": "",
       "items": [
         {
-          "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-          "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-          "importance": "medium",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121734",
-          "published": "Mon, 28 Dec 2026 07:21:09 +0800"
-        },
-        {
-          "title": "Show HN: Multiplayer ADE for Teams Alignment",
-          "summary": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent sessi",
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 12 # C",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://chord.xerus.ai",
-          "published": "Mon, 28 Dec 2026 03:23:34 +0000"
+          "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "published": "Mon, 28 Dec 2026 18:06:20 +0000"
         },
         {
-          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 546 # Comments: 152",
+          "title": "Geoffrey Hinton wants open weights banned",
+          "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 48 # Comments: 77",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "published": "Mon, 28 Dec 2026 02:32:15 +0000"
+          "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "published": "Mon, 28 Dec 2026 16:47:41 +0000"
         },
         {
-          "title": "AI in 2050: Three obsessions and a utopia",
-          "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 76 # Comments: 44",
+          "title": "SomebodyGPT – Humans Replace AI",
+          "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 337 # Comments: 155",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-          "published": "Mon, 28 Dec 2026 00:19:36 +0000"
+          "link": "https://somebodygpt.com/",
+          "published": "Mon, 28 Dec 2026 12:39:41 +0000"
         },
         {
-          "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-          "summary": "Article URL: https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/ Comments URL: https://news.ycombinator.com/item?id=51079145 Points: 41 # Comments: 0",
+          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+          "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 310 # Comments: 90",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-          "published": "Sun, 27 Dec 2026 22:55:25 +0000"
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+          "published": "Mon, 28 Dec 2026 11:09:37 +0000"
         },
         {
-          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, alon",
           "importance": "medium",
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-          "published": "Sun, 27 Dec 2026 22:15:00 +0000"
+          "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+          "published": "Mon, 28 Dec 2026 16:00:00 +0000"
         },
         {
-          "title": "Tired of doomscrolling? Try these apps instead",
-          "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+          "summary": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for cons",
           "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-          "published": "Sun, 27 Dec 2026 22:00:00 +0000"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "published": "2026-12-28T12:16:06-05:00"
         },
         {
-          "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
-          "summary": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "summary": "Nature , BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer N",
           "importance": "medium",
-          "source": "BBC中文",
-          "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 28 Dec 2026 00:24:43 GMT"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "published": "2026-12-28T10:46:39-05:00"
         },
         {
-          "title": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
-          "summary": "使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on ",
           "importance": "medium",
-          "source": "BBC中文",
-          "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 28 Dec 2026 00:25:21 GMT"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "published": "2026-12-28T10:13:10-05:00"
         },
         {
-          "title": "人工智能法草案提请全国人大常委会会议初次审议",
-          "summary": "新华社北京12月28日电 《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。 人工智能法是我国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。 草案从人工智",
+          "title": "I’m ready to hand my inbox over to AI",
+          "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come ",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "published": "2026-12-28T08:00:00-05:00"
+        },
+        {
+          "title": "The year AI broke our faith in the written world",
+          "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whos",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "published": "2026-12-28T07:30:00-05:00"
+        },
+        {
+          "title": "The Pixel Tag is almost the best Android tracker around",
+          "summary": "The Pixel Tag is pretty, sleek, and only available in gray. Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub , until April 2024 - three years a",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "published": "2026-12-28T07:00:00-05:00"
+        },
+        {
+          "title": "The AI race to where?",
+          "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending ex",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "published": "2026-12-28T07:00:00-05:00"
+        },
+        {
+          "title": "焦点访谈｜从实验室到生产线 中国科技创新跑出加速度",
+          "summary": "[!--begin:htmlVideoCode--]54a464344910410c8aeb2764d6a1a74c,0,0,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （焦点访谈）：今年是“十五五”开局的第一年。从12月28日起，《焦点访谈》将推出年终系列节目《势起 2026》。开局谋新，科技争先。大幕拉开，中国科技创新踏上新的攻坚征程。从基础研究厚",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIHRWoQyO0oz5pe6TTRxUA261228.shtml",
-          "published": "Mon, 28 Dec 2026 04:09:13 GMT"
+          "link": "https://news.cctv.com/2026/12/28/ARTIfqcgvCEZhkH5l1EGUCiQ261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:14:27 GMT"
         },
         {
-          "title": "我国境内发现针对人工智能开发环境的木马病毒",
-          "summary": "央视网消息： 据国家计算机病毒应急处理中心消息，近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台（https://virus.cverc.org.cn）在我国境内 发现针对Windows平台人工智能开发环境的木马病毒 ，该木马病毒伪装成Windows系统服务隐藏在操作系统后台长期驻留，不仅利用本机的CPU和GPU算力恶意“挖矿”，还意图窃取用户的人工",
+          "title": "安徽创新发展四记",
+          "summary": "43天！ 设备进厂到试产，安徽斯拜科生物科技有限公司创纪录。 投产审批少则数月，多则大半年。这么快，凭什么？ 答案，藏在一枚“二号章”里。 这枚章属于位于安徽滁州的中新苏滁高新技术产业开发区。安徽省赋予开发区管委会省辖市经济管理权限，不出园区，就能办结项目审批、建设等事项。 小小印章，承载改革分量，传承创新精神。 就在滁州，当年凤阳县小岗村18位农民鲜红的指印，催开了中国农村改革的大幕。 新时代，",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIpx7gTF7pR5CJdEfAF4AV261228.shtml",
-          "published": "Mon, 28 Dec 2026 03:40:35 GMT"
+          "link": "https://news.cctv.com/2026/12/28/ARTIofclU9H0RQMYGwFi5HwJ261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:12:07 GMT"
         },
         {
-          "title": "《机动车号牌自动识别系统》国家标准发布 明年6月1日起实施",
-          "summary": "央视网消息： 据 市场监管总局消息， 近日 ，市场监管总局批准发布 《机动车号牌自动识别系统》国家标准，将自2027年6月1日起实施。 机动车号牌自动识别系统广泛应用于高速通行、道路交通管理、城市治理等方面。随着道路通行条件持续改善、新能源汽车等专用号牌启用以及“港车北上”“澳车北上”政策相继落地实施，车辆使用场景和管理需求发生新变化。为更好适应新形势新要求，市场监管总局会同交通运输部加快推进标准",
+          "title": "相向而行，读懂世界眼中的中国（望海楼）",
+          "summary": "行李箱是不少旅客的随身伙伴。岁末回望2026年，中国持续推进高水平对外开放，不断深化国际合作，中外人员往来日益密切。人潮涌动中，一只只行李箱随着旅客来往穿梭。箱中装着什么，能照见一段行程，也勾勒出世界对中国发展的关注。从三只行李箱出发，我们可以观察世界眼中的中国。 第一只行李箱，装着世界对中国发展机遇的期待。 过去，中国企业家走出国门，满世界谈生意。如今，越来越多的海外客商拖着行李箱来到中国，寻找",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIVV9H1BvqrYve5myrPi6n261228.shtml",
-          "published": "Mon, 28 Dec 2026 03:13:56 GMT"
-        },
-        {
-          "title": "智造有热度、民生有温度 2026我们这样走过",
-          "summary": "[!--begin:htmlVideoCode--]b6433f0f34824734b6c4df8e61a2cfc4,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2026年即将过去，这一年，总台央视记者王雷——“财经老王”跑了不少地方，做了150多期节目。到了年底，老王翻开采访本，聊聊今年印象深刻的几个小瞬间。 第一个瞬间，是一件没叠平整的衣",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTI2Q5kLxwznfk0veul3wrk261228.shtml",
-          "published": "Mon, 28 Dec 2026 02:41:32 GMT"
-        },
-        {
-          "title": "这所高校为师生每人每天提供1亿词元 海量词元都带来了什么？",
-          "summary": "[!--begin:htmlVideoCode--]46ba446be86244a69463d84cb65e17eb,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 近段时间，多所高校向师生发放词元，也就是Token，引发关注。中国科学技术大学在今年5月推出“词元计划”，面向全校师生开放，每人每天可获得1亿词元的免费使用额度。几个月过去，海量词元",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIFRodYmcfIoDJJj7WSWJU261228.shtml",
-          "published": "Mon, 28 Dec 2026 01:30:51 GMT"
-        },
-        {
-          "title": "少年志｜了不起的甲骨文",
-          "summary": "[!--begin:htmlVideoCode--]1aebcdebc5874fe69447c87acf110531,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 一片甲骨，镌刻数千年的文明记忆；一支接力棒，承载代代相传的文化坚守。在河南安阳，少先队员们在殷墟博物馆与最古老的汉字相遇；研究者和老师们用大数据、人工智能、广播体操，让甲骨文从展柜走到指尖、从学者",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIVVZdP5yhg1eypsxNAAgH261228.shtml",
-          "published": "Mon, 28 Dec 2026 00:00:07 GMT"
-        },
-        {
-          "title": "我将无我 不负人民",
-          "summary": "[!--begin:htmlVideoCode--]86b30b3c80774571867bdc0ec26e1e7f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 2026年是中国共产党成立105周年，中国工农红军长征胜利90周年，也是“十五五”开局之年。 这一年，习近平总书记心系改革发展、情牵百姓冷暖，足迹遍及大江南北。 在科技创新园区，他强调高水平科技自",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIGsQFqzYcOe5uS1oWfoWL261228.shtml",
-          "published": "Sun, 27 Dec 2026 22:35:04 GMT"
-        },
-        {
-          "title": "回眸2026｜中国经济“向新”生长",
-          "summary": "[!--begin:htmlVideoCode--]8650464f4b774c5590d6735e5a7ee009,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 转眼又到岁末年终。2026年，你过得怎么样？我想每个人一定有很多话想说，或酸甜苦辣，或风雨阳光。国家和社会的发展也是如此，爬坡过坎，也风景无限；顶压前行，也步履坚定，它们一起构成了2026的模样。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIT9Yp1QuKe1k11W3Tn8eB261227.shtml",
-          "published": "Sun, 27 Dec 2026 22:28:53 GMT"
-        },
-        {
-          "title": "元旦假期临近 从灯会到非遗巡游 多地提前“热场”",
-          "summary": "[!--begin:htmlVideoCode--]864232a7e6f4498f861b3c55e4b3ca04,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 随着元旦的临近，各地文旅市场逐步升温。安徽、陕西和贵州等地，推出多种精彩纷呈的游园活动，并联动周边商户，打造多元消费场景。 安徽合肥：新春灯会进入最后准备阶段 即将亮相 在安徽合肥，2027新春灯",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIJckx0eX17eK2XuqaEabx261227.shtml",
-          "published": "Sun, 27 Dec 2026 21:40:48 GMT"
-        },
-        {
-          "title": "AI企业出海谁在买单，难点何在？｜出海·专访",
-          "summary": "AI出海客户的交易规模呈倍数增长，存量客户业务扩大和新客户接入均贡献明显，但AI出海业务的基数仍小，占整体交易规模的比重仅在个位数百分比 【财新网】 “AI原生公司绝大部份是Day One Global，因为其产品本身面向全球市场。”近日，蚂蚁国际高级副总裁、Antom CEO刘正在接受财新专访时表示。 “Day One Global”，即从一开始就面向全球市场，正成为中国大模型企业的一种发展路径",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-28/102519531.html",
-          "published": "Mon, 28 Dec 2026 04:38:03 GMT"
-        },
-        {
-          "title": "最是现金流",
-          "summary": "美国以云厂商为代表的投资主体现金流转负，主要源于资本开支激增。中国以城投为代表的投资主体现金流趋弱，主要源于存量债务等压力 作为投资的主要载体，无论是美国的云厂商还是中国的城投，近期都表现出现金流趋弱甚至转负态势，并引致信用利差抬升。这是否会构成2027年宏观经济的基本特征？中美相似的现象背后成因不尽相同，但是否会对市场的风险偏好产生共同的影响？ 美国以云厂商为代表的投资主体现金流转负，主要源于资",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519515.html",
-          "published": "Mon, 28 Dec 2026 04:06:04 GMT"
-        },
-        {
-          "title": "AI资本开支，强监管与“急刹车”",
-          "summary": "2027年美国AI监管或整体趋严，重点是约束数据中心扩张，2027年影响较小，2028年延期压力上升 AI投资监管如何收紧？暂停扩围，得州影响最大 总体上，2027年美国 AI 监管或整体趋严，数据中心扩张面临的约束增多。AI 投资热潮带动用电需求上升，居民对电费上涨的不满也在积累。2016 年初至 2026 年 9 月，美国居民电价累计上涨 51.5%；2026 年 3 月，71%的居民反对在当",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519498.html",
-          "published": "Mon, 28 Dec 2026 02:24:58 GMT"
-        },
-        {
-          "title": "今日开盘：两市双双低开 沪指跌幅0.26%",
-          "summary": "沪指开盘报3548.47点，跌幅0.26%；深成指报10262.56点，跌幅0.46% 财新网12月28日电:沪指开盘报3548.47点，跌幅0.26%。 深成指报10262.56点，跌幅0.46%；创业板指报2177.17点，跌幅0.56%；中小板指报6532.90点，跌幅0.47%。 盘面上，煤炭领涨，银行、石油石化、计算机、交通运输、美容护理等板块涨幅居前，综合领跌，房地产、社会服务、电子、",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-28/102519472.html",
-          "published": "Mon, 28 Dec 2026 01:29:52 GMT"
-        },
-        {
-          "title": "【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温",
-          "summary": "扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的挑战",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-28/102519470.html",
-          "published": "Mon, 28 Dec 2026 01:27:41 GMT"
-        },
-        {
-          "title": "火线评论｜[回眸与展望] AI智能体井喷时刻 Token经济学谁主沉浮",
-          "summary": "智能体深入日常，基建狂潮初现降速，估值泡沫加剧波动，中美竞争增压全球，AI短剧和机器人潮起潮落，Token经济上演短剧式反转 【财新网】/火线评论 2026年，AI叙事堪比短剧，节奏快，反转多，爽虐参半，结局未知。 纵观全年，AI是全球几乎所有重要会议、会谈的关键议题。年初，当全球科技精英在瑞士达沃斯世界经济论坛上和各国政要共享聚光灯时，割裂感已经出现：一边，地缘政治冲突短期难见解题路径；另一边，",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519457.html",
-          "published": "Mon, 28 Dec 2026 00:58:40 GMT"
-        },
-        {
-          "title": "T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理",
-          "summary": "推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普改口称将不签署、不否决出口管制措施 当地时间12月27日，特朗普在 Truth Social 发帖改口称，他将不会签署《2026年出口管制现代化法案》，因为该法案没必要，且会严重损害美国与中国的关系。特朗普称，《2026年出口管制现代化法案》对美国农民造成的伤害，比以往提出的任何",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-28/102519448.html",
-          "published": "Mon, 28 Dec 2026 00:33:08 GMT"
-        }
-      ]
-    },
-    {
-      "name": "金融 / 投资",
-      "summary": "",
-      "items": [
-        {
-          "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-          "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-          "importance": "medium",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121734",
-          "published": "Mon, 28 Dec 2026 07:21:09 +0800"
-        },
-        {
-          "title": "累计运送旅客超3.2亿人次 数说云南高铁开通运营这十年",
-          "summary": "[!--begin:htmlVideoCode--]454bece580ed49159a0b3098c461372c,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 12月28日，云南高铁开通运营满10周年。自2016年12月28日，代表云南高铁开行的沪昆高铁、云桂铁路运营以来，云南铁路路网布局日益完善，旅客运输量质齐升，累计运送旅客超3.2亿人",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTI0RghE4YiBqcT0CRcK8zF261228.shtml",
-          "published": "Mon, 28 Dec 2026 03:52:48 GMT"
-        },
-        {
-          "title": "我国境内发现针对人工智能开发环境的木马病毒",
-          "summary": "央视网消息： 据国家计算机病毒应急处理中心消息，近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台（https://virus.cverc.org.cn）在我国境内 发现针对Windows平台人工智能开发环境的木马病毒 ，该木马病毒伪装成Windows系统服务隐藏在操作系统后台长期驻留，不仅利用本机的CPU和GPU算力恶意“挖矿”，还意图窃取用户的人工",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIpx7gTF7pR5CJdEfAF4AV261228.shtml",
-          "published": "Mon, 28 Dec 2026 03:40:35 GMT"
-        },
-        {
-          "title": "《机动车号牌自动识别系统》国家标准发布 明年6月1日起实施",
-          "summary": "央视网消息： 据 市场监管总局消息， 近日 ，市场监管总局批准发布 《机动车号牌自动识别系统》国家标准，将自2027年6月1日起实施。 机动车号牌自动识别系统广泛应用于高速通行、道路交通管理、城市治理等方面。随着道路通行条件持续改善、新能源汽车等专用号牌启用以及“港车北上”“澳车北上”政策相继落地实施，车辆使用场景和管理需求发生新变化。为更好适应新形势新要求，市场监管总局会同交通运输部加快推进标准",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIVV9H1BvqrYve5myrPi6n261228.shtml",
-          "published": "Mon, 28 Dec 2026 03:13:56 GMT"
-        },
-        {
-          "title": "新版家用清洁机器人性能测试国家标准发布",
-          "summary": "央视网消息： 据 市场监管总局消息，近日， 市场监管总局 批准发布新版《表面清洁器具 第7部分：家用和类似用途干式清洁机器人 性能测试方法》国家标准 。该标准统一家用干式清洁机器人性能评价标尺，为行业技术迭代、消费者选购产品提供技术依据。 本次修订紧密结合行业技术发展和消费需求升级，主要作出三方面优化： 一是优化测试场景，贴近真实家居使用环境。 新增清扫中大尺寸颗粒垃圾、机身移动能力、自主导航覆盖",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIZ07z5WnkbAk0dOv4KmW3261228.shtml",
-          "published": "Mon, 28 Dec 2026 03:10:05 GMT"
-        },
-        {
-          "title": "宁夏平罗县通报“烂尾楼盘活项目审批迷局”调查情况",
-          "summary": "央视网消息： 据“平罗发布”消息，近期，有网络媒体以《宁夏一烂尾楼盘活项目“审批迷局”：消防通道手续难获批》为题，报道平罗县明珠嘉园小区相关问题，引发社会关注。平罗县高度重视，立即成立联合调查组，通过现场勘验、调阅资料、询问谈话以及专家论证等多种方式，对报道反映的问题进行全面调查。现将调查情况通报如下。 一、项目基本情况 明珠嘉园项目于2010年6月开工建设，工程概算总投资1.98亿元，建设主体为",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIkcseycw2CBdwWejsacRu261228.shtml",
-          "published": "Mon, 28 Dec 2026 02:21:00 GMT"
-        },
-        {
-          "title": "前11月物流数据发布：市场运行平稳有序 发展质效稳步提升",
-          "summary": "[!--begin:htmlVideoCode--]aadbf95ca9a5428f9ec37f4b8da8fad7,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中国物流与采购联合会12月28日发布今年1—11月物流运行数据。前11个月，物流需求规模继续扩大，需求结构转换提速，新动能拉动作用进一步增强。 今年1—11月，全国社会物流总额352",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIzJ9KiRT5OujTmGRXamiE261228.shtml",
-          "published": "Mon, 28 Dec 2026 02:20:55 GMT"
-        },
-        {
-          "title": "今起往来港澳人才签注政策实施范围扩大至全国",
-          "summary": "央视网消息： 据“国家移民管理局”微信公众号消息，12月28日，中华人民共和国出入境管理局发布《中华人民共和国出入境管理局关于全面实施往来港澳人才签注政策的公告》。为便利内地与港澳间人员往来，支持港澳经济社会发展、更好融入和服务国家发展大局，助力港澳打造国际高端人才集聚高地，在前期试点基础上，中华人民共和国出入境管理局决定，自2026年12月28日起，将往来港澳人才签注政策实施范围扩大至全国。 内",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIVLp5FyzUTCSAwU3TyXoO261228.shtml",
-          "published": "Mon, 28 Dec 2026 02:12:09 GMT"
-        },
-        {
-          "title": "最高运营时速250公里 衡港高铁正式开通运营",
-          "summary": "12月28日5时51分，随着K6602次首班列车从沧州西站缓缓驶出，标志着河北衡水至沧州黄骅港的衡港高铁正式开通运营。 衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州泊头市、沧县、新华区、黄骅市，终至黄骅港站，正线全长224公里，衡港高铁通车后，最高运营时速250公里。开通运营初期，每日安排开行动车组列车最高18列，其中跨线动车组列车14列。衡水北站至沧州西",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTI8mj1MkvcQxbgVVfl2gAa261228.shtml",
-          "published": "Mon, 28 Dec 2026 01:16:15 GMT"
-        },
-        {
-          "title": "前11个月全国社会物流总额352.6万亿元 同比增长4.7%",
-          "summary": "央视网消息： 中国物流与采购联合会今天（28日）发布今年1—11月物流运行数据。 前11个月，物流需求规模继续扩大，需求结构转换提速，新动能拉动作用进一步增强。 今年1—11月， 全国社会物流总额352.6万亿元，同比增长4.7% 。其中，工业品物流总额同比增长5.2%。从结构看， 货类结构升级特征明显，增长动力继续向装备制造、高端制造等领域集聚 。1—11月，装备制造相关物流需求占全部工业品的比",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIjZ1THXaLHAUyGbnBra7O261228.shtml",
-          "published": "Mon, 28 Dec 2026 01:11:10 GMT"
-        },
-        {
-          "title": "我将无我 不负人民",
-          "summary": "[!--begin:htmlVideoCode--]86b30b3c80774571867bdc0ec26e1e7f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 2026年是中国共产党成立105周年，中国工农红军长征胜利90周年，也是“十五五”开局之年。 这一年，习近平总书记心系改革发展、情牵百姓冷暖，足迹遍及大江南北。 在科技创新园区，他强调高水平科技自",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIGsQFqzYcOe5uS1oWfoWL261228.shtml",
-          "published": "Sun, 27 Dec 2026 22:35:04 GMT"
-        },
-        {
-          "title": "塞尔维亚总统候选人萨伊契奇发表胜选讲话",
-          "summary": "△拉多米尔·萨伊契奇 当地时间12月27日晚，塞尔维亚“学生再次获胜”公民团体宣布， 该团体推举的总统候选人拉多米尔·萨伊契奇在当天举行的总统选举中获胜。 根据该团体公布的抽样计票结果，萨伊契奇获得86.6%的选票。 抽样计票结果公布后，萨伊契奇在竞选总部发表胜选讲话称，无论选民支持哪位候选人，都希望塞尔维亚拥有更加美好的未来。他将平等对待支持和未支持自己的民众，致力于改善民生，让国家发展成果惠及",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTI9Il9WHJiVKVLayXkOLlV261228.shtml",
-          "published": "Sun, 27 Dec 2026 22:29:45 GMT"
-        },
-        {
-          "title": "回眸2026｜中国经济“向新”生长",
-          "summary": "[!--begin:htmlVideoCode--]8650464f4b774c5590d6735e5a7ee009,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 转眼又到岁末年终。2026年，你过得怎么样？我想每个人一定有很多话想说，或酸甜苦辣，或风雨阳光。国家和社会的发展也是如此，爬坡过坎，也风景无限；顶压前行，也步履坚定，它们一起构成了2026的模样。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIT9Yp1QuKe1k11W3Tn8eB261227.shtml",
-          "published": "Sun, 27 Dec 2026 22:28:53 GMT"
-        },
-        {
-          "title": "一片雪花撬动万亿产业 中国“冰雪经济”正热",
-          "summary": "入冬以来， 全国多地持续打造新场景、新业态，带动冰雪旅游持续升温。 从“冰天雪地”到“金山银山”，曾经的“冷资源”正被不断盘活，成为激发冬日消费活力的“热引擎”。 01突破万亿！ 冰雪经济成我国经济新增长点 四年前，北京冬奥会成功举办，带动我国冰雪运动实现跨越式发展，冰雪经济实现快速增长，成为我国经济发展中不容忽视的新增长点。 立足冰雪经济高质量发展，今年以来，我国持续推动冰雪运动、冰雪文化、冰雪",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://jingji.cctv.com/2026/12/28/ARTIpSxF32PYANdJNyQALyEl261228.shtml",
-          "published": "Sun, 27 Dec 2026 22:21:26 GMT"
-        },
-        {
-          "title": "事关医保、税费、汽车 这些新规1月1日起实施",
-          "summary": "2027年1月1日起 一批重要法律法规将正式施行 涉及社会民生等多个领域 与你我生活息息相关 一起来了解 医保参保、报销有新变化 医疗保障法：保护参保人合法权益 《中华人民共和国医疗保障法》是我国对医疗保障出台的专门法律，自2027年1月1日起施行。 该法共7章56条，涉及 医疗保障体系、医疗保障基金、医疗保障服务、监督管理等 内容，对维护公民医疗保障合法权益、优化医保公共服务、健全多层次医疗保障",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIAhv5jc6P0Ftw1rcEzjjb261228.shtml",
-          "published": "Sun, 27 Dec 2026 22:13:27 GMT"
-        },
-        {
-          "title": "多部门研究部署，2027年要做这些事！",
-          "summary": "近期，多部门召开工作会议，深入贯彻落实中央经济工作会议决策部署，其中对2027年重点任务进行研究部署。这些要点值得关注↓ 财政部 明年财政既要持续用力更要突出提效 财政政策更加积极有效，既要持续用力，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要突出提效，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。要扩大支出规模，对经济增长形成有力支撑。合理分配新增地方政府债务限额，",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIcQHTI8WavwDAnZ3UfBlJ261228.shtml",
-          "published": "Sun, 27 Dec 2026 22:10:33 GMT"
-        },
-        {
-          "title": "元旦假期临近 从灯会到非遗巡游 多地提前“热场”",
-          "summary": "[!--begin:htmlVideoCode--]864232a7e6f4498f861b3c55e4b3ca04,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 随着元旦的临近，各地文旅市场逐步升温。安徽、陕西和贵州等地，推出多种精彩纷呈的游园活动，并联动周边商户，打造多元消费场景。 安徽合肥：新春灯会进入最后准备阶段 即将亮相 在安徽合肥，2027新春灯",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIJckx0eX17eK2XuqaEabx261227.shtml",
-          "published": "Sun, 27 Dec 2026 21:40:48 GMT"
-        },
-        {
-          "title": "AI企业出海谁在买单，难点何在？｜出海·专访",
-          "summary": "AI出海客户的交易规模呈倍数增长，存量客户业务扩大和新客户接入均贡献明显，但AI出海业务的基数仍小，占整体交易规模的比重仅在个位数百分比 【财新网】 “AI原生公司绝大部份是Day One Global，因为其产品本身面向全球市场。”近日，蚂蚁国际高级副总裁、Antom CEO刘正在接受财新专访时表示。 “Day One Global”，即从一开始就面向全球市场，正成为中国大模型企业的一种发展路径",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-28/102519531.html",
-          "published": "Mon, 28 Dec 2026 04:38:03 GMT"
-        },
-        {
-          "title": "最是现金流",
-          "summary": "美国以云厂商为代表的投资主体现金流转负，主要源于资本开支激增。中国以城投为代表的投资主体现金流趋弱，主要源于存量债务等压力 作为投资的主要载体，无论是美国的云厂商还是中国的城投，近期都表现出现金流趋弱甚至转负态势，并引致信用利差抬升。这是否会构成2027年宏观经济的基本特征？中美相似的现象背后成因不尽相同，但是否会对市场的风险偏好产生共同的影响？ 美国以云厂商为代表的投资主体现金流转负，主要源于资",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519515.html",
-          "published": "Mon, 28 Dec 2026 04:06:04 GMT"
-        },
-        {
-          "title": "从“谁来裁”到“怎么算”：全球通信专利定价的6年博弈",
-          "summary": "这或许就是这个时代的法治样貌：不是一套规则统一天下，而是几套度量衡在同一张桌子上，彼此检验，相互校正 年终岁末，案头摞起厚厚一叠裁判文书。窗外飘着雪，目光从纸页移向远处时，脑海里忽然浮现出黄公望的《九峰雪霁图轴》：画里群峰静立，各守其位，却同在一片雪色里。 这极像我持续观察的一幅图景。2026，即将过去的一年，我在财新专栏里写了几篇通信技术专利方面的文章，《专利如何定价》《应变之法》《程序即主权》",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519508.html",
-          "published": "Mon, 28 Dec 2026 02:56:15 GMT"
-        },
-        {
-          "title": "AI资本开支，强监管与“急刹车”",
-          "summary": "2027年美国AI监管或整体趋严，重点是约束数据中心扩张，2027年影响较小，2028年延期压力上升 AI投资监管如何收紧？暂停扩围，得州影响最大 总体上，2027年美国 AI 监管或整体趋严，数据中心扩张面临的约束增多。AI 投资热潮带动用电需求上升，居民对电费上涨的不满也在积累。2016 年初至 2026 年 9 月，美国居民电价累计上涨 51.5%；2026 年 3 月，71%的居民反对在当",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519498.html",
-          "published": "Mon, 28 Dec 2026 02:24:58 GMT"
-        },
-        {
-          "title": "具身智能治理的全球图景与中国实践",
-          "summary": "具身智能的规则供给应当充分考虑技术演进规律和产业发展阶段，在有效防控风险、保障合法权益的同时，增强市场信任，降低产业发展的制度性成本 一、具身智能产业发展态势与治理挑战 毋庸置疑，当下全球的具身智能产业发展明显提速。随着“视觉-语言-动作”模型、世界模型等技术的快速发展，机器人对物理世界的理解能力、自主行动能力和跨任务学习能力不断提升。例如，2026年11月，谷歌DeepMind公布了其具身智能模",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519486.html",
-          "published": "Mon, 28 Dec 2026 02:09:10 GMT"
-        },
-        {
-          "title": "票房｜贺岁档仅《复仇者联盟5》票房破亿 跨年夜预售票房超4700万元",
-          "summary": "贺岁档票房约17亿元，在近五年中，这一水平仅高于2022年同期 【财新网】 国家电影专资办数据显示，第51周（12月21日-12月27日），全国电影票房收入2.77亿元，环比下滑69%。12月16日上映的《复仇者联盟5》口碑不佳，因此未能延续热度，上周以1.96亿元蝉联周冠军，但票房占比从九成跌至不足六成，豆瓣上超22万人评价后的综合得分为5.7。 截至12月28日9时，《复仇者联盟5》中国内地累",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-28/102519475.html",
-          "published": "Mon, 28 Dec 2026 01:38:39 GMT"
-        },
-        {
-          "title": "莫雷诺冰川边的思考：发展的目的与地球的边界",
-          "summary": "南美几国和亚特兰大给出的线索虽不尽相同，却都指向发展的节奏、方式，以及成本由谁承担的问题 南美之行的最后一站，是在莫雷诺冰川、百内群峰、火地岛，还有世界尽头的乌斯怀亚之间穿梭，它们都坐落在巴塔哥尼亚这片分属阿根廷和智利的最南端广袤土地上。一路上除了观赏冰川、湖泊、孤岛、群峰、森林、荒原与野生动物的叠加的美景外，也多次目睹了人类开发活动留下的痕迹。返程在亚特兰大停留了几天，高楼与大片树林交错分布，给",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519474.html",
-          "published": "Mon, 28 Dec 2026 01:32:11 GMT"
-        },
-        {
-          "title": "今日开盘：两市双双低开 沪指跌幅0.26%",
-          "summary": "沪指开盘报3548.47点，跌幅0.26%；深成指报10262.56点，跌幅0.46% 财新网12月28日电:沪指开盘报3548.47点，跌幅0.26%。 深成指报10262.56点，跌幅0.46%；创业板指报2177.17点，跌幅0.56%；中小板指报6532.90点，跌幅0.47%。 盘面上，煤炭领涨，银行、石油石化、计算机、交通运输、美容护理等板块涨幅居前，综合领跌，房地产、社会服务、电子、",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-28/102519472.html",
-          "published": "Mon, 28 Dec 2026 01:29:52 GMT"
-        },
-        {
-          "title": "【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温",
-          "summary": "扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的挑战",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-28/102519470.html",
-          "published": "Mon, 28 Dec 2026 01:27:41 GMT"
-        },
-        {
-          "title": "【市场动态】特朗普对福克斯称美国有机会解放古巴 认为古巴无人机和导弹构成威胁",
-          "summary": "该报道展现出的特朗普立场，与他上周对记者的表态一致。当时他表示，不希望古巴军队对美国构成“任何威胁，即使是很小的威胁”",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-28/102519469.html",
-          "published": "Mon, 28 Dec 2026 01:23:44 GMT"
-        },
-        {
-          "title": "能源内参｜距黄河不到千米 兰州石化拟新建多个化工装置引争议；新央企中国特化集团领导班子公布 朱鹏任董事长",
-          "summary": "江西电力现货市场正式运行；中广核达成国内首批零碳电力证书划转意向 【财新网】 新央企中国特化集团领导班子公布 朱鹏任董事长 财新网12月27日报道，新央企中国特种化工集团有限公司（下称“中国特化集团”）核心领导层公布：中国电子科技集团有限公司（下称“中国电科”）原总经理、党组副书记朱鹏出任董事长、法定代表人；中国兵器工业集团有限公司（下称“中国兵器”）原副总经理、党组成员闫哲出任总经理、董事。工商",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-28/102519467.html",
-          "published": "Mon, 28 Dec 2026 01:23:30 GMT"
-        },
-        {
-          "title": "【市场动态】软银旗下SB Energy据悉搁置IPO 令5000亿美元数据中心项目面临考验",
-          "summary": "九个月后，该项目在融资方面出现裂痕，进展可能受到影响",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-28/102519466.html",
-          "published": "Mon, 28 Dec 2026 01:23:09 GMT"
-        },
-        {
-          "title": "火线评论｜[回眸与展望] AI智能体井喷时刻 Token经济学谁主沉浮",
-          "summary": "智能体深入日常，基建狂潮初现降速，估值泡沫加剧波动，中美竞争增压全球，AI短剧和机器人潮起潮落，Token经济上演短剧式反转 【财新网】/火线评论 2026年，AI叙事堪比短剧，节奏快，反转多，爽虐参半，结局未知。 纵观全年，AI是全球几乎所有重要会议、会谈的关键议题。年初，当全球科技精英在瑞士达沃斯世界经济论坛上和各国政要共享聚光灯时，割裂感已经出现：一边，地缘政治冲突短期难见解题路径；另一边，",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519457.html",
-          "published": "Mon, 28 Dec 2026 00:58:40 GMT"
-        },
-        {
-          "title": "火线评论|[回眸与展望] 能源出海抢窗口 关键矿产争上游",
-          "summary": "中国新能源企业的海外竞争，正在从卖产品转向建产业链 【财新网】/火线评论 中国最大动力电池企业宁德时代（ 300750.SZ / 03750.HK ）联合印度尼西亚国有矿业公司ANTAM和印尼电池公司IBC组成联合体，正在共同投资建设一个大型“资源+电池制造”的全产业链项目。2026年12月9日，该项目一期的电池工厂已经投产。 这并不是以往中国企业投资海外资源与能源类的传统操作。该项目庞大，计划覆",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519451.html",
-          "published": "Mon, 28 Dec 2026 00:44:16 GMT"
-        },
-        {
-          "title": "T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理",
-          "summary": "推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普改口称将不签署、不否决出口管制措施 当地时间12月27日，特朗普在 Truth Social 发帖改口称，他将不会签署《2026年出口管制现代化法案》，因为该法案没必要，且会严重损害美国与中国的关系。特朗普称，《2026年出口管制现代化法案》对美国农民造成的伤害，比以往提出的任何",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://www.caixin.com/2026-12-28/102519448.html",
-          "published": "Mon, 28 Dec 2026 00:33:08 GMT"
-        },
-        {
-          "title": "距黄河不到千米 兰州石化拟新建多个化工装置引争议",
-          "summary": "环评报告书称，兰州石化已走访多个与黄河岸线管控范围制定的相关部门，由于目前兰州市黄河岸线的具体管控范围尚未制定和发布，现阶段各相关部门都无法明确项目选址违反黄河岸线保护的有关规定 资料图：兰州石化公司。兰州石化位于兰州市西固区，集炼油、化工和化肥生产为一体，是中国西部地区最大的石化企业，在兰州市的工业发展中占据重要地位。图：视觉中国 【财新网】 甘肃省生态环境厅近日公示了《兰州石化公司转型升级乙烯",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://science.caixin.com/2026-12-28/102519423.html",
-          "published": "Mon, 28 Dec 2026 00:30:00 GMT"
+          "link": "https://news.cctv.com/2026/12/28/ARTIfhlxr2yTrUo043zWJmex261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:08:20 GMT"
         }
       ]
     },
@@ -487,140 +137,236 @@
       "summary": "",
       "items": [
         {
-          "title": "University of Arizona Systems Down After Cybersecurity Incident",
-          "summary": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 13 # Comments: 1",
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 12 # C",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://it.arizona.edu/incident",
-          "published": "Mon, 28 Dec 2026 03:45:35 +0000"
+          "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "published": "Mon, 28 Dec 2026 18:06:20 +0000"
         },
         {
-          "title": "Writing Leads to Thinking",
-          "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 78 # Comments: 10",
+          "title": "File descriptors with strings attached",
+          "summary": "Article URL: https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/ Comments URL: https://news.ycombinator.com/item?id=51090522 Points: 6 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-          "published": "Mon, 28 Dec 2026 02:59:06 +0000"
+          "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+          "published": "Mon, 28 Dec 2026 17:03:47 +0000"
         },
         {
-          "title": "My Little Software Factory",
-          "summary": "Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 24 # Comments: 8",
+          "title": "Major breach of Ansible's official registry",
+          "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 86 # Comments: 19",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://obryant.dev/p/little-software-factory/",
-          "published": "Mon, 28 Dec 2026 02:42:00 +0000"
+          "link": "https://lava.security/blog/ansible-galaxy-compromise",
+          "published": "Mon, 28 Dec 2026 17:00:54 +0000"
         },
         {
-          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 546 # Comments: 152",
+          "title": "Claymation with Three.js",
+          "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 221 # Comments: 51",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "published": "Mon, 28 Dec 2026 02:32:15 +0000"
+          "link": "https://github.com/fournarin/claymation",
+          "published": "Mon, 28 Dec 2026 16:52:49 +0000"
         },
         {
-          "title": "How to make atomically precise materials",
-          "summary": "Article URL: https://playground.thrice.me/mbe/ Comments URL: https://news.ycombinator.com/item?id=51080516 Points: 9 # Comments: 1",
+          "title": "Geoffrey Hinton wants open weights banned",
+          "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 48 # Comments: 77",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://playground.thrice.me/mbe/",
-          "published": "Mon, 28 Dec 2026 01:53:02 +0000"
+          "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "published": "Mon, 28 Dec 2026 16:47:41 +0000"
         },
         {
-          "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-          "summary": "Article URL: https://arxiv.org/abs/2612.32252 Comments URL: https://news.ycombinator.com/item?id=51080492 Points: 55 # Comments: 26",
+          "title": "QBasically",
+          "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 97 # Comments: 35",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://arxiv.org/abs/2612.32252",
-          "published": "Mon, 28 Dec 2026 01:49:16 +0000"
+          "link": "https://www.qbasically.com/",
+          "published": "Mon, 28 Dec 2026 15:40:59 +0000"
         },
         {
-          "title": "Ask HN: What are you building in your Christmas holidays?",
-          "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like",
+          "title": "OpenSSH 10.7",
+          "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 373 # Comments: 89",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://news.ycombinator.com/item?id=51080177",
-          "published": "Mon, 28 Dec 2026 01:14:56 +0000"
+          "link": "https://www.openssh.org/releasenotes.html",
+          "published": "Mon, 28 Dec 2026 13:41:43 +0000"
         },
         {
-          "title": "Why people don't use RSS readers",
-          "summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 65 # Comments: 32",
+          "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+          "summary": "Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g Comments URL: https://news.ycombinator.com/item?id=51087392 Points: 22 # Comments: 1",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://dynomight.net/feed-readers/",
-          "published": "Mon, 28 Dec 2026 01:08:01 +0000"
+          "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+          "published": "Mon, 28 Dec 2026 13:38:58 +0000"
         },
         {
-          "title": "M4 Max on Linux: up to 2.8× the battery life",
-          "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 295 # Comments: 144",
+          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+          "summary": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 188 # Comments: 24",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://axxzywastaken.github.io/aurora-feed/",
-          "published": "Mon, 28 Dec 2026 00:56:44 +0000"
+          "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+          "published": "Mon, 28 Dec 2026 13:07:00 +0000"
         },
         {
-          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-          "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 106 # Comments: 42",
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 128 # Comments: 34",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://status.ansible.community",
-          "published": "Mon, 28 Dec 2026 00:46:43 +0000"
+          "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "published": "Mon, 28 Dec 2026 12:43:26 +0000"
         },
         {
-          "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-          "summary": "Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?id=51079811 Points: 57 # Comments: 15",
+          "title": "SomebodyGPT – Humans Replace AI",
+          "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 337 # Comments: 155",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://echo.ls/smb1-ace/",
-          "published": "Mon, 28 Dec 2026 00:21:13 +0000"
+          "link": "https://somebodygpt.com/",
+          "published": "Mon, 28 Dec 2026 12:39:41 +0000"
         },
         {
-          "title": "AI in 2050: Three obsessions and a utopia",
-          "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 76 # Comments: 44",
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1183 # Comments: 389",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-          "published": "Mon, 28 Dec 2026 00:19:36 +0000"
+          "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "published": "Mon, 28 Dec 2026 12:36:17 +0000"
         },
         {
-          "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-          "summary": "Article URL: https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/ Comments URL: https://news.ycombinator.com/item?id=51079145 Points: 41 # Comments: 0",
+          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+          "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 310 # Comments: 90",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-          "published": "Sun, 27 Dec 2026 22:55:25 +0000"
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+          "published": "Mon, 28 Dec 2026 11:09:37 +0000"
         },
         {
-          "title": "第一观察｜总书记的2026，一瞬一帧的印记",
-          "summary": "2026，“十五五”开局起步，我们踏上强国建设、民族复兴的关键一程，心有豪迈，勇毅前行。 这一年，大事、喜事、要事纷来迭至，内政、外交、国防谋篇致远。在家国宏图铺展的征程中，在世界激荡变幻的风云里，习近平总书记运筹帷幄，步履不停。 山河为证，岁月留声。一瞬一帧，光华熠熠。 【鉴往知来】 历史常以深沉力量予人启迪。翻开2026年这本“时光相册”，格外醒目的，是在北京人民大会堂隆重集会，庆祝中国共产党",
+          "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
+          "summary": "特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。",
+          "importance": "medium",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 14:43:16 GMT"
+        },
+        {
+          "title": "象征性赢学？美国“精准打击”古巴背后的政治算计",
+          "summary": "当地时间12月28日，美国总统特朗普宣布，美军对古巴首都哈瓦那的军事设施和港口船厂实施了“精确打击”，声称此举旨在摧毁古巴的无人机和导弹项目。 这是美国对古巴持续升级施压后的重大军事升级。就在几天前，美国媒体还在密集披露特朗普政府针对古巴的军事计划。 中国国际问题研究院拉美和加勒比研究所助理研究员章婕妤对观察者网表示，特朗普政府此时对古巴动武，既有其重塑美国在西半球霸权的战略考量，也与其国内政治处",
+          "importance": "medium",
+          "source": "观察者网",
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_28_914305_s.shtml",
+          "published": "Mon, 28 Dec 2026 13:00:00 GMT"
+        },
+        {
+          "title": "也门胡塞武装称打死政府军“巨人旅”一高级指挥官",
+          "summary": "新华社科威特城12月28日电（记者尹炣）萨那消息：也门胡塞武装军事发言人叶海亚·萨雷亚28日通过该组织控制的马西拉电视台发表声明说，也门政府军“巨人旅”高级指挥官、第四军区司令哈姆迪·舒克里·苏拜希27日被该组织打死。 萨雷亚在声明中说，苏拜希此前指挥沙特阿拉伯支持的也门政府军，试图重新打通通往也门西南部城市塔伊兹的重要补给通道。萨雷亚还称苏拜希涉嫌参与虐待胡塞武装被俘人员。 也门政府尚未就胡塞武",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIC3ccCVKh5XJDoq0cOSsD261228.shtml",
-          "published": "Mon, 28 Dec 2026 01:24:21 GMT"
+          "link": "https://news.cctv.com/2026/12/29/ARTI0WeuQ2SrFGazSn4wRnEZ261229.shtml",
+          "published": "Mon, 28 Dec 2026 18:36:43 GMT"
         },
         {
-          "title": "今日开盘：两市双双低开 沪指跌幅0.26%",
-          "summary": "沪指开盘报3548.47点，跌幅0.26%；深成指报10262.56点，跌幅0.46% 财新网12月28日电:沪指开盘报3548.47点，跌幅0.26%。 深成指报10262.56点，跌幅0.46%；创业板指报2177.17点，跌幅0.56%；中小板指报6532.90点，跌幅0.47%。 盘面上，煤炭领涨，银行、石油石化、计算机、交通运输、美容护理等板块涨幅居前，综合领跌，房地产、社会服务、电子、",
+          "title": "德国2026年获批出口武器装备总额创新高",
+          "summary": "新华社北京12月28日电　德国经济部发布的数据显示，截至本月3日德国政府2026年已批准总额207.1亿欧元的武器装备出口，远超2024年创下的全年134亿欧元的此前最高纪录。 德新社28日报道，继左翼党议员乌尔里希·托登发起联邦议院质询后，德国政府发布上述数据。德国2025年批准了总额133亿欧元的武器装备出口。 在2026年获批的武器装备出口国中，乌克兰以总额62.3亿欧元位居第一；美国次之，",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-28/102519472.html",
-          "published": "Mon, 28 Dec 2026 01:29:52 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTIvnyk1lr6ggui5qmjzv2i261229.shtml",
+          "published": "Mon, 28 Dec 2026 17:32:08 GMT"
         },
         {
-          "title": "【市场动态】特朗普对福克斯称美国有机会解放古巴 认为古巴无人机和导弹构成威胁",
-          "summary": "该报道展现出的特朗普立场，与他上周对记者的表态一致。当时他表示，不希望古巴军队对美国构成“任何威胁，即使是很小的威胁”",
+          "title": "联合国秘书长谴责美国对古巴发动军事打击",
+          "summary": "当地时间12月28日，联合国秘书长古特雷斯在纽约联合国总部谴责美国当天早些时候对古巴发动军事打击，明确指出这一袭击违反国际法，并呼吁各方避免局势进一步升级。 古特雷斯强调，《联合国宪章》禁止对任何国家的领土完整或政治独立进行武力威胁或使用武力。当前，避免局势进一步升级至关重要。 古特雷斯呼吁各方保持最大限度的克制，避免采取进一步军事行动，并立即采取措施缓解紧张局势，尤其是考虑到不断恶化的人道主义局",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://database.caixin.com/2026-12-28/102519469.html",
-          "published": "Mon, 28 Dec 2026 01:23:44 GMT"
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTIzMRoRUxOlt8khc0T0odj261229.shtml",
+          "published": "Mon, 28 Dec 2026 16:36:13 GMT"
         },
         {
-          "title": "火线评论｜[回眸与展望] AI智能体井喷时刻 Token经济学谁主沉浮",
-          "summary": "智能体深入日常，基建狂潮初现降速，估值泡沫加剧波动，中美竞争增压全球，AI短剧和机器人潮起潮落，Token经济上演短剧式反转 【财新网】/火线评论 2026年，AI叙事堪比短剧，节奏快，反转多，爽虐参半，结局未知。 纵观全年，AI是全球几乎所有重要会议、会谈的关键议题。年初，当全球科技精英在瑞士达沃斯世界经济论坛上和各国政要共享聚光灯时，割裂感已经出现：一边，地缘政治冲突短期难见解题路径；另一边，",
+          "title": "美军公布对古军事行动细节 称正在与古巴保持密切接触",
+          "summary": "当地时间12月28日，美军参谋长联席会议主席丹·凯恩在佛罗里达州海湖庄园举行的记者会上介绍对古巴军事打击情况。 凯恩称，美军行动旨在“摧毁”古巴的无人武器能力、保护关塔那摩海军基地，并为必要时撤离美国驻古巴大使馆人员做好准备。他称， 打击于美东时间凌晨1时57分实施，4架F-35A战斗机投下小直径炸弹，美军飞机和舰船未遭射击 。美军已向关塔那摩增派防御力量，A-10攻击机和F-15E战斗机仍在上空",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTInqW7oeLZInOfShTsklnf261229.shtml",
+          "published": "Mon, 28 Dec 2026 16:32:38 GMT"
+        },
+        {
+          "title": "特朗普称不认为有必要对古巴采取更多行动",
+          "summary": "美国总统特朗普28日称，对古巴军事行动的目标已达成，不认为有必要对古巴采取更多行动。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIGrCvvWM6dNOeqt2reCvn261228.shtml",
+          "published": "Mon, 28 Dec 2026 15:07:17 GMT"
+        },
+        {
+          "title": "特朗普称可能会对古巴发动更多军事打击",
+          "summary": "当地时间28日，美国总统特朗普称，美国“可能会对古巴发动更多军事打击”。 特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。古巴外交部官员当天在社交媒体上称古巴“终将胜利”。（总台记者 马天静）",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIYDldBr7SZHYJYQk5vGm3261228.shtml",
+          "published": "Mon, 28 Dec 2026 14:53:18 GMT"
+        },
+        {
+          "title": "古巴否认与美国进行任何谈判",
+          "summary": "当地时间12月28日，古巴外交部长罗德里格斯在记者会上否认古巴在美方对古军事行动之前、期间及之后与美国方面有过接触。此前，美国总统特朗普称古巴有意与美方展开谈判。（总台记者 肖贺佳）",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIQszyeQQxbP0kKhU1FsLf261228.shtml",
+          "published": "Mon, 28 Dec 2026 14:26:10 GMT"
+        },
+        {
+          "title": "美国航空取消24个往返古巴航班",
+          "summary": "当地时间12月28日，美国航空公司确认，受美国对古巴发动军事打击及古巴空域关闭影响，当天往返美国与古巴的24个航班全部取消。美国航空是美国与古巴之间航班数量最多的航空公司。 美国联邦航空管理局（FAA）在美国对古巴发动袭击后关闭古巴空域，导致美国商业航空运输受到影响。美国航空表示，正在密切关注相关情况，并调整航班安排。（央视记者 王逢治）",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIVHZAem39wsWggEUWKj5X261228.shtml",
+          "published": "Mon, 28 Dec 2026 14:00:15 GMT"
+        },
+        {
+          "title": "外交部提醒中国公民近期暂勿前往古巴",
+          "summary": "央视网消息： 据“领事直通车”微信公众号消息，12月28日，美国对古巴发动军事打击。 外交部和中国驻古巴使馆提醒中国公民近期暂勿前往古巴，已在当地人员和机构密切关注安全形势，加强安全防范，避免接近敏感设施，做好各项应急准备。 如遇紧急情况，请及时拨打当地应急电话并联系中国驻古巴使馆寻求协助。 联系方式 古巴应急救援电话：+53  107 古巴报警电话：+53  106 古巴火警电话：+53  10",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIcgU293konysrpyiBElJi261228.shtml",
+          "published": "Mon, 28 Dec 2026 11:39:57 GMT"
+        },
+        {
+          "title": "美国对古巴发动打击 外交部：强烈谴责",
+          "summary": "央视网消息： 据外交部网站消息，12月28日，外交部发言人就美国对古巴发动打击答记者问。 问：美国总统特朗普称，美军已对古巴发动精准打击，摧毁了古巴哈瓦那港的军事设施和海军造船厂，目标是消除古巴的进攻性无人机和导弹项目。中方对此有何评论？是否有中国公民伤亡？ 答：美国再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIdXfbT1yPpdZGNrFKarA7261228.shtml",
+          "published": "Mon, 28 Dec 2026 11:36:15 GMT"
+        },
+        {
+          "title": "图集｜特朗普宣布美军对古巴实施“精确打击” 古巴国家主席称已做好反侵略准备",
+          "summary": "当地时间2026年12月28日，古巴哈瓦那遭到袭击的初期画面。美国总统特朗普称美国对古巴发动打击，哈瓦那港遭到精确打击。图：Fotogramma/ROPI via ZUMA Press/IC Photo 【财新网】 当地时间2026年12月28日凌晨，美国总统唐纳德·特朗普在社交平台“真实社交”（Truth Social）上宣布，美军及美国南方司令部已对古巴首都哈瓦那港的一处军事设施及海军造船厂发",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519457.html",
-          "published": "Mon, 28 Dec 2026 00:58:40 GMT"
+          "link": "https://photos.caixin.com/2026-12-28/102519825.html",
+          "published": "Mon, 28 Dec 2026 12:57:31 GMT"
+        },
+        {
+          "title": "古巴主席表态将避免冲突升级 特朗普称古巴事先得到袭击警告",
+          "summary": "迪亚斯-卡内尔强调，这是一次规模有限、但完全没有正当理由的袭击。美国政府所使用的借口完全是诽谤和谎言 古巴国家主席迪亚斯-卡内尔。迪亚斯-卡内尔通报说，事发地区的民众已获悉有关情况，并保持警戒。图：视觉中国 【财新网】 古巴国家主席迪亚斯-卡内尔12月28日在社交平台X上发布帖文，称美国军机对古巴革命武装力量所属企业系统的一处设施发动袭击，造成基础设施受损、一人受伤。袭击引发的小规模火灾已被古巴消",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-28/102519820.html",
+          "published": "Mon, 28 Dec 2026 11:33:02 GMT"
+        },
+        {
+          "title": "中方强烈谴责美对古巴打击 敦促美方立即停止对古军事行动和封锁制裁",
+          "summary": "中方将同国际社会一道，坚定支持古巴维护国家主权和安全 据外交部消息，外交部发言人就美国对古巴发动打击答记者问。图：外交部网站 【财新网】 据外交部消息，外交部发言人就美国对古巴发动打击答记者问，全文如下。 问：美国总统特朗普称，美军已对古巴发动精准打击，摧毁了古巴哈瓦那港的军事设施和海军造船厂，目标是消除古巴的进攻性无人机和导弹项目。中方对此有何评论？是否有中国公民伤亡？ 答：美国再次对一个主权国",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-28/102519816.html",
+          "published": "Mon, 28 Dec 2026 11:10:40 GMT"
+        },
+        {
+          "title": "韩国最高法院院长遭弹劾 全国高校掀起抗议潮",
+          "summary": "“我们不希望韩国成为这样一个国家：每逢政权更迭，宪法价值便被赋予不同的解释；每当政治冲突发生，国家机关的存续与独立性便受到威胁。”学生宣言写道 当地时间2026年12月10日，韩国首尔，大法院院长曹喜大在首尔瑞草区大法院结束对国民谈话发表后退场。图：视觉中国 【财新网】 韩国宪政史上首次针对最高法院院长的弹劾审判即将展开。与此同时，反对这场弹劾的集体行动正在韩国大学校园内迅速蔓延。 12月29日，",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://international.caixin.com/2026-12-28/102519807.html",
+          "published": "Mon, 28 Dec 2026 10:57:45 GMT"
         }
       ]
     },
@@ -629,68 +375,192 @@
       "summary": "",
       "items": [
         {
-          "title": "“跟随中国医疗队来到乌干达，我从当地人眼中看到…”",
-          "summary": "【对话/观察者网 冯雪】 还在念大三的陆西，选修了一门小众语种——斯瓦希里语。 当时的她，无论如何也想不到，十年后，会在乌干达首都坎帕拉的一家餐馆里，偶遇课堂上跟着老师用斯瓦希里语学唱的东非民歌： “你好，你好先生，你好吗，我很好……无忧无虑！” 从云南省出发，跟随中国援乌干达医疗队，她来到这片土地的中乌友好医院做随队翻译，好像是一时头脑发热，然而对常年关注儿童权益、国际发展的陆西来说，又似乎是冥",
+          "title": "象征性赢学？美国“精准打击”古巴背后的政治算计",
+          "summary": "当地时间12月28日，美国总统特朗普宣布，美军对古巴首都哈瓦那的军事设施和港口船厂实施了“精确打击”，声称此举旨在摧毁古巴的无人机和导弹项目。 这是美国对古巴持续升级施压后的重大军事升级。就在几天前，美国媒体还在密集披露特朗普政府针对古巴的军事计划。 中国国际问题研究院拉美和加勒比研究所助理研究员章婕妤对观察者网表示，特朗普政府此时对古巴动武，既有其重塑美国在西半球霸权的战略考量，也与其国内政治处",
           "importance": "medium",
           "source": "观察者网",
-          "link": "https://www.guancha.cn/luxi/2026_12_28_913303_s.shtml",
-          "published": "Mon, 28 Dec 2026 04:50:00 GMT"
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_28_914305_s.shtml",
+          "published": "Mon, 28 Dec 2026 13:00:00 GMT"
         },
         {
-          "title": "我国拟修法保障高素质专业化教师队伍建设",
-          "summary": "12月28日，教师法修订草案提请十四届全国人大常委会第二十六次会议初次审议。修改教师法有助于以法治力量推动培养造就高素质专业化教师队伍，对推进教育公平与质量提升、筑牢教育强国建设根基具有重要意义。 修订草案共9章47条，在强化师德师风建设、保障教师职业尊严、提升教师任职条件、健全教师培养培训体系、完善教师待遇权益保障和减轻教师非教育教学任务负担等方面作出规定，注重发挥法律在教师队伍建设中固根本、稳",
+          "title": "【光明论坛】要敢于在化解矛盾中担当作为",
+          "summary": "【光明论坛】 作者：刘艳（浙江工商大学中国化时代化马克思主义研究院研究员） 日常话语里，“烫手山芋”，指那些问题矛盾丛生、利益纠葛不息，处置起来非常棘手的难题堵点。当前各地县乡换届任务基本完成，新一届领导班子陆续走上岗位，事业发展到了履新起跑的关键一程。这些久拖未决的矛盾、悬而未解的难题，也摆在新班子面前。《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》（以下简称《决定》）明确要求深入整",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIJn965p110ljbxKghCmRZ261228.shtml",
-          "published": "Mon, 28 Dec 2026 02:25:31 GMT"
+          "link": "https://news.cctv.com/2026/12/28/ARTIHZDnvyGAjBqoYlE5Saeo261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:00:52 GMT"
         },
         {
-          "title": "这所高校为师生每人每天提供1亿词元 海量词元都带来了什么？",
-          "summary": "[!--begin:htmlVideoCode--]46ba446be86244a69463d84cb65e17eb,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 近段时间，多所高校向师生发放词元，也就是Token，引发关注。中国科学技术大学在今年5月推出“词元计划”，面向全校师生开放，每人每天可获得1亿词元的免费使用额度。几个月过去，海量词元",
+          "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
+          "summary": "[!--begin:htmlVideoCode--]4ad3ed0ec82846d49de9968ffaee21db,6,1,9:16,newPlayer[!--end:htmlVideoCode--] 民营经济是推进中国式现代化的生力军，是高质量发展的重要基础。 日前，习近平总书记出席中央经济工作会议并发表重要讲话。会议提出“支持民营企业参与国家重大项目”“开展民营经济发展环境优化行动”，将进一",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIFRodYmcfIoDJJj7WSWJU261228.shtml",
-          "published": "Mon, 28 Dec 2026 01:30:51 GMT"
+          "link": "https://news.cctv.com/2026/12/28/ARTI2oimLDq6lGAuDwiuXc75261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:54:14 GMT"
         },
         {
-          "title": "中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪",
-          "summary": "央视网消息： 据中国天气网消息，今明天（12月28日至29日），我国中东部大部地区以晴为主，气温逐步回升，仅在新疆、西藏等部分地区有较强降雪。受静稳天气影响，华北、黄淮等地能见度转差。低能见度、道路湿滑天气出行需注意交通安全，气温回升昼夜温差加大，注意调整着装谨防感冒。 中东部大部以晴为主 新疆西藏等地警惕较强降雪 昨天，我国大部地区降水稀少，仅在新疆、西藏等地部分地区出现明显降雪。监测显示，昨日",
+          "title": "【学习贯彻党的二十届五中全会精神】丰富宣讲形式 推动全会精神落地生根",
+          "summary": "[!--begin:htmlVideoCode--]58c60025ce9d409ab2075b7fb0ee7f14,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：连日来，黑龙江、浙江、广东、中国社科院在基层宣讲中用身边事例、通俗话语阐释党的二十届五中全会精神，推动全会精神落地生根。 学习贯彻党的二十届五中全会精神，黑龙江组建各级党",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIclxZZ8vFIqFtio7Am0NF261228.shtml",
-          "published": "Mon, 28 Dec 2026 00:22:58 GMT"
+          "link": "https://news.cctv.com/2026/12/28/ARTIekVqImW0QoMU9aLDhhdF261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:22:24 GMT"
         },
         {
-          "title": "少年志｜了不起的甲骨文",
-          "summary": "[!--begin:htmlVideoCode--]1aebcdebc5874fe69447c87acf110531,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 一片甲骨，镌刻数千年的文明记忆；一支接力棒，承载代代相传的文化坚守。在河南安阳，少先队员们在殷墟博物馆与最古老的汉字相遇；研究者和老师们用大数据、人工智能、广播体操，让甲骨文从展柜走到指尖、从学者",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIVVZdP5yhg1eypsxNAAgH261228.shtml",
-          "published": "Mon, 28 Dec 2026 00:00:07 GMT"
-        },
-        {
-          "title": "镜观教育 一路生花",
-          "summary": "光影留痕，见证教育前行的脚步。从聚焦落实“健康第一”理念，到持续推进基础教育高质量发展，一项项呼应人民期盼、贴合学生成长的教育政策陆续出台。本期新闻·视觉版面，征集了2026年度教育的精彩瞬间，以及这些瞬间背后落实各项政策的动人故事。这些故事里，有基层一线的探索与坚守，有质朴鲜活的育人实践，也有教育高质量发展的点滴进程。影像无声，自有力量。愿我们透过镜头看见教育本真，感受育人热忱，于光影之间，回望",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTI83JZb2M1TGAOVMXiHkxQ261228.shtml",
-          "published": "Sun, 27 Dec 2026 22:27:25 GMT"
-        },
-        {
-          "title": "河南省科学院院长徐红星官宣落马 此前已被中科院官网除名",
-          "summary": "物理学家，长期在武汉大学工作，2017年当选院士，2022年获聘河南省科学院院长，涉严重违纪违法被查。12月中旬，中国科学院官网同时撤下徐红星和另一名院士陈学思的信息 【财新网】 中国科学院院士、河南省科学院院长徐红星落马的消息获得官方证实。约两个星期前，中国科学院官网“学部与院士”栏目撤下徐红星院士信息，引发社会广泛关注。（详见财新网：《 两名中科院院士被官网“除名” 一人与落马处长有交集 》）",
+          "title": "法眼｜骑手屡发交通事故造成死伤 配送站负责人是否涉罪",
+          "summary": "此类案件通常由外卖骑手在交通事故中身亡而引发。涉事站点、网点负责人因未落实安全生产管理职责等原因，被认为涉嫌重大责任事故罪 北京华让律师事务所安全生产和消防安全专业委员会主任王康认为，从预防外卖送餐过程中发生交通事故、保护人民群众生命安全的角度来说，确有将配送站负责人甚至平台有关管理人员纳入重大责任事故罪规制范围的必要，但处理此类案件，必须遵循刑法谦抑性原则，能用其他手段规制的，不必一律上升到动用",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://science.caixin.com/2026-12-28/102519513.html",
-          "published": "Mon, 28 Dec 2026 03:59:12 GMT"
+          "link": "https://china.caixin.com/2026-12-28/102519855.html",
+          "published": "Mon, 28 Dec 2026 12:59:20 GMT"
         },
         {
-          "title": "路有远近｜亲历",
-          "summary": "父亲在世时，我嫌从明州到北京的路太远。想不到，日后我会羡慕那个在路上走了25天的自己。如今尽管还有路，但走到了头，父亲已经不在那里了 十几年前的一个夏天，我开车带着家人从大双城南郊的伊根（Eagan）出发，去明尼阿波利斯（Minneapolis）。那天是父亲的生日，我答应请他吃川菜。父母当时住在明尼苏达大学西岸校园，住处附近就有几家川菜馆。 平常进城，我都走55号公路，不是高速公路，红绿灯很多，车",
+          "title": "韩国最高法院院长遭弹劾 全国高校掀起抗议潮",
+          "summary": "“我们不希望韩国成为这样一个国家：每逢政权更迭，宪法价值便被赋予不同的解释；每当政治冲突发生，国家机关的存续与独立性便受到威胁。”学生宣言写道 当地时间2026年12月10日，韩国首尔，大法院院长曹喜大在首尔瑞草区大法院结束对国民谈话发表后退场。图：视觉中国 【财新网】 韩国宪政史上首次针对最高法院院长的弹劾审判即将展开。与此同时，反对这场弹劾的集体行动正在韩国大学校园内迅速蔓延。 12月29日，",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://mini.caixin.com/2026-12-28/102519478.html",
-          "published": "Mon, 28 Dec 2026 01:49:25 GMT"
+          "link": "https://international.caixin.com/2026-12-28/102519807.html",
+          "published": "Mon, 28 Dec 2026 10:57:45 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "德国2026年获批出口武器装备总额创新高",
+          "summary": "新华社北京12月28日电　德国经济部发布的数据显示，截至本月3日德国政府2026年已批准总额207.1亿欧元的武器装备出口，远超2024年创下的全年134亿欧元的此前最高纪录。 德新社28日报道，继左翼党议员乌尔里希·托登发起联邦议院质询后，德国政府发布上述数据。德国2025年批准了总额133亿欧元的武器装备出口。 在2026年获批的武器装备出口国中，乌克兰以总额62.3亿欧元位居第一；美国次之，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTIvnyk1lr6ggui5qmjzv2i261229.shtml",
+          "published": "Mon, 28 Dec 2026 17:32:08 GMT"
+        },
+        {
+          "title": "日本自民党“进贡”丑闻发酵 涉事议员被要求辞职",
+          "summary": "新华社北京12月28日电　日本执政党自由民主党福冈县分支机构逼迫成员“进贡”大额资金的丑闻持续发酵。据日本媒体28日报道，揭发这起丑闻的福冈县前议长吉松源昭等人当天向县议会提交决议案，要求“进贡”资金收受方、前自民党福冈县议员团干部松本国宽和原口剑生辞去议员职务。该决议案预计将在明年2月召开的福冈县议会例会上接受审议。 吉松源昭今年7月向媒体揭发自民党这起丑闻。他自述2020年6月出任县议长前，其",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/29/ARTIlbBDJvfJ6qvQATcf0qdI261229.shtml",
+          "published": "Mon, 28 Dec 2026 17:05:11 GMT"
+        },
+        {
+          "title": "这一年，外媒眼中的中国",
+          "summary": "岁末回望，2026年，国际舆论场中的中国，愈加清晰立体。从年初的“成为中国人（Becoming Chinese）”到“极致中国化（Chinamaxxing）”，中国人的生活日常成为各国网友争相模仿的对象；从“中国游（China Travel）”到“中国购（China Haul）”，境外游客行李箱内容的变化折射出中国经济动能向新、结构向优的发展态势；从“访华潮”“向东看”，到多边会议上世人共睹的“中",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIXcabig1iyVpwzpQaFTMK261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:15:50 GMT"
+        },
+        {
+          "title": "安徽创新发展四记",
+          "summary": "43天！ 设备进厂到试产，安徽斯拜科生物科技有限公司创纪录。 投产审批少则数月，多则大半年。这么快，凭什么？ 答案，藏在一枚“二号章”里。 这枚章属于位于安徽滁州的中新苏滁高新技术产业开发区。安徽省赋予开发区管委会省辖市经济管理权限，不出园区，就能办结项目审批、建设等事项。 小小印章，承载改革分量，传承创新精神。 就在滁州，当年凤阳县小岗村18位农民鲜红的指印，催开了中国农村改革的大幕。 新时代，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIofclU9H0RQMYGwFi5HwJ261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:12:07 GMT"
+        },
+        {
+          "title": "澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”",
+          "summary": "新华社南宁12月28日电 澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景” 一、我们，柬埔寨王国、中华人民共和国、老挝人民民主共和国、缅甸联邦共和国、泰王国、越南社会主义共和国六国政府首脑，于2026年12月27日至29日在中国广西桂林举行澜沧江－湄公河合作（简称“澜湄合作”）第五次领导人会议，会议主题为“共启金色新十年，共绘合作新图景”。 二、自成立以来，澜湄合作",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTI3oemhhunNgoJkZUsS2u7261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:10:03 GMT"
+        },
+        {
+          "title": "相向而行，读懂世界眼中的中国（望海楼）",
+          "summary": "行李箱是不少旅客的随身伙伴。岁末回望2026年，中国持续推进高水平对外开放，不断深化国际合作，中外人员往来日益密切。人潮涌动中，一只只行李箱随着旅客来往穿梭。箱中装着什么，能照见一段行程，也勾勒出世界对中国发展的关注。从三只行李箱出发，我们可以观察世界眼中的中国。 第一只行李箱，装着世界对中国发展机遇的期待。 过去，中国企业家走出国门，满世界谈生意。如今，越来越多的海外客商拖着行李箱来到中国，寻找",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIfhlxr2yTrUo043zWJmex261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:08:20 GMT"
+        },
+        {
+          "title": "2026，世界这样好评中国",
+          "summary": "2026年，来自全球的目光，持续聚焦中国。 “China Haul”（中国购物开箱）、“科技游”掀起入境消费热潮，“duanju”风靡、中餐申遗成功绽放文化光彩，APEC“中国年”、离境退税2.0政策传递开放信号……这一年，越来越多外籍人士为中国的经济、文化和高水平对外开放，按下“好评”键。 点赞中国经贸实力—— 好评，落在账单上 “多好看，这惊艳的青色，摄像头拍不出它的美丽。”互联网上，一名英国",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIwRdK1h2neExnfyZEsboY261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:07:10 GMT"
+        },
+        {
+          "title": "接住“China Haul”入境消费流量（览胜观潮）",
+          "summary": "近日，“China Haul”（中国购物开箱）在海外社交平台持续走红，TikTok平台上该标签的视频播放量已数以亿计，入境游客纷纷晒出购物清单、分享来华购物体验，“中国游”与“中国购”双向联动效应日益凸显。 笔者认为，“China Haul”开辟了入境旅游消费选择更加多元、购物体验与生活方式体验相融、线上社交传播与线下消费联动的入境消费新蓝海。把握这一契机，持续丰富入境旅游产品供给，拓展客源市场，",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIJSnUlMwPZoXCvoOeY4wK261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:04:23 GMT"
+        },
+        {
+          "title": "提升民生政策精准性有效性",
+          "summary": "民政部、财政部日前启动向特困人员、孤儿等困难群众发放一次性生活补助。补助所需资金全部由中央和省级财政承担，其中中央财政承担95%。目前，发放工作已有序完成。这一暖心举措，是落实中央经济工作会议部署的民生实事，传递出国家财力更加注重投资于人，着力保障和改善民生的重要信号。 中国式现代化，民生为大。中央经济工作会议对保障和改善民生进行了重要部署，包括兜牢基层“三保”底线、加强民生保障和促进共同富裕等。",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIvBQvUxN9NSo9YT4wvk1B261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:01:53 GMT"
+        },
+        {
+          "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
+          "summary": "[!--begin:htmlVideoCode--]4ad3ed0ec82846d49de9968ffaee21db,6,1,9:16,newPlayer[!--end:htmlVideoCode--] 民营经济是推进中国式现代化的生力军，是高质量发展的重要基础。 日前，习近平总书记出席中央经济工作会议并发表重要讲话。会议提出“支持民营企业参与国家重大项目”“开展民营经济发展环境优化行动”，将进一",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTI2oimLDq6lGAuDwiuXc75261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:54:14 GMT"
+        },
+        {
+          "title": "中央广播电视总台发布2026国内十大新闻 国际十大新闻",
+          "summary": "[!--begin:htmlVideoCode--]006219a7caff4ba59db311720f5e7973,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：12月28日，中央广播电视总台发布2026国内十大新闻、国际十大新闻。 2026国内十大新闻包括： 1.党的二十届五中全会审议通过《中共中央关于持之以恒推进全面从严治党若",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIW6S3H5FEEC42j8tiqOiX261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:22:48 GMT"
+        },
+        {
+          "title": "【学习贯彻党的二十届五中全会精神】丰富宣讲形式 推动全会精神落地生根",
+          "summary": "[!--begin:htmlVideoCode--]58c60025ce9d409ab2075b7fb0ee7f14,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：连日来，黑龙江、浙江、广东、中国社科院在基层宣讲中用身边事例、通俗话语阐释党的二十届五中全会精神，推动全会精神落地生根。 学习贯彻党的二十届五中全会精神，黑龙江组建各级党",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIekVqImW0QoMU9aLDhhdF261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:22:24 GMT"
+        },
+        {
+          "title": "【我们的2026】在新的长征路上奋力创造新的辉煌",
+          "summary": "[!--begin:htmlVideoCode--]ac7e7ca45e784475aa03e386c5a9c46d,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：2026年，是充满考验和挑战的一年，百年变局加速演进，国内经济处在转型发展的关键时期，稳增长、调结构、防风险、惠民生需要克服不少困难。以习近平同志为核心的党中央团结带领全",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIRPo1ECAZqYDk8Re2BKGg261228.shtml",
+          "published": "Mon, 28 Dec 2026 11:52:28 GMT"
+        },
+        {
+          "title": "四川省巴中市人大常委会原党组副书记李本勇被“双开”",
+          "summary": "央视网消息： 中央纪委国家监委网站12月28日通报， 据四川省纪委监委消息：日前，经四川省委批准，四川省纪委监委对巴中市人大常委会原党组副书记、副主任李本勇严重违纪违法问题进行了立案审查调查。 经查，李本勇理想信念丧失，纪法意识淡薄，对党不忠诚不老实，对抗组织审查；无视中央八项规定精神，违规收受礼金；违反组织原则，在接受组织谈话时不如实说明问题，违规提拔干部；以权谋私，利用职权或者职务上的影响帮助",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTITA82sTFajkBolCjTI2Hj261228.shtml",
+          "published": "Mon, 28 Dec 2026 10:59:47 GMT"
+        },
+        {
+          "title": "明年起我国将调整部分商品关税税率税目",
+          "summary": "新华社北京12月28日电（记者申铖）国务院关税税则委员会12月28日对外发布公告，2027年1月1日起调整部分商品的进口关税税率和税目。 根据公告所附《2027年关税调整方案》，2027年我国将对936项商品实施低于最惠国税率的进口暂定税率。 其中，降低燃料电池用气体扩散层等关键零部件的进口关税，助力构建以先进制造业为骨干的现代化产业体系；降低天青石、含铌铁合金等矿产资源品的进口关税，推进经济社会",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIDoEG68Y0eamuUJIYovmd261228.shtml",
+          "published": "Mon, 28 Dec 2026 10:59:09 GMT"
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "summary": "",
+      "items": [
+        {
+          "title": "2026，世界这样好评中国",
+          "summary": "2026年，来自全球的目光，持续聚焦中国。 “China Haul”（中国购物开箱）、“科技游”掀起入境消费热潮，“duanju”风靡、中餐申遗成功绽放文化光彩，APEC“中国年”、离境退税2.0政策传递开放信号……这一年，越来越多外籍人士为中国的经济、文化和高水平对外开放，按下“好评”键。 点赞中国经贸实力—— 好评，落在账单上 “多好看，这惊艳的青色，摄像头拍不出它的美丽。”互联网上，一名英国",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2026/12/28/ARTIwRdK1h2neExnfyZEsboY261228.shtml",
+          "published": "Mon, 28 Dec 2026 13:07:10 GMT"
         }
       ]
     },
@@ -699,72 +569,34 @@
       "summary": "",
       "items": [
         {
-          "title": "前11月物流数据发布：市场运行平稳有序 发展质效稳步提升",
-          "summary": "[!--begin:htmlVideoCode--]aadbf95ca9a5428f9ec37f4b8da8fad7,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 中国物流与采购联合会12月28日发布今年1—11月物流运行数据。前11个月，物流需求规模继续扩大，需求结构转换提速，新动能拉动作用进一步增强。 今年1—11月，全国社会物流总额352",
+          "title": "【学习贯彻党的二十届五中全会精神】丰富宣讲形式 推动全会精神落地生根",
+          "summary": "[!--begin:htmlVideoCode--]58c60025ce9d409ab2075b7fb0ee7f14,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：连日来，黑龙江、浙江、广东、中国社科院在基层宣讲中用身边事例、通俗话语阐释党的二十届五中全会精神，推动全会精神落地生根。 学习贯彻党的二十届五中全会精神，黑龙江组建各级党",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIzJ9KiRT5OujTmGRXamiE261228.shtml",
-          "published": "Mon, 28 Dec 2026 02:20:55 GMT"
+          "link": "https://news.cctv.com/2026/12/28/ARTIekVqImW0QoMU9aLDhhdF261228.shtml",
+          "published": "Mon, 28 Dec 2026 12:22:24 GMT"
         },
         {
-          "title": "前11个月全国社会物流总额352.6万亿元 同比增长4.7%",
-          "summary": "央视网消息： 中国物流与采购联合会今天（28日）发布今年1—11月物流运行数据。 前11个月，物流需求规模继续扩大，需求结构转换提速，新动能拉动作用进一步增强。 今年1—11月， 全国社会物流总额352.6万亿元，同比增长4.7% 。其中，工业品物流总额同比增长5.2%。从结构看， 货类结构升级特征明显，增长动力继续向装备制造、高端制造等领域集聚 。1—11月，装备制造相关物流需求占全部工业品的比",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIjZ1THXaLHAUyGbnBra7O261228.shtml",
-          "published": "Mon, 28 Dec 2026 01:11:10 GMT"
-        },
-        {
-          "title": "火线评论｜[回眸与展望] AI智能体井喷时刻 Token经济学谁主沉浮",
-          "summary": "智能体深入日常，基建狂潮初现降速，估值泡沫加剧波动，中美竞争增压全球，AI短剧和机器人潮起潮落，Token经济上演短剧式反转 【财新网】/火线评论 2026年，AI叙事堪比短剧，节奏快，反转多，爽虐参半，结局未知。 纵观全年，AI是全球几乎所有重要会议、会谈的关键议题。年初，当全球科技精英在瑞士达沃斯世界经济论坛上和各国政要共享聚光灯时，割裂感已经出现：一边，地缘政治冲突短期难见解题路径；另一边，",
+          "title": "韩国最高法院院长遭弹劾 全国高校掀起抗议潮",
+          "summary": "“我们不希望韩国成为这样一个国家：每逢政权更迭，宪法价值便被赋予不同的解释；每当政治冲突发生，国家机关的存续与独立性便受到威胁。”学生宣言写道 当地时间2026年12月10日，韩国首尔，大法院院长曹喜大在首尔瑞草区大法院结束对国民谈话发表后退场。图：视觉中国 【财新网】 韩国宪政史上首次针对最高法院院长的弹劾审判即将展开。与此同时，反对这场弹劾的集体行动正在韩国大学校园内迅速蔓延。 12月29日，",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://opinion.caixin.com/2026-12-28/102519457.html",
-          "published": "Mon, 28 Dec 2026 00:58:40 GMT"
-        }
-      ]
-    },
-    {
-      "name": "国内军事",
-      "summary": "",
-      "items": [
-        {
-          "title": "黑龙江检察机关依法对孙绍骋涉嫌受贿案提起公诉",
-          "summary": "央视网消息： 据“最高人民检察院”微信公众号消息，十四届全国人大社会建设委员会原副主任委员孙绍骋涉嫌受贿一案，由国家监察委员会调查终结，移送检察机关审查起诉。最高人民检察院依法以涉嫌受贿罪对孙绍骋作出逮捕决定，并指定由黑龙江省大庆市人民检察院审查起诉。近日，大庆市人民检察院已向大庆市中级人民法院提起公诉。 检察机关在审查起诉阶段，依法告知了被告人孙绍骋享有的诉讼权利，并讯问了被告人，听取了辩护人的",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2026/12/28/ARTIOh2QjstvP9JXVrakF9po261228.shtml",
-          "published": "Mon, 28 Dec 2026 02:04:18 GMT"
-        },
-        {
-          "title": "法治山西官场重建或成涉贿起点 退役军人事务部首任部长孙绍骋将受审",
-          "summary": "孙绍骋的仕途曾经历“三部三省”，其中在山西省、民政部两度临危受命，参与“救火”；官方通报曾指孙绍骋纵容、默许子女利用其职务影响谋取私利，利用职权为亲属的经营活动谋取利益 【财新网】 被官方点名四天后，正部级高官孙绍骋被公诉。12月28日，最高检发布消息称，孙绍骋涉嫌受贿一案，由国家监委调查终结，移送检方审查起诉。最高检以涉嫌受贿罪对孙绍骋作出逮捕决定，并指定由黑龙江大庆检察院审查起诉。近日，大庆检",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://china.caixin.com/2026-12-28/102519502.html",
-          "published": "Mon, 28 Dec 2026 02:39:21 GMT"
-        },
-        {
-          "title": "今日开盘：两市双双低开 沪指跌幅0.26%",
-          "summary": "沪指开盘报3548.47点，跌幅0.26%；深成指报10262.56点，跌幅0.46% 财新网12月28日电:沪指开盘报3548.47点，跌幅0.26%。 深成指报10262.56点，跌幅0.46%；创业板指报2177.17点，跌幅0.56%；中小板指报6532.90点，跌幅0.47%。 盘面上，煤炭领涨，银行、石油石化、计算机、交通运输、美容护理等板块涨幅居前，综合领跌，房地产、社会服务、电子、",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2026-12-28/102519472.html",
-          "published": "Mon, 28 Dec 2026 01:29:52 GMT"
+          "link": "https://international.caixin.com/2026-12-28/102519807.html",
+          "published": "Mon, 28 Dec 2026 10:57:45 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 89,
-    "total_collected": 64,
+    "total_items": 68,
+    "total_collected": 54,
     "sources": 7,
     "source_list": [
       "BBC中文",
       "Hacker News",
       "TechCrunch",
+      "The Verge",
       "央视新闻",
-      "少数派",
       "观察者网",
       "财新网"
     ],
