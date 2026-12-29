@@ -1,0 +1,653 @@
+{
+  "id": "2026-12-29-16",
+  "datetime": "2026-12-29 16:19:02",
+  "date": "2026-12-29",
+  "time": "16:19",
+  "period": "下午",
+  "summary": "本期采集 50 篇文章，来自 7 个信息源，覆盖 6 个领域，精选 74 条摘要",
+  "domains": [
+    {
+      "name": "AI / 人工智能",
+      "summary": "",
+      "items": [
+        {
+          "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+          "summary": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon 查看全文",
+          "importance": "medium",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121846",
+          "published": "Tue, 29 Dec 2026 17:03:00 +0800"
+        },
+        {
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 19 # Comments: 2",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/simeronAI/marlin",
+          "published": "Tue, 29 Dec 2026 15:45:09 +0000"
+        },
+        {
+          "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "summary": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ Comments URL: https://news.ycombinator.com/item?id=51104907 Points: 34 # Comments: 4",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+          "published": "Tue, 29 Dec 2026 15:18:47 +0000"
+        },
+        {
+          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "summary": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two ",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://kantiai.com/",
+          "published": "Tue, 29 Dec 2026 14:34:56 +0000"
+        },
+        {
+          "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+          "summary": "with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 10",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=51104172",
+          "published": "Tue, 29 Dec 2026 14:28:09 +0000"
+        },
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 193 # Comments: 78",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "published": "Tue, 29 Dec 2026 14:26:54 +0000"
+        },
+        {
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "summary": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 528 # C",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "published": "Tue, 29 Dec 2026 14:16:35 +0000"
+        },
+        {
+          "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+          "summary": "Article URL: https://github.com/constantterm/gln/tree/main Comments URL: https://news.ycombinator.com/item?id=51103319 Points: 131 # Comments: 14",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/constantterm/gln/tree/main",
+          "published": "Tue, 29 Dec 2026 13:22:29 +0000"
+        },
+        {
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "published": "Tue, 29 Dec 2026 11:37:46 +0000"
+        },
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 371 # Co",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "published": "Tue, 29 Dec 2026 11:12:53 +0000"
+        },
+        {
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000"
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place",
+          "importance": "medium",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "published": "Tue, 29 Dec 2026 15:45:00 +0000"
+        },
+        {
+          "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+          "summary": "The Aeon Pro has a slightly less traditional button layout, allowing it to accommodate a screen at the top. | Photo: Brad Bourque / The Verge SteelSeries has spent the last few years focused on high-e",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+          "published": "2026-12-29T09:00:00-05:00"
+        },
+        {
+          "title": "PlayStation has been training AI on your personal data for months",
+          "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Accordi",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "published": "2026-12-29T08:57:14-05:00"
+        },
+        {
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who ",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "published": "2026-12-29T08:00:00-05:00"
+        },
+        {
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messagi",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "published": "2026-12-29T08:00:00-05:00"
+        },
+        {
+          "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
+          "summary": "這一年，中國未公布舉行大型圍台軍演，但持續透過灰色地帶行動對台施壓。台灣則持續強化防衛準備，並首次實施行動網路降速演練。BBC中文回顧2026年台灣的重要事件與發展。",
+          "importance": "medium",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 11:13:28 GMT"
+        },
+        {
+          "title": "内娱拍不出的上位感AI短剧给了",
+          "summary": "内娱拍不出的上位感AI短剧给了",
+          "importance": "medium",
+          "source": "微博热搜",
+          "link": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86",
+          "published": ""
+        },
+        {
+          "title": "发现AI的浓度越来越高了",
+          "summary": "发现AI的浓度越来越高了",
+          "importance": "medium",
+          "source": "微博热搜",
+          "link": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E5%8F%91%E7%8E%B0AI%E7%9A%84%E6%B5%93%E5%BA%A6%E8%B6%8A%E6%9D%A5%E8%B6%8A%E9%AB%98%E4%BA%86",
+          "published": ""
+        },
+        {
+          "title": "AI黑客偷钱损失谁承担",
+          "summary": "AI黑客偷钱损失谁承担",
+          "importance": "medium",
+          "source": "微博热搜",
+          "link": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3DAI%E9%BB%91%E5%AE%A2%E5%81%B7%E9%92%B1%E6%8D%9F%E5%A4%B1%E8%B0%81%E6%89%BF%E6%8B%85",
+          "published": ""
+        },
+        {
+          "title": "谷歌在圣诞节期间遭遇网络入侵，两个Gemini AI模型代码失窃",
+          "summary": "谷歌公司表示，12月24-25日，谷歌遭遇网络入侵，一个托管Gemini模型的独立云测试环境受到影响。 没有迹象表明存在模型篡改、内部人员参与，或未经授权访问客户、用户或训练数据的情况。 攻击者利用涉及员工凭证的漏洞，获取了两款广泛可用的AI模型版本的代码副本。 没有迹象表明作案人访问了我们的其他模型，包括我们未发布的下一代产品。谷歌母公司Alphabet盘前跌0.4%。 风险提示及免责条款 市场",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789156",
+          "published": "Tue, 29 Dec 2026 15:59:13 GMT"
+        },
+        {
+          "title": "全球股市重拾风险偏好，纳指期货小幅上涨，芯片股反弹，金油齐涨，美债承压",
+          "summary": "亚洲市场周二重拾风险偏好，科技股领涨，投资者暂时将美国芯片出口限制和古巴空袭引发的担忧放在一边，但美债承压、油价走高，显示通胀与地缘风险仍未远离。 MSCI亚太指数上涨1.1%，韩国人工智能（AI）交易风向标领涨。区域半导体股指标上涨2.2%，创一周来最大涨幅。纳斯达克100指数期货扭转早盘跌势，欧洲股市开盘上涨。 美国国债价格延续跌势，10年期美债收益率上升6个基点至5.08%。原油上涨，美元守",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789121",
+          "published": "Tue, 29 Dec 2026 14:42:53 GMT"
+        },
+        {
+          "title": "马斯克：ai发展的速度成为了我的噩梦！",
+          "summary": "",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/charts/41960466",
+          "published": "Tue, 29 Dec 2026 14:36:08 GMT"
+        },
+        {
+          "title": "揭秘谷歌AI“爆款工厂”：小团队、快速试错，用几十次小赌注换下一个大赢家",
+          "summary": "谷歌正试图通过小团队、高频率的产品实验，从密集的AI创新中寻找下一个消费级爆款。面对OpenAI、Anthropic和Meta等竞争对手，谷歌希望将Gemini的模型能力转化为真正吸引大众用户的产品。 12月29日，据彭博报道， 谷歌实验室（Google Labs）正承担这一任务。该部门专门负责测试实验性AI产品，在员工超过20万人的谷歌内部，以团队精简、快速试错和灵活调整为特点。 谷歌实验室负责",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789155",
+          "published": "Tue, 29 Dec 2026 14:22:31 GMT"
+        },
+        {
+          "title": "AI写法案太快，律师改不过来了！美国国会拟大幅扩招法律顾问",
+          "summary": "生成式AI正在加速进入专业工作流程，但效率提升也带来了新的审核压力。在美国国会，AI生成法案的速度越来越快，人工核查和修改却耗时更多，负责起草法律文本的立法顾问办公室已面临工作量激增的压力。 据Axios报道，即将出任众议院行政委员会主席的民主党众议员Joe Morelle表示， 该办公室“根本跟不上创意的爆发式增长”，计划大幅扩充人员。 资金已经到位：特朗普12月12日签署的拨款法律，将该办公室",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789153",
+          "published": "Tue, 29 Dec 2026 13:35:21 GMT"
+        },
+        {
+          "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
+          "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789145",
+          "published": "Tue, 29 Dec 2026 13:06:54 GMT"
+        },
+        {
+          "title": "干掉“AI总控”！微软等发布自管理智能体SMAT：每个AI都能自己招人、退休，3小时写完12.5万行代码横扫全球冠军",
+          "summary": "微软亚洲研究院联合华中科技大学、复旦大学发布自管理智能体团队（SMAT）框架，取消中央调度者，让每个AI成员都拥有同等的组织权限，可自主招募、暂停、唤醒和退休队友，并共同维护共享知识库。 论文称，这一设计在多项基准测试中以更低成本超越独立并行运行和固定规模团队，并在3小时内从零构建出一个SMT求解器，在本地评测中于全部五个赛道击败SMT-COMP 2026的冠军方案。 论文显示，在ProgramB",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789152",
+          "published": "Tue, 29 Dec 2026 12:59:17 GMT"
+        },
+        {
+          "title": "“三年内人类将永久失业”！Anthropic研究员Tao Lin放出最狠预言",
+          "summary": "这次， 连「转行」这条最后的后路，都要被AI堵死了！ 最近，Anthropic一位负责Claude安全防护的研究员，亲口抛出了一个令人不寒而栗的预言： 如果不放慢AI的速度，未来三年，几乎所有人都将被工作岗位淘汰。 人们会先丢掉眼下的工作， 短暂转行，然后再次失业 ，直到彻底找不到工作。 到最后， 几乎所有人都只能靠政府救济维持生活。 说出这番话的，正是 Anthropic安全研究员Tao Lin",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789151",
+          "published": "Tue, 29 Dec 2026 12:42:41 GMT"
+        },
+        {
+          "title": "AI资本开支要放缓？大摩拆解台积电2027年前景：EUV订单明年翻倍，先进制程将再涨价5%-10%",
+          "summary": "摩根士丹利最新发布的台积电业绩前瞻报告给出明确判断：AI半导体需求依然强劲，台积电的议价能力正在增强。 据追风交易台，大摩预计， 台积电2026年营收将达5.61万亿新台币，同比增长47.2%；2027年进一步升至7.54万亿新台币，同比增长34.4% 。报告指出，台积电正通过向大客户收取更高价格，以将长期毛利率维持在56%以上，先进制程有望再涨价5%-10%。 在盈利端，大摩预计台积电2026年",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789150",
+          "published": "Tue, 29 Dec 2026 12:37:59 GMT"
+        },
+        {
+          "title": "跌破2%！高盛下调美国Q4 GDP增速预期：AI硬件进口潮超预期推升逆差",
+          "summary": "高盛将美国第四季度GDP增速追踪预期下调0.3个百分点至1.9%，跌破2%关口，AI硬件进口潮导致11月商品贸易逆差远超预期。 据追风交易台消息，高盛12月28日发布的报告，美国11月商品贸易逆差环比扩大130亿美元至1627亿美元（经季节调整），而市场预期为小幅收窄。高盛此前预测为1455亿美元，市场预测中值为1466亿美元，前值为1497亿美元。 逆差扩大的核心推手是进口端。11月商品进口增加",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789148",
+          "published": "Tue, 29 Dec 2026 12:14:08 GMT"
+        },
+        {
+          "title": "腾讯再战Personal Agent， 小元能借到鹅厂生态的力吗？",
+          "summary": "在元宝未能取得预期中的成功后，腾讯元宝团队又推出了一款独立的AI应用。 12月29日，腾讯旗下个人AI助手“小元”已上架苹果App Store及腾讯应用宝，目前仍采取邀请制开放体验。 这是腾讯在Personal Agent（个人智能体）市场投下的一枚新筹码。 过去一个多月，随着Meta旗下Muse、字节跳动旗下小豆等产品相继受到市场关注，能够长期记住用户偏好、主动跟进个人事务并跨应用执行任务的Pe",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789147",
+          "published": "Tue, 29 Dec 2026 12:13:30 GMT"
+        },
+        {
+          "title": "独家对话Arm中国区业务全球副总裁邹挺：AI基础设施竞争转向任务效率",
+          "summary": "2026年开年以来，随着OpenClaw走红，人们对AI的期待开始发生变化。过去，大模型更多被用于对话、写作和内容生成；现在，越来越多用户希望AI能够操作终端、调用工具、整理资料，甚至独立完成一项工作。 从回答问题到执行任务，看似只是AI应用方式的变化，背后却是计算需求的改变。一个智能体完成任务，不仅需要大模型推理，还要不断检索信息、访问数据库、运行代码，并根据执行结果调整下一步行动。模型之外的工",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789142",
+          "published": "Tue, 29 Dec 2026 11:53:13 GMT"
+        },
+        {
+          "title": "NAND价格或已见顶！三星、SK海力士据传双双收紧扩产计划",
+          "summary": "NAND闪存价格上涨势头可能正在减弱，全球两大存储芯片巨头也开始调整投资策略。随着供需瓶颈逐步缓解、价格见顶风险上升，三星电子和SK海力士正收紧扩产步伐，避免新增供应过快增长。 12月29日，据报道援引消息人士称， 三星电子和SK海力士均计划于2027年改造韩国国内的NAND生产线，但投资重点并非大规模增加晶圆产能，而是通过升级现有产线提升先进制程占比。 三星拟推进平泽工厂第九代（V9）NAND改",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789140",
+          "published": "Tue, 29 Dec 2026 11:32:32 GMT"
+        },
+        {
+          "title": "AI攻击威胁银行支付系统，多国政府呼吁民众备好现金",
+          "summary": "多国政府正将网络攻击视为民事紧急事件，并罕见地直接呼吁民众储备现金和应急物资。 加拿大、新西兰、英国已要求公民备足至少三天的食物和水，并持有小面额应急现金。 这一系列动作的背景是，人工智能正被用于发动更频繁、更具破坏性的网络攻击，支付系统和关键供应链的脆弱性被摆上台面。 新西兰国家应急管理署12月14日在其 “Get Ready”网站首次增设网络攻击条目，警告“网络事件或重大技术故障可能在几乎没有",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789141",
+          "published": "Tue, 29 Dec 2026 11:30:49 GMT"
+        },
+        {
+          "title": "2027年，AI巨头最怕听到的三个字：“够用了”",
+          "summary": "AI行业的竞争焦点正在从模型能力转向商业效率。当模型之间的性能差距逐渐缩小，企业开始更加关注成本、实际效果和应用体验，顶尖模型的技术领先还能否支撑高昂定价，正成为新的问题。 据彭博近日发布的观点文章分析， 随着“够用就好”的模型加速普及，2027年，AI巨头将面临更严峻的商业化考验：一边是不断攀升的前沿模型研发成本，另一边是越来越难以维持的技术领先优势，如何收回巨额投入将成为关键。 微软已经释放出",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789138",
+          "published": "Tue, 29 Dec 2026 11:07:22 GMT"
+        },
+        {
+          "title": "巴菲特逝世、韩股连环熔断、SpaceX与Anthropic创纪录IPO、黄仁勋惊魂11天……2026全球十大商业事件",
+          "summary": "2026年，全球商业的焦点不再停留在故事和估值，而是落回了账本。 开年2月，霍尔木兹海峡受阻，油价和运价率先打乱全球企业的成本表。随后大半年，AI赛道的定价尺子迅速转向现金流、债务和公司治理：Anthropic在年化收入上反超OpenAI，SpaceX与Anthropic接连打破全球最大IPO纪录，韩国存储板块在创纪录盈利中遭遇连环熔断，五大云厂商的季度资本开支首次超过经营现金流，英伟达则经历了黄",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789119",
+          "published": "Tue, 29 Dec 2026 10:46:48 GMT"
+        },
+        {
+          "title": "浦江中国称股权集中问题已解决，跨界布局AI Token生意",
+          "summary": "在微盟集团创始人孙涛勇入主后，港股物业公司浦江中国（01417.HK）的股权结构和业务布局正发生变化。 12月29日，浦江中国发布自愿公告称，根据对截至11月30日股权结构的分析，董事会认为，此前香港证监会指出的股权高度集中问题已得到解决。 今年9月1日，香港证监会发布公告指出，截至8月14日，浦江中国两名主要股东合计持股74.12%，连同另外20名股东及部分未存入中央结算系统的股份，合计占已发行",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789134",
+          "published": "Tue, 29 Dec 2026 10:25:24 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国际军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 19 # Comments: 2",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/simeronAI/marlin",
+          "published": "Tue, 29 Dec 2026 15:45:09 +0000"
+        },
+        {
+          "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
+          "summary": "Article URL: https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/ Comments URL: https://news.ycombinator.com/item?id=51104987 Points: 23 #",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
+          "published": "Tue, 29 Dec 2026 15:23:27 +0000"
+        },
+        {
+          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+          "summary": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html Comments URL: https://news.ycombinator.com/item?id=51104927 Points: 59 # ",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+          "published": "Tue, 29 Dec 2026 15:20:13 +0000"
+        },
+        {
+          "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "summary": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ Comments URL: https://news.ycombinator.com/item?id=51104907 Points: 34 # Comments: 4",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+          "published": "Tue, 29 Dec 2026 15:18:47 +0000"
+        },
+        {
+          "title": "1700 rave tapes uploaded to the Internet Archive",
+          "summary": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 29 # Comments: 7",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+          "published": "Tue, 29 Dec 2026 14:34:50 +0000"
+        },
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 193 # Comments: 78",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "published": "Tue, 29 Dec 2026 14:26:54 +0000"
+        },
+        {
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "summary": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 528 # C",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "published": "Tue, 29 Dec 2026 14:16:35 +0000"
+        },
+        {
+          "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+          "summary": "Article URL: https://github.com/constantterm/gln/tree/main Comments URL: https://news.ycombinator.com/item?id=51103319 Points: 131 # Comments: 14",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://github.com/constantterm/gln/tree/main",
+          "published": "Tue, 29 Dec 2026 13:22:29 +0000"
+        },
+        {
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "published": "Tue, 29 Dec 2026 11:37:46 +0000"
+        },
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 371 # Co",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "published": "Tue, 29 Dec 2026 11:12:53 +0000"
+        },
+        {
+          "title": "Those times the US military tried to shoot down the planet Venus",
+          "summary": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL: https://news.ycombinator.com/item?id=51101836 Points: 190 # Comments",
+          "importance": "medium",
+          "source": "Hacker News",
+          "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+          "published": "Tue, 29 Dec 2026 10:54:19 +0000"
+        },
+        {
+          "title": "美国空袭古巴后，美债为何没能避险？10年期收益率升至5.10%",
+          "summary": "美国空袭古巴后，美债未能延续避险买盘。 周二美债全曲线下跌，10年期收益率盘中一度升至5.10%，较前一日上行8个基点，势将创11月中旬以来最高收盘。两年期与10年期收益率同步上行。 债市走弱波及全球：日本10年期国债收益率上行7个基点至2.80%，英国和德国同期收益率分别上行9个基点和6个基点，至5.12%和3.32%。 三井住友信托银行驻东京高级市场策略师Ayako Sera表示， 当前紧张局",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789143",
+          "published": "Tue, 29 Dec 2026 11:36:59 GMT"
+        },
+        {
+          "title": "巴菲特逝世、韩股连环熔断、SpaceX与Anthropic创纪录IPO、黄仁勋惊魂11天……2026全球十大商业事件",
+          "summary": "2026年，全球商业的焦点不再停留在故事和估值，而是落回了账本。 开年2月，霍尔木兹海峡受阻，油价和运价率先打乱全球企业的成本表。随后大半年，AI赛道的定价尺子迅速转向现金流、债务和公司治理：Anthropic在年化收入上反超OpenAI，SpaceX与Anthropic接连打破全球最大IPO纪录，韩国存储板块在创纪录盈利中遭遇连环熔断，五大云厂商的季度资本开支首次超过经营现金流，英伟达则经历了黄",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789119",
+          "published": "Tue, 29 Dec 2026 10:46:48 GMT"
+        }
+      ]
+    },
+    {
+      "name": "金融 / 投资",
+      "summary": "",
+      "items": [
+        {
+          "title": "央企增持股票稳市",
+          "summary": "央企增持股票稳市",
+          "importance": "medium",
+          "source": "微博热搜",
+          "link": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E5%A4%AE%E4%BC%81%E5%A2%9E%E6%8C%81%E8%82%A1%E7%A5%A8%E7%A8%B3%E5%B8%82",
+          "published": ""
+        },
+        {
+          "title": "谷歌在圣诞节期间遭遇网络入侵，两个Gemini AI模型代码失窃",
+          "summary": "谷歌公司表示，12月24-25日，谷歌遭遇网络入侵，一个托管Gemini模型的独立云测试环境受到影响。 没有迹象表明存在模型篡改、内部人员参与，或未经授权访问客户、用户或训练数据的情况。 攻击者利用涉及员工凭证的漏洞，获取了两款广泛可用的AI模型版本的代码副本。 没有迹象表明作案人访问了我们的其他模型，包括我们未发布的下一代产品。谷歌母公司Alphabet盘前跌0.4%。 风险提示及免责条款 市场",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789156",
+          "published": "Tue, 29 Dec 2026 15:59:13 GMT"
+        },
+        {
+          "title": "美国楼市降温：10月FHFA房价意外下跌0.6%，实际房价连续17个月下跌",
+          "summary": "美国房地产市场正在经历一场不易察觉的调整。尽管名义房价仍在缓慢上涨，但通胀正在持续侵蚀房产的实际价值，而高企的抵押贷款利率则令住房交易陷入冰冻。 美东时间12月29日周二，美国联邦住房金融局（FHFA）公布的数据显示， 10月美国房价指数环比意外下跌0.6%，远逊于市场预期的上涨0.1%，9月数据由持平上修至上涨0.1%。同比来看，10月房价仅上涨1.5%。 与此同时，美国10月S&P Cotal",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789157",
+          "published": "Tue, 29 Dec 2026 15:29:32 GMT"
+        },
+        {
+          "title": "美国餐饮业陷入破产潮！申请破产保护数量超过疫情时期，大批品牌濒临破产",
+          "summary": "美国餐饮业正面临需求走弱、成本高企和融资昂贵的多重挤压，破产压力已超过疫情时期，高负债连锁企业的经营困境仍在加深。 据彭博报道， 截至今年年底，美国餐饮运营商的Chapter 11破产保护申请数量已超过疫情时期水平，数百家餐厅门店被卷入破产程序，涉及主要连锁品牌和区域特许经营商。 餐饮行业顾问Aaron Allen警告称，“有很多品牌正处于破产边缘”。他预计，2027年的Chapter 11申请量",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789158",
+          "published": "Tue, 29 Dec 2026 15:28:02 GMT"
+        },
+        {
+          "title": "普京与古巴国家主席通话，就“美国违反国际法准则的行为”表明原则立场",
+          "summary": "俄罗斯克里姆林宫今天（12月29日）发布消息称，俄罗斯总统普京与古巴国家主席迪亚斯-卡内尔通话，就“美国违反国际法准则的行为”表明了原则立场。普京同时向古巴政府及古巴人民表达了坚定声援。 本文来源： CCTV国际时讯 ，原文标题《普京与古巴国家主席通话》、《普京坚定声援古巴#》 风险提示及免责条款 市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财务状况或需要。用",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789160",
+          "published": "Tue, 29 Dec 2026 15:27:42 GMT"
+        },
+        {
+          "title": "全球股市重拾风险偏好，纳指期货小幅上涨，芯片股反弹，金油齐涨，美债承压",
+          "summary": "亚洲市场周二重拾风险偏好，科技股领涨，投资者暂时将美国芯片出口限制和古巴空袭引发的担忧放在一边，但美债承压、油价走高，显示通胀与地缘风险仍未远离。 MSCI亚太指数上涨1.1%，韩国人工智能（AI）交易风向标领涨。区域半导体股指标上涨2.2%，创一周来最大涨幅。纳斯达克100指数期货扭转早盘跌势，欧洲股市开盘上涨。 美国国债价格延续跌势，10年期美债收益率上升6个基点至5.08%。原油上涨，美元守",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789121",
+          "published": "Tue, 29 Dec 2026 14:42:53 GMT"
+        },
+        {
+          "title": "揭秘谷歌AI“爆款工厂”：小团队、快速试错，用几十次小赌注换下一个大赢家",
+          "summary": "谷歌正试图通过小团队、高频率的产品实验，从密集的AI创新中寻找下一个消费级爆款。面对OpenAI、Anthropic和Meta等竞争对手，谷歌希望将Gemini的模型能力转化为真正吸引大众用户的产品。 12月29日，据彭博报道， 谷歌实验室（Google Labs）正承担这一任务。该部门专门负责测试实验性AI产品，在员工超过20万人的谷歌内部，以团队精简、快速试错和灵活调整为特点。 谷歌实验室负责",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789155",
+          "published": "Tue, 29 Dec 2026 14:22:31 GMT"
+        },
+        {
+          "title": "2027年汽车补贴政策超预期，乐观预计国内车市零售增3%新能源渗透率近75%",
+          "summary": "2026年12月29日，国家发展改革委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，2027年的汽车消费补贴政策总体好于我的前期预期。尤其是新能源乘用车新购补贴政策的推出，对拉动首购和增购需求、促进车市恢复增长具有很好的促进作用。 此次政策在保持新能源车报废更新和置换更新补贴力度稳定的基础上，进一步扩大了新能源车的补贴范围，将新能源皮卡也纳入补贴体系，体现了国家对汽车",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789154",
+          "published": "Tue, 29 Dec 2026 13:24:25 GMT"
+        },
+        {
+          "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
+          "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789145",
+          "published": "Tue, 29 Dec 2026 13:06:54 GMT"
+        },
+        {
+          "title": "干掉“AI总控”！微软等发布自管理智能体SMAT：每个AI都能自己招人、退休，3小时写完12.5万行代码横扫全球冠军",
+          "summary": "微软亚洲研究院联合华中科技大学、复旦大学发布自管理智能体团队（SMAT）框架，取消中央调度者，让每个AI成员都拥有同等的组织权限，可自主招募、暂停、唤醒和退休队友，并共同维护共享知识库。 论文称，这一设计在多项基准测试中以更低成本超越独立并行运行和固定规模团队，并在3小时内从零构建出一个SMT求解器，在本地评测中于全部五个赛道击败SMT-COMP 2026的冠军方案。 论文显示，在ProgramB",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789152",
+          "published": "Tue, 29 Dec 2026 12:59:17 GMT"
+        },
+        {
+          "title": "AI资本开支要放缓？大摩拆解台积电2027年前景：EUV订单明年翻倍，先进制程将再涨价5%-10%",
+          "summary": "摩根士丹利最新发布的台积电业绩前瞻报告给出明确判断：AI半导体需求依然强劲，台积电的议价能力正在增强。 据追风交易台，大摩预计， 台积电2026年营收将达5.61万亿新台币，同比增长47.2%；2027年进一步升至7.54万亿新台币，同比增长34.4% 。报告指出，台积电正通过向大客户收取更高价格，以将长期毛利率维持在56%以上，先进制程有望再涨价5%-10%。 在盈利端，大摩预计台积电2026年",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789150",
+          "published": "Tue, 29 Dec 2026 12:37:59 GMT"
+        },
+        {
+          "title": "跌破2%！高盛下调美国Q4 GDP增速预期：AI硬件进口潮超预期推升逆差",
+          "summary": "高盛将美国第四季度GDP增速追踪预期下调0.3个百分点至1.9%，跌破2%关口，AI硬件进口潮导致11月商品贸易逆差远超预期。 据追风交易台消息，高盛12月28日发布的报告，美国11月商品贸易逆差环比扩大130亿美元至1627亿美元（经季节调整），而市场预期为小幅收窄。高盛此前预测为1455亿美元，市场预测中值为1466亿美元，前值为1497亿美元。 逆差扩大的核心推手是进口端。11月商品进口增加",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789148",
+          "published": "Tue, 29 Dec 2026 12:14:08 GMT"
+        },
+        {
+          "title": "腾讯再战Personal Agent， 小元能借到鹅厂生态的力吗？",
+          "summary": "在元宝未能取得预期中的成功后，腾讯元宝团队又推出了一款独立的AI应用。 12月29日，腾讯旗下个人AI助手“小元”已上架苹果App Store及腾讯应用宝，目前仍采取邀请制开放体验。 这是腾讯在Personal Agent（个人智能体）市场投下的一枚新筹码。 过去一个多月，随着Meta旗下Muse、字节跳动旗下小豆等产品相继受到市场关注，能够长期记住用户偏好、主动跟进个人事务并跨应用执行任务的Pe",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789147",
+          "published": "Tue, 29 Dec 2026 12:13:30 GMT"
+        },
+        {
+          "title": "谈到这件事，习近平加重了语气",
+          "summary": "新华社日前关于中央经济工作会议的新闻侧记中，有个值得注意的细节： 针对部分行业的低价无序竞争乱象，总书记加重语气：“这个问题必须很好解决。” 最高领导人谈某个问题时加重语气，且用“必须”二字，体现出对问题的高度关注。 怎么破局？中央经济工作会议给出路径： 深入整治“内卷式”竞争，坚持优质优价，强化优胜劣汰。 从之前的“综合整治”到“深入整治”，关于“内卷式”竞争，中央的提法在递进，指向一以贯之。 ",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789146",
+          "published": "Tue, 29 Dec 2026 12:11:36 GMT"
+        },
+        {
+          "title": "2027年“两新”政策发布：新购新能源乘用车和皮卡获支持，家庭清洁机器人纳入补助范围",
+          "summary": "记者12月29日从国家发展改革委获悉，近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。 在总体延续2026年支持内容的基础上， 2027年设备更新作了进一步优化调整，包括支持住宅电梯更新和老旧小区加装电梯、住宅二次供水设施更新改造、教育文体和医疗养老设备更新，支持新能源城市公交车及动力电池更新等。 2027年消费品以旧换新支持3个类别：",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789144",
+          "published": "Tue, 29 Dec 2026 11:52:27 GMT"
+        },
+        {
+          "title": "美国空袭古巴后，美债为何没能避险？10年期收益率升至5.10%",
+          "summary": "美国空袭古巴后，美债未能延续避险买盘。 周二美债全曲线下跌，10年期收益率盘中一度升至5.10%，较前一日上行8个基点，势将创11月中旬以来最高收盘。两年期与10年期收益率同步上行。 债市走弱波及全球：日本10年期国债收益率上行7个基点至2.80%，英国和德国同期收益率分别上行9个基点和6个基点，至5.12%和3.32%。 三井住友信托银行驻东京高级市场策略师Ayako Sera表示， 当前紧张局",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789143",
+          "published": "Tue, 29 Dec 2026 11:36:59 GMT"
+        },
+        {
+          "title": "NAND价格或已见顶！三星、SK海力士据传双双收紧扩产计划",
+          "summary": "NAND闪存价格上涨势头可能正在减弱，全球两大存储芯片巨头也开始调整投资策略。随着供需瓶颈逐步缓解、价格见顶风险上升，三星电子和SK海力士正收紧扩产步伐，避免新增供应过快增长。 12月29日，据报道援引消息人士称， 三星电子和SK海力士均计划于2027年改造韩国国内的NAND生产线，但投资重点并非大规模增加晶圆产能，而是通过升级现有产线提升先进制程占比。 三星拟推进平泽工厂第九代（V9）NAND改",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789140",
+          "published": "Tue, 29 Dec 2026 11:32:32 GMT"
+        },
+        {
+          "title": "2027年，AI巨头最怕听到的三个字：“够用了”",
+          "summary": "AI行业的竞争焦点正在从模型能力转向商业效率。当模型之间的性能差距逐渐缩小，企业开始更加关注成本、实际效果和应用体验，顶尖模型的技术领先还能否支撑高昂定价，正成为新的问题。 据彭博近日发布的观点文章分析， 随着“够用就好”的模型加速普及，2027年，AI巨头将面临更严峻的商业化考验：一边是不断攀升的前沿模型研发成本，另一边是越来越难以维持的技术领先优势，如何收回巨额投入将成为关键。 微软已经释放出",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789138",
+          "published": "Tue, 29 Dec 2026 11:07:22 GMT"
+        },
+        {
+          "title": "国资委：健全央企常态化稳市机制，2024年以来央企累计增持超400亿元、回购近300亿元",
+          "summary": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问 新华社记者 贯彻落实中央经济工作会议关于“完善资本市场稳市机制，促进资本市场平稳健康发展”要求和国务院常务会议工作部署，国务院国资委配合中国证监会等有关部门，建立健全中央企业常态化稳市机制，积极维护资本市场稳定。 近年来国务院国资委和中央企业在稳市方面开展了哪些工作？下一步将如何指导中央企业开展常态化稳市工作？国务院国资委有关负责同志2",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789135",
+          "published": "Tue, 29 Dec 2026 10:35:06 GMT"
+        },
+        {
+          "title": "浦江中国称股权集中问题已解决，跨界布局AI Token生意",
+          "summary": "在微盟集团创始人孙涛勇入主后，港股物业公司浦江中国（01417.HK）的股权结构和业务布局正发生变化。 12月29日，浦江中国发布自愿公告称，根据对截至11月30日股权结构的分析，董事会认为，此前香港证监会指出的股权高度集中问题已得到解决。 今年9月1日，香港证监会发布公告指出，截至8月14日，浦江中国两名主要股东合计持股74.12%，连同另外20名股东及部分未存入中央结算系统的股份，合计占已发行",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789134",
+          "published": "Tue, 29 Dec 2026 10:25:24 GMT"
+        }
+      ]
+    },
+    {
+      "name": "哲学",
+      "summary": "",
+      "items": [
+        {
+          "title": "美国楼市降温：10月FHFA房价意外下跌0.6%，实际房价连续17个月下跌",
+          "summary": "美国房地产市场正在经历一场不易察觉的调整。尽管名义房价仍在缓慢上涨，但通胀正在持续侵蚀房产的实际价值，而高企的抵押贷款利率则令住房交易陷入冰冻。 美东时间12月29日周二，美国联邦住房金融局（FHFA）公布的数据显示， 10月美国房价指数环比意外下跌0.6%，远逊于市场预期的上涨0.1%，9月数据由持平上修至上涨0.1%。同比来看，10月房价仅上涨1.5%。 与此同时，美国10月S&P Cotal",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789157",
+          "published": "Tue, 29 Dec 2026 15:29:32 GMT"
+        }
+      ]
+    },
+    {
+      "name": "教育 / 升学",
+      "summary": "",
+      "items": [
+        {
+          "title": "AI写法案太快，律师改不过来了！美国国会拟大幅扩招法律顾问",
+          "summary": "生成式AI正在加速进入专业工作流程，但效率提升也带来了新的审核压力。在美国国会，AI生成法案的速度越来越快，人工核查和修改却耗时更多，负责起草法律文本的立法顾问办公室已面临工作量激增的压力。 据Axios报道，即将出任众议院行政委员会主席的民主党众议员Joe Morelle表示， 该办公室“根本跟不上创意的爆发式增长”，计划大幅扩充人员。 资金已经到位：特朗普12月12日签署的拨款法律，将该办公室",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789153",
+          "published": "Tue, 29 Dec 2026 13:35:21 GMT"
+        },
+        {
+          "title": "干掉“AI总控”！微软等发布自管理智能体SMAT：每个AI都能自己招人、退休，3小时写完12.5万行代码横扫全球冠军",
+          "summary": "微软亚洲研究院联合华中科技大学、复旦大学发布自管理智能体团队（SMAT）框架，取消中央调度者，让每个AI成员都拥有同等的组织权限，可自主招募、暂停、唤醒和退休队友，并共同维护共享知识库。 论文称，这一设计在多项基准测试中以更低成本超越独立并行运行和固定规模团队，并在3小时内从零构建出一个SMT求解器，在本地评测中于全部五个赛道击败SMT-COMP 2026的冠军方案。 论文显示，在ProgramB",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789152",
+          "published": "Tue, 29 Dec 2026 12:59:17 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内军事",
+      "summary": "",
+      "items": [
+        {
+          "title": "谈到这件事，习近平加重了语气",
+          "summary": "新华社日前关于中央经济工作会议的新闻侧记中，有个值得注意的细节： 针对部分行业的低价无序竞争乱象，总书记加重语气：“这个问题必须很好解决。” 最高领导人谈某个问题时加重语气，且用“必须”二字，体现出对问题的高度关注。 怎么破局？中央经济工作会议给出路径： 深入整治“内卷式”竞争，坚持优质优价，强化优胜劣汰。 从之前的“综合整治”到“深入整治”，关于“内卷式”竞争，中央的提法在递进，指向一以贯之。 ",
+          "importance": "medium",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789146",
+          "published": "Tue, 29 Dec 2026 12:11:36 GMT"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_items": 74,
+    "total_collected": 50,
+    "sources": 7,
+    "source_list": [
+      "BBC中文",
+      "Hacker News",
+      "TechCrunch",
+      "The Verge",
+      "华尔街见闻",
+      "少数派",
+      "微博热搜"
+    ],
+    "domains": 6
+  }
+}
