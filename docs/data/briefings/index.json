@@ -1,6 +1,26 @@
 {
   "briefings": [
     {
+      "id": "2027-01-01-16",
+      "datetime": "2027-01-01 16:28:54",
+      "date": "2027-01-01",
+      "time": "16:28",
+      "period": "下午",
+      "summary": "本期采集 20 篇文章，来自 4 个信息源，覆盖 3 个领域，精选 26 条摘要",
+      "stats": {
+        "total_items": 26,
+        "total_collected": 20,
+        "sources": 4,
+        "source_list": [
+          "BBC中文",
+          "Hacker News",
+          "The Verge",
+          "华尔街见闻"
+        ],
+        "domains": 3
+      }
+    },
+    {
       "id": "2027-01-01-05",
       "datetime": "2027-01-01 05:48:11",
       "date": "2027-01-01",
@@ -4370,27 +4390,6 @@
           "财新网"
         ],
         "domains": 5
-      }
-    },
-    {
-      "id": "2026-09-27-04",
-      "datetime": "2026-09-27 04:13:16",
-      "date": "2026-09-27",
-      "time": "04:13",
-      "period": "凌晨",
-      "summary": "本期采集 30 篇文章，来自 5 个信息源，覆盖 6 个领域，精选 36 条摘要",
-      "stats": {
-        "total_items": 36,
-        "total_collected": 30,
-        "sources": 5,
-        "source_list": [
-          "Hacker News",
-          "TechCrunch",
-          "华尔街见闻",
-          "央视新闻",
-          "财新网"
-        ],
-        "domains": 6
       }
     }
   ]

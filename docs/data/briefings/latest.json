@@ -1,182 +1,118 @@
 {
-  "id": "2027-01-01-05",
-  "datetime": "2027-01-01 05:48:11",
+  "id": "2027-01-01-16",
+  "datetime": "2027-01-01 16:28:54",
   "date": "2027-01-01",
-  "time": "05:48",
-  "period": "凌晨",
-  "summary": "本期采集 59 篇文章，来自 8 个信息源，覆盖 7 个领域，精选 87 条摘要",
+  "time": "16:28",
+  "period": "下午",
+  "summary": "本期采集 20 篇文章，来自 4 个信息源，覆盖 3 个领域，精选 26 条摘要",
   "domains": [
     {
       "name": "国际军事",
       "summary": "",
       "items": [
         {
-          "title": "The Joy of Kintsugi",
-          "summary": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 21 # Comments: 2",
+          "title": "Functor, Applicative, Monad",
+          "summary": "Article URL: https://vitez.me/functor-applicative-monad Comments URL: https://news.ycombinator.com/item?id=51148099 Points: 4 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-          "published": "Fri, 01 Jan 2027 04:28:53 +0000"
+          "link": "https://vitez.me/functor-applicative-monad",
+          "published": "Fri, 01 Jan 2027 16:00:09 +0000"
         },
         {
-          "title": "The Rest Is Noise",
-          "summary": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 18 # Comments: 2",
+          "title": "Alternative Firmware for Oasis Mini Sand Tables",
+          "summary": "Article URL: https://thrl.ing/ Comments URL: https://news.ycombinator.com/item?id=51147927 Points: 6 # Comments: 1",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://blog.coredump.cx/p/the-rest-is-noise",
-          "published": "Fri, 01 Jan 2027 01:23:40 +0000"
+          "link": "https://thrl.ing/",
+          "published": "Fri, 01 Jan 2027 15:43:45 +0000"
         },
         {
-          "title": "Keeping SSH keys off my laptop",
-          "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 53 # Comments: 13",
+          "title": "The frustrations of Show HN in the AI age",
+          "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 33 # Comments: 12",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-          "published": "Fri, 01 Jan 2027 01:13:03 +0000"
+          "link": "https://timjansen.id/p/feed/post/21",
+          "published": "Fri, 01 Jan 2027 15:42:20 +0000"
         },
         {
-          "title": "The $25B Eigenvector (2006) [pdf]",
-          "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 80 # Comments: 31",
+          "title": "We exposed customer account details on December 30",
+          "summary": "Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 38 # Comments: 16",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-          "published": "Fri, 01 Jan 2027 00:33:49 +0000"
+          "link": "https://37signals.com/notice/2026-12-30/post-mortem",
+          "published": "Fri, 01 Jan 2027 15:11:12 +0000"
         },
         {
-          "title": "We made a singular update to our math repo",
-          "summary": "Article URL: https://twitter.com/danintheory/status/2138766014485864878 Comments URL: https://news.ycombinator.com/item?id=51140416 Points: 21 # Comments: 3",
+          "title": "Public Domain Day 2027 in Literature",
+          "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 27 # Comments: 6",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://twitter.com/danintheory/status/2138766014485864878",
-          "published": "Thu, 31 Dec 2026 23:49:51 +0000"
+          "link": "https://standardebooks.org/blog/public-domain-day-2027",
+          "published": "Fri, 01 Jan 2027 15:09:29 +0000"
         },
         {
-          "title": "Open Problems in History",
-          "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 128 # Comments: 40",
+          "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 86 # Comments: 26",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://historyproblems.com/about",
-          "published": "Thu, 31 Dec 2026 22:28:34 +0000"
+          "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+          "published": "Fri, 01 Jan 2027 15:04:49 +0000"
         },
         {
-          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-          "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 164 # C",
+          "title": "No Trace Project",
+          "summary": "Article URL: https://www.notrace.how/ Comments URL: https://news.ycombinator.com/item?id=51147474 Points: 21 # Comments: 6",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-          "published": "Thu, 31 Dec 2026 22:05:10 +0000"
+          "link": "https://www.notrace.how/",
+          "published": "Fri, 01 Jan 2027 14:58:04 +0000"
         },
         {
-          "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "summary": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410",
+          "title": "Happy Super Prime 2027 New Year to All",
+          "summary": "Article URL: https://t5k.org/curios/page.php?number_id=6053386 Comments URL: https://news.ycombinator.com/item?id=51146651 Points: 12 # Comments: 1",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-          "published": "Thu, 31 Dec 2026 22:05:00 +0000"
+          "link": "https://t5k.org/curios/page.php?number_id=6053386",
+          "published": "Fri, 01 Jan 2027 13:37:24 +0000"
         },
         {
-          "title": "古巴版“洗衣粉”：特朗普被自己人拆台",
-          "summary": "美国对古巴发动军事打击才过去数天，特朗普政府给出的动武理由，接连受到美国情报部门自身评估结果的质疑。 当地时间2026年12月31日，三名熟悉美国情报评估结果的人士称，美国情报部门没有发现证据支持特朗普有关说法。美国中央情报局近期也评估发现，古巴自行制造的无人机根本无法抵达美国本土。 12月28日，美军对古巴发动空袭。特朗普当天在佛罗里达州海湖庄园举行的新闻发布会上声称，古巴一直在秘密推进一项武器",
+          "title": "My ears are getting worse and disk space is getting more expensive",
+          "summary": "Article URL: https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/ Comments URL: https://news.ycombinator.com/item?id=51146258 Points: 32 # Comments: 24",
           "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914828.shtml",
-          "published": "Thu, 31 Dec 2026 23:34:00 GMT"
+          "source": "Hacker News",
+          "link": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+          "published": "Fri, 01 Jan 2027 12:56:14 +0000"
         },
         {
-          "title": "刚果（金）政府与反政府联盟同意人道主义停火",
-          "summary": "新华社金沙萨12月31日电（记者史彧 司源）刚果（金）政府12月31日发布声明说，刚政府与反政府政治军事联盟“国家重建阵线”同意实施为期一个月的人道主义停火。 声明说，停火将于刚果（金）东部时间31日22时生效，为期一个月，经双方同意可延长。停火期间，双方将为受冲突影响地区的人道主义援助提供便利，保障人员及物资自由通行。 近期，该国东部南基伍省多地武装冲突升级，政府军与“国家重建阵线”武装人员持续",
+          "title": "localhost has automatic subdomains",
+          "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 417 # Comments: 83",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTID0HZVZHQ4Bj6qjAQ2Meo270101.shtml",
-          "published": "Fri, 01 Jan 2027 03:17:46 GMT"
+          "source": "Hacker News",
+          "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "published": "Fri, 01 Jan 2027 12:46:10 +0000"
         },
         {
-          "title": "迎接建军百年 | 我叫建军，穿这身军装，就得扛起这个责任",
-          "summary": "[!--begin:htmlVideoCode--]611491e72e464885a7396b1d929224e6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2027年是中国人民解放军建军100周年。在绿色军营里有不少叫“建军”的官兵，名字是长辈的期许，也是时代的回声。 陆军某旅反坦克导弹操作手刘建军2025年3月入伍。家里给他起这个名字",
+          "title": "How not to release historic source code (2024)",
+          "summary": "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 67 # Comments: 15",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIMh7rWB5goiHfWQzADott270101.shtml",
-          "published": "Fri, 01 Jan 2027 02:54:29 GMT"
+          "source": "Hacker News",
+          "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+          "published": "Fri, 01 Jan 2027 12:23:28 +0000"
         },
         {
-          "title": "消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹",
-          "summary": "央视记者 当地时间12月31日获悉，据三名熟悉美国情报评估结果的消息人士称， 美国情报机构尚未发现证据表明古巴正在研发能够打击美国本土的导弹，相关情报评估并不支持美国总统特朗普此前的说法。 特朗普12月28日声称，美方对古巴发动军事打击旨在摧毁古巴秘密武器研发项目。然而，独立军事专家表示，商业卫星图像中未发现疑似导弹生产设施，美政府此前公布的相关武器照片中也未出现导弹。 古巴常驻联合国代表索韦龙·",
+          "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+          "summary": "Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 59 # Comments: 18",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIZtU3VSQqzk6N7WvvS3JN270101.shtml",
-          "published": "Thu, 31 Dec 2026 22:16:08 GMT"
+          "source": "Hacker News",
+          "link": "https://github.com/ianchitdas/Cadence",
+          "published": "Fri, 01 Jan 2027 10:46:35 +0000"
         },
         {
-          "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
-          "summary": "美元以逾十年来最佳年度表现结束2026年。 鹰派美联储、流入AI投资的资本和阶段性避险需求共同推高美元，市场正在评估这轮涨势能否延续至2027年。 周四是2026年最后一个交易日， 彭博美元现货指数上涨0.2%，连续第四个交易日走高 ，创2025年3月以来新高，12月累计涨幅超过2%。衡量美元兑一篮子货币的美元指数 全年累涨9.32%，为2015年以来最佳 。 油价急升是周四当天的主要推手。 油价",
+          "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+          "summary": "賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。",
           "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789358",
-          "published": "Fri, 01 Jan 2027 02:21:52 GMT"
-        },
-        {
-          "title": "强势美元 VS 金银 VS 比特币",
-          "summary": "2026年初，市场普遍看好“抛售美国”和“货币贬值”。1月份美元跌至四年低点，白银一度触及115美元，比特币也接近9.7万美元。 然而，战争、沃什的政策以及美联储的加息彻底扭转了局势。美元指数上涨约9%，连续第六个季度上涨；欧元下跌10.2%，瑞士法郎下跌9.5%，英镑下跌5.9%。 强势美元加上AI交易崩盘，引发了年底新兴市场货币的暴跌。 尽管美国在1月份进行了“利率检查”，日本财政部在4月份进",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/charts/41960481",
-          "published": "Fri, 01 Jan 2027 01:55:11 GMT"
-        },
-        {
-          "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
-          "summary": "2026年最后一个交易日，美国国债遭遇集中抛售，短期与长期收益率同步大幅上行。 12月31日，2年期至30年期所有主要美债收益率至少上行10个基点。 10年期美债收益率大幅上行11基点，逼近5.2%，创下1999年以来的最高年终水平。 WisdomTree指出，10年期美债今年停留在5%上方的时间已创下2006年以来之最。 两年期美债收益率当日则跳升13个基点，报4.996%，创2024年5月以来",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789356",
-          "published": "Fri, 01 Jan 2027 01:36:05 GMT"
-        },
-        {
-          "title": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险推高布油，黄金走强",
-          "summary": "地缘政治与贸易政策风险在2026年最后一个交易日同时升温，大宗商品剧烈波动，全球市场带着多重不确定性迈向2027年。 据纽约时报报道，美国总统特朗普正认真考虑重新对伊朗发动大规模军事打击，但尚未作出最终决定。消息推动布伦特原油上涨3.5%，至每桶87.28美元。 美国宣布将自1月1日起对进口精炼铜加征15%的关税。纽约铜价盘中一度飙升18%，伦敦金属交易所（LME）铜价最多上涨8.5%，黄金、白银",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789302",
-          "published": "Thu, 31 Dec 2026 23:30:41 GMT"
-        },
-        {
-          "title": "特朗普称古巴无人机曾被评估可威胁海湖庄园，美情报机构被曝未发现古巴研发对美导弹",
-          "summary": "美国与古巴军事对峙持续发酵。 美东时间12月31日周四，特朗普证实，自己曾收到有关古巴无人机可能威胁其佛罗里达州海湖庄园的情报简报；但同日路透社披露，美国情报机构并未发现古巴正在研发能够打击美国本土的导弹。伊朗方面也在周四否认向古巴提供无人机及其他防御性武器，称相关说法“完全不实”。 特朗普确认收到无人机威胁简报 据NBC新闻周四报道，特朗普表示，自己曾收到有关古巴无人机可能袭击海湖庄园的情报简报",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789350",
-          "published": "Thu, 31 Dec 2026 23:07:51 GMT"
-        },
-        {
-          "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
-          "summary": "2026年美股市场以一场剧烈的行业轮动收官。伊朗战争冲击全球能源供应，推动能源股成为全年最大赢家，能源板块涨幅超过40%；医疗保健、必需消费品等防御型板块也表现突出。与之形成鲜明对比的是，通信服务板块成为标普11大板块中唯一全年累跌的板块。 这场行业排名大洗牌的背后，是投资者对AI交易的态度发生变化。随着市场开始质疑巨额AI资本开支的投资回报，加之美联储转向鹰派、通胀和利率压力持续，资金逐渐从高估",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789347",
-          "published": "Thu, 31 Dec 2026 23:02:53 GMT"
-        },
-        {
-          "title": "1月1日会员早报：特朗普商议对伊朗发动大规模打击 美国国安局催促企业加快升级加密系统",
-          "summary": "1、【特朗普商议对伊朗发动大规模打击】美国总统特朗普12月30日（周三）晚在佛罗里达海湖庄园召集国家安全团队，商议是否在未来几天恢复对伊朗的大规模作战行动。副总统万斯、国务卿鲁比奥、国防部长赫格塞思、参联会主席凯恩和中央情报局局长拉特克利夫出席。会议没有作出决定。一名美国官员称，打击的目的是“设法让伊朗人回到谈判桌”。 2、【美国国安局催促企业加快升级加密系统】美国国家安全局（NSA）呼吁企业以“",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/member/articles/3789354",
-          "published": "Thu, 31 Dec 2026 22:27:49 GMT"
-        },
-        {
-          "title": "AI先被当成了武器 生产力只是副产品",
-          "summary": "2026年2月28日，美国空袭伊朗。按白宫4月8日的统计，开战头38天，美军打击了超过1.3万个目标，平均每天三百多个。帮五角大楼排出优先目标、挑选武器的，是Palantir的Maven系统；而Maven里的主力工具之一，正是Anthropic的大模型Claude。 尽管AI目前的主流叙事是提高生产率，但是到2026年底，美国造AI的那套逻辑，更像是在造一件武器，而不是在造一台可以提高生产率的“机",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/member/articles/3789353",
-          "published": "Thu, 31 Dec 2026 22:27:25 GMT"
-        },
-        {
-          "title": "布油一度涨3.5%！特朗普被曝考虑再次大规模打击伊朗",
-          "summary": "美伊战事再现升级风险，油价在年末清淡交投中急升。 据媒体12月31日报道，美国和以色列官员透露， 美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击。 特朗普政府官员已开会讨论相关选项，以色列军方处于高度戒备状态，但最终决定尚未作出，行动的时间和规模仍不明确。消息传出后， 布伦特原油在年末清淡交易中一度上涨3.5%，升破每桶87美元 。黄金亦同步上涨。 报道称，以色列方面已收到美方可能发动大规模袭",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789298",
-          "published": "Thu, 31 Dec 2026 22:00:39 GMT"
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 13:44:55 GMT"
         }
       ]
     },
@@ -185,226 +121,92 @@
       "summary": "",
       "items": [
         {
-          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-          "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any p",
+          "title": "The frustrations of Show HN in the AI age",
+          "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 33 # Comments: 12",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://news.ycombinator.com/item?id=51139671",
-          "published": "Thu, 31 Dec 2026 22:33:02 +0000"
+          "link": "https://timjansen.id/p/feed/post/21",
+          "published": "Fri, 01 Jan 2027 15:42:20 +0000"
         },
         {
-          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-          "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 164 # C",
+          "title": "We exposed customer account details on December 30",
+          "summary": "Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 38 # Comments: 16",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-          "published": "Thu, 31 Dec 2026 22:05:10 +0000"
+          "link": "https://37signals.com/notice/2026-12-30/post-mortem",
+          "published": "Fri, 01 Jan 2027 15:11:12 +0000"
         },
         {
-          "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-          "summary": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410",
+          "title": "Public Domain Day 2027 in Literature",
+          "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 27 # Comments: 6",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-          "published": "Thu, 31 Dec 2026 22:05:00 +0000"
+          "link": "https://standardebooks.org/blog/public-domain-day-2027",
+          "published": "Fri, 01 Jan 2027 15:09:29 +0000"
         },
         {
-          "title": "Ask HN: Good alternatives to Claude?",
-          "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird ch",
+          "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 86 # Comments: 26",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://news.ycombinator.com/item?id=51139409",
-          "published": "Thu, 31 Dec 2026 22:05:00 +0000"
+          "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+          "published": "Fri, 01 Jan 2027 15:04:49 +0000"
         },
         {
-          "title": "The government squeezes in one more startup stake before 2027",
-          "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+          "title": "localhost has automatic subdomains",
+          "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 417 # Comments: 83",
           "importance": "medium",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-          "published": "Fri, 01 Jan 2027 00:27:13 +0000"
+          "source": "Hacker News",
+          "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "published": "Fri, 01 Jan 2027 12:46:10 +0000"
         },
         {
-          "title": "《蓝色星原：旅谣》丁香PV | 艺多当真不压身？",
-          "summary": "若问大侠名与姓，吉逸楼中一枝花！\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+          "title": "Tell HN: You can't ever change your Anthropic email",
+          "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your",
           "importance": "medium",
-          "source": "B站科技热门",
-          "link": "https://www.bilibili.com/video/BV1mx2CzTELE",
-          "published": "Fri, 01 Jan 2027 03:00:00 GMT"
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=51145835",
+          "published": "Fri, 01 Jan 2027 12:02:37 +0000"
         },
         {
-          "title": "《异环》角色实机战斗丨绘莉",
-          "summary": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」现已开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n「你的戏份已经结束了。」",
+          "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+          "summary": "Bela Lugosi as the titular vampire in the 1931 film Dracula. | Image: Getty Images The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering th",
           "importance": "medium",
-          "source": "B站科技热门",
-          "link": "https://www.bilibili.com/video/BV1hrUozHEb1",
-          "published": "Fri, 01 Jan 2027 03:00:00 GMT"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+          "published": "2027-01-01T09:00:00-05:00"
         },
         {
-          "title": "洞察·行业新势力 | 关键技术接连突破 新赛道成片“破土”",
-          "summary": "[!--begin:htmlVideoCode--]f0a9c3b7cae34abb89fe9dd4ab82c37e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 这一年，未来产业加快培育落地，火箭发射排上了“时刻表”，太空里跑起了算力；国产芯片从单芯突破走到了万卡集群，人形机器人量产上岗走进了工厂……风口在换，赛道在变，关键技术接连突破，新赛",
+          "title": "Meet the new tech laws of 2027",
+          "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include ",
           "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIT0XQyAziZ7pb4dkIsgnv270101.shtml",
-          "published": "Fri, 01 Jan 2027 03:26:59 GMT"
+          "source": "The Verge",
+          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "published": "2027-01-01T08:00:00-05:00"
         },
         {
-          "title": "韩国12月出口翻倍，芯片贡献近四分之三增量",
-          "summary": "AI基础设施投资热潮推动韩国出口升至单月历史新高，半导体是最主要的增长来源，贸易顺差首次突破600亿美元。 韩国1月1日（周五）公布的数据显示，2026年 12月出口额同比增长103.3%，达到1413亿美元 。其中， 半导体出口增长约258%，至744.5亿美元 。据测算，芯片贡献了当月出口同比增量的近四分之三。 强劲出口为韩国创纪录的一年收官。 2026年全年出口增长68.2%，达到1.19万",
+          "title": "What to expect at CES 2027",
+          "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the",
+          "importance": "medium",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "published": "2027-01-01T08:00:00-05:00"
+        },
+        {
+          "title": "美国已有5个州因网络攻击宣布进入紧急状态",
+          "summary": "美国弗吉尼亚州的社会保障系统相关网站遭遇网络攻击后，州政府2026年12月31日宣布进入为期45天的紧急状态。这是美国近期第5个因网络攻击而宣布进入紧急状态的州。 弗吉尼亚州州长阿比盖尔·斯潘伯格当天在社交媒体上说，持续升级的网络攻击对该州各政府机构造成严重威胁。她已签署一项行政命令，授权该州动用最高1200万美元的应急资金，以调配资源、加速技术采购并部署国民警卫队人员投入网络安全行动。 弗吉尼亚",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789369",
-          "published": "Fri, 01 Jan 2027 05:30:53 GMT"
+          "link": "https://wallstreetcn.com/articles/3789377",
+          "published": "Fri, 01 Jan 2027 16:07:39 GMT"
         },
         {
-          "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
-          "summary": "2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。拉长时间轴来看，2026年真正主导市场的是三条主线： 霍尔木兹海峡关闭引发的史上最大石油供应冲击 、 沃什执掌的美联储从降息转向加息 ，以及 AI资本开支热潮撞上融资账单 。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要融资，谁就得付出代价。高盛Tony Pasqua",
+          "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
+          "summary": "随着近年来主导金融市场的AI交易开始瓦解，对冲基金正走向2022年科技股重挫以来表现最差的一年，行业收益对AI板块的高度依赖随之暴露。 研究机构PivotalPath数据显示， 2026年前11个月，对冲基金平均收益率仅为4.7% 。2026年下半年，AI相关股票遭遇猛烈抛售，基金经理随之蒙受亏损。对冲基金收益与AI股票指数的相关性目前已升至 历史最高水平 。 行情在2026年的年中急转。2026",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789365",
-          "published": "Fri, 01 Jan 2027 05:30:37 GMT"
-        },
-        {
-          "title": "Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法",
-          "summary": "Anthropic工程主管Rahul Patil 就公司隐私处理失误公开道歉，并承诺发布隐私原则、审查供应商和自身数据收集。 与此同时，公司正面对数据误传和隐藏设备扫描两方面的争议，后者已进入司法程序。 Anthropic 1月1日在社交平台X上发帖称，Patil表示，团队过去几天深入排查了用户隐私与反欺诈系统，发现了一些错误。 Anthropic过去一周披露了两起隐私事件，他承认用户很可能先从别",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789367",
-          "published": "Fri, 01 Jan 2027 03:36:22 GMT"
-        },
-        {
-          "title": "特斯拉亮出第三代“擎天柱”，全自主踢球、抬沙发，网友：“真实得像在骗人”",
-          "summary": "2026年的最后一天，马斯克在社交媒体上放出了特斯拉迄今从未公开亮相的第三代人形机器人擎天柱（Optimus Gen 3）。 没有繁琐的发布会预热，特斯拉官方账号直接用一段实机演示视频刷屏了全球科技圈与资本市场。 画面中，这台新一代人形机器人不仅在绿茵场上踢起足球。 可以协作抬起笨重的沙发。 还能把杂货准确地分拣进箱子里。 随视频一同发布的官方声明特别强调没有远程操控： 你看到的一切都是完全自主的",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789360",
-          "published": "Fri, 01 Jan 2027 03:25:20 GMT"
-        },
-        {
-          "title": "“手机式改款”失灵，2027车企重回长周期",
-          "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。 可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.1%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫；安全强",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789366",
-          "published": "Fri, 01 Jan 2027 03:17:51 GMT"
-        },
-        {
-          "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
-          "summary": "美元以逾十年来最佳年度表现结束2026年。 鹰派美联储、流入AI投资的资本和阶段性避险需求共同推高美元，市场正在评估这轮涨势能否延续至2027年。 周四是2026年最后一个交易日， 彭博美元现货指数上涨0.2%，连续第四个交易日走高 ，创2025年3月以来新高，12月累计涨幅超过2%。衡量美元兑一篮子货币的美元指数 全年累涨9.32%，为2015年以来最佳 。 油价急升是周四当天的主要推手。 油价",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789358",
-          "published": "Fri, 01 Jan 2027 02:21:52 GMT"
-        },
-        {
-          "title": "存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20%",
-          "summary": "受人工智能热潮推动而持续走高的内存芯片价格已经刹车， 通用型DRAM停涨、主力产品DDR5转跌、NAND跌幅扩大 ，PC端需求疲软与库存高企正在传导至价格。 据韩国媒体《首尔经济日报》1月1日报道，市场研究机构DRAMeXchange数据显示，12月DDR5 16Gb芯片平均固定合约价为46美元， 环比下跌9.8% 。通用型DDR4合约价与上月持平， 结束此前连续八个月的上涨 。 NAND闪存跌势",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789363",
-          "published": "Fri, 01 Jan 2027 02:09:45 GMT"
-        },
-        {
-          "title": "生活终将追上科技的速度",
-          "summary": "作者 | 松壑 回顾2026年的中国科技，几乎每个月都有登上头条的理由。 机器人在春晚舞台上打醉拳，大模型公司接连发布新模型，新能源汽车的出口比2025年翻了一倍多。11月，全国高技术制造业增加值增长18.3%。 普通人的生活走得似乎慢得多，2026年11月，社会消费品零售总额只增长了0.5%。 科技与生活之间还有多远，深圳的保洁员龙开柳有切身的体会。 50岁的湖南人龙开柳，在深圳做了3年平台保洁",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789361",
-          "published": "Fri, 01 Jan 2027 02:03:33 GMT"
-        },
-        {
-          "title": "强势美元 VS 金银 VS 比特币",
-          "summary": "2026年初，市场普遍看好“抛售美国”和“货币贬值”。1月份美元跌至四年低点，白银一度触及115美元，比特币也接近9.7万美元。 然而，战争、沃什的政策以及美联储的加息彻底扭转了局势。美元指数上涨约9%，连续第六个季度上涨；欧元下跌10.2%，瑞士法郎下跌9.5%，英镑下跌5.9%。 强势美元加上AI交易崩盘，引发了年底新兴市场货币的暴跌。 尽管美国在1月份进行了“利率检查”，日本财政部在4月份进",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/charts/41960481",
-          "published": "Fri, 01 Jan 2027 01:55:11 GMT"
-        },
-        {
-          "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
-          "summary": "每年年初，博道基金董事长莫泰山都会发文总结过去，展望未来。这篇文章也成为了业内的一个阅读习惯。2027年元旦，莫泰山的新年展望再次如期而至。这次他对宏观经济、产业动向、投资前瞻和AI对人类社会的影响，都做了独到的分析总结，值得关注。全文如下： 2026年，A股市场跌宕起伏，上半年科技板块一枝独秀，气势如虹，下半年却迅速降温。受此影响，沪深300指数全年下跌了13.9%，市场参与者再次对“市场先生”",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789364",
-          "published": "Fri, 01 Jan 2027 01:15:13 GMT"
-        },
-        {
-          "title": "2026年标普500最强和最差的个股",
-          "summary": "最强个股：mRNA疫苗利好的Moderna遥遥领先，AI交易龙头（闪迪、美光、戴尔和Bloom Energy）、网络安全（Okta、Palo Alto、Fortinet 和 CrowdStrike）和能源股都位列其中。 最差个股：软件和数据股遭遇暴击（Fair Isaac、FIS、Intuit、CoStar）、加密货币、瑜伽裤（Lululemon）和支架类产品则表现不佳。",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/charts/41960480",
-          "published": "Fri, 01 Jan 2027 01:12:15 GMT"
-        },
-        {
-          "title": "ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被告破产？",
-          "summary": "即使开发者关闭了全部模型训练和分析选项，OpenAI旗下的ChatGPT桌面版仍会在本地Git仓库对话中，静默上传约1MB的明文代码改动。 12月31日，据安全研究机构Mooth研究员Clark Holton披露， 通过静态逆向工程与隔离虚拟机抓包测试，其确认macOS arm64平台上的ChatGPT桌面版（版本26.1218.102019）存在隐私开关失效问题。 即使开发者关闭了全部模型训练与",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789349",
-          "published": "Thu, 31 Dec 2026 23:03:14 GMT"
-        },
-        {
-          "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
-          "summary": "2026年美股市场以一场剧烈的行业轮动收官。伊朗战争冲击全球能源供应，推动能源股成为全年最大赢家，能源板块涨幅超过40%；医疗保健、必需消费品等防御型板块也表现突出。与之形成鲜明对比的是，通信服务板块成为标普11大板块中唯一全年累跌的板块。 这场行业排名大洗牌的背后，是投资者对AI交易的态度发生变化。随着市场开始质疑巨额AI资本开支的投资回报，加之美联储转向鹰派、通胀和利率压力持续，资金逐渐从高估",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789347",
-          "published": "Thu, 31 Dec 2026 23:02:53 GMT"
-        },
-        {
-          "title": "1月1日会员早报：特朗普商议对伊朗发动大规模打击 美国国安局催促企业加快升级加密系统",
-          "summary": "1、【特朗普商议对伊朗发动大规模打击】美国总统特朗普12月30日（周三）晚在佛罗里达海湖庄园召集国家安全团队，商议是否在未来几天恢复对伊朗的大规模作战行动。副总统万斯、国务卿鲁比奥、国防部长赫格塞思、参联会主席凯恩和中央情报局局长拉特克利夫出席。会议没有作出决定。一名美国官员称，打击的目的是“设法让伊朗人回到谈判桌”。 2、【美国国安局催促企业加快升级加密系统】美国国家安全局（NSA）呼吁企业以“",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/member/articles/3789354",
-          "published": "Thu, 31 Dec 2026 22:27:49 GMT"
-        },
-        {
-          "title": "AI先被当成了武器 生产力只是副产品",
-          "summary": "2026年2月28日，美国空袭伊朗。按白宫4月8日的统计，开战头38天，美军打击了超过1.3万个目标，平均每天三百多个。帮五角大楼排出优先目标、挑选武器的，是Palantir的Maven系统；而Maven里的主力工具之一，正是Anthropic的大模型Claude。 尽管AI目前的主流叙事是提高生产率，但是到2026年底，美国造AI的那套逻辑，更像是在造一件武器，而不是在造一台可以提高生产率的“机",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/member/articles/3789353",
-          "published": "Thu, 31 Dec 2026 22:27:25 GMT"
-        },
-        {
-          "title": "人工智能法草案亮相 确保AI始终处于人类控制之下",
-          "summary": "草案共6章81条，其中规定，发挥人工智能在创造就业机会、改善劳动条件方面的作用，鼓励在劳动力紧缺、环境高危等岗位推广应用人工智能 【财新网】 中国《人工智能法（草案）》正式亮相。2026年12月31日，经十四届全国人大常委会第二十六次会议初次审议后的草案在中国人大网公开发布，面向社会公众征求意见。 此前财新报道，从立法路径选择来看，人工智能立法实践中存在“综合性立法”与“分散式立法”两种模式；官方",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://china.caixin.com/2027-01-01/102521315.html",
-          "published": "Fri, 01 Jan 2027 04:05:27 GMT"
-        },
-        {
-          "title": "财新闻｜2026年牛熊股出炉：九州一轨全年累涨近260%，田中精机、行云科技涨超200%；福星股份累跌85.33%居首，荣盛发展、美邦服饰等均跌超80%",
-          "summary": "2026年牛熊股出炉：九州一轨全年累涨近260%，田中精机、行云科技涨超200%；福星股份累跌85.33%居首，荣盛发展、美邦服饰等均跌超80% 2026年A股收官，牛股新鲜出炉，科技股依旧是霸榜，九州一轨以近260%的涨幅成为2026年涨幅王，田中精机、行云科技以超200%的涨幅挤入前三。涨幅居前的个股中，近一半公司都涉及算力硬件产业链，田中精机、福赛科技则是机器人，近岸蛋白、药康生物两家医药生",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2027-01-01/102521309.html",
-          "published": "Fri, 01 Jan 2027 02:11:41 GMT"
-        }
-      ]
-    },
-    {
-      "name": "心理学",
-      "summary": "",
-      "items": [
-        {
-          "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
-          "summary": "我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？",
-          "importance": "medium",
-          "source": "BBC中文",
-          "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 01:33:18 GMT"
-        },
-        {
-          "title": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险推高布油，黄金走强",
-          "summary": "地缘政治与贸易政策风险在2026年最后一个交易日同时升温，大宗商品剧烈波动，全球市场带着多重不确定性迈向2027年。 据纽约时报报道，美国总统特朗普正认真考虑重新对伊朗发动大规模军事打击，但尚未作出最终决定。消息推动布伦特原油上涨3.5%，至每桶87.28美元。 美国宣布将自1月1日起对进口精炼铜加征15%的关税。纽约铜价盘中一度飙升18%，伦敦金属交易所（LME）铜价最多上涨8.5%，黄金、白银",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789302",
-          "published": "Thu, 31 Dec 2026 23:30:41 GMT"
+          "link": "https://wallstreetcn.com/articles/3789372",
+          "published": "Fri, 01 Jan 2027 08:29:22 GMT"
         }
       ]
     },
@@ -413,352 +215,34 @@
       "summary": "",
       "items": [
         {
-          "title": "印度犯愁：对中国手机壳下手，有用吗？",
-          "summary": "从2%到51%，短短几年间，中国手机壳便占据了印度市场的半壁江山。如今，印度试图借助反倾销税保护本土制造商。但面对中国制造在成本、研发和产业配套等方面的优势，一纸征税令究竟能解决多少问题？ 日前，中国贸易救济信息网发布消息称，印度决定对原产于或进口自中国的手机壳征收为期5年的反倾销税。相关措施已于2026年12月23日起生效。 根据印度财政部税收局发布的通报，除东莞强硕科技有限责任公司、东莞市龙承",
-          "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914849.shtml",
-          "published": "Fri, 01 Jan 2027 05:12:00 GMT"
-        },
-        {
-          "title": "主题乐园联手具身智能跨界融合 为科技文旅市场打开增长新空间",
-          "summary": "[!--begin:htmlVideoCode--]ce9e9946ea344d139d99546eb6966940,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2026年12月31日，在广东珠海的长隆飞船乐园，一场人机互动的跨年迎新活动正在展开。主题乐园与具身智能融合，正在为新一年的科技文旅市场打开新的空间。 2027年跨年，你和谁过？这里",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIFxFx0gTNIxGuiRomLX8g270101.shtml",
-          "published": "Fri, 01 Jan 2027 03:52:16 GMT"
-        },
-        {
-          "title": "从验证走向应用，从跟跑迈向领跑！290秒解锁国之重器新突破",
-          "summary": "[!--begin:htmlVideoCode--]205b08ac2c794fcc96989a553f4db265,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2026年，中国在航天、能源、装备制造和前沿科技等多领域接连取得标志性突破，多项核心技术与重大工程实现从验证走向应用、从跟跑迈向领跑，自主创新能力和工程化水平持续提升。 长征十号与梦",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIEReG2OaqngM4HprThMwa270101.shtml",
-          "published": "Fri, 01 Jan 2027 03:51:55 GMT"
-        },
-        {
-          "title": "洞察·行业新势力 | 关键技术接连突破 新赛道成片“破土”",
-          "summary": "[!--begin:htmlVideoCode--]f0a9c3b7cae34abb89fe9dd4ab82c37e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 这一年，未来产业加快培育落地，火箭发射排上了“时刻表”，太空里跑起了算力；国产芯片从单芯突破走到了万卡集群，人形机器人量产上岗走进了工厂……风口在换，赛道在变，关键技术接连突破，新赛",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIT0XQyAziZ7pb4dkIsgnv270101.shtml",
-          "published": "Fri, 01 Jan 2027 03:26:59 GMT"
-        },
-        {
-          "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
-          "summary": "新华社北京1月1日电　1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。 习近平指出，中瑞创新战略伙伴关系历经10多年发展，始终走在中欧关系前列，成为不同大小、不同社会制度国家交往合作的典范。去年10月，双方签署自贸协定升级议定书，向国际社会发出两国支持开放自由合作的明确信号，体现了中瑞携手推进普惠包容的经济全球化的坚定立场，为国际社会提供了积极示范。我高度重视中瑞关",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIIQcqw7rpaXJswdPCGAEh270101.shtml",
-          "published": "Fri, 01 Jan 2027 03:08:21 GMT"
-        },
-        {
-          "title": "国家税务总局公布《非居民企业机构、场所企业所得税管理办法》",
-          "summary": "央视网消息 ：国家税务总局1月1日发布第64号国家税务总局令：《非居民企业机构、场所企业所得税管理办法》已经2026年12月23日国家税务总局第3次局务会议审议通过，现予公布，自公布之日起施行。2009年制定的《非居民承包工程作业和提供劳务税收管理暂行办法》（以下简称《暂行办法》）自施行以来，对加强非居民企业承包工程和提供劳务税收征收管理、保障税法有效实施、维护国家税收权益发挥了积极作用。随着新经",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIQPujswGDT6wHhe70ftFj270101.shtml",
-          "published": "Fri, 01 Jan 2027 02:05:09 GMT"
-        },
-        {
-          "title": "节日“菜篮子”底气拉满！果蔬供应货丰价稳",
-          "summary": "元旦已至，春节临近，各地果蔬市场呈现旺销景象。多地提前统筹货源、强化产地对接，保障节日“菜篮子”量足价稳。 天津：果蔬供应充足 价格总体平稳 近日，天津市各大批发市场结合市场需求，提前对接产地，加大进货量，全力保障节日市场供应充足、价格总体平稳。 在蔬菜水果销售区，苹果、猕猴桃以及娃娃菜、芦蒿等新鲜果蔬一应俱全，进一步丰富节日餐桌。目前，天津市各大批发市场加强了对每日进场农产品价格的监测与分析，避",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTI2yIQ7ufoM9MlMrCAEXPH270101.shtml",
-          "published": "Thu, 31 Dec 2026 22:23:33 GMT"
-        },
-        {
-          "title": "韩国12月出口翻倍，芯片贡献近四分之三增量",
-          "summary": "AI基础设施投资热潮推动韩国出口升至单月历史新高，半导体是最主要的增长来源，贸易顺差首次突破600亿美元。 韩国1月1日（周五）公布的数据显示，2026年 12月出口额同比增长103.3%，达到1413亿美元 。其中， 半导体出口增长约258%，至744.5亿美元 。据测算，芯片贡献了当月出口同比增量的近四分之三。 强劲出口为韩国创纪录的一年收官。 2026年全年出口增长68.2%，达到1.19万",
+          "title": "美国加征关税，但高库存或抑制进口、令上半年伦铜承压",
+          "summary": "白宫宣布对精炼铜实施阶梯式关税，但高盛分析师认为美国前期累积了高库存缓冲垫，短期内未必能催生实质性的进口抢货潮，上半年伦铜价格因此面临承压格局。 华尔街见闻提及 ，美国将自2027年1月1日起对HS 7403阴极铜征收15%关税，并于2028年1月1日升至30%。 12月31日，据高盛分析师Adam Gillard发布的交易台快评及问答， 名义税率差并不等同于贸易商可落袋的利润，融资仓储成本、交割",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789369",
-          "published": "Fri, 01 Jan 2027 05:30:53 GMT"
+          "link": "https://wallstreetcn.com/articles/3789357",
+          "published": "Fri, 01 Jan 2027 10:48:05 GMT"
         },
         {
-          "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
-          "summary": "2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。拉长时间轴来看，2026年真正主导市场的是三条主线： 霍尔木兹海峡关闭引发的史上最大石油供应冲击 、 沃什执掌的美联储从降息转向加息 ，以及 AI资本开支热潮撞上融资账单 。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要融资，谁就得付出代价。高盛Tony Pasqua",
+          "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
+          "summary": "随着近年来主导金融市场的AI交易开始瓦解，对冲基金正走向2022年科技股重挫以来表现最差的一年，行业收益对AI板块的高度依赖随之暴露。 研究机构PivotalPath数据显示， 2026年前11个月，对冲基金平均收益率仅为4.7% 。2026年下半年，AI相关股票遭遇猛烈抛售，基金经理随之蒙受亏损。对冲基金收益与AI股票指数的相关性目前已升至 历史最高水平 。 行情在2026年的年中急转。2026",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789365",
-          "published": "Fri, 01 Jan 2027 05:30:37 GMT"
-        },
-        {
-          "title": "特斯拉亮出第三代“擎天柱”，全自主踢球、抬沙发，网友：“真实得像在骗人”",
-          "summary": "2026年的最后一天，马斯克在社交媒体上放出了特斯拉迄今从未公开亮相的第三代人形机器人擎天柱（Optimus Gen 3）。 没有繁琐的发布会预热，特斯拉官方账号直接用一段实机演示视频刷屏了全球科技圈与资本市场。 画面中，这台新一代人形机器人不仅在绿茵场上踢起足球。 可以协作抬起笨重的沙发。 还能把杂货准确地分拣进箱子里。 随视频一同发布的官方声明特别强调没有远程操控： 你看到的一切都是完全自主的",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789360",
-          "published": "Fri, 01 Jan 2027 03:25:20 GMT"
-        },
-        {
-          "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
-          "summary": "风险提示及免责条款 市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财务状况或需要。用户应考虑本文中的任何意见、观点或结论是否符合其特定状况。据此投资，责任自负。",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3782813",
-          "published": "Fri, 01 Jan 2027 03:19:17 GMT"
-        },
-        {
-          "title": "存储股投资有多难？",
-          "summary": "“网红分析师”Jukan在X上分享了韩国券商KB Securities的图表并点评： 就存储类股票而言，市场普遍预期的盈利增长总是滞后于股价上涨。 回顾过去的记忆周期，会发现一个熟悉的模式。 分析师低估了内存价格的上涨幅度 → 股价飙升 分析师不断上调盈利预期 → 股价上涨 分析师高估了内存制造商维持高盈利水平的时间 → 股价见顶并开始下跌 在经济衰退初期，分析师低估了内存价格的下跌幅度 → 股价",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/charts/41960483",
-          "published": "Fri, 01 Jan 2027 02:44:25 GMT"
-        },
-        {
-          "title": "一图读懂2026年全球主要资产变动",
-          "summary": "10年期美债收益率收于5.20%，创下1999年以来的最高年终水平（也是自2001年以来首次突破5%）；30年期国债收益率连续第六年上涨至5.58%，同样创下1999年以来的最高水平；长期债券（TLT）连续第六年亏损，创下自推出以来的最低年终水平。 美元经历了2015年以来表现最好的一年，而欧元则经历了最差的一年。 美国、日本、韩国和欧洲股市均创下年末收盘纪录，但年末遭遇了巨大的波动。 原油市场则",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/charts/41960482",
-          "published": "Fri, 01 Jan 2027 02:23:11 GMT"
-        },
-        {
-          "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
-          "summary": "美元以逾十年来最佳年度表现结束2026年。 鹰派美联储、流入AI投资的资本和阶段性避险需求共同推高美元，市场正在评估这轮涨势能否延续至2027年。 周四是2026年最后一个交易日， 彭博美元现货指数上涨0.2%，连续第四个交易日走高 ，创2025年3月以来新高，12月累计涨幅超过2%。衡量美元兑一篮子货币的美元指数 全年累涨9.32%，为2015年以来最佳 。 油价急升是周四当天的主要推手。 油价",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789358",
-          "published": "Fri, 01 Jan 2027 02:21:52 GMT"
-        },
-        {
-          "title": "存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20%",
-          "summary": "受人工智能热潮推动而持续走高的内存芯片价格已经刹车， 通用型DRAM停涨、主力产品DDR5转跌、NAND跌幅扩大 ，PC端需求疲软与库存高企正在传导至价格。 据韩国媒体《首尔经济日报》1月1日报道，市场研究机构DRAMeXchange数据显示，12月DDR5 16Gb芯片平均固定合约价为46美元， 环比下跌9.8% 。通用型DDR4合约价与上月持平， 结束此前连续八个月的上涨 。 NAND闪存跌势",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789363",
-          "published": "Fri, 01 Jan 2027 02:09:45 GMT"
-        },
-        {
-          "title": "广州中院裁定：恒大地产集团破产",
-          "summary": "2026年12月31日，据全国企业破产重整案件信息网消息，广州中级人民法院发布的公告显示，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理人。经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照《中华人民共和国企业破产法》相关规定，广州中院于2026年12月31日裁定，宣告恒大地产集团有限公司破产。 2026",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789362",
-          "published": "Fri, 01 Jan 2027 02:04:51 GMT"
-        },
-        {
-          "title": "强势美元 VS 金银 VS 比特币",
-          "summary": "2026年初，市场普遍看好“抛售美国”和“货币贬值”。1月份美元跌至四年低点，白银一度触及115美元，比特币也接近9.7万美元。 然而，战争、沃什的政策以及美联储的加息彻底扭转了局势。美元指数上涨约9%，连续第六个季度上涨；欧元下跌10.2%，瑞士法郎下跌9.5%，英镑下跌5.9%。 强势美元加上AI交易崩盘，引发了年底新兴市场货币的暴跌。 尽管美国在1月份进行了“利率检查”，日本财政部在4月份进",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/charts/41960481",
-          "published": "Fri, 01 Jan 2027 01:55:11 GMT"
-        },
-        {
-          "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
-          "summary": "2026年最后一个交易日，美国国债遭遇集中抛售，短期与长期收益率同步大幅上行。 12月31日，2年期至30年期所有主要美债收益率至少上行10个基点。 10年期美债收益率大幅上行11基点，逼近5.2%，创下1999年以来的最高年终水平。 WisdomTree指出，10年期美债今年停留在5%上方的时间已创下2006年以来之最。 两年期美债收益率当日则跳升13个基点，报4.996%，创2024年5月以来",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789356",
-          "published": "Fri, 01 Jan 2027 01:36:05 GMT"
-        },
-        {
-          "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
-          "summary": "每年年初，博道基金董事长莫泰山都会发文总结过去，展望未来。这篇文章也成为了业内的一个阅读习惯。2027年元旦，莫泰山的新年展望再次如期而至。这次他对宏观经济、产业动向、投资前瞻和AI对人类社会的影响，都做了独到的分析总结，值得关注。全文如下： 2026年，A股市场跌宕起伏，上半年科技板块一枝独秀，气势如虹，下半年却迅速降温。受此影响，沪深300指数全年下跌了13.9%，市场参与者再次对“市场先生”",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789364",
-          "published": "Fri, 01 Jan 2027 01:15:13 GMT"
-        },
-        {
-          "title": "2026年标普500最强和最差的个股",
-          "summary": "最强个股：mRNA疫苗利好的Moderna遥遥领先，AI交易龙头（闪迪、美光、戴尔和Bloom Energy）、网络安全（Okta、Palo Alto、Fortinet 和 CrowdStrike）和能源股都位列其中。 最差个股：软件和数据股遭遇暴击（Fair Isaac、FIS、Intuit、CoStar）、加密货币、瑜伽裤（Lululemon）和支架类产品则表现不佳。",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/charts/41960480",
-          "published": "Fri, 01 Jan 2027 01:12:15 GMT"
-        },
-        {
-          "title": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险推高布油，黄金走强",
-          "summary": "地缘政治与贸易政策风险在2026年最后一个交易日同时升温，大宗商品剧烈波动，全球市场带着多重不确定性迈向2027年。 据纽约时报报道，美国总统特朗普正认真考虑重新对伊朗发动大规模军事打击，但尚未作出最终决定。消息推动布伦特原油上涨3.5%，至每桶87.28美元。 美国宣布将自1月1日起对进口精炼铜加征15%的关税。纽约铜价盘中一度飙升18%，伦敦金属交易所（LME）铜价最多上涨8.5%，黄金、白银",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789302",
-          "published": "Thu, 31 Dec 2026 23:30:41 GMT"
-        },
-        {
-          "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
-          "summary": "经历了从历史高点回撤逾三成的剧烈调整后，黄金牛市结束了吗？长江证券认为，黄金新周期正在进入下半场，而下一轮行情的启动，可能早于美联储首次降息。 12月31日，长江证券王鹤涛、赵超、叶如祯团队发布贵金属行业2027年度投资策略报告《新周期下半场：黄金的压力测试与路径选择》，指出2026年金价深度回撤主要源于高实际利率、强美元与黄金ETF资金流出的共同冲击，支撑本轮黄金牛市的央行购金趋势依然稳固。 长",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789355",
-          "published": "Thu, 31 Dec 2026 23:30:20 GMT"
-        },
-        {
-          "title": "华尔街见闻早餐FM-Radio | 2027年1月1日",
-          "summary": "华见早安之声 请各位听众升级为见闻最新版APP，以便成功收听以下音频。 市场概述 美国精炼铜关税落地引发铜价飙升，美伊动武预期与霍尔木兹海峡油轮爆炸推动国际油价大涨6%至7% ，能源成本上升叠加美联储鹰派预期推高美债收益率和美元，美股三大指数四连跌收官， 并创1996年以来最差收官日 ；A股在网络安全与有色板块带动下收涨并守住3600点，港股半日市小幅收高，黄金白银反弹周四反弹、但全年大跌。 美股",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789352",
-          "published": "Thu, 31 Dec 2026 23:13:11 GMT"
-        },
-        {
-          "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
-          "summary": "2026年美股市场以一场剧烈的行业轮动收官。伊朗战争冲击全球能源供应，推动能源股成为全年最大赢家，能源板块涨幅超过40%；医疗保健、必需消费品等防御型板块也表现突出。与之形成鲜明对比的是，通信服务板块成为标普11大板块中唯一全年累跌的板块。 这场行业排名大洗牌的背后，是投资者对AI交易的态度发生变化。随着市场开始质疑巨额AI资本开支的投资回报，加之美联储转向鹰派、通胀和利率压力持续，资金逐渐从高估",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789347",
-          "published": "Thu, 31 Dec 2026 23:02:53 GMT"
-        },
-        {
-          "title": "1月1日会员早报：特朗普商议对伊朗发动大规模打击 美国国安局催促企业加快升级加密系统",
-          "summary": "1、【特朗普商议对伊朗发动大规模打击】美国总统特朗普12月30日（周三）晚在佛罗里达海湖庄园召集国家安全团队，商议是否在未来几天恢复对伊朗的大规模作战行动。副总统万斯、国务卿鲁比奥、国防部长赫格塞思、参联会主席凯恩和中央情报局局长拉特克利夫出席。会议没有作出决定。一名美国官员称，打击的目的是“设法让伊朗人回到谈判桌”。 2、【美国国安局催促企业加快升级加密系统】美国国家安全局（NSA）呼吁企业以“",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/member/articles/3789354",
-          "published": "Thu, 31 Dec 2026 22:27:49 GMT"
-        },
-        {
-          "title": "特朗普将对加拿大汽车关税设为35%，加元跌约0.3%持稳于12月17日以来最低位附近",
-          "summary": "特朗普将对加拿大汽车关税设为35%，加元跌约0.3%持稳于12月17日以来最低位附近。 风险提示及免责条款 市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财务状况或需要。用户应考虑本文中的任何意见、观点或结论是否符合其特定状况。据此投资，责任自负。",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789351",
-          "published": "Thu, 31 Dec 2026 22:21:18 GMT"
-        },
-        {
-          "title": "布油一度涨3.5%！特朗普被曝考虑再次大规模打击伊朗",
-          "summary": "美伊战事再现升级风险，油价在年末清淡交投中急升。 据媒体12月31日报道，美国和以色列官员透露， 美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击。 特朗普政府官员已开会讨论相关选项，以色列军方处于高度戒备状态，但最终决定尚未作出，行动的时间和规模仍不明确。消息传出后， 布伦特原油在年末清淡交易中一度上涨3.5%，升破每桶87美元 。黄金亦同步上涨。 报道称，以色列方面已收到美方可能发动大规模袭",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789298",
-          "published": "Thu, 31 Dec 2026 22:00:39 GMT"
-        },
-        {
-          "title": "强监管全覆盖、强化消费者保护 《金融法》正式亮相",
-          "summary": "明确将金融活动全部纳入监管，坚持“管合法更要管非法、管行业必须管风险”原则，全面强化机构监管、行为监管、功能监管、穿透式监管和持续监管 【财新网】 作为中国金融领域第一部管总的基础性、综合性法律，《金融法》从提出到通过历时两年多紧锣密鼓推进后，终于正式亮相。 12月31日，十四届全国人大常委会第二十六次会议表决通过金融法。新华社受权发布了《中华人民共和国金融法》的全文。该法自2027年4月1日起施",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2027-01-01/102521328.html",
-          "published": "Fri, 01 Jan 2027 05:19:08 GMT"
-        },
-        {
-          "title": "历时六年 《中国人民银行法》完成修订",
-          "summary": "明确健全货币政策和宏观审慎政策“双支柱”调控框架、充实中央银行维护金融稳定的职能、明确数字人民币的法律地位等 【财新网】 历经六年多打磨，《中国人民银行法》终于完成新一轮修订。 2026年12月31日，全国人大常委会表决通过了修改《中国人民银行法》的决定，新法将于2027年4月1日起施行。 从修订内容来看，本次修法重点突出以下几个方面：明确体现党对金融工作的集中统一领导、加快完善中央银行制度、健全",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://finance.caixin.com/2027-01-01/102521323.html",
-          "published": "Fri, 01 Jan 2027 04:50:03 GMT"
-        },
-        {
-          "title": "财新闻｜2026年牛熊股出炉：九州一轨全年累涨近260%，田中精机、行云科技涨超200%；福星股份累跌85.33%居首，荣盛发展、美邦服饰等均跌超80%",
-          "summary": "2026年牛熊股出炉：九州一轨全年累涨近260%，田中精机、行云科技涨超200%；福星股份累跌85.33%居首，荣盛发展、美邦服饰等均跌超80% 2026年A股收官，牛股新鲜出炉，科技股依旧是霸榜，九州一轨以近260%的涨幅成为2026年涨幅王，田中精机、行云科技以超200%的涨幅挤入前三。涨幅居前的个股中，近一半公司都涉及算力硬件产业链，田中精机、福赛科技则是机器人，近岸蛋白、药康生物两家医药生",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2027-01-01/102521309.html",
-          "published": "Fri, 01 Jan 2027 02:11:41 GMT"
-        }
-      ]
-    },
-    {
-      "name": "教育 / 升学",
-      "summary": "",
-      "items": [
-        {
-          "title": "织密多层次医疗保障网 把老百姓依法享受待遇的权利写进法律",
-          "summary": "[!--begin:htmlVideoCode--]52c6c7bbc23942e6af155433613c04e4,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2027年1月1日起，医疗保障法落地施行。该法对维护公民医疗保障合法权益、优化医保公共服务、健全多层次医疗保障体系、推动医保事业高质量发展具有重要意义。 医疗保障法明确，国家建立健全",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIxfNacOtSQiCHUqKZT4QJ270101.shtml",
-          "published": "Fri, 01 Jan 2027 02:54:44 GMT"
-        },
-        {
-          "title": "迎接建军百年 | 我叫建军，穿这身军装，就得扛起这个责任",
-          "summary": "[!--begin:htmlVideoCode--]611491e72e464885a7396b1d929224e6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2027年是中国人民解放军建军100周年。在绿色军营里有不少叫“建军”的官兵，名字是长辈的期许，也是时代的回声。 陆军某旅反坦克导弹操作手刘建军2025年3月入伍。家里给他起这个名字",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIMh7rWB5goiHfWQzADott270101.shtml",
-          "published": "Fri, 01 Jan 2027 02:54:29 GMT"
-        },
-        {
-          "title": "元旦假期，工程建设不停步！向奋斗在一线的劳动者致敬",
-          "summary": "[!--begin:htmlVideoCode--]e7e111d70d7f452fb803794e1c73f82a,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 元旦假期，工程建设不停步。 连接浙江省宁波市与舟山市的甬舟铁路是国家中长期铁路网规划的重大项目，全长76.4公里，建成后将结束舟山群岛不通铁路的历史。全长16.18公里的金塘海底隧道",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIlcY9MtI490b45OBF1H6G270101.shtml",
-          "published": "Fri, 01 Jan 2027 02:36:00 GMT"
-        },
-        {
-          "title": "寒潮+大风双预警 部分地区风力可达9级",
-          "summary": "央视网消息： 中央气象台1月1日06时发布寒潮蓝色预警，受寒潮影响，预计，2027年1月1日08时至2日08时，黑龙江中部和东部、江苏东南部、上海、浙江大部、安徽南部、江西北部、福建东部、广东北部、云南南部等地部分地区气温下降6℃～8℃，其中，黑龙江东部、浙江中东部等地部分地区下降8℃～10℃。1月2日早晨最低气温0℃线将南压至贵州中部、湖南北部至福建北部一带。 中央气象台1月1日06时继续发布大",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIQEnB3l1Z5XDyncQ2uSJD270101.shtml",
-          "published": "Thu, 31 Dec 2026 22:33:53 GMT"
-        },
-        {
-          "title": "陈远焕：书痴远去，书香长存｜纪念",
-          "summary": "“做什么事情，做到极致，就是痴迷”。陈远焕用一生为这句话作了注脚。他不争虚名，不求显达，只把全部热情倾注到图书采访这一件事上，没有任何功利色彩 南京大学图书馆资深采访专家陈远焕先生，于美国当地时间 2026年11月19日在新泽西逝世，享年74岁。 听到噩耗的那一刻，我正置身常州江苏高校图工委文献资源建设专业委员会 2026 年年会的会场，满耳是同道们关于文献资源建设的热议，而那位把一辈子都交给了“",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://mini.caixin.com/2027-01-01/102521312.html",
-          "published": "Fri, 01 Jan 2027 03:29:47 GMT"
-        }
-      ]
-    },
-    {
-      "name": "国内军事",
-      "summary": "",
-      "items": [
-        {
-          "title": "迎接建军百年 | 我叫建军，穿这身军装，就得扛起这个责任",
-          "summary": "[!--begin:htmlVideoCode--]611491e72e464885a7396b1d929224e6,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2027年是中国人民解放军建军100周年。在绿色军营里有不少叫“建军”的官兵，名字是长辈的期许，也是时代的回声。 陆军某旅反坦克导弹操作手刘建军2025年3月入伍。家里给他起这个名字",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIMh7rWB5goiHfWQzADott270101.shtml",
-          "published": "Fri, 01 Jan 2027 02:54:29 GMT"
-        },
-        {
-          "title": "寒潮+大风双预警 部分地区风力可达9级",
-          "summary": "央视网消息： 中央气象台1月1日06时发布寒潮蓝色预警，受寒潮影响，预计，2027年1月1日08时至2日08时，黑龙江中部和东部、江苏东南部、上海、浙江大部、安徽南部、江西北部、福建东部、广东北部、云南南部等地部分地区气温下降6℃～8℃，其中，黑龙江东部、浙江中东部等地部分地区下降8℃～10℃。1月2日早晨最低气温0℃线将南压至贵州中部、湖南北部至福建北部一带。 中央气象台1月1日06时继续发布大",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/01/ARTIQEnB3l1Z5XDyncQ2uSJD270101.shtml",
-          "published": "Thu, 31 Dec 2026 22:33:53 GMT"
-        },
-        {
-          "title": "1月1日会员早报：特朗普商议对伊朗发动大规模打击 美国国安局催促企业加快升级加密系统",
-          "summary": "1、【特朗普商议对伊朗发动大规模打击】美国总统特朗普12月30日（周三）晚在佛罗里达海湖庄园召集国家安全团队，商议是否在未来几天恢复对伊朗的大规模作战行动。副总统万斯、国务卿鲁比奥、国防部长赫格塞思、参联会主席凯恩和中央情报局局长拉特克利夫出席。会议没有作出决定。一名美国官员称，打击的目的是“设法让伊朗人回到谈判桌”。 2、【美国国安局催促企业加快升级加密系统】美国国家安全局（NSA）呼吁企业以“",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/member/articles/3789354",
-          "published": "Thu, 31 Dec 2026 22:27:49 GMT"
-        }
-      ]
-    },
-    {
-      "name": "哲学",
-      "summary": "",
-      "items": [
-        {
-          "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
-          "summary": "2026年美股市场以一场剧烈的行业轮动收官。伊朗战争冲击全球能源供应，推动能源股成为全年最大赢家，能源板块涨幅超过40%；医疗保健、必需消费品等防御型板块也表现突出。与之形成鲜明对比的是，通信服务板块成为标普11大板块中唯一全年累跌的板块。 这场行业排名大洗牌的背后，是投资者对AI交易的态度发生变化。随着市场开始质疑巨额AI资本开支的投资回报，加之美联储转向鹰派、通胀和利率压力持续，资金逐渐从高估",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789347",
-          "published": "Thu, 31 Dec 2026 23:02:53 GMT"
+          "link": "https://wallstreetcn.com/articles/3789372",
+          "published": "Fri, 01 Jan 2027 08:29:22 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 87,
-    "total_collected": 59,
-    "sources": 8,
+    "total_items": 26,
+    "total_collected": 20,
+    "sources": 4,
     "source_list": [
       "BBC中文",
-      "B站科技热门",
       "Hacker News",
-      "TechCrunch",
-      "华尔街见闻",
-      "央视新闻",
-      "观察者网",
-      "财新网"
+      "The Verge",
+      "华尔街见闻"
     ],
-    "domains": 7
+    "domains": 3
   }
 }
