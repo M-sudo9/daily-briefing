@@ -1,278 +1,150 @@
 {
-  "id": "2027-01-02-05",
-  "datetime": "2027-01-02 05:13:22",
+  "id": "2027-01-02-15",
+  "datetime": "2027-01-02 15:10:50",
   "date": "2027-01-02",
-  "time": "05:13",
-  "period": "凌晨",
-  "summary": "本期采集 69 篇文章，来自 7 个信息源，覆盖 6 个领域，精选 88 条摘要",
+  "time": "15:10",
+  "period": "下午",
+  "summary": "本期采集 37 篇文章，来自 5 个信息源，覆盖 6 个领域，精选 48 条摘要",
   "domains": [
     {
       "name": "国际军事",
       "summary": "",
       "items": [
         {
-          "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-          "summary": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 3 # Comments: 0",
+          "title": "I don't get the 'Weight-Space Programming' hype",
+          "summary": "Article URL: https://char.lt/blog/2027/01/on-weight-space-programming/ Comments URL: https://news.ycombinator.com/item?id=51160450 Points: 11 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-          "published": "Sat, 02 Jan 2027 04:43:15 +0000"
+          "link": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+          "published": "Sat, 02 Jan 2027 14:31:53 +0000"
         },
         {
-          "title": "StarCraft Ghost Full Game Restored (Mostly)",
-          "summary": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 15 # Comments: 3",
+          "title": "The Death of the Screen, for the Better",
+          "summary": "Article URL: https://vedtam.go.ro/blog/the-death-of-the-screen/ Comments URL: https://news.ycombinator.com/item?id=51160209 Points: 3 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://ghost.hack.build",
-          "published": "Sat, 02 Jan 2027 04:13:42 +0000"
+          "link": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
+          "published": "Sat, 02 Jan 2027 14:11:25 +0000"
         },
         {
-          "title": "Stewart Brand has died",
-          "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 219 # Comments: 35",
+          "title": "CP/M 2.2 on Physical Hardware",
+          "summary": "Article URL: https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html Comments URL: https://news.ycombinator.com/item?id=51160202 Points: 3 # Comments: 0",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-          "published": "Sat, 02 Jan 2027 02:42:33 +0000"
+          "link": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+          "published": "Sat, 02 Jan 2027 14:10:34 +0000"
         },
         {
-          "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-          "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 183 # Comments: 95",
+          "title": "CoMaps release 2026.12.27 – Indoor maps",
+          "summary": "Article URL: https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/ Comments URL: https://news.ycombinator.com/item?id=51159838 Points: 98 # Comments: 25",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.petervijeh.com/projects/iran-strike",
-          "published": "Sat, 02 Jan 2027 01:59:26 +0000"
+          "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+          "published": "Sat, 02 Jan 2027 13:29:44 +0000"
         },
         {
-          "title": "2026 in LLMs: The year of tools in a loop",
-          "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 120 # Comments: 50",
+          "title": "Greece becomes first EU country to ban social media for children under 15",
+          "summary": "Article URL: https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15 Comments URL: https://news.ycombinator.com/item?id=51159760 Points: 57 #",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-          "published": "Sat, 02 Jan 2027 01:14:47 +0000"
+          "link": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+          "published": "Sat, 02 Jan 2027 13:19:07 +0000"
         },
         {
-          "title": "OpenAudible has been discontinued",
-          "summary": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 58 # Comments: 29",
+          "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+          "summary": "Article URL: https://42-decks.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51159201 Points: 132 # Comments: 45",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://openaudible.org/",
-          "published": "Sat, 02 Jan 2027 00:52:42 +0000"
+          "link": "https://42-decks.vercel.app/",
+          "published": "Sat, 02 Jan 2027 12:08:03 +0000"
         },
         {
-          "title": "Outperforming Rust's HashMap with 300 Lines of C",
-          "summary": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 51 # Comments: 25",
+          "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+          "summary": "Article URL: https://data.pewdiepie.com/ Comments URL: https://news.ycombinator.com/item?id=51159124 Points: 135 # Comments: 120",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-          "published": "Fri, 01 Jan 2027 23:40:58 +0000"
+          "link": "https://data.pewdiepie.com/",
+          "published": "Sat, 02 Jan 2027 11:58:16 +0000"
         },
         {
-          "title": "Is there anything left in the dream of cold fusion?",
-          "summary": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 81 # Comments: 130",
+          "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+          "summary": "Article URL: https://font.subf.dev/?v=8 Comments URL: https://news.ycombinator.com/item?id=51157653 Points: 170 # Comments: 53",
           "importance": "medium",
           "source": "Hacker News",
-          "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-          "published": "Fri, 01 Jan 2027 22:25:11 +0000"
+          "link": "https://font.subf.dev/?v=8",
+          "published": "Sat, 02 Jan 2027 08:15:53 +0000"
         },
         {
-          "title": "Weirdstuff Warehouse Reopens",
-          "summary": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 64 # Comments: 21",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://weirdstuff.com/",
-          "published": "Fri, 01 Jan 2027 22:17:40 +0000"
-        },
-        {
-          "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
-          "summary": "美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。",
-          "importance": "medium",
-          "source": "BBC中文",
-          "link": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 02 Jan 2027 04:26:32 GMT"
-        },
-        {
-          "title": "美军公布向伊朗投放炸弹之母画面",
-          "summary": "美军公布向伊朗投放炸弹之母画面",
-          "importance": "medium",
-          "source": "微博热搜",
-          "link": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E7%BE%8E%E5%86%9B%E5%85%AC%E5%B8%83%E5%90%91%E4%BC%8A%E6%9C%97%E6%8A%95%E6%94%BE%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D%E7%94%BB%E9%9D%A2",
-          "published": ""
-        },
-        {
-          "title": "美军对伊朗使用炸弹之母",
-          "summary": "美军对伊朗使用炸弹之母",
-          "importance": "medium",
-          "source": "微博热搜",
-          "link": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E7%BE%8E%E5%86%9B%E5%AF%B9%E4%BC%8A%E6%9C%97%E4%BD%BF%E7%94%A8%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D",
-          "published": ""
-        },
-        {
-          "title": "伊朗自杀无人机冲向美军基地",
-          "summary": "伊朗自杀无人机冲向美军基地",
-          "importance": "medium",
-          "source": "微博热搜",
-          "link": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E4%BC%8A%E6%9C%97%E8%87%AA%E6%9D%80%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%86%B2%E5%90%91%E7%BE%8E%E5%86%9B%E5%9F%BA%E5%9C%B0",
-          "published": ""
-        },
-        {
-          "title": "以色列声称伊朗最高领袖已身亡，特朗普：最高七成可能",
-          "summary": "当地时间1月1日晚，美国总统特朗普在接受电话采访时称，美军在当晚的行动中袭击了一场据信有伊朗最高领袖穆杰塔巴和伊朗伊斯兰革命卫队总司令瓦希迪共同参加的会议。他声称，两人均已死亡的可能性为“五五开，也许七三开”。 特朗普表示，目前尚无法百分之百确认战果，但预计将在“24至48小时内”能够获知确切结果。他还说，美国对与伊朗进行更多谈判不感兴趣。 早些时候，两名伊朗高级官员和一名伊斯兰革命卫队成员向媒体",
+          "title": "战火蔓延：沙特12死、伊拉克42死、多个美使馆遇袭…",
+          "summary": "美以对伊朗发起新一轮打击后，伊朗展开报复行动，冲突持续向地区多国蔓延。 当地时间1月2日，沙特民防部门在一份声明中表示，当天，伊朗导弹被拦截后引发碎片坠落，造成该国至少12人死亡，13人受伤。声明称，伊朗导弹射向了沙特首都利雅得。 据声明，碎片还损坏了利雅得南部的一些民用财产，包括家具和家用设备制造厂。 同日，约旦方面表示，他们已处理了该国多个地区的18起导弹碎片坠落报告。该国国家安全总局在一份声",
           "importance": "medium",
           "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_02_914964.shtml",
-          "published": "Sat, 02 Jan 2027 03:20:00 GMT"
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_02_915020.shtml",
+          "published": "Sat, 02 Jan 2027 13:20:00 GMT"
         },
         {
-          "title": "特朗普：导弹、空中力量和无人机袭击伊朗，史上罕见",
-          "summary": "当地时间1月1日，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。 美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。 除伊朗首都德黑兰、第二大城市马什哈德外，伊朗卡拉季、伊斯法罕、阿瓦士等多地均传出爆炸声。 伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。 以色列国防军发表声明说，经局势评估，以军决定",
+          "title": "“美国传话伊朗：不要报复”，但报复已开始…",
+          "summary": "当地时间2日，央视新闻援引美方消息称，有知情人士透露，美国和以色列对伊朗重启战事后不久，白宫通过直接和间接渠道向伊朗私下传话，敦促其不要报复，以免引发局势升级。 白宫传话称，最新一轮战事可能很快结束，但报复会导致军事行动延长。 同日，美国政治和全球事务分析师巴拉克·拉维德表示，美国总统特朗普认为，他决定升级重启并升级战事将是美伊冲突的“最后一击”，之后他将宣布胜利并将军队撤回国内。 2日，以色列国",
           "importance": "medium",
           "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_02_914935.shtml",
-          "published": "Fri, 01 Jan 2027 23:07:00 GMT"
+          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_02_914997.shtml",
+          "published": "Sat, 02 Jan 2027 08:55:00 GMT"
         },
         {
-          "title": "中国驻巴林大使馆提醒在巴林中国公民加强安全防范",
-          "summary": "央视网消息： 据“中国驻巴林大使馆”微信公众号消息，当前，中东地区安全形势急剧变化，地区紧张局势进一步升级。巴林当地时间1月2日，美国和以色列对伊朗境内多个目标发动军事打击，巴林内政部已多次发布安全警报，地区局势面临进一步升级和外溢风险，安全形势复杂严峻。 鉴于当前地区安全局势，中国驻巴林大使馆提醒在巴中国公民保持高度警惕，密切关注安全风险，减少不必要外出，远离相关军事基地及敏感设施，加强安全防范",
+          "title": "特朗普称将继续对伊朗进行军事行动",
+          "summary": "当地时间1月2日，美国总统特朗普在新闻发布会上表示，尽管民主党人反对继续对伊朗采取军事行动，他仍将继续军事行动。 特朗普表示，美方将继续对伊朗采取军事行动，直至实现所有军事目标并取得“彻底胜利”。 特朗普说，他对胜利的定义是“伊朗永远不会拥有核武器”。（央视记者 王逢治）",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIQPQ1vGRGqTlE4vcNiLb9270102.shtml",
-          "published": "Sat, 02 Jan 2027 05:03:07 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIdushn3pSTod9kLSRqrzt270102.shtml",
+          "published": "Sat, 02 Jan 2027 15:04:47 GMT"
         },
         {
-          "title": "战事还有可能进一步扩大 中国驻沙特大使馆发布安全提醒",
-          "summary": "央视网消息： 据“中国驻沙特大使馆”微信公众号消息，2027年1月2日凌晨，美国和以色列再次对伊朗发动大规模军事行动，伊朗誓言报复。目前中东多国已受战事波及，一些国家关闭领空。沙特宣布拦截了数枚伊朗导弹，多地发布防空警报。美、英等国已对沙特、阿联酋等国发布最高级别旅行警示(请勿前往)，战事还有可能进一步扩大。 中国驻沙特大使馆再次提醒在沙中资机构和中国公民密切关注地区局势发展，务必留意沙特有关部门",
+          "title": "外交部领事司提醒中国公民暂勿前往伊朗",
+          "summary": "央视网消息： 据“领事直通车”微信公众号消息，当地时间1月2日，伊朗遭受军事打击。鉴于当前严峻安全形势，外交部领事司提醒中国公民暂勿前往伊朗，在当地中国公民加强自身安全防范，尽快转移至安全地区。如遇受困、遭袭、伤亡等突发情况，请联系驻伊朗使馆或驻阿巴斯总领馆寻求指导和协助。 联系方式 驻伊朗使馆领事保护与协助电话： +98-9122176035 驻阿巴斯总领馆领事保护与协助电话： +98-9914",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIKSXoM8nNWzFDjHr6v3DP270102.shtml",
-          "published": "Sat, 02 Jan 2027 04:59:53 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIAugOybUIP7HVWi1AWIai270102.shtml",
+          "published": "Sat, 02 Jan 2027 11:27:04 GMT"
         },
         {
-          "title": "中国驻伊拉克大使馆提醒在伊拉克中国公民加强安全防范",
-          "summary": "央视网消息： 据“中国驻伊拉克大使馆”微信公众号消息，1月2日凌晨，首都巴格达等伊拉克多地遭袭击，伊全国领空暂时关闭。中国驻伊拉克大使馆提醒在伊中国公民密切关注当地安全形势及航班动态，切实提高安全防范意识，避免前往或靠近军事基地及其他敏感设施，确保人身和财产安全。如遇紧急情况，请第一时间报警并与中国使领馆联系。 伊拉克报警电话：911，急救电话：122 外交部全球领事保护与服务应急热线（24小时）",
+          "title": "中国驻阿曼大使馆提醒在阿曼中国公民加强安全防范",
+          "summary": "央视网消息 ：据中国驻阿曼大使馆消息，当地时间1月2日凌晨，美国和以色列对伊朗发动军事打击，中东地区紧张局势进一步升级。阿曼通讯社援引阿安全部门称，阿境内多地发生残片和弹片坠落，阿方已采取一切必要措施，应对任何可能危及国家和民众安全的情况。中国驻阿曼使馆提醒在阿中国公民和机构切实提高安全防范意识，做好以下安全防范措施： 一、密切关注地区安全形势和阿曼官方机构发布的安全提示和预警信息，减少非必要外出",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIf5LlneLJ8jKqtX0ITu8n270102.shtml",
-          "published": "Sat, 02 Jan 2027 04:55:59 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIPBNXxLqCmGMm9jNRNGAW270102.shtml",
+          "published": "Sat, 02 Jan 2027 09:41:04 GMT"
         },
         {
-          "title": "中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范",
-          "summary": "央视网消息 ：2027年1月2日凌晨，美国和以色列对伊朗发动军事打击，阿联酋防空系统监测到导弹威胁，阿内政部多次发布安全警报。 中国驻阿联酋使领馆提醒在阿中国公民： 一、密切关注当地安全形势及阿联酋政府有关部门发布的公告和警报，进一步强化安全防范意识，减少非必要外出，远离军事基地、机场、港口等易受波及的敏感设施。 二、严格遵守当地法律法规和政府相关要求，切勿拍摄、传播袭击事件现场以及军事设施、机场",
+          "title": "外交部发言人就美国、以色列再次打击伊朗答记者问",
+          "summary": "央视网消息： 据外交部网站消息，1月2日，外交部发言人就美国、以色列再次打击伊朗答记者问。 问：1月2日，美国和以色列对伊朗德黑兰、马什哈德、伊斯法罕等多地发动新一轮军事打击。伊朗予以反击，打击了美军在地区的军事基地。中方对此有何评论？ 答：美国和以色列罔顾国际社会促和努力、无视地区国家期盼和平的共同愿望，再次发动对伊朗的大规模军事打击，中方对此表示反对和谴责。事实已经反复证明，军事手段解决不了问",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIMGp0YlKttc2W7oRzkBdB270102.shtml",
-          "published": "Sat, 02 Jan 2027 04:30:03 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIYvzh5tUwN7aDu8bqMqHf270102.shtml",
+          "published": "Sat, 02 Jan 2027 09:09:43 GMT"
         },
         {
-          "title": "中国驻卡塔尔大使馆提醒在卡中国公民加强安全防范",
-          "summary": "央视网消息 ：当前，中东地区安全形势急剧变化，地区紧张局势进一步升级。多哈时间1月2日，美国和以色列对伊朗境内多个目标发动军事打击，地区局势面临进一步升级和外溢风险，安全形势复杂严峻。 中国驻卡塔尔大使馆再次提醒在卡中国公民和中资企业切实提高安全防范意识，密切关注地区安全形势和卡塔尔政府发布的安全预警及相关通知，严格遵守当地法律法规，做好以下安全防范措施： 一、加强安全防范，减少外出活动。 请密切",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTI0AxFuTFj25LIDvfdr9qu270102.shtml",
-          "published": "Sat, 02 Jan 2027 03:54:36 GMT"
-        },
-        {
-          "title": "我驻伊朗使馆特别提醒在伊中国公民切实加强安全防范",
-          "summary": "当地时间1月2日，伊朗再次遭受军事打击，伊当地安全形势极为严峻复杂。 中国驻伊朗使领馆特别提醒在伊中国公民密切关注形势发展，保持镇定，提高警惕，加强安全防范，立即做好紧急避险，切勿前往敏感地点和人员密集场所。如遇紧急情况，请及时向当地警方报警，并与驻伊朗使领馆联系。 联系方式: 伊朗急救电话：115 伊朗报警电话：110 外交部全球领事保护与服务应急热线（24小时）：+86-10-12308+86",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIJKpOvALuhvTtpyvublto270102.shtml",
-          "published": "Sat, 02 Jan 2027 03:11:49 GMT"
-        },
-        {
-          "title": "中国驻以色列使馆紧急提醒在以色列中国公民切实加强安全防范",
-          "summary": "央视网消息 ：2027年1月2日凌晨，美国和以色列对伊朗发动军事打击，伊朗随后连续向以色列发射弹道导弹，以色列政府已发布全国预警，领空已经关闭，当地安全形势极为严峻。 中国驻以色列使馆特别提醒在以中国公民密切关注形势发展变化，务必提高警惕，全面加强安全防范措施，做好防范导弹、火箭弹、无人机等各类袭击的准备，听到防空警报后立即进入避弹设施，切勿观望、逗留甚至拍摄照片或视频，以免因弹片坠落危及生命或因",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIAVLKtlQaX90BJVYAB41z270102.shtml",
-          "published": "Sat, 02 Jan 2027 01:41:25 GMT"
-        },
-        {
-          "title": "伊朗对美以发动代号为“明确胜利”的首轮反击",
-          "summary": "新华社德黑兰1月2日电（记者刁慧琳　沙达提）据伊朗伊斯兰共和国广播电视台2日报道，伊朗伊斯兰革命卫队当天发表声明说，革命卫队已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIxjGaMC5pCyIvRuGS8Aon270102.shtml",
-          "published": "Sat, 02 Jan 2027 01:03:17 GMT"
-        },
-        {
-          "title": "【8点见】12306优化候补购票，新增多个功能",
-          "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·三部门发文：做好军人家属证发放和使用管理工作。 ·摸清“三农”家底，第四次全国农业普查现场登记工作正式展开。 ·中汽协会：坚决反对美《2026年网联汽车安全法案》成法。 ·交通运输：预计1日全社会跨区域人员流动量20553万人次。其中，铁路客运量预计1888万人次。 ·2026年中国内地电影总票房为341.1亿元，城市院",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIImHAFAquUALcGtqKQ2ZY270102.shtml",
-          "published": "Sat, 02 Jan 2027 00:00:17 GMT"
-        },
-        {
-          "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
-          "summary": "央视记者 当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。（央视记者 许弢）",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIJoR9XRAWaig1x4TEi6Fz270102.shtml",
-          "published": "Fri, 01 Jan 2027 23:04:00 GMT"
-        },
-        {
-          "title": "秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害",
-          "summary": "据秘鲁方面1月1日消息，秘鲁政府宣布22个省及卡亚俄直辖区的1296个区市进入为期60天的紧急状态，以应对厄尔尼诺现象引发的强降雨及相关灾害风险。 秘鲁官方媒体《秘鲁人报》当天刊载政府发布的最高政令说，当前灾害风险已超出地方政府的应对能力，达到该国灾害风险管理体系划定的四级紧急状态，需要中央政府提供技术和行动支持。 根据法令，地方政府将在国家民防研究所协调下，联合卫生、国防、交通等部门采取紧急措施",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIAlTOZEdWuf9Ut7PpRcMn270102.shtml",
-          "published": "Fri, 01 Jan 2027 22:43:52 GMT"
-        },
-        {
-          "title": "古巴军企回应美方“进攻性武器”指控：无人机生产仅用于防御",
-          "summary": "当地时间1月1日，遭美军轰炸的古巴“格拉玛”军工企业的总经理拉萨罗·埃尔南德斯在接受媒体采访时表示，“格拉玛”主要负责海军各类装备和武器的维护与修理，同时生产炊具、餐饮设备、家用金属门、餐具及其他家居用品等民用物资。 埃尔南德斯当天在位于古巴首都哈瓦那的企业受袭现场说，据统计，在2026年12月28日凌晨美军对古巴发动的军事打击中，有16枚炸弹落在该企业厂区内，造成两座厂房完全被毁，另有两座严重受",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTI7iTbFZJY7EMRL6YucYSW270102.shtml",
-          "published": "Fri, 01 Jan 2027 22:37:07 GMT"
-        },
-        {
-          "title": "消息人士称以色列进入“最高戒备状态” 将跟随美方行动",
-          "summary": "当地时间1月1日，据以色列方面消息，随着近期美国对伊朗再次发动军事打击的可能性上升， 以色列目前处于“最高戒备状态”。以色列安全部门消息人士称，如果美方决定动武，以色列将参与相关军事行动。 据称，若美以对伊朗发起军事行动，将不以更迭伊朗政权为目标，而是开展一次“精准且有限的行动”，打击目标可能是伊朗的核设施、基础和能源设施。 目前，美以两国正进行多层级协调，美总统特使威特科夫与美总统特朗普的女婿库",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTI0eOwbrweNTg32yPfsThL270102.shtml",
-          "published": "Fri, 01 Jan 2027 22:33:10 GMT"
-        },
-        {
-          "title": "以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责",
-          "summary": "据巴勒斯坦方面1月1日消息，以军无人机当天晚些时候再度空袭加沙地带中部代尔拜拉赫，造成1人死亡、多人受伤。自当天黎明以来，加沙地带累计已有20人死亡。 以色列国防军发表声明称，以军当天在加沙地带多处地点发动空袭，打死超过5名巴勒斯坦伊斯兰抵抗运动（哈马斯）和巴勒斯坦伊斯兰圣战组织（杰哈德）成员。 巴勒斯坦副总统侯赛因·谢赫1日发表声明，谴责以色列方面持续袭击加沙地带，并要求埃森科特领导的以色列政府",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIY4ueob3ulX7fM0co86LP270102.shtml",
-          "published": "Fri, 01 Jan 2027 22:31:50 GMT"
-        },
-        {
-          "title": "新一届美国国会1月3日中午上任，民主党候任议长已放话：终结伊朗战争、暂停AI研发",
-          "summary": "新一届美国国会将于1月3日中午宣誓就职，民主党正式接管参众两院。众议院民主党人表态，将于下周初推进具约束力的立法以终结伊朗战争，同时呼吁暂停先进人工智能（AI）模型研发。 据新华社报道，当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。美以恢复对伊朗联合打击数小时后，众议院民主党议员杰弗里斯在X平台发文称，将动用一切可用工具叫停这场推高美国民众生活成本的战事。 在同日刊发的英国《金融时报》专",
+          "title": "美军暂停过境安全支持，霍尔木兹“替代航运网”骤然承压！",
+          "summary": "国际油市开年遭遇暴击，随着美以重启对伊朗的新一轮军事打击，美军宣布暂停为穿越霍尔木兹海峡的船只提供安全支持。这令近月来耗时搭建的海湾原油“替代航运网”骤然面临中断风险。全球原油交易员正屏息紧盯周一正规盘的开盘走势。 据彭博报道，美方已通知船东，目前不建议穿越霍尔木兹海峡，军方无法保证船员和船只的安全，且未说明何时恢复相关支持。面对伊朗誓言打击油轮和港口的威胁，多名匿名船东证实已取消当日航次，霍尔木",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789388",
-          "published": "Sat, 02 Jan 2027 03:24:01 GMT"
+          "link": "https://wallstreetcn.com/articles/3789433",
+          "published": "Sat, 02 Jan 2027 10:58:51 GMT"
         },
         {
-          "title": "美以突袭伊朗引爆新年首战！链上原油合约飙涨逾7%、比特币失守4.7万，全球市场紧盯周一开盘",
-          "summary": "美国与以色列对伊朗发动新一轮大规模联合军事打击并迅速招致弹道导弹反击，令中东战事骤然升级。恰逢元旦假期欧美传统金融市场休市，避险情绪与供给恐慌率先在全天候运行的离岸原油及加密市场引爆，全球投资者正严阵以待美东时间周日晚间（北京时间周一早间）正式开盘的能源与股债市场，警惕2026年初“油价飙升—通胀反扑—央行加息”的宏观冲击重演。 即时盘面已迅速切换至“地缘升级+再通胀”定价。 离岸交易平台Hype",
+          "title": "美以再袭伊朗内幕：特朗普押注“最后一击”图谋撤军，刻意绕开能源设施防海湾遭报复",
+          "summary": "美以对伊朗重启大规模联合军事打击，中东战火再度升级。 据新华社报道，当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。美国官员表示，数十架美军军机参与了此次对伊朗的军事行动，这基本上是“史诗之怒”行动的重启。伊朗最高领袖穆杰塔巴位于马什哈德的地堡及伊朗镐山核设施均遭到袭击。 美国阿克西奥斯新闻网站（Axios）援引美以官员披露，特朗普是此轮重启战事的核心推手。他在2026年12月22日于佛罗",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789389",
-          "published": "Sat, 02 Jan 2027 03:06:36 GMT"
+          "link": "https://wallstreetcn.com/articles/3789430",
+          "published": "Sat, 02 Jan 2027 09:24:28 GMT"
         },
         {
-          "title": "美军正在为可能再袭古巴做准备，施压古巴同意“一系列全面要求”",
-          "summary": "美军正调动军事装备，为对古巴第二轮打击做准备。 据新华社1月1日援引《华尔街日报》报道，美国官员透露，美军正调动进攻性军事装备，为总统特朗普一旦下令对古巴发动第二轮打击做准备。自2026年12月28日空袭古巴以来，特朗普政府已向哈瓦那提出“一系列全面要求”。 部分美方官员称，特朗普尚未就是否再次动武作出最终决定，仍希望为外交留出空间。新年前夜在海湖庄园受访时，他拒绝透露是否计划再袭古巴，且不排除派",
+          "title": "外交部发言人就美国、以色列再次打击伊朗答记者问",
+          "summary": "美国和以色列罔顾国际社会促和努力、无视地区国家期盼和平的共同愿望，再次发动对伊朗的大规模军事打击，中方对此表示反对和谴责。事实已经反复证明，军事手段解决不了问题，对话谈判是唯一的正确道路。中方敦促立即停止军事行动，避免局面进一步恶化。中方将继续积极致力于促和止战，为缓和局势紧张发挥建设性作用。 风险提示及免责条款 市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789386",
-          "published": "Sat, 02 Jan 2027 01:55:43 GMT"
-        },
-        {
-          "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
-          "summary": "华见早安之声 请各位听众升级为见闻最新版APP，以便成功收听以下音频。 市场概述 元旦假期，全球主要市场休市。1月1日，美股、美债市场休市，纽交所和纳斯达克将于1月4日恢复常规交易；欧洲、日本、韩国主要股市同日休市，A股、港股亦因元旦假期休市。 要闻精选 中国 中国商务部 ： 坚决反对美国《2026年网联汽车安全法案》成法 ， 中方将适时公布反制措施 。 一针降价百万， “抗癌针”医保支付新标准 ",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789378",
-          "published": "Fri, 01 Jan 2027 23:23:53 GMT"
+          "link": "https://wallstreetcn.com/articles/3789431",
+          "published": "Sat, 02 Jan 2027 09:08:22 GMT"
         },
         {
           "title": "报道：特朗普下令对伊朗发动新一轮大规模空袭",
@@ -280,31 +152,23 @@
           "importance": "medium",
           "source": "华尔街见闻",
           "link": "https://wallstreetcn.com/articles/3789384",
-          "published": "Fri, 01 Jan 2027 22:56:32 GMT"
+          "published": "Sat, 02 Jan 2027 08:11:44 GMT"
         },
         {
-          "title": "特朗普详述为何再次对伊动武 伊朗称全面报复将不限国界",
-          "summary": "特朗普表示，近几个月来伊朗的行为越来越肆无忌惮，根据最近解密的情报，“所有人都会明白，我绝对有责任采取行动” 【财新网】 在数月经济施压和外交努力均未能结束战争之后，当地时间2027年1月2日凌晨3时许，美国和以色列宣布对伊朗启动新一轮导弹和无人机打击。 美媒Axios新闻网援引一名以色列官员称，此次行动名为“真联盟行动”（Operation True Alliance）。 伊朗官方媒体报道称，伊",
+          "title": "穆杰塔巴生死状态未获确认 伊朗外长称相信最高领袖安然无恙",
+          "summary": "伊朗外交部长阿拉格齐表示，他本人自美以再次发动袭击以来还没有联系过最高领袖，但他相信穆杰塔巴目前“安然无恙” 【财新网】 美国和以色列于1月2日凌晨对伊朗重启大规模军事行动后，伊朗最高领袖穆杰塔巴·哈梅内伊目前是生是死，依然不明朗。 美国总统特朗普当天接受采访时证实，美国是在穆杰塔巴与伊朗伊斯兰革命卫队总司令瓦希迪，于伊朗第二大城市马什哈德举行会议的时候，对二人所在的地堡发动打击的。 特朗普称，两",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://international.caixin.com/2027-01-02/102521474.html",
-          "published": "Sat, 02 Jan 2027 04:54:22 GMT"
+          "link": "https://international.caixin.com/2027-01-02/102521611.html",
+          "published": "Sat, 02 Jan 2027 15:02:56 GMT"
         },
         {
-          "title": "特朗普估计穆杰塔巴身亡概率或达70% 称对美伊重启谈判不感兴趣",
-          "summary": "特朗普表示，穆杰塔巴和瓦希迪双双身亡的概率是“五五开，或者70%对30%”，并称这场冲突会“持续很长时间” 【财新网】 美国和以色列于当地时间2027年1月2日凌晨重启对伊朗打击、并引发伊朗回击以色列及美军中东基地后，美国总统特朗普接受采访时证实，美国是在伊朗最高领袖穆杰塔巴与伊朗伊斯兰革命卫队司令瓦希迪，于伊朗第二大城市马仕哈德举行会议的时候，对二人所在的地堡发动打击的。特朗普称，两人都遇难的概",
+          "title": "图集｜特朗普称对伊打击“非常成功” 伊朗称将展开毁灭性回击",
+          "summary": "当地时间2027年1月2日，伊朗，美军公布的画面显示了GBU-43/B大型空爆炸弹（又称“炸弹之母”）在伊朗一座岛屿上空投放及随后爆炸的场景。图：视觉中国 【财新网】 当地时间2027年1月1日，美国总统特朗普在其社交媒体平台“真实社交”上发表声明，称当天晚间，美国动用导弹、航空力量和无人机对伊朗发动军事打击。 特朗普声称伊朗近几个月来策划了对包括他在内的美国官员、国会议员和美军人员的“致命阴谋与",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://international.caixin.com/2027-01-02/102521471.html",
-          "published": "Sat, 02 Jan 2027 04:30:39 GMT"
-        },
-        {
-          "title": "美以重启对伊朗大规模军事打击 美媒称伊最高领袖所在地堡遭袭",
-          "summary": "特朗普在社交媒体上发布长文，指称伊朗重启核武研发、企图暗杀他本人及美国其他高官、加剧对全球航运的攻击等恐怖主义外交军事行径，称伊朗的行为“日益嚣张” 当地时间2027年1月2日，伊朗德黑兰，爆炸发生后，火球冲天而起。据伊朗国家媒体报道，当天德黑兰及伊朗其他主要城市均传出爆炸声。 图：视觉中国 【财新网】 中东战火在暂熄数月后重燃。伊朗当地时间2027年1月2日凌晨3时许，伊朗多地传出爆炸声，美国和",
-          "importance": "medium",
-          "source": "财新网",
-          "link": "https://international.caixin.com/2027-01-02/102521374.html",
-          "published": "Sat, 02 Jan 2027 01:30:24 GMT"
+          "link": "https://photos.caixin.com/2027-01-02/102521495.html",
+          "published": "Sat, 02 Jan 2027 10:59:44 GMT"
         }
       ]
     },
@@ -313,132 +177,60 @@
       "summary": "",
       "items": [
         {
-          "title": "2026 in LLMs: The year of tools in a loop",
-          "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 120 # Comments: 50",
-          "importance": "medium",
-          "source": "Hacker News",
-          "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-          "published": "Sat, 02 Jan 2027 01:14:47 +0000"
-        },
-        {
-          "title": "84岁老太沉迷AI男星出现妄想",
-          "summary": "84岁老太沉迷AI男星出现妄想",
-          "importance": "medium",
-          "source": "微博热搜",
-          "link": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D84%E5%B2%81%E8%80%81%E5%A4%AA%E6%B2%89%E8%BF%B7AI%E7%94%B7%E6%98%9F%E5%87%BA%E7%8E%B0%E5%A6%84%E6%83%B3",
-          "published": ""
-        },
-        {
-          "title": "中国芯片已有7到3纳米性能",
-          "summary": "中国芯片已有7到3纳米性能",
-          "importance": "medium",
-          "source": "微博热搜",
-          "link": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E5%B7%B2%E6%9C%897%E5%88%B03%E7%BA%B3%E7%B1%B3%E6%80%A7%E8%83%BD",
-          "published": ""
-        },
-        {
-          "title": "“短板”变“王牌”，种Token！乘时代之势 站上属于自己的“C位”",
-          "summary": "[!--begin:htmlVideoCode--]9e7e068d42ac4406a10e8b5236bf0f3c,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 内蒙古的乌兰察布，冬天气温能低至零下20多摄氏度，如今却拥有了另一种热：很多人来此寻梦的热闹和草原“云谷”的发展热度。 半年不见，乌兰察布！上次来，记者在草原上找算力。这次再来发现算",
+          "title": "“新新三样”擦亮中国名片",
+          "summary": "习近平主席在二〇二七年新年贺词中指出，“‘新新三样’擦亮中国名片”。这句话非常提气。过去一年，以人工智能、机器人、创新药为代表的新技术新产品迅猛发展，成为“中国智造、中国创造”走向全球市场、增进全人类福祉的新名片。 2026年12月21日至27日当周，中国大模型在全球模型聚合平台OpenRouter平台上的周调用量已连续35周领跑，前十位中占据六席；根据海关总署统计，去年前11个月，中国工业机器人",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIHkTv7FH5TzE47Pd5sAaZ270102.shtml",
-          "published": "Sat, 02 Jan 2027 03:09:12 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIIytkXHJ3EGX2pgcstFfF270102.shtml",
+          "published": "Sat, 02 Jan 2027 13:21:03 GMT"
         },
         {
-          "title": "保障人工智能以人为本、向上向善、造福人类 为人工智能发展系好“安全带”",
-          "summary": "[!--begin:htmlVideoCode--]ad7a2a78e41948c3a2b6e7106a50c838,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 人工智能法草案近日提请十四届全国人大常委会第二十六次会议初次审议，并于2026年12月31日晚对外发布，并征求社会意见。作为我国人工智能领域的基础性、综合性立法，草案有哪些主要内容？",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIH8ok3RBVkcRMhzxSjKA5270102.shtml",
-          "published": "Sat, 02 Jan 2027 03:08:43 GMT"
-        },
-        {
-          "title": "资本市场生态持续优化“含科量”提升 科技创新“助推器”强劲有力",
-          "summary": "[!--begin:htmlVideoCode--]439bacec6d93456db19bf74ce1e4e6db,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 资本市场是科技创新的重要“助推器”。回望2026年，A股市场一系列制度建设和监管举措相继落地，“含科量”继续提升。 2026年A股市场结构持续优化。宇树科技、长鑫科技、燧原科技等一批",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIOQwXpooxVLc3aVsAOACH270102.shtml",
-          "published": "Sat, 02 Jan 2027 03:08:23 GMT"
-        },
-        {
-          "title": "薪酬最高本科专业“易主” 专家：不宜放大解读薪酬榜单、盲目跟风",
-          "summary": "2027年1月1日，高等教育管理数据研究机构麦可思发布《中国-世界高等教育趋势报告（2027）》。报告显示，受人才供需结构变化的直接影响，近年来芯片、集成电路等“硬科技”领域相关专业薪资持续走高。 麦可思《2026年中国本科生就业报告》显示，2025届本科毕业生中，微电子科学与工程以平均月收入7814元首次位居薪资榜首，电子科学与技术、自动化分列二三位。此前，“信息安全”专业连续霸榜多年，如今跌出",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTITVsGgHT50wnVQgYKiLkW270102.shtml",
-          "published": "Sat, 02 Jan 2027 02:50:10 GMT"
-        },
-        {
-          "title": "“90后”院士汪品先：科学上我最后要做的事",
-          "summary": "【编者按】 新年伊始，一头是回望，一头是展望。承上启下之际，我们推出特别策划“潮之所向”。 过去一年，我们被AI环绕，但真正能够跳出算法的，终究还是人。弄潮的人，沿着潮水的方向，也自有笃定的航向。学问向深、成长向上、视野向外、人生向内，记录他们的步伐，也是探寻新一年最真实的流向。 本篇关注九旬院士汪品先。 2026年，汪品先重新站上讲台。 年届九十，身体诚实地把他拉到一个不得不慢的节奏上。上台时，",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://people.cctv.com/2027/01/02/ARTIDaNscSPFfKZC46Ez1mAP270102.shtml",
-          "published": "Sat, 02 Jan 2027 02:43:43 GMT"
-        },
-        {
-          "title": "家国同行｜草原“云谷”：零下20℃里的人间烟火",
-          "summary": "[!--begin:htmlVideoCode--]9e7e068d42ac4406a10e8b5236bf0f3c,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 时序流转，新年启新程。把目光投向一个个普通人，他们人生际遇不同，却有着相同的心愿，盼着生活一年更比一年好。他们的奋斗和奉献汇聚成国家前行的力量，国家的发展也托举起千家万户对美好生活的",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIGIL1THMQm1wUkHupO4PI270102.shtml",
-          "published": "Sat, 02 Jan 2027 01:59:15 GMT"
-        },
-        {
-          "title": "新一届美国国会1月3日中午上任，民主党候任议长已放话：终结伊朗战争、暂停AI研发",
-          "summary": "新一届美国国会将于1月3日中午宣誓就职，民主党正式接管参众两院。众议院民主党人表态，将于下周初推进具约束力的立法以终结伊朗战争，同时呼吁暂停先进人工智能（AI）模型研发。 据新华社报道，当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。美以恢复对伊朗联合打击数小时后，众议院民主党议员杰弗里斯在X平台发文称，将动用一切可用工具叫停这场推高美国民众生活成本的战事。 在同日刊发的英国《金融时报》专",
+          "title": "AI把漏洞逆向从几周压到几分钟，“先上线再打补丁”彻底失效",
+          "summary": "在 Lex Fridman 最新访谈中，密码学权威布鲁斯·施奈尔指出，AI 正在让“先上线、再打补丁”的传统策略彻底失效。",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789388",
-          "published": "Sat, 02 Jan 2027 03:24:01 GMT"
+          "link": "https://wallstreetcn.com/charts/41960487",
+          "published": "Sat, 02 Jan 2027 12:02:57 GMT"
         },
         {
-          "title": "Anthropic新规：今日起未满18岁禁用Claude",
-          "summary": "今天起，Anthropic 要求你证明自己已满 18 岁，才能与 Claude 对话！ 凌晨，官方突然更新了公告。 从2027年1月1日起，Anthropic将对部分地区用户实行强制年龄验证。 验证流程十分严格：先进行人脸自拍，如果不通过，再出示护照或政府身份证件。如果验证失败，你的账号将被直接锁定。 公告一出，全网哗然。 有人发现，这个强制KYC流程有个漏洞—— A/自称会删除你的自拍和身份证，",
+          "title": "美军暂停过境安全支持，霍尔木兹“替代航运网”骤然承压！",
+          "summary": "国际油市开年遭遇暴击，随着美以重启对伊朗的新一轮军事打击，美军宣布暂停为穿越霍尔木兹海峡的船只提供安全支持。这令近月来耗时搭建的海湾原油“替代航运网”骤然面临中断风险。全球原油交易员正屏息紧盯周一正规盘的开盘走势。 据彭博报道，美方已通知船东，目前不建议穿越霍尔木兹海峡，军方无法保证船员和船只的安全，且未说明何时恢复相关支持。面对伊朗誓言打击油轮和港口的威胁，多名匿名船东证实已取消当日航次，霍尔木",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789390",
-          "published": "Sat, 02 Jan 2027 03:20:51 GMT"
+          "link": "https://wallstreetcn.com/articles/3789433",
+          "published": "Sat, 02 Jan 2027 10:58:51 GMT"
         },
         {
-          "title": "银行松绑≠自动买债！国联民生：2027年难现“总量宽松”，美元流动性正迎来三大分流",
-          "summary": "在我们此前发布的一篇专题《2027：流动性困局下的新出路》中，我们曾勾勒出美元流动性演进的一个关键转折：2026年美债供给与AI算力融资的竞争性扩张，暴露了后全球金融危机（GFC）时代央行扩表与财政扩张这条宽信用范式的结构性缺点。 在美联储独立性约束显性化、长端美债期限溢价抬升的背景下，监管层通过对商业银行实施eSLR修订与风险资本“新三项”松绑，试图重新释放商业银行的表内扩容空间，使其成为202",
+          "title": "最危险的不是算法被破解，而是全世界花十年才能换掉它",
+          "summary": "从网上银行到日常通信，全球超 19.5 亿张网站证书至今仍在依赖 P-256 加密算法。在 Lex Fridman 最新访谈中，密码学权威布鲁斯·施奈尔（Bruce Schneier）指出：面对 AI 加速破解，更棘手的现实是全球基础设施往往根本来不及更换。",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789387",
-          "published": "Sat, 02 Jan 2027 02:15:45 GMT"
+          "link": "https://wallstreetcn.com/charts/41960486",
+          "published": "Sat, 02 Jan 2027 10:45:54 GMT"
         },
         {
-          "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
-          "summary": "华见早安之声 请各位听众升级为见闻最新版APP，以便成功收听以下音频。 市场概述 元旦假期，全球主要市场休市。1月1日，美股、美债市场休市，纽交所和纳斯达克将于1月4日恢复常规交易；欧洲、日本、韩国主要股市同日休市，A股、港股亦因元旦假期休市。 要闻精选 中国 中国商务部 ： 坚决反对美国《2026年网联汽车安全法案》成法 ， 中方将适时公布反制措施 。 一针降价百万， “抗癌针”医保支付新标准 ",
-          "importance": "medium",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789378",
-          "published": "Fri, 01 Jan 2027 23:23:53 GMT"
-        },
-        {
-          "title": "【周刊提前读】“字节系”垄断被动摇 AI视频模型进入战国时代",
-          "summary": "【本文系数据通用户提前专享】算力供给、内容需求“双向奔赴”，视频模型纷起，“字节系”一统产业链的格局出现微妙变化",
+          "title": "【商学院】AI时代的组织分工与价值重构",
+          "summary": "模型可以给出方案，不能替企业决定什么有价值；智能体可以执行任务，不能替组织承担后果；伙伴可以分担工作，不能分担最终责任。AI 越能干，这三句话越要紧",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://database.caixin.com/2027-01-02/102521408.html",
-          "published": "Sat, 02 Jan 2027 02:20:47 GMT"
+          "link": "https://database.caixin.com/2027-01-02/102521608.html",
+          "published": "Sat, 02 Jan 2027 13:34:24 GMT"
         },
         {
-          "title": "【周刊提前读】AI数字人面试 如何防范作弊与避免偏见？",
-          "summary": "【本文系数据通用户提前专享】用AI为人类打分，利弊几何？",
+          "title": "陆挺：后地产与AI时代的财政重构",
+          "summary": "下一轮改革不能只在税种之间腾挪。税基要跟着消费和人口走，支出要跟着人口走，转移支付也要跟着人走。改革的核心，是从“围绕土地和增量建设配置资源”转向“围绕人和消费配置资源” 2026年12月29日，江苏淮安，大运河畔房地产建筑楼群。据中指研究院数据，2026年12月百城新建住宅均价17372元/平方米，环比上涨0.20%。图：视觉中国 改革开放以来，中国财政体系经历了三个关键节点：1994年分税制改",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://database.caixin.com/2027-01-02/102521386.html",
-          "published": "Sat, 02 Jan 2027 02:00:07 GMT"
+          "link": "https://opinion.caixin.com/2027-01-02/102521602.html",
+          "published": "Sat, 02 Jan 2027 13:10:45 GMT"
         },
         {
-          "title": "财新闻｜瑞士金融业失业率创1993年有记录以来新高；AI冲击下，苏黎世职位较2019年减少58%，资深从业者和应届毕业生均承压",
-          "summary": "瑞士金融业失业率创1993年有记录以来新高；AI冲击下，苏黎世职位较2019年减少58%，资深从业者和应届毕业生均承压 据英国《金融时报》中文网1日报道，瑞士银行从业人员过剩，金融业失业率创1993年有记录以来的最高水平。",
+          "title": "技术如何替代劳动：从工厂的自动化说起",
+          "summary": "技术的替代过程似乎不是遵循我们认为的先易后难的规律，在实际应用场景中，替代到底是怎么发生的 2026年底，北方的大雪时节，我们在珠三角走访了几家电子制造企业。它们大多是消费电子和AI产业链上的头部企业，有国家级专精特新“小巨人”，也有制造业单项冠军，在各自的细分领域位居前列。 我们重点考察企业的技术使用情况。制造业的自动化经过十几年的推进，已经达到很高的水平。走进现代化的防尘车间，机械臂、用摄像头",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://mini.caixin.com/2027-01-02/102521370.html",
-          "published": "Sat, 02 Jan 2027 00:28:36 GMT"
+          "link": "https://opinion.caixin.com/2027-01-02/102521526.html",
+          "published": "Sat, 02 Jan 2027 11:00:24 GMT"
         }
       ]
     },
@@ -447,148 +239,92 @@
       "summary": "",
       "items": [
         {
-          "title": "特朗普：导弹、空中力量和无人机袭击伊朗，史上罕见",
-          "summary": "当地时间1月1日，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。 美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。 除伊朗首都德黑兰、第二大城市马什哈德外，伊朗卡拉季、伊斯法罕、阿瓦士等多地均传出爆炸声。 伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。 以色列国防军发表声明说，经局势评估，以军决定",
-          "importance": "medium",
-          "source": "观察者网",
-          "link": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_02_914935.shtml",
-          "published": "Fri, 01 Jan 2027 23:07:00 GMT"
-        },
-        {
-          "title": "企业两头采购实实在在享惠 跟着一滴香精、一卷材料看这笔账怎么算",
-          "summary": "[!--begin:htmlVideoCode--]13a174c0e8aa456c9a14ed2563e3541e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 经国务院同意，财政部、海关总署、税务总局联合印发的《关于平潭综合实验区货物进出口税收政策的通知》明确，从2027年1月1日起，福建平潭主岛实施货物“一线”放开、“二线”管住的税收政策",
+          "title": "“新新三样”擦亮中国名片",
+          "summary": "习近平主席在二〇二七年新年贺词中指出，“‘新新三样’擦亮中国名片”。这句话非常提气。过去一年，以人工智能、机器人、创新药为代表的新技术新产品迅猛发展，成为“中国智造、中国创造”走向全球市场、增进全人类福祉的新名片。 2026年12月21日至27日当周，中国大模型在全球模型聚合平台OpenRouter平台上的周调用量已连续35周领跑，前十位中占据六席；根据海关总署统计，去年前11个月，中国工业机器人",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIGANN8uAyzgZ6I6K7Mo3o270102.shtml",
-          "published": "Sat, 02 Jan 2027 04:40:34 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIIytkXHJ3EGX2pgcstFfF270102.shtml",
+          "published": "Sat, 02 Jan 2027 13:21:03 GMT"
         },
         {
-          "title": "资本市场生态持续优化“含科量”提升 科技创新“助推器”强劲有力",
-          "summary": "[!--begin:htmlVideoCode--]439bacec6d93456db19bf74ce1e4e6db,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 资本市场是科技创新的重要“助推器”。回望2026年，A股市场一系列制度建设和监管举措相继落地，“含科量”继续提升。 2026年A股市场结构持续优化。宇树科技、长鑫科技、燧原科技等一批",
+          "title": "新华鲜报｜国旗升起，2027向我们走来",
+          "summary": "旗升东方，岁启新章。 北京，天安门广场，迎来2027年的第一缕阳光。 1月1日清晨，2.6万各界群众从四面八方汇聚于此。7时32分，96名国旗护卫队队员，迈着铿锵有力的步伐，端枪正步，穿过长安街，向国旗杆走来。人们纷纷举起手机、相机，记录下这激动人心的时刻。 7时36分，护旗队立定，升旗手有力地挥出手中的国旗。 46秒，雄壮的国歌声中，五星红旗升上旗杆顶端。全场群众的目光，跟着旗帜，一路向上。14",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIOQwXpooxVLc3aVsAOACH270102.shtml",
-          "published": "Sat, 02 Jan 2027 03:08:23 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIgtPqHCKub2RKPBeCUulf270102.shtml",
+          "published": "Sat, 02 Jan 2027 13:20:49 GMT"
         },
         {
-          "title": "聚焦群众急难愁盼，扎实办好民生实事（稳中求进，做好2027年经济工作）",
-          "summary": "“就业就学怎么样、看病就医难不难、养老托育好不好，我一直惦念着。各方面共同努力，陆续出台了一系列助企纾困政策，千方百计解决就业问题，织密兜牢社会保障网。”习近平总书记在二〇二七年新年贺词中强调。 切实办好惠民实事，不断增进民生福祉。 习近平总书记指出：“经济发展和社会发展相辅相成，必须协调并进。要把改善民生作为促进社会发展的重点，在发展经济的同时稳步提高人民生活品质。” 中央经济工作会议对加强民生",
+          "title": "勇担历史重任 创造新的辉煌——习近平主席新年贺词引发广大干部群众热烈反响",
+          "summary": "[!--begin:htmlVideoCode--]9def0d007d8f4b35b9f0d97f8e091bfc,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息 （新闻联播）：新年前夕，习近平主席发表二〇二七年新年贺词，回顾“十五五”开局之年中国发展取得的新成就，展望中国式现代化的美好前景，激励全国各族人民带着热爱和期许拼搏进取、勇毅前行。广大",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIcX2ySaNvlEd8j5ZhI40g270102.shtml",
-          "published": "Sat, 02 Jan 2027 02:46:50 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTI5NnmggI2LMAx1EqrRlUs270102.shtml",
+          "published": "Sat, 02 Jan 2027 11:53:00 GMT"
         },
         {
-          "title": "携手同行，推动构建人类命运共同体（和音）",
-          "summary": "“汉字的‘人’，是一个相互支撑的形状。中国愿同各国一起，立己达人、美美与共、同行大道，推动构建人类命运共同体。”在二〇二七年新年贺词中，习近平主席深刻揭示各国命运相系、休戚与共的时代大势，宣示中国人民在现代化征程上同各国携手同行的坚定决心，彰显出中国以自身发展促进人类共同进步的大国担当。 2026年的中国自信自强、稳健前行，“十五五”实现良好开局。中国经济在风浪中顶压前行，动能向新、结构向优态势更",
+          "title": "协同、均衡、突破，超1000亿元、6.99万亿元 透过“关键词+数据”看外贸",
+          "summary": "[!--begin:htmlVideoCode--]e4bbae9a4e3f4388bdb555a09f8da0de,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 记者从海关获悉，2026年前11个月，东北地区外贸进出口1.23万亿元，超2025年全年外贸规模，同比增长10.5%，创历史同期新高。 东北地区月度进出口连续9个月超1000亿元 2",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIpDFo96lAqXGTSdhIpaoX270102.shtml",
-          "published": "Sat, 02 Jan 2027 02:45:05 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIZqjF5Puuk9LSC8tAuSv0270102.shtml",
+          "published": "Sat, 02 Jan 2027 10:53:37 GMT"
         },
         {
-          "title": "新华社评论员：奋发向上，走好新的长征路",
-          "summary": "新华社北京1月1日电 题：奋发向上，走好新的长征路 新华社评论员 “新时代的我们要勇担历史重任，不忘来路，坚守正路，走好新的长征路。”新年前夕，习近平总书记发表二〇二七年新年贺词，深情回顾过去一年的奋斗历程和发展成就，发出走好新的长征路的时代号召，激荡起亿万人民奋进中国式现代化新征程的磅礴力量。 2026年是“十五五”开局之年，以习近平同志为核心的党中央团结带领全党全国各族人民锚定目标、稳扎稳打，",
+          "title": "@求职者 2027年全国公共就业招聘专项活动启动",
+          "summary": "人力资源社会保障部日前部署开展 2027年全国公共就业招聘专项活动 ，以“‘ 职’通四季 ‘就’有未来 ”为主题，分四批次活动安排，促进人力资源市场供需高效匹配。 一是春风行动暨“春暖农民工”服务行动。 突出对农村劳动力就业、农民工关心关爱，由各级人力资源社会保障部门联合当地公安、民政、交通运输、农业农村、文化旅游等部门，于1月—3月组织开展，畅通农村劳动力返岗务工渠道，支持外出务工与就地就近就业",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIoUf8IZYn4zdLMbzq7LLx270102.shtml",
-          "published": "Sat, 02 Jan 2027 02:44:04 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIWuvhKxjx0hz9gdrzJlo4270102.shtml",
+          "published": "Sat, 02 Jan 2027 09:15:46 GMT"
         },
         {
-          "title": "网络交易小程序平台新规出台",
-          "summary": "央视网消息 ：据“市说新语”公众号消息，日前，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》（以下简称《指引》），为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。 《指引》根据《中华人民共和国电子商务法》、《中华人民共和国消费者权益保护法》、《网络交易监督管理办法》、《网络交易平台规则监督管理办法》等有关规定，对网络交易小程序平台经营者提出具体合规要求，",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIQxpRt7toMOhOUpPnhmuF270102.shtml",
-          "published": "Sat, 02 Jan 2027 02:34:29 GMT"
-        },
-        {
-          "title": "元旦消费“热”力全开 城市巡游成为撬动假日经济有力新支点",
-          "summary": "[!--begin:htmlVideoCode--]199e743749714f828e69370b990389a1,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 2027年1月1日在深圳，一场城市巡游点燃了新年第一天的热情，成为撬动假日经济的有力支点。 这里是深圳福田区的节日大道，2027“四海一家大巡游”正在行进中。这场巡游可以说是深圳新年",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIfa8xs4BXLnHck1CdEISz270102.shtml",
-          "published": "Sat, 02 Jan 2027 01:46:34 GMT"
-        },
-        {
-          "title": "时政微观察丨聆听新年贺词，凝聚奋发向上的力量",
-          "summary": "“时序流转，岁华新至。我在北京向大家致以美好的祝福！” 新年前夕，国家主席习近平发表二〇二七年新年贺词，深情回望过去一年的铿锵步伐，殷殷寄语新一年的美好前景。 温暖有力的话语，直抵人心、传递信心，催人奋进。 “2026年，我们锚定目标、稳扎稳打，‘十五五’开局良好。”习近平主席在二〇二七年新年贺词中点赞，“新征程上的每一步，都凝结着大家辛勤的付出，积聚着奋发向上的力量，也成就着每个人的荣光和梦想。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIKvN0g5ok52PmwqdRCZps270102.shtml",
-          "published": "Fri, 01 Jan 2027 23:58:07 GMT"
-        },
-        {
-          "title": "2026年约12亿人次走进电影院",
-          "summary": "[!--begin:htmlVideoCode--]20ca71f3faa04bb6b6457f9dc39eaf1e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 国家电影局发布的数据显示，2026年全年电影票房为341.1亿元，城市院线观影人次达到8.69亿；在多重惠民观影补贴下，去年电影平均票价降至39.25元，为六年来最低。伴随电影经济的",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIUKyf5lGwohXRkehVSpxK270102.shtml",
-          "published": "Fri, 01 Jan 2027 23:41:48 GMT"
-        },
-        {
-          "title": "聚焦群众急难愁盼，扎实办好民生实事（稳中求进，做好2027年经济工作）",
-          "summary": "“就业就学怎么样、看病就医难不难、养老托育好不好，我一直惦念着。各方面共同努力，陆续出台了一系列助企纾困政策，千方百计解决就业问题，织密兜牢社会保障网。”习近平总书记在二〇二七年新年贺词中强调。 切实办好惠民实事，不断增进民生福祉。 习近平总书记指出：“经济发展和社会发展相辅相成，必须协调并进。要把改善民生作为促进社会发展的重点，在发展经济的同时稳步提高人民生活品质。” 中央经济工作会议对加强民生",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIxEk3FNSUC5htpvhKJ1jO270102.shtml",
-          "published": "Fri, 01 Jan 2027 23:36:26 GMT"
-        },
-        {
-          "title": "伊朗高级官员：如敌人发动新的侵略 将面临伊朗的反击",
-          "summary": "当地时间1月1日晚，伊朗最高国家安全委员会秘书雷扎伊在社交媒体发文表示，敌人应当知晓，若对伊朗发动任何新的侵略，他们将面临来自伊朗武装部队的前所未有的攻击。雷扎伊说，“你们将要为一场史无前例的全球经济危机承担责任”。（总台记者 李健南）",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIGNyaC2mWotr9nhofCjEX270102.shtml",
-          "published": "Fri, 01 Jan 2027 22:44:08 GMT"
-        },
-        {
-          "title": "新一届美国国会1月3日中午上任，民主党候任议长已放话：终结伊朗战争、暂停AI研发",
-          "summary": "新一届美国国会将于1月3日中午宣誓就职，民主党正式接管参众两院。众议院民主党人表态，将于下周初推进具约束力的立法以终结伊朗战争，同时呼吁暂停先进人工智能（AI）模型研发。 据新华社报道，当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。美以恢复对伊朗联合打击数小时后，众议院民主党议员杰弗里斯在X平台发文称，将动用一切可用工具叫停这场推高美国民众生活成本的战事。 在同日刊发的英国《金融时报》专",
+          "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+          "summary": "风险提示及免责条款 市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财务状况或需要。用户应考虑本文中的任何意见、观点或结论是否符合其特定状况。据此投资，责任自负。",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789388",
-          "published": "Sat, 02 Jan 2027 03:24:01 GMT"
+          "link": "https://wallstreetcn.com/articles/3782813",
+          "published": "Sat, 02 Jan 2027 11:09:54 GMT"
         },
         {
-          "title": "美以突袭伊朗引爆新年首战！链上原油合约飙涨逾7%、比特币失守4.7万，全球市场紧盯周一开盘",
-          "summary": "美国与以色列对伊朗发动新一轮大规模联合军事打击并迅速招致弹道导弹反击，令中东战事骤然升级。恰逢元旦假期欧美传统金融市场休市，避险情绪与供给恐慌率先在全天候运行的离岸原油及加密市场引爆，全球投资者正严阵以待美东时间周日晚间（北京时间周一早间）正式开盘的能源与股债市场，警惕2026年初“油价飙升—通胀反扑—央行加息”的宏观冲击重演。 即时盘面已迅速切换至“地缘升级+再通胀”定价。 离岸交易平台Hype",
+          "title": "美军暂停过境安全支持，霍尔木兹“替代航运网”骤然承压！",
+          "summary": "国际油市开年遭遇暴击，随着美以重启对伊朗的新一轮军事打击，美军宣布暂停为穿越霍尔木兹海峡的船只提供安全支持。这令近月来耗时搭建的海湾原油“替代航运网”骤然面临中断风险。全球原油交易员正屏息紧盯周一正规盘的开盘走势。 据彭博报道，美方已通知船东，目前不建议穿越霍尔木兹海峡，军方无法保证船员和船只的安全，且未说明何时恢复相关支持。面对伊朗誓言打击油轮和港口的威胁，多名匿名船东证实已取消当日航次，霍尔木",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789389",
-          "published": "Sat, 02 Jan 2027 03:06:36 GMT"
+          "link": "https://wallstreetcn.com/articles/3789433",
+          "published": "Sat, 02 Jan 2027 10:58:51 GMT"
         },
         {
-          "title": "银行松绑≠自动买债！国联民生：2027年难现“总量宽松”，美元流动性正迎来三大分流",
-          "summary": "在我们此前发布的一篇专题《2027：流动性困局下的新出路》中，我们曾勾勒出美元流动性演进的一个关键转折：2026年美债供给与AI算力融资的竞争性扩张，暴露了后全球金融危机（GFC）时代央行扩表与财政扩张这条宽信用范式的结构性缺点。 在美联储独立性约束显性化、长端美债期限溢价抬升的背景下，监管层通过对商业银行实施eSLR修订与风险资本“新三项”松绑，试图重新释放商业银行的表内扩容空间，使其成为202",
+          "title": "先15%再30%阶梯关税：库存锁死、价差重构，铜价狂飙能否再现？",
+          "summary": "北京时间12月31日，特朗普依据《1962年贸易扩展法》第232条签署铜进口政策调整文件：将自2027年1月1日起对进口精炼铜征收15%的从价关税，并于2028年1月1日起进一步提高至30%。美国商务部还将在未来数周提出扩大铜衍生品关税覆盖范围的方案。持续近两年的美国精炼铜关税悬置状态终于结束。 消息公布后，全球铜价迅速拉升，COMEX铜盘中涨幅一度接近18%，LME铜涨幅超8%，最高触及1308",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789387",
-          "published": "Sat, 02 Jan 2027 02:15:45 GMT"
+          "link": "https://wallstreetcn.com/member/articles/3789315",
+          "published": "Sat, 02 Jan 2027 10:57:50 GMT"
         },
         {
-          "title": "美军正在为可能再袭古巴做准备，施压古巴同意“一系列全面要求”",
-          "summary": "美军正调动军事装备，为对古巴第二轮打击做准备。 据新华社1月1日援引《华尔街日报》报道，美国官员透露，美军正调动进攻性军事装备，为总统特朗普一旦下令对古巴发动第二轮打击做准备。自2026年12月28日空袭古巴以来，特朗普政府已向哈瓦那提出“一系列全面要求”。 部分美方官员称，特朗普尚未就是否再次动武作出最终决定，仍希望为外交留出空间。新年前夜在海湖庄园受访时，他拒绝透露是否计划再袭古巴，且不排除派",
+          "title": "英媒称伊朗最高领袖未在袭击中身亡",
+          "summary": "据英国《卫报》报道称，伊朗已告知地区领导人，伊朗最高领袖穆杰塔巴·哈梅内伊未在美以空袭中身亡。报道未提供更多细节。（新华社） 风险提示及免责条款 市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财务状况或需要。用户应考虑本文中的任何意见、观点或结论是否符合其特定状况。据此投资，责任自负。",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789386",
-          "published": "Sat, 02 Jan 2027 01:55:43 GMT"
+          "link": "https://wallstreetcn.com/articles/3789432",
+          "published": "Sat, 02 Jan 2027 10:42:52 GMT"
         },
         {
-          "title": "标普500去年收涨，考虑波动后表现不及近七成年份",
-          "summary": "在2027年1月1日发布的宏观市场简报中，高盛FICC及股票交易台合伙人董事总经理Tony Pasquariello统计到，2026年标普500指数价格上涨6%，含股息总回报率为7%。但在16%的已实现波动率拖累下，该指数收益波动比低于0.5，仅排在历史第31百分位——换言之，纳入波动考量后，去年美股表现不及约69%的历史年份。 在1962年以来的年度回报统计中，标普500去年含息总回报处于第36",
+          "title": "外交部发言人就美国、以色列再次打击伊朗答记者问",
+          "summary": "美国和以色列罔顾国际社会促和努力、无视地区国家期盼和平的共同愿望，再次发动对伊朗的大规模军事打击，中方对此表示反对和谴责。事实已经反复证明，军事手段解决不了问题，对话谈判是唯一的正确道路。中方敦促立即停止军事行动，避免局面进一步恶化。中方将继续积极致力于促和止战，为缓和局势紧张发挥建设性作用。 风险提示及免责条款 市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789385",
-          "published": "Sat, 02 Jan 2027 00:53:26 GMT"
+          "link": "https://wallstreetcn.com/articles/3789431",
+          "published": "Sat, 02 Jan 2027 09:08:22 GMT"
         },
         {
-          "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
-          "summary": "华见早安之声 请各位听众升级为见闻最新版APP，以便成功收听以下音频。 市场概述 元旦假期，全球主要市场休市。1月1日，美股、美债市场休市，纽交所和纳斯达克将于1月4日恢复常规交易；欧洲、日本、韩国主要股市同日休市，A股、港股亦因元旦假期休市。 要闻精选 中国 中国商务部 ： 坚决反对美国《2026年网联汽车安全法案》成法 ， 中方将适时公布反制措施 。 一针降价百万， “抗癌针”医保支付新标准 ",
+          "title": "Bill Ackman的投资哲学：聚焦现金流，避开商品、利率和监管",
+          "summary": "什么样的公司值得拿上20年？在潘兴广场创始人比尔·阿克曼的最新访谈中，这位华尔街金融巨鳄给出了他选好公司的核心标准。",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789378",
-          "published": "Fri, 01 Jan 2027 23:23:53 GMT"
+          "link": "https://wallstreetcn.com/charts/41960485",
+          "published": "Sat, 02 Jan 2027 08:36:35 GMT"
         },
         {
           "title": "报道：特朗普下令对伊朗发动新一轮大规模空袭",
@@ -596,39 +332,39 @@
           "importance": "medium",
           "source": "华尔街见闻",
           "link": "https://wallstreetcn.com/articles/3789384",
-          "published": "Fri, 01 Jan 2027 22:56:32 GMT"
+          "published": "Sat, 02 Jan 2027 08:11:44 GMT"
         },
         {
-          "title": "特朗普详述为何再次对伊动武 伊朗称全面报复将不限国界",
-          "summary": "特朗普表示，近几个月来伊朗的行为越来越肆无忌惮，根据最近解密的情报，“所有人都会明白，我绝对有责任采取行动” 【财新网】 在数月经济施压和外交努力均未能结束战争之后，当地时间2027年1月2日凌晨3时许，美国和以色列宣布对伊朗启动新一轮导弹和无人机打击。 美媒Axios新闻网援引一名以色列官员称，此次行动名为“真联盟行动”（Operation True Alliance）。 伊朗官方媒体报道称，伊",
+          "title": "法国债市不再只盯勒庞？如今左右法德国债利差的，竟是这位主张削减2000亿欧元支出的戛纳市长",
+          "summary": "法国债市的定价锚正在换挡。债券市场似乎已消化玛丽娜·勒庞领跑大选的基准情景，如今按日牵动法国借贷成本的，变成了“究竟谁能击败她”——主张削减2000亿欧元财政支出的中右翼候选人、戛纳市长大卫·利斯纳尔（David Lisnard）正成为左右法德国债利差的新风向标。 预测市场Polymarket数据显示，勒庞与利斯纳尔的胜选概率一度胶着在38%对36%，如今已拉开至49%对29%；同期10年期法德国",
           "importance": "medium",
-          "source": "财新网",
-          "link": "https://international.caixin.com/2027-01-02/102521474.html",
-          "published": "Sat, 02 Jan 2027 04:54:22 GMT"
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789429",
+          "published": "Sat, 02 Jan 2027 08:08:28 GMT"
         },
         {
-          "title": "【周刊提前读】国资基金热潮减退 政府直投悄然接棒",
-          "summary": "【本文系数据通用户提前专享】出资收缩、直投升温，国资基金是否进入存量时代，市场化管理人面临新挑战",
+          "title": "严重资不抵债法院裁定恒大地产破产",
+          "summary": "广州中院在12月31日发布公告称，根据专项审计和管理人实际清查情况，恒大地产不能清偿到期债务，并且资产不足以清偿全部债务，无人提出重整或和解的申请 【财新网】 “爆雷”逾五年后，恒大系境内总部平台的风险处置终于落幕。据全国企业破产重整案件信息网披露，12月31日，广州中院发布公告称，裁定宣告恒大地产集团有限公司（下称“恒大地产”）破产。 恒大地产是恒大系境内地产业务主体，亦是境内发债主体。在过往历",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://database.caixin.com/2027-01-02/102521404.html",
-          "published": "Sat, 02 Jan 2027 02:16:32 GMT"
+          "link": "https://www.caixin.com/2027-01-02/102521597.html",
+          "published": "Sat, 02 Jan 2027 12:44:17 GMT"
         },
         {
-          "title": "【周刊提前读】民间投资活力待激活 护航民营经济仍须综合施策",
-          "summary": "【本文系数据通用户提前专享】中央多部门密集发文护航民营经济，有哪些新举措？政策如何落地？",
+          "title": "技术如何替代劳动：从工厂的自动化说起",
+          "summary": "技术的替代过程似乎不是遵循我们认为的先易后难的规律，在实际应用场景中，替代到底是怎么发生的 2026年底，北方的大雪时节，我们在珠三角走访了几家电子制造企业。它们大多是消费电子和AI产业链上的头部企业，有国家级专精特新“小巨人”，也有制造业单项冠军，在各自的细分领域位居前列。 我们重点考察企业的技术使用情况。制造业的自动化经过十几年的推进，已经达到很高的水平。走进现代化的防尘车间，机械臂、用摄像头",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://database.caixin.com/2027-01-02/102521387.html",
-          "published": "Sat, 02 Jan 2027 02:04:55 GMT"
+          "link": "https://opinion.caixin.com/2027-01-02/102521526.html",
+          "published": "Sat, 02 Jan 2027 11:00:24 GMT"
         },
         {
-          "title": "2026年12月财新中国新经济指数回落至35.4",
-          "summary": "新一代信息技术与信息服务产业为总指数贡献最大，新能源产业降幅较大 财新智库2027年1月2日发布2026年12月数据，报告称，2021年以来，新经济指数呈波动上升趋势。图：视觉中国 【财新网】 2026年12月，受劳动力投入下降拖累，财新中国新经济指数（NEI）从上月的高点回落至35.4。 财新智库2027年1月2日发布的数据显示，2026年12月NEI录得35.4，即新经济投入占整个经济投入的比",
+          "title": "高速公路收费期满怎么办？修法拟允许征收管理养护基金",
+          "summary": "《公路法（修正草案）》公开征求意见。交通运输部表示，随着早期建设的收费公路收费期限开始陆续届满，后续管理养护资金筹集渠道成为迫切需要解决的问题 【财新网】 聚焦收费公路管理养护资金筹集渠道等问题进行专项修改的《公路法（修正草案）》，2026年年底提请全国人大常委会初次审议，随后在12月31日全文公布，向社会公开征求意见。 此次修正草案共8条，最重要的修改是“明确收费公路管理养护资金筹集相关制度安排",
           "importance": "medium",
           "source": "财新网",
-          "link": "https://economy.caixin.com/2027-01-02/102521377.html",
-          "published": "Sat, 02 Jan 2027 02:00:00 GMT"
+          "link": "https://china.caixin.com/2027-01-02/102521483.html",
+          "published": "Sat, 02 Jan 2027 08:26:20 GMT"
         }
       ]
     },
@@ -637,98 +373,12 @@
       "summary": "",
       "items": [
         {
-          "title": "观察 | 透过综保区“数”看外贸新亮点",
-          "summary": "[!--begin:htmlVideoCode--]c2c2057cf298422f8204667c1833c905,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 近年来，跨境电商新业态蓬勃发展，综保区凭借进口保税的特性成为不少跨境电商商品进入中国的第一站。 在宁波综合保税区的一座仓库里，工作人员正分拣、打包跨境电商进口商品。企业负责人介绍，他",
+          "title": "新华鲜报｜国旗升起，2027向我们走来",
+          "summary": "旗升东方，岁启新章。 北京，天安门广场，迎来2027年的第一缕阳光。 1月1日清晨，2.6万各界群众从四面八方汇聚于此。7时32分，96名国旗护卫队队员，迈着铿锵有力的步伐，端枪正步，穿过长安街，向国旗杆走来。人们纷纷举起手机、相机，记录下这激动人心的时刻。 7时36分，护旗队立定，升旗手有力地挥出手中的国旗。 46秒，雄壮的国歌声中，五星红旗升上旗杆顶端。全场群众的目光，跟着旗帜，一路向上。14",
           "importance": "medium",
           "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIlxGrdXsb73f1zDrPqf06270102.shtml",
-          "published": "Sat, 02 Jan 2027 03:09:00 GMT"
-        },
-        {
-          "title": "资本市场生态持续优化“含科量”提升 科技创新“助推器”强劲有力",
-          "summary": "[!--begin:htmlVideoCode--]439bacec6d93456db19bf74ce1e4e6db,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 资本市场是科技创新的重要“助推器”。回望2026年，A股市场一系列制度建设和监管举措相继落地，“含科量”继续提升。 2026年A股市场结构持续优化。宇树科技、长鑫科技、燧原科技等一批",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIOQwXpooxVLc3aVsAOACH270102.shtml",
-          "published": "Sat, 02 Jan 2027 03:08:23 GMT"
-        },
-        {
-          "title": "薪酬最高本科专业“易主” 专家：不宜放大解读薪酬榜单、盲目跟风",
-          "summary": "2027年1月1日，高等教育管理数据研究机构麦可思发布《中国-世界高等教育趋势报告（2027）》。报告显示，受人才供需结构变化的直接影响，近年来芯片、集成电路等“硬科技”领域相关专业薪资持续走高。 麦可思《2026年中国本科生就业报告》显示，2025届本科毕业生中，微电子科学与工程以平均月收入7814元首次位居薪资榜首，电子科学与技术、自动化分列二三位。此前，“信息安全”专业连续霸榜多年，如今跌出",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTITVsGgHT50wnVQgYKiLkW270102.shtml",
-          "published": "Sat, 02 Jan 2027 02:50:10 GMT"
-        },
-        {
-          "title": "聚焦群众急难愁盼，扎实办好民生实事（稳中求进，做好2027年经济工作）",
-          "summary": "“就业就学怎么样、看病就医难不难、养老托育好不好，我一直惦念着。各方面共同努力，陆续出台了一系列助企纾困政策，千方百计解决就业问题，织密兜牢社会保障网。”习近平总书记在二〇二七年新年贺词中强调。 切实办好惠民实事，不断增进民生福祉。 习近平总书记指出：“经济发展和社会发展相辅相成，必须协调并进。要把改善民生作为促进社会发展的重点，在发展经济的同时稳步提高人民生活品质。” 中央经济工作会议对加强民生",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIcX2ySaNvlEd8j5ZhI40g270102.shtml",
-          "published": "Sat, 02 Jan 2027 02:46:50 GMT"
-        },
-        {
-          "title": "元旦出行仪式感拉满 搭乘这趟T2027向着崭新的2027年稳步前行",
-          "summary": "[!--begin:htmlVideoCode--]9aadd71d33f84a9ca6cba4918537e04a,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息： 根据最新调整的列车车次编码，2026年12月31日，从浙江横店站始发的T2026次列车，驶过商丘站后编号变更为T2027次，最终抵达陕西西安北站。由于车次编号的变更与年份的交替巧妙重",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIyBEQLT5YMQofmeQ8Fh7m270102.shtml",
-          "published": "Sat, 02 Jan 2027 01:46:25 GMT"
-        },
-        {
-          "title": "青海海南州兴海县4.2级地震 暂未接到人员伤亡报告",
-          "summary": "央视网消息 ：中国地震台网正式测定，1月2日5时47分， 青海省海南藏族自治州兴海县发生4.2级地震，震源深度10公里 ，震中位于北纬35.35度、东经99.51度。 记者从兴海县减灾委员会获悉，地震发生后，当地应急、交通、通信、电力、住建、教育等部门对学校、住房、道路、工贸、矿山等开展排查。目前，兴海县供水、供电、道路交通、通信网络等运行正常， 未接到人员伤亡报告，社会秩序平稳 。",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTITJdGDEYUozKYCaP7q9jG270102.shtml",
-          "published": "Sat, 02 Jan 2027 01:12:15 GMT"
-        },
-        {
-          "title": "【文化中国行】让非遗真正融进课程、浸润身心",
-          "summary": "【 文化中国行 】 光明日报记者 刘艳杰 光明日报通讯员 王雪妍 冬日山东青岛胶州，室外寒气袭人，向阳小学的体育馆内暖意融融。一百余名小学生整齐列队，伴随着铿锵的节奏，冲拳、跨步、收势，整套动作连贯有力，一套三铺龙拳“十步拳”行云流水。 转过几公里，胶州市第二实验初级中学音乐教室内又是另一番光景。彩扇开合间，孩子们踩着胶州秧歌独有的舞步，扭、碾、拧、缠。“非遗是祖辈留下的智慧结晶，是生于乡土的文化",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIfIP5bi4lWPZ7SLn8sn7k270102.shtml",
-          "published": "Sat, 02 Jan 2027 01:06:03 GMT"
-        },
-        {
-          "title": "【8点见】12306优化候补购票，新增多个功能",
-          "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·三部门发文：做好军人家属证发放和使用管理工作。 ·摸清“三农”家底，第四次全国农业普查现场登记工作正式展开。 ·中汽协会：坚决反对美《2026年网联汽车安全法案》成法。 ·交通运输：预计1日全社会跨区域人员流动量20553万人次。其中，铁路客运量预计1888万人次。 ·2026年中国内地电影总票房为341.1亿元，城市院",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIImHAFAquUALcGtqKQ2ZY270102.shtml",
-          "published": "Sat, 02 Jan 2027 00:00:17 GMT"
-        },
-        {
-          "title": "聚焦群众急难愁盼，扎实办好民生实事（稳中求进，做好2027年经济工作）",
-          "summary": "“就业就学怎么样、看病就医难不难、养老托育好不好，我一直惦念着。各方面共同努力，陆续出台了一系列助企纾困政策，千方百计解决就业问题，织密兜牢社会保障网。”习近平总书记在二〇二七年新年贺词中强调。 切实办好惠民实事，不断增进民生福祉。 习近平总书记指出：“经济发展和社会发展相辅相成，必须协调并进。要把改善民生作为促进社会发展的重点，在发展经济的同时稳步提高人民生活品质。” 中央经济工作会议对加强民生",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTIxEk3FNSUC5htpvhKJ1jO270102.shtml",
-          "published": "Fri, 01 Jan 2027 23:36:26 GMT"
-        },
-        {
-          "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
-          "summary": "作为新版医保目录最受关注的创新疗法之一——CAR-T，也就是嵌合抗原受体T细胞治疗药品也首次被纳入国家基本医保。1月1日，多名接受治疗的患者拿到了CAR-T医保治疗“账单”，曾经百万元级的“天价抗癌药”实现临床可及。 此外值得注意的是：CAR-T有着明确的适用条件，并不是“人人适用”的“万能抗癌药”。曾经公开价格上百万元的CAR-T（嵌合抗原受体T细胞）治疗药品，进入医保支付范围后，能为患者减轻多",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTITgSRFaNBz6LqE6gxC9A7270102.shtml",
-          "published": "Fri, 01 Jan 2027 22:27:28 GMT"
-        }
-      ]
-    },
-    {
-      "name": "国内军事",
-      "summary": "",
-      "items": [
-        {
-          "title": "古巴军企回应美方“进攻性武器”指控：无人机生产仅用于防御",
-          "summary": "当地时间1月1日，遭美军轰炸的古巴“格拉玛”军工企业的总经理拉萨罗·埃尔南德斯在接受媒体采访时表示，“格拉玛”主要负责海军各类装备和武器的维护与修理，同时生产炊具、餐饮设备、家用金属门、餐具及其他家居用品等民用物资。 埃尔南德斯当天在位于古巴首都哈瓦那的企业受袭现场说，据统计，在2026年12月28日凌晨美军对古巴发动的军事打击中，有16枚炸弹落在该企业厂区内，造成两座厂房完全被毁，另有两座严重受",
-          "importance": "medium",
-          "source": "央视新闻",
-          "link": "https://news.cctv.com/2027/01/02/ARTI7iTbFZJY7EMRL6YucYSW270102.shtml",
-          "published": "Fri, 01 Jan 2027 22:37:07 GMT"
+          "link": "https://news.cctv.com/2027/01/02/ARTIgtPqHCKub2RKPBeCUulf270102.shtml",
+          "published": "Sat, 02 Jan 2027 13:20:49 GMT"
         }
       ]
     },
@@ -737,26 +387,54 @@
       "summary": "",
       "items": [
         {
-          "title": "美以突袭伊朗引爆新年首战！链上原油合约飙涨逾7%、比特币失守4.7万，全球市场紧盯周一开盘",
-          "summary": "美国与以色列对伊朗发动新一轮大规模联合军事打击并迅速招致弹道导弹反击，令中东战事骤然升级。恰逢元旦假期欧美传统金融市场休市，避险情绪与供给恐慌率先在全天候运行的离岸原油及加密市场引爆，全球投资者正严阵以待美东时间周日晚间（北京时间周一早间）正式开盘的能源与股债市场，警惕2026年初“油价飙升—通胀反扑—央行加息”的宏观冲击重演。 即时盘面已迅速切换至“地缘升级+再通胀”定价。 离岸交易平台Hype",
+          "title": "中国驻阿曼大使馆提醒在阿曼中国公民加强安全防范",
+          "summary": "央视网消息 ：据中国驻阿曼大使馆消息，当地时间1月2日凌晨，美国和以色列对伊朗发动军事打击，中东地区紧张局势进一步升级。阿曼通讯社援引阿安全部门称，阿境内多地发生残片和弹片坠落，阿方已采取一切必要措施，应对任何可能危及国家和民众安全的情况。中国驻阿曼使馆提醒在阿中国公民和机构切实提高安全防范意识，做好以下安全防范措施： 一、密切关注地区安全形势和阿曼官方机构发布的安全提示和预警信息，减少非必要外出",
+          "importance": "medium",
+          "source": "央视新闻",
+          "link": "https://news.cctv.com/2027/01/02/ARTIPBNXxLqCmGMm9jNRNGAW270102.shtml",
+          "published": "Sat, 02 Jan 2027 09:41:04 GMT"
+        }
+      ]
+    },
+    {
+      "name": "哲学",
+      "summary": "",
+      "items": [
+        {
+          "title": "Bill Ackman的投资哲学：聚焦现金流，避开商品、利率和监管",
+          "summary": "什么样的公司值得拿上20年？在潘兴广场创始人比尔·阿克曼的最新访谈中，这位华尔街金融巨鳄给出了他选好公司的核心标准。",
           "importance": "medium",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789389",
-          "published": "Sat, 02 Jan 2027 03:06:36 GMT"
+          "link": "https://wallstreetcn.com/charts/41960485",
+          "published": "Sat, 02 Jan 2027 08:36:35 GMT"
+        },
+        {
+          "title": "【商学院】AI时代的组织分工与价值重构",
+          "summary": "模型可以给出方案，不能替企业决定什么有价值；智能体可以执行任务，不能替组织承担后果；伙伴可以分担工作，不能分担最终责任。AI 越能干，这三句话越要紧",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://database.caixin.com/2027-01-02/102521608.html",
+          "published": "Sat, 02 Jan 2027 13:34:24 GMT"
+        },
+        {
+          "title": "陆挺：后地产与AI时代的财政重构",
+          "summary": "下一轮改革不能只在税种之间腾挪。税基要跟着消费和人口走，支出要跟着人口走，转移支付也要跟着人走。改革的核心，是从“围绕土地和增量建设配置资源”转向“围绕人和消费配置资源” 2026年12月29日，江苏淮安，大运河畔房地产建筑楼群。据中指研究院数据，2026年12月百城新建住宅均价17372元/平方米，环比上涨0.20%。图：视觉中国 改革开放以来，中国财政体系经历了三个关键节点：1994年分税制改",
+          "importance": "medium",
+          "source": "财新网",
+          "link": "https://opinion.caixin.com/2027-01-02/102521602.html",
+          "published": "Sat, 02 Jan 2027 13:10:45 GMT"
         }
       ]
     }
   ],
   "stats": {
-    "total_items": 88,
-    "total_collected": 69,
-    "sources": 7,
+    "total_items": 48,
+    "total_collected": 37,
+    "sources": 5,
     "source_list": [
-      "BBC中文",
       "Hacker News",
       "华尔街见闻",
       "央视新闻",
-      "微博热搜",
       "观察者网",
       "财新网"
     ],
